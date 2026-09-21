@@ -4,9 +4,7 @@
 /// Represents a connection type for connectors, defining an identifier and index for the connection.
 /// </summary>
 [OpenXmlType(typeof(DXD.ConnectionType))]
-[DataContract]
-[XmlRoot("ConnectionType", Namespace = "DocumentModel.Drawings")]
-public partial class ConnectionType: ModelElement<DXD.ConnectionType>
+public abstract partial class ConnectionType<T>: ModelElement<T> where T: DXD.ConnectionType
 {
   /// <summary>
   /// Unique identifier for the connection.
@@ -32,3 +30,4 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   }
   private UInt32? _Index;
 }
+

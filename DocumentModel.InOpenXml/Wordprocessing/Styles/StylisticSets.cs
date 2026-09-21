@@ -19,4 +19,8 @@
 [ChildOf(typeof(TableStyleRunProperties))]
 public class StylisticSets : ModelElementCollection<StyleSet, DXO10W.StylisticSets, DXO10W.StyleSet>
 {
+  public override bool IsEmpty()
+  {
+    return base.IsEmpty();
+  }
 }

@@ -36,24 +36,24 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.StartConnection))]
-  public ConnectionType? StartConnection
+  public StartConnection? StartConnection
   {
     get => GetProperty(ref _StartConnection, GetBackstageObject()?.StartConnection);
     set => SetProperty(ref _StartConnection, value);
   }
-  private ConnectionType? _StartConnection;
+  private StartConnection? _StartConnection;
 
   /// <summary>
   ///   The definition of the ending connection point for the connector, specifying how it attaches to the ending shape or anchor.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.EndConnection))]
-  public ConnectionType? EndConnection
+  public EndConnection? EndConnection
   {
     get => GetProperty(ref _EndConnection, GetBackstageObject()?.EndConnection);
     set => SetProperty(ref _EndConnection, value);
   }
-  private ConnectionType? _EndConnection;
+  private EndConnection? _EndConnection;
 
   /// <summary>
   ///   The list of extension elements for the connector, allowing for future extensibility and application-specific data.

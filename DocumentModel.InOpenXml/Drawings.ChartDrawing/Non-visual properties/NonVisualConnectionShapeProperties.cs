@@ -27,22 +27,22 @@ public partial class
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.StartConnection))]
-  public ConnectionType? StartConnection
+  public StartConnection? StartConnection
   {
     get => GetProperty(ref _StartConnection, GetBackstageObject()?.StartConnection);
     set => SetProperty(ref _StartConnection, value);
   }
-  private ConnectionType? _StartConnection;
+  private StartConnection? _StartConnection;
 
   /// <summary>
   /// Defines the ending connection point for the connection shape.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.EndConnection))]
-  public ConnectionType? EndConnection
+  public EndConnection? EndConnection
   {
     get => GetProperty(ref _EndConnection, GetBackstageObject()?.EndConnection);
     set => SetProperty(ref _EndConnection, value);
   }
-  private ConnectionType? _EndConnection;
+  private EndConnection? _EndConnection;
 }

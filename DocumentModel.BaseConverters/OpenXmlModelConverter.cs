@@ -845,21 +845,21 @@ public static partial class OpenXmlModelConverter
     //Debug.WriteLine($"Loading property {modelProperty.Name} of type {modelProperty.PropertyType} " +
     //                $"from Open XML type {openXmlType} into model type {modelObject.GetType()}");
 
-    var propertyType = modelProperty.PropertyType.GetNotNullableType();
-    if (propertyType.Implements(typeof(ILazyLoadable)) && openXmlObject is DX.OpenXmlCompositeElement openXmlCompositeElement)
-    {
-      var propertyValue = modelProperty.GetValue(modelObject);
-      if (propertyValue == null)
-      {
-        propertyValue = Activator.CreateInstance(propertyType)!;
-        modelProperty.SetValue(modelObject, propertyValue);
-      }
-      if (propertyValue!=null)
-      {
-        TryRegisterLazyLoad(propertyValue, openXmlCompositeElement);
-        return true;
-      }
-    }
+    //var propertyType = modelProperty.PropertyType.GetNotNullableType();
+    //if (propertyType.Implements(typeof(ILazyLoadable)) && openXmlObject is DX.OpenXmlCompositeElement openXmlCompositeElement)
+    //{
+    //  var propertyValue = modelProperty.GetValue(modelObject);
+    //  if (propertyValue == null)
+    //  {
+    //    propertyValue = Activator.CreateInstance(propertyType)!;
+    //    modelProperty.SetValue(modelObject, propertyValue);
+    //  }
+    //  if (propertyValue!=null)
+    //  {
+    //    TryRegisterLazyLoad(propertyValue, openXmlCompositeElement);
+    //    return true;
+    //  }
+    //}
     if (TryLoadUsingPropertyLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingTypeLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingElementAttribute(modelObject, modelProperty, openXmlObject)) return true;
@@ -1304,5 +1304,17 @@ public static partial class OpenXmlModelConverter
     return false;
   }
 
+
+  //public static bool TryRegisterLazyLoad(ModelPropertyInfo modelPropertyInfo, DX.OpenXmlCompositeElement openXmlObject)
+  //{
+  //  var modelType = modelPropertyInfo.PropertyType;
+  //  if (ModelTypeMapping.IsLazyLoad(modelType) && modelCollection is ILazyLoadable lazyLoadable)
+  //  {
+  //    lazyLoadable.DataSource = openXmlObject;
+  //    lazyLoadable.IsLazyLoadEnabled = true;
+  //    return true;
+  //  }
+  //  return false;
+  //}
 }
 

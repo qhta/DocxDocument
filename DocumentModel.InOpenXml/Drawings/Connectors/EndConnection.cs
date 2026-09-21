@@ -1,0 +1,12 @@
+﻿namespace DocumentModel.Drawings;
+
+/// <summary>
+/// Represents an ending connection point for connectors in drawing elements. This class provides properties to define the unique identifier and index of the connection, allowing for precise control over connector placement and behavior in drawings.
+/// </summary>
+[DataContract]
+[OpenXmlType(typeof(DXD.EndConnection))]
+[XmlRoot("EndConnection", Namespace = "DocumentModel.Drawings")]
+public class EndConnection: ConnectionType<DXD.EndConnection>
+{
+  
+}
