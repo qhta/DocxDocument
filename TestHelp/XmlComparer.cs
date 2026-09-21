@@ -180,8 +180,8 @@ public class XmlComparer
       }
       else if (testAttribute.Value.Replace("\x0A", "") != validAttribute.Value.Replace("\x0A", ""))
       {
-        if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "")
-           || testAttribute.Value == "true" && validAttribute.Value == "1"))
+        if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "f" || validAttribute.Value == "")
+           || testAttribute.Value == "true" && (validAttribute.Value == "1" || validAttribute.Value == "t")))
         {
           EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.FirstItem);
           ok = false;

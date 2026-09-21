@@ -1,0 +1,201 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DocumentModel.BaseTypes/1.0": {
+        "dependencies": {
+          "DocumentModel.Attributes": "1.0.0",
+          "Microsoft.Bcl.HashCode": "6.0.0",
+          "Portable.System.DateTimeOnly": "9.0.2",
+          "Qhta.Collections": "5.4.0",
+          "Qhta.Conversion": "2.2.1",
+          "System.Text.Json": "10.0.11"
+        },
+        "runtime": {
+          "DocumentModel.BaseTypes.dll": {}
+        }
+      },
+      "Microsoft.Bcl.HashCode/6.0.0": {
+        "runtime": {
+          "lib/net6.0/Microsoft.Bcl.HashCode.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.24.56208"
+          }
+        }
+      },
+      "Portable.System.DateTimeOnly/9.0.2": {
+        "runtime": {
+          "lib/net6.0/Portable.System.DateTimeOnly.dll": {
+            "assemblyVersion": "9.0.2.0",
+            "fileVersion": "9.0.2.0"
+          }
+        }
+      },
+      "Qhta.Collections/5.4.0": {
+        "dependencies": {
+          "Qhta.TextUtils": "3.6.0"
+        },
+        "runtime": {
+          "lib/net8.0/Qhta.Collections.dll": {
+            "assemblyVersion": "5.4.0.0",
+            "fileVersion": "5.4.0.0"
+          }
+        }
+      },
+      "Qhta.Conversion/2.2.1": {
+        "dependencies": {
+          "Qhta.Collections": "5.4.0",
+          "Qhta.TypeUtils": "1.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Qhta.Conversion.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0"
+          }
+        }
+      },
+      "Qhta.TextUtils/3.6.0": {
+        "runtime": {
+          "lib/net8.0/Qhta.TextUtils.dll": {
+            "assemblyVersion": "3.6.0.0",
+            "fileVersion": "3.6.0.0"
+          }
+        }
+      },
+      "Qhta.TypeUtils/1.5.0": {
+        "dependencies": {
+          "Qhta.Collections": "5.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Qhta.TypeUtils.dll": {
+            "assemblyVersion": "1.5.0.0",
+            "fileVersion": "1.5.0.0"
+          }
+        }
+      },
+      "System.IO.Pipelines/10.0.11": {
+        "runtime": {
+          "lib/net8.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1126.37416"
+          }
+        }
+      },
+      "System.Text.Encodings.Web/10.0.11": {
+        "runtime": {
+          "lib/net8.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1126.37416"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll": {
+            "rid": "browser",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1126.37416"
+          }
+        }
+      },
+      "System.Text.Json/10.0.11": {
+        "dependencies": {
+          "System.IO.Pipelines": "10.0.11",
+          "System.Text.Encodings.Web": "10.0.11"
+        },
+        "runtime": {
+          "lib/net8.0/System.Text.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1126.37416"
+          }
+        }
+      },
+      "DocumentModel.Attributes/1.0.0": {
+        "runtime": {
+          "DocumentModel.Attributes.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DocumentModel.BaseTypes/1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Bcl.HashCode/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GI4jcoi6eC9ZhNOQylIBaWOQjyGaR8T6N3tC1u8p3EXfndLCVNNWa+Zp+ocjvvS3kNBN09Zma2HXL0ezO0dRfw==",
+      "path": "microsoft.bcl.hashcode/6.0.0",
+      "hashPath": "microsoft.bcl.hashcode.6.0.0.nupkg.sha512"
+    },
+    "Portable.System.DateTimeOnly/9.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-m6Lxaydjt710cFHsZkDdbu4hgr4ngk5SeI0OYCvIzXO88oTr2tMMOondn/8oCuEjoteViD6EV6obxP5n1C2iqQ==",
+      "path": "portable.system.datetimeonly/9.0.2",
+      "hashPath": "portable.system.datetimeonly.9.0.2.nupkg.sha512"
+    },
+    "Qhta.Collections/5.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F5FSec0yeAHg8GwWc97QOgs/06ze1A6H1MmkeycqH3Fy0uQI526hdzUGsvA/mkEgSHGXns3TApfxdzo8limjGw==",
+      "path": "qhta.collections/5.4.0",
+      "hashPath": "qhta.collections.5.4.0.nupkg.sha512"
+    },
+    "Qhta.Conversion/2.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kX0L+jyx8pdUkoe8JlQLE+rEgG2Hu7G1zzWxu9sSFbBZnqW1nL25q2gVI+0UQF8bpT75nB4sBTocm10i51JhPg==",
+      "path": "qhta.conversion/2.2.1",
+      "hashPath": "qhta.conversion.2.2.1.nupkg.sha512"
+    },
+    "Qhta.TextUtils/3.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-daPAXKOGjo+elnVoNALW/0oZsJTZDiDNKnF7gveABX7+PJApzVUYy20kvDobYFA0FMBlZ0xkKWlD88Q94Jl9rQ==",
+      "path": "qhta.textutils/3.6.0",
+      "hashPath": "qhta.textutils.3.6.0.nupkg.sha512"
+    },
+    "Qhta.TypeUtils/1.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CjA1gtby26S1HK1O2DOlDwtXLL9PT6BrtIKWxwGB9poDSwSd6ns5GQwlwUKJdQm+AOn3YCn8QwJ/Y7WaCy8j7A==",
+      "path": "qhta.typeutils/1.5.0",
+      "hashPath": "qhta.typeutils.1.5.0.nupkg.sha512"
+    },
+    "System.IO.Pipelines/10.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rg8LPOZ62quw3aTnsQNh9rssncaMs69WEM1DiJdDkV+o4Llb2s5Pasy5Bulfm8zL+pE4gDcSQo7V2zW2jvxwYg==",
+      "path": "system.io.pipelines/10.0.11",
+      "hashPath": "system.io.pipelines.10.0.11.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/10.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R7H2/Oqr3onFff/JKDpfRjwxcQZlocF/eQ0ce8go/OTjqz+6LEp/fZK8j1YnDobtysChATEg7krVq4hQJ3IoeQ==",
+      "path": "system.text.encodings.web/10.0.11",
+      "hashPath": "system.text.encodings.web.10.0.11.nupkg.sha512"
+    },
+    "System.Text.Json/10.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X2rXQy7g8KEUvWVbAz6vOk6byI1eMgmzFeXbKxq4BfZCfFy5S91K+K+hd4ZBlSp0wL1Y8FyGRXs6+hvABTjwQw==",
+      "path": "system.text.json/10.0.11",
+      "hashPath": "system.text.json.10.0.11.nupkg.sha512"
+    },
+    "DocumentModel.Attributes/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

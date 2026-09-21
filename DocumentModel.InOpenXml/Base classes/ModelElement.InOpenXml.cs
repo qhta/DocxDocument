@@ -94,9 +94,12 @@ public abstract partial class ModelElement
       var openXmlElement = openXmlParentElement.Elements().FirstOrDefault(item => item.GetType() == openXmlType);
       if (openXmlElement != null)
       {
+        var currentModelType = modelType;
         if (modelType.IsAbstract)
-          modelType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
-        var result = (ModelType?)OpenXmlModelConverter.ConvertFrom(openXmlElement, modelType);
+          currentModelType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+        if (currentModelType == null)
+          continue;
+        var result = (ModelType?)OpenXmlModelConverter.ConvertFrom(openXmlElement, currentModelType);
         field = result;
         return result;
       }
@@ -285,6 +288,47 @@ public abstract partial class ModelElement
       }
     }
     return null;
+  }
+
+  /// <summary>
+  /// Gets a property value of the specified name from the specified Xml attribute and converts it to ModelType.
+  /// If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
+  /// </summary>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="callerName"></param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetAttribute<ModelType>(ref ModelType? field, [CallerMemberName] string callerName = "")
+  {
+    if (field != null)
+      return field;
+    var openXmlElement = GetBackstageObject() as DX.OpenXmlElement;
+
+    if (openXmlElement == null)
+      return default;
+
+    var thisType = this.GetType();
+    var modelPropertyInfo = thisType.GetModelPropertyInfo(callerName);
+    Debug.Assert(modelPropertyInfo!=null, $"ModelPropertyInfo for {callerName} should not be null.");
+    var openXmlAttributeName = modelPropertyInfo.OpenXmlAttributeName;
+    if (openXmlAttributeName != null)
+    {
+      var ss = openXmlAttributeName.Split(':');
+      var ns = OpenXmlNamespaces.Namespaces[ss[0]];
+      try
+      {
+        var openXmlAttribute = openXmlElement.GetAttribute(ss[1], ns);
+        var openXmlAttributeValue = openXmlAttribute.Value;
+        if (!string.IsNullOrEmpty(openXmlAttributeValue))
+        {
+          var modelValue = SimpleValueConverter.ConvertFrom(openXmlAttributeValue, typeof(ModelType));
+          field = (ModelType?)modelValue;
+          return (ModelType?)modelValue;
+        }
+      }
+      catch (KeyNotFoundException) { }
+    }
+    return default;
   }
 
   /// <summary>

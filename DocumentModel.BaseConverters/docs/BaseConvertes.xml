@@ -4902,6 +4902,19 @@
             <param name="modelValue">The modelValue to be used for the update.</param>
             <returns>True if the property was successfully updated; otherwise, false.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingOpenXmlAttribute(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
+            <summary>
+            Attempts to update the specified Open XML object by mapping and transferring the value from a property of the
+            provided model object.
+            </summary>
+            <param name="modelObject">The source object containing the property value to be mapped to the Open XML object. Cannot be null.</param>
+            <param name="modelProperty">The property information from the model object whose value will be used for the update. Must be a valid property
+            of the model object.</param>
+            <param name="openXmlObject">The target Open XML object to be updated with the mapped property value. Cannot be null.</param>
+            <param name="openXmlType">The type of the Open XML object, used to determine the appropriate property mapping.</param>
+            <param name="modelValue">The value of the model property to be used for the update.</param>
+            <returns>true if the Open XML object was successfully updated with the mapped property value; otherwise, false.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingPropertyMapping(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
             <summary>
             Attempts to update the specified Open XML object by mapping and transferring the value from a property of the

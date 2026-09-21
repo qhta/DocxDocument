@@ -38,6 +38,7 @@ public static class ModelTypeMapping
 
   private const string OpenXmlItemAttributeTypeName = "DocumentModel.OpenXmlItemAttribute";
   private const string OpenXmlPropertyAttributeTypeName = "DocumentModel.OpenXmlPropertyAttribute";
+  private const string OpenXmlAttributeAttributeTypeName = "DocumentModel.OpenXmlAttributeAttribute";
   private const string OpenXmlElementCollectionAttributeTypeName = "DocumentModel.OpenXmlElementCollectionAttribute";
   private const string DirectAccessAttributeTypeName = "DocumentModel.DirectAccessAttribute";
   private const string LazyLoadAttributeTypeName = "DocumentModel.LazyLoadAttribute";
@@ -285,6 +286,10 @@ public static class ModelTypeMapping
           var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
           modelPropertyInfo.OpenXmlPropertyName = openXmlPropertyName;
           modelPropertyInfo.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
+          var (openXmlAttributeName, openXmlAttributeDirectAccess, openXmlAttributeType) = GetOpenXmlAttributeInfo(property);
+          modelPropertyInfo.OpenXmlAttributeName = openXmlAttributeName;
+          modelPropertyInfo.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
+          modelPropertyInfo.OpenXmlAttributeType = openXmlAttributeType;
 
           var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
           if (!string.IsNullOrEmpty(loadMethodName))
@@ -632,6 +637,39 @@ public static class ModelTypeMapping
     return (propertyName, directAccess);
   }
 
+  private static (string? AttributeName, bool DirectAccess, Type? OpenXmlType) GetOpenXmlAttributeInfo(PropertyInfo property)
+  {
+    var attr = property.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == OpenXmlAttributeAttributeTypeName);
+    if (attr is null)
+      return (null, false, null);
+
+    string? attributeName = null;
+    Type? openXmlType = null;
+    var constructorArguments = attr.ConstructorArguments;
+    if (constructorArguments.Count == 1 && constructorArguments[0].ArgumentType == typeof(string))
+      attributeName = constructorArguments[0].Value as string;
+    else if (constructorArguments.Count >= 2)
+    {
+      if (constructorArguments[0].ArgumentType == typeof(Type))
+        openXmlType = constructorArguments[0].Value as Type;
+      if (constructorArguments[1].ArgumentType == typeof(string))
+        attributeName = constructorArguments[1].Value as string;
+    }
+
+    bool directAccess = false;
+    foreach (var namedArgument in attr.NamedArguments)
+    {
+      if (namedArgument.MemberName == nameof(OpenXmlAttributeAttribute.DirectAccess) &&
+          namedArgument.TypedValue.Value is bool b)
+      {
+        directAccess = b;
+        break;
+      }
+    }
+
+    return (attributeName, directAccess, openXmlType);
+  }
+
   private static string? GetPropertyMethodName(PropertyInfo property, string attributeTypeFullName)
   {
     var attr = property.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
@@ -641,12 +679,14 @@ public static class ModelTypeMapping
     if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(string)
         && attr.ConstructorArguments[0].Value is string constructorName && !string.IsNullOrEmpty(constructorName))
       return constructorName;
-
-    foreach (var namedArgument in attr.NamedArguments)
+    if (attr.NamedArguments != null)
     {
-      if (namedArgument.MemberName == "MethodName" && namedArgument.TypedValue.Value is string namedName
-          && !string.IsNullOrEmpty(namedName))
-        return namedName;
+      foreach (var namedArgument in attr.NamedArguments)
+      {
+        if (namedArgument.MemberName == "MethodName" && namedArgument.TypedValue.Value is string namedName
+            && !string.IsNullOrEmpty(namedName))
+          return namedName;
+      }
     }
 
     return null;
@@ -675,9 +715,6 @@ public static class ModelTypeMapping
   /// <returns>The OpenXmlPropertyInfo for the specified model property and OpenXml type, or null if not found.</returns>
   public static OpenXmlPropertyInfo? GetOpenXmlPropertyInfo(this ModelPropertyInfo modelProperty, Type modelElementType, Type openXmlType)
   {
-    //if (modelProperty.Name == "Width")
-    //  Debug.Assert(true);
-    //if (modelProperty.OpenXmlPropertyName == null) return null;
     var modelPropertyInfo = modelElementType.GetModelPropertyInfo(modelProperty.Name);
     var openXmlPropertyName = modelPropertyInfo?.OpenXmlPropertyName ?? modelProperty.Name;
     var openXmlProperty = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);

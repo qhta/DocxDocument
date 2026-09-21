@@ -102,6 +102,21 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public bool OpenXmlPropertyDirectAccess { [DebuggerStepThrough] get; set; }
 
   /// <summary>
+  /// Gets or sets the name of the <see cref="OpenXmlAttributeAttribute"/> associated with the model property, if any.
+  /// </summary>
+  public string? OpenXmlAttributeName { [DebuggerStepThrough] get; set; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether OpenXml attribute mapping should use direct access.
+  /// </summary>
+  public bool OpenXmlAttributeDirectAccess { [DebuggerStepThrough] get; set; }
+
+  /// <summary>
+  /// Gets or sets the <see cref="Type"/> from the <see cref="OpenXmlAttributeAttribute"/> associated with the model property, if any.
+  /// </summary>
+  public Type? OpenXmlAttributeType { [DebuggerStepThrough] get; set; }
+
+  /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlElementAttribute"/> associated with the model property, if any.
   /// </summary>
   public Type[]? OpenXmlElementTypes { [DebuggerStepThrough] get; set; }

@@ -1,0 +1,186 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Qhta.OpenXmlTools/2.0": {
+        "dependencies": {
+          "DocumentFormat.OpenXml": "3.5.1",
+          "DocumentFormat.OpenXml.Framework": "3.5.1",
+          "Qhta.DiagnosticTools": "1.0.0",
+          "Qhta.TextUtils": "4.3.1",
+          "Qhta.TypeUtils": "1.6.0",
+          "Qhta.Unicode": "1.2.2"
+        },
+        "runtime": {
+          "Qhta.OpenXmlTools.dll": {}
+        },
+        "resources": {
+          "pl/Qhta.OpenXmlTools.resources.dll": {
+            "locale": "pl"
+          }
+        }
+      },
+      "DocumentFormat.OpenXml/3.5.1": {
+        "dependencies": {
+          "DocumentFormat.OpenXml.Framework": "3.5.1"
+        },
+        "runtime": {
+          "lib/net8.0/DocumentFormat.OpenXml.dll": {
+            "assemblyVersion": "3.5.1.0",
+            "fileVersion": "3.5.1.0"
+          }
+        }
+      },
+      "DocumentFormat.OpenXml.Framework/3.5.1": {
+        "dependencies": {
+          "System.IO.Packaging": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/DocumentFormat.OpenXml.Framework.dll": {
+            "assemblyVersion": "3.5.1.0",
+            "fileVersion": "3.5.1.0"
+          }
+        }
+      },
+      "Qhta.Collections/5.4.0": {
+        "dependencies": {
+          "Qhta.TextUtils": "4.3.1"
+        },
+        "runtime": {
+          "lib/net8.0/Qhta.Collections.dll": {
+            "assemblyVersion": "5.4.0.0",
+            "fileVersion": "5.4.0.0"
+          }
+        }
+      },
+      "Qhta.DeepCopy/1.5.0": {
+        "runtime": {
+          "lib/net6.0/Qhta.DeepCopy.dll": {
+            "assemblyVersion": "1.5.0.0",
+            "fileVersion": "1.5.0.0"
+          }
+        }
+      },
+      "Qhta.TextUtils/4.3.1": {
+        "runtime": {
+          "lib/net8.0/Qhta.TextUtils.dll": {
+            "assemblyVersion": "4.3.1.0",
+            "fileVersion": "4.3.1.0"
+          }
+        }
+      },
+      "Qhta.TypeUtils/1.6.0": {
+        "dependencies": {
+          "Qhta.Collections": "5.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Qhta.TypeUtils.dll": {
+            "assemblyVersion": "1.6.0.0",
+            "fileVersion": "1.6.0.0"
+          }
+        }
+      },
+      "Qhta.Unicode/1.2.2": {
+        "dependencies": {
+          "Qhta.Collections": "5.4.0",
+          "Qhta.DeepCopy": "1.5.0",
+          "Qhta.TextUtils": "4.3.1"
+        },
+        "runtime": {
+          "lib/net8.0/Qhta.Unicode.dll": {
+            "assemblyVersion": "1.2.2.0",
+            "fileVersion": "1.2.2.0"
+          }
+        }
+      },
+      "System.IO.Packaging/8.0.1": {
+        "runtime": {
+          "lib/net8.0/System.IO.Packaging.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Qhta.DiagnosticTools/1.0.0": {
+        "runtime": {
+          "Qhta.DiagnosticTools.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Qhta.OpenXmlTools/2.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DocumentFormat.OpenXml/3.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zxdOf5VVCe/uNklbRhj8dVBzQGj3DoqkUuqOp9cAZVuN8mNYDjof1lvSQA2OQNr8Ptc9d7pbA7Azq/ReaI3FpA==",
+      "path": "documentformat.openxml/3.5.1",
+      "hashPath": "documentformat.openxml.3.5.1.nupkg.sha512"
+    },
+    "DocumentFormat.OpenXml.Framework/3.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U5txtc3ORno73xQx9Lf2gWzfaSZnZwKHfLkTAslhlew9lxe5XbUiCt0dY1fHeAf8yRqszUAe5i/+xLC9R/Xfsw==",
+      "path": "documentformat.openxml.framework/3.5.1",
+      "hashPath": "documentformat.openxml.framework.3.5.1.nupkg.sha512"
+    },
+    "Qhta.Collections/5.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F5FSec0yeAHg8GwWc97QOgs/06ze1A6H1MmkeycqH3Fy0uQI526hdzUGsvA/mkEgSHGXns3TApfxdzo8limjGw==",
+      "path": "qhta.collections/5.4.0",
+      "hashPath": "qhta.collections.5.4.0.nupkg.sha512"
+    },
+    "Qhta.DeepCopy/1.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-29Pjj8Ml4ODHD8I9MgYwaYFME5iEJ6L/XrP0IWqlrMLyh7AZCjbJFwcDiPbkkOBKKKxocrv3TW1aMgFM4ZQTJw==",
+      "path": "qhta.deepcopy/1.5.0",
+      "hashPath": "qhta.deepcopy.1.5.0.nupkg.sha512"
+    },
+    "Qhta.TextUtils/4.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xX596CK67QuKpW5t7za3B7SsvedMkeRL9Tlp3GJMSxraW3/YQB2KcyINYyg7E+oHX9RoywZIqAM6u/27wBru/A==",
+      "path": "qhta.textutils/4.3.1",
+      "hashPath": "qhta.textutils.4.3.1.nupkg.sha512"
+    },
+    "Qhta.TypeUtils/1.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ztzkKF7A+fxSVMi+TcU2hSJLiCEuoF2M2bcN/5YPXkYp8zTWyeeNVjk9S448/C29l/mpv/FMKzEbsE8SVw7XEw==",
+      "path": "qhta.typeutils/1.6.0",
+      "hashPath": "qhta.typeutils.1.6.0.nupkg.sha512"
+    },
+    "Qhta.Unicode/1.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+kRBoyrnhLE09ltbaPbHkpO51rHskACXNdmL0ygZG3ZaUEPWi3PvQaABSeo17CbPdZB3ZKZXCo3zE+Lgx9fkyw==",
+      "path": "qhta.unicode/1.2.2",
+      "hashPath": "qhta.unicode.1.2.2.nupkg.sha512"
+    },
+    "System.IO.Packaging/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KYkIOAvPexQOLDxPO2g0BVoWInnQhPpkFzRqvNrNrMhVT6kqhVr0zEb6KCHlptLFukxnZrjuMVAnxK7pOGUYrw==",
+      "path": "system.io.packaging/8.0.1",
+      "hashPath": "system.io.packaging.8.0.1.nupkg.sha512"
+    },
+    "Qhta.DiagnosticTools/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

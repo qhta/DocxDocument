@@ -492,15 +492,15 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   }
   private bool? _AnchorLock;
 
-  ///// <summary>
-  ///// Identifier for the anchor.
-  ///// </summary>
-  //[DataMember]
-  //[OpenXmlElement(typeof(DXW.AnchorId)]
-  //public HexBinary? AnchorId
-  //{
-  //  get => GetProperty(ref _AnchorId, GetBackstageObject(), "AnchorId");
-  //  set => SetProperty(ref _AnchorId, value);
-  //}
-  //private HexBinary? _AnchorId;
+  /// <summary>
+  /// Identifier for the anchor.
+  /// </summary>
+  [DataMember]
+  [OpenXmlAttribute("w14:anchorId")]
+  public HexBinary? AnchorId
+  {
+    get => GetAttribute(ref _AnchorId);
+    set => SetProperty(ref _AnchorId, value);
+  }
+  private HexBinary? _AnchorId;
 }

@@ -152,6 +152,21 @@
             Gets or sets a value indicating whether OpenXml property mapping should use direct access.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlAttributeName">
+            <summary>
+            Gets or sets the name of the <see cref="T:DocumentModel.OpenXmlAttributeAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlAttributeDirectAccess">
+            <summary>
+            Gets or sets a value indicating whether OpenXml attribute mapping should use direct access.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlAttributeType">
+            <summary>
+            Gets or sets the <see cref="T:System.Type"/> from the <see cref="T:DocumentModel.OpenXmlAttributeAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementTypes">
             <summary>
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementAttribute"/> associated with the model property, if any.
@@ -583,6 +598,16 @@
         <member name="F:DocumentModel.OpenXmlElementMapper.ModelType2OpenXmlElementMapping">
             <summary>
             Static mapping from OpenXml element types to model element types. 
+            </summary>
+        </member>
+        <member name="T:DocumentModel.OpenXmlNamespaces">
+            <summary>
+            Class that contains a bidirectional dictionary of OpenXml namespace prefixes and their corresponding URIs.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.OpenXmlNamespaces.Namespaces">
+            <summary>
+            Bidirectional dictionary that maps OpenXml namespace prefixes to their corresponding URIs and vice versa.
             </summary>
         </member>
         <member name="T:DocumentModel.OpenXmlPropertyInfo">

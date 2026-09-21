@@ -336,6 +336,7 @@ public static partial class OpenXmlModelConverter
     if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    if (TryUpdateUsingOpenXmlAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     //if (TryUpdateUsingValueConversion(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     return false;
   }
@@ -379,6 +380,41 @@ public static partial class OpenXmlModelConverter
   /// Attempts to update the specified Open XML object by mapping and transferring the value from a property of the
   /// provided model object.
   /// </summary>
+  /// <param name="modelObject">The source object containing the property value to be mapped to the Open XML object. Cannot be null.</param>
+  /// <param name="modelProperty">The property information from the model object whose value will be used for the update. Must be a valid property
+  /// of the model object.</param>
+  /// <param name="openXmlObject">The target Open XML object to be updated with the mapped property value. Cannot be null.</param>
+  /// <param name="openXmlType">The type of the Open XML object, used to determine the appropriate property mapping.</param>
+  /// <param name="modelValue">The value of the model property to be used for the update.</param>
+  /// <returns>true if the Open XML object was successfully updated with the mapped property value; otherwise, false.</returns>
+  public static bool TryUpdateUsingOpenXmlAttribute
+    (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
+  {
+    var openXmlAttributeName = modelProperty.OpenXmlAttributeName;
+    if (openXmlAttributeName is not null)
+    {
+      string? openXmlAttributeValue = null;
+
+      if (modelValue != null)
+      {
+        openXmlAttributeValue = (string?)ConvertTo(modelValue, typeof(string));
+      }
+      if (openXmlObject is DX.OpenXmlElement openXmlElement)
+      {
+        var ss = openXmlAttributeName.Split(':');
+        var ns = OpenXmlNamespaces.Namespaces[ss[0]];
+        var openXmlAttribute = new DX.OpenXmlAttribute(ss[1], ns, openXmlAttributeValue);
+        openXmlElement.SetAttribute(openXmlAttribute);
+        return true;
+      }
+    }
+    return false;
+  }
+
+  /// <summary>
+  /// Attempts to update the specified Open XML object by mapping and transferring the value from a property of the
+  /// provided model object.
+  /// </summary>
   /// <remarks>This method performs type conversion if the model property value is not directly assignable to
   /// the Open XML property type. If the property value implements IUpdatable, additional update logic is applied to
   /// synchronize data. The method returns false if the property mapping is not found or the Open XML property cannot be
@@ -396,10 +432,6 @@ public static partial class OpenXmlModelConverter
     var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(modelObject.GetType(), openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
-      //if (modelObject is IUpdatableElement updatableElement)
-      //  updatableElement.SetBackstageObject(openXmlObject);
-
-
       object? openXmlValue = null;
 
       if (modelValue != null)
@@ -417,15 +449,11 @@ public static partial class OpenXmlModelConverter
         if (openXmlValue == null || openXmlProperty.PropertyType.IsInstanceOfType(openXmlValue))
           openXmlProperty.SetValue(openXmlObject, openXmlValue);
       }
-      //if (modelValue is IUpdatableElement updatable && openXmlValue is DX.OpenXmlElement)
-      //{
-      //  updatable.SetBackstageObject(openXmlValue);
-      //  updatable.UpdateData(openXmlValue, null);
-      //}
       return true;
     }
     return false;
   }
+
 
   /// <summary>
   /// Attempts to update the specified model property using the OpenXmlElementCollectionAttribute, if present on the
