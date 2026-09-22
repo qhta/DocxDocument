@@ -16,7 +16,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   [OpenXmlProperty(nameof(DXDD.Adjust.Index))]
   public UInt32? Index
   {
-    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -28,7 +28,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   [OpenXmlProperty(nameof(DXDD.Adjust.Val))]
   public Double? Val
   {
-    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val);
     set => SetProperty(ref _Val, value);
   }
   private Double? _Val;

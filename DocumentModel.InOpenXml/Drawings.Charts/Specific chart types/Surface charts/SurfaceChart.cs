@@ -23,7 +23,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.SurfaceChart.Wireframe))]
   public bool? Wireframe
   {
-    get => GetProperty(ref _Wireframe, GetBackstageObject()?.Wireframe);
+    get => GetProperty(ref _Wireframe);
     set => SetProperty(ref _Wireframe, value);
   }
   private bool? _Wireframe;
@@ -35,7 +35,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
-    get => GetElement(ref _SurfaceChartSeries, GetBackstageObject(), typeof(DXDC.SurfaceChartSeries));
+    get => GetProperty(ref _SurfaceChartSeries);
     set => SetProperty(ref _SurfaceChartSeries, value);
   }
   private SurfaceChartSeriesList? _SurfaceChartSeries;
@@ -47,7 +47,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
-    get => GetElement(ref _BandFormats, GetBackstageObject(), typeof(DXDC.BandFormats));
+    get => GetProperty(ref _BandFormats);
     set => SetProperty(ref _BandFormats, value);
   }
   private BandFormats? _BandFormats;
@@ -59,7 +59,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement(ref _AxisIds, GetBackstageObject(), typeof(DXDC.AxisId));
+    get => GetProperty(ref _AxisIds);
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -71,7 +71,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.SurfaceChartExtensionList))]
   public SurfaceChartExtensionList? SurfaceChartExtensionList
   {
-    get => GetElement(ref _SurfaceChartExtensionList, GetBackstageObject(), typeof(DXDC.SurfaceChartExtensionList));
+    get => GetProperty(ref _SurfaceChartExtensionList);
     set => SetProperty(ref _SurfaceChartExtensionList, value);
   }
   private SurfaceChartExtensionList? _SurfaceChartExtensionList;

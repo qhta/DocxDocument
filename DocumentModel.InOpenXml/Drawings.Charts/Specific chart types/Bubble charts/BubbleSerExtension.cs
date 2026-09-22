@@ -23,7 +23,7 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
   [OpenXmlElement(typeof(DXO10DC.InvertSolidFillFormat))]
  public InvertSolidFillFormat? InvertSolidFillFormat
  {
-   get => GetElement(ref _InvertSolidFillFormat, GetBackstageObject(), typeof(DXO10DC.InvertSolidFillFormat));
+   get => GetProperty(ref _InvertSolidFillFormat);
    set => SetProperty(ref _InvertSolidFillFormat, value);
  }
  private InvertSolidFillFormat? _InvertSolidFillFormat;
@@ -35,7 +35,7 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredCategoryTitle))]
  public FilteredCategoryTitle? FilteredCategoryTitle
  {
-   get => GetElement(ref _FilteredCategoryTitle, GetBackstageObject(), typeof(DXO13DC.FilteredCategoryTitle));
+   get => GetProperty(ref _FilteredCategoryTitle);
    set => SetProperty(ref _FilteredCategoryTitle, value);
  }
  private FilteredCategoryTitle? _FilteredCategoryTitle;
@@ -47,7 +47,7 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRange))]
  public DataLabelsRange? DataLabelsRange
  {
-   get => GetElement(ref _DataLabelsRange, GetBackstageObject(), typeof(DXO13DC.DataLabelsRange));
+   get => GetProperty(ref _DataLabelsRange);
    set => SetProperty(ref _DataLabelsRange, value);
  }
  private DataLabelsRange? _DataLabelsRange;
@@ -59,7 +59,7 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
   [OpenXmlElement(typeof(DXO13DC.CategoryFilterExceptions))]
  public CategoryFilterExceptions? CategoryFilterExceptions
  {
-   get => GetElement(ref _CategoryFilterExceptions, GetBackstageObject(), typeof(DXO13DC.CategoryFilterExceptions));
+   get => GetProperty(ref _CategoryFilterExceptions);
    set => SetProperty(ref _CategoryFilterExceptions, value);
  }
  private CategoryFilterExceptions? _CategoryFilterExceptions;

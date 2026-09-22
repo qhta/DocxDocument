@@ -17,7 +17,7 @@ public partial class PredecessorDrawingElementReference : ModelElement<DXO16D.Pr
   [OpenXmlProperty(nameof(DXO16D.PredecessorDrawingElementReference.Pred))]
   public string? Predecessor
   {
-    get => GetProperty(ref _Predecessor, GetBackstageObject()?.Pred);
+    get => GetProperty(ref _Predecessor);
     set => SetProperty(ref _Predecessor, value);
   }
   private string? _Predecessor;

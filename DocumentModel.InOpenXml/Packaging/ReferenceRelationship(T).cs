@@ -13,7 +13,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.RelationshipType))]
   public string? RelationshipType
   {
-    get => GetProperty(ref _RelationshipType, GetBackstageObject(),"RelationshipType");
+    get => GetProperty(ref _RelationshipType);
     set => SetProperty(ref _RelationshipType, value);
   }
   private string? _RelationshipType;
@@ -25,7 +25,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.IsExternal))]
   public bool? IsExternal
   {
-    get => GetProperty(ref _IsExternal, GetBackstageObject(),"IsExternal");
+    get => GetProperty(ref _IsExternal);
     set => SetProperty(ref _IsExternal, value);
   }
   private bool? _IsExternal;
@@ -35,7 +35,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(),"Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -45,7 +45,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.Uri))]
   public string? Uri
   {
-    get => GetProperty(ref _Uri, GetBackstageObject(),"Uri");
+    get => GetProperty(ref _Uri);
     set => SetProperty(ref _Uri, value);
   }
   private string? _Uri;

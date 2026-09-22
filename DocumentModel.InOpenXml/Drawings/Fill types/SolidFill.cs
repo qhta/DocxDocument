@@ -54,11 +54,10 @@ public partial class SolidFill : Fill<DXD.SolidFill>
   [OpenXmlElement(typeof(DXD.SystemColor))]
   public Color? Color
   {
-    get => GetElement(ref _color, GetBackstageObject(), 
-      typeof(DXD.HslColor),typeof(DXD.PresetColor),typeof(DXD.RgbColorModelHex),typeof(DXD.RgbColorModelPercentage),typeof(DXD.SchemeColor),typeof(DXD.SystemColor));
-    set => SetProperty(ref _color, value);
+    get => GetProperty(ref _Color);
+    set => SetProperty(ref _Color, value);
   }
-  private Color? _color;
+  private Color? _Color;
 
   ///// <summary>
   ///// Gets or sets the effective color value of the scheme color.

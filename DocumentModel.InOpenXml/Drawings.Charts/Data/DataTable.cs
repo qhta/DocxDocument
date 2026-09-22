@@ -25,7 +25,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowHorizontalBorder))]
   public bool? ShowHorizontalBorder
   {
-    get => GetProperty(ref _ShowHorizontalBorder, GetBackstageObject()?.ShowHorizontalBorder);
+    get => GetProperty(ref _ShowHorizontalBorder);
     set => SetProperty(ref _ShowHorizontalBorder, value);
   }
   private bool? _ShowHorizontalBorder;
@@ -37,7 +37,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowVerticalBorder))]
   public bool? ShowVerticalBorder
   {
-    get => GetProperty(ref _ShowVerticalBorder, GetBackstageObject()?.ShowVerticalBorder);
+    get => GetProperty(ref _ShowVerticalBorder);
     set => SetProperty(ref _ShowVerticalBorder, value);
   }
   private bool? _ShowVerticalBorder;
@@ -49,7 +49,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowOutlineBorder))]
   public bool? ShowOutlineBorder
   {
-    get => GetProperty(ref _ShowOutlineBorder, GetBackstageObject()?.ShowOutlineBorder);
+    get => GetProperty(ref _ShowOutlineBorder);
     set => SetProperty(ref _ShowOutlineBorder, value);
   }
   private bool? _ShowOutlineBorder;
@@ -61,7 +61,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowKeys))]
   public bool? ShowKeys
   {
-    get => GetProperty(ref _ShowKeys, GetBackstageObject()?.ShowKeys);
+    get => GetProperty(ref _ShowKeys);
     set => SetProperty(ref _ShowKeys, value);
   }
   private bool? _ShowKeys;
@@ -73,7 +73,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+    get => GetProperty(ref _ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -85,7 +85,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetProperty(ref _TextProperties, GetBackstageObject()?.TextProperties);
+    get => GetProperty(ref _TextProperties);
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -97,7 +97,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

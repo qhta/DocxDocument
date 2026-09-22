@@ -26,7 +26,7 @@ public partial class PreviousParagraphProperties : BaseParagraphProperties<DXW.P
   [OpenXmlProperty(nameof(DXW.PreviousParagraphProperties.ParagraphStyleId))]
   public string? ParagraphStyleId
   {
-    get => GetProperty(ref _ParagraphStyleId, GetBackstageObject()?.ParagraphStyleId);
+    get => GetProperty(ref _ParagraphStyleId);
     set => SetProperty(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;

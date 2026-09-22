@@ -18,7 +18,7 @@ public partial class EffectExtent : ModelElement<DXDW.EffectExtent>
   [OpenXmlProperty(nameof(DXDW.EffectExtent.BottomEdge))]
   public EMU? BottomEdge
   {
-    get => GetProperty(ref _BottomEdge, GetBackstageObject()?.BottomEdge);
+    get => GetProperty(ref _BottomEdge);
     set => SetProperty(ref _BottomEdge, value);
   }
   private EMU? _BottomEdge;
@@ -30,7 +30,7 @@ public partial class EffectExtent : ModelElement<DXDW.EffectExtent>
   [OpenXmlProperty(nameof(DXDW.EffectExtent.TopEdge))]
   public EMU? TopEdge
   {
-    get => GetProperty(ref _TopEdge, GetBackstageObject()?.TopEdge);
+    get => GetProperty(ref _TopEdge);
     set => SetProperty(ref _TopEdge, value);
   }
   private EMU? _TopEdge;
@@ -42,7 +42,7 @@ public partial class EffectExtent : ModelElement<DXDW.EffectExtent>
   [OpenXmlProperty(nameof(DXDW.EffectExtent.LeftEdge))]
   public EMU? LeftEdge
   {
-    get => GetProperty(ref _LeftEdge, GetBackstageObject()?.LeftEdge);
+    get => GetProperty(ref _LeftEdge);
     set => SetProperty(ref _LeftEdge, value);
   }
   private EMU? _LeftEdge;
@@ -54,7 +54,7 @@ public partial class EffectExtent : ModelElement<DXDW.EffectExtent>
   [OpenXmlProperty(nameof(DXDW.EffectExtent.RightEdge))]
   public EMU? RightEdge
   {
-    get => GetProperty(ref _RightEdge, GetBackstageObject()?.RightEdge);
+    get => GetProperty(ref _RightEdge);
     set => SetProperty(ref _RightEdge, value);
   }
   private EMU? _RightEdge;

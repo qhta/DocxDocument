@@ -23,7 +23,7 @@ public partial class GeoLocationQueryResult: ModelElement<DXO16DCD.GeoLocationQu
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQueryResult.GeoLocationQuery))]
   public GeoLocationQuery? GeoLocationQuery
   {
-    get => GetProperty(ref _GeoLocationQuery, GetBackstageObject()?.GeoLocationQuery);
+    get => GetProperty(ref _GeoLocationQuery);
     set => SetProperty(ref _GeoLocationQuery, value);
   }
   private GeoLocationQuery? _GeoLocationQuery;
@@ -35,7 +35,7 @@ public partial class GeoLocationQueryResult: ModelElement<DXO16DCD.GeoLocationQu
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQueryResult.GeoLocations))]
   public GeoLocations? GeoLocations
   {
-    get => GetProperty(ref _GeoLocations, GetBackstageObject()?.GeoLocations);
+    get => GetProperty(ref _GeoLocations);
     set => SetProperty(ref _GeoLocations, value);
   }
   private GeoLocations? _GeoLocations;

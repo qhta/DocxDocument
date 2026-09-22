@@ -16,7 +16,7 @@ public partial class Category : ModelElement<DXDD.Category>
   [OpenXmlProperty(nameof(DXDD.Category.Type))]
   public string? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private string? _Type;
@@ -28,7 +28,7 @@ public partial class Category : ModelElement<DXDD.Category>
   [OpenXmlProperty(nameof(DXDD.Category.Priority))]
   public UInt32? Priority
   {
-    get => GetProperty(ref _Priority, GetBackstageObject()?.Priority);
+    get => GetProperty(ref _Priority);
     set => SetProperty(ref _Priority, value);
   }
   private UInt32? _Priority;

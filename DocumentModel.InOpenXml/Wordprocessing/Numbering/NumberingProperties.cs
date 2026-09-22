@@ -25,7 +25,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingLevelReference))]
   public NumLevel? NumberingLevelReference
   {
-    get => GetProperty(ref _NumberingLevelReference, GetBackstageObject()?.NumberingLevelReference);
+    get => GetProperty(ref _NumberingLevelReference);
     set => SetProperty(ref _NumberingLevelReference, value);
   }
   private NumLevel? _NumberingLevelReference;
@@ -37,7 +37,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingId))]
   public Int32? NumberingId
   {
-    get => GetProperty(ref _NumberingId, GetBackstageObject()?.NumberingId);
+    get => GetProperty(ref _NumberingId);
     set => SetProperty(ref _NumberingId, value);
   }
   private Int32? _NumberingId;
@@ -49,7 +49,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingChange))]
   public NumberingChange? NumberingChange
   {
-    get => GetProperty(ref _NumberingChange, GetBackstageObject()?.NumberingChange);
+    get => GetProperty(ref _NumberingChange);
     set => SetProperty(ref _NumberingChange, value);
   }
   private NumberingChange? _NumberingChange;
@@ -61,7 +61,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.Inserted))]
   public Inserted? Inserted
   {
-    get => GetProperty(ref _Inserted, GetBackstageObject()?.Inserted);
+    get => GetProperty(ref _Inserted);
     set => SetProperty(ref _Inserted, value);
   }
   private Inserted? _Inserted;

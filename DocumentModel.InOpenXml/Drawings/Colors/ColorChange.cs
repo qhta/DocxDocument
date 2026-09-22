@@ -20,7 +20,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   [OpenXmlProperty(nameof(DXD.ColorChange.UseAlpha))]
   public bool? UseAlpha
   {
-    get => GetProperty(ref _UseAlpha, GetBackstageObject()?.UseAlpha);
+    get => GetProperty(ref _UseAlpha);
     set => SetProperty(ref _UseAlpha, value);
   }
   private bool? _UseAlpha;
@@ -32,7 +32,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   [OpenXmlProperty(nameof(DXD.ColorChange.ColorFrom))]
   public AnyColor? ColorFrom
   {
-    get => GetProperty(ref _ColorFrom, GetBackstageObject()?.ColorFrom);
+    get => GetProperty(ref _ColorFrom);
     set => SetProperty(ref _ColorFrom, value);
   }
   private AnyColor? _ColorFrom;
@@ -44,7 +44,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   [OpenXmlProperty(nameof(DXD.ColorChange.ColorTo))]
   public AnyColor? ColorTo
   {
-    get => GetProperty(ref _ColorTo, GetBackstageObject()?.ColorTo);
+    get => GetProperty(ref _ColorTo);
     set => SetProperty(ref _ColorTo, value);
   }
   private AnyColor? _ColorTo;

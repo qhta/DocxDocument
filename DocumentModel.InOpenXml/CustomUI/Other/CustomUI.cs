@@ -35,7 +35,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.OnLoad))]
   public String? OnLoad
   {
-    get => GetProperty(ref _OnLoad, GetBackstageObject()?.OnLoad);
+    get => GetProperty(ref _OnLoad);
     set => SetProperty(ref _OnLoad, value);
   }
   private String? _OnLoad;
@@ -47,7 +47,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.LoadImage))]
   public String? LoadImage
   {
-    get => GetProperty(ref _LoadImage, GetBackstageObject()?.LoadImage);
+    get => GetProperty(ref _LoadImage);
     set => SetProperty(ref _LoadImage, value);
   }
   private String? _LoadImage;
@@ -59,7 +59,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.Commands))]
   public Commands? Commands
   {
-    get => GetProperty(ref _Commands, GetBackstageObject()?.Commands);
+    get => GetProperty(ref _Commands);
     set => SetProperty(ref _Commands, value);
   }
   private Commands? _Commands;
@@ -71,7 +71,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.Ribbon))]
   public Ribbon? Ribbon
   {
-    get => GetProperty(ref _Ribbon, GetBackstageObject()?.Ribbon);
+    get => GetProperty(ref _Ribbon);
     set => SetProperty(ref _Ribbon, value);
   }
   private Ribbon? _Ribbon;
@@ -83,7 +83,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.Backstage))]
   public Backstage? Backstage
   {
-    get => GetProperty(ref _Backstage, GetBackstageObject()?.Backstage);
+    get => GetProperty(ref _Backstage);
     set => SetProperty(ref _Backstage, value);
   }
   private Backstage? _Backstage;
@@ -95,7 +95,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.ContextMenus))]
   public ContextMenus? ContextMenus
   {
-    get => GetProperty(ref _ContextMenus, GetBackstageObject()?.ContextMenus);
+    get => GetProperty(ref _ContextMenus);
     set => SetProperty(ref _ContextMenus, value);
   }
   private ContextMenus? _ContextMenus;
@@ -107,7 +107,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.RibbonAndBackstageCustomizationsPart))]
   public DXPP.RibbonAndBackstageCustomizationsPart? RibbonAndBackstageCustomizationsPart
   {
-    get => GetProperty(ref _RibbonAndBackstageCustomizationsPart, GetBackstageObject()?.RibbonAndBackstageCustomizationsPart);
+    get => GetProperty(ref _RibbonAndBackstageCustomizationsPart);
     set => SetProperty(ref _RibbonAndBackstageCustomizationsPart, value);
   }
   private DXPP.RibbonAndBackstageCustomizationsPart? _RibbonAndBackstageCustomizationsPart;

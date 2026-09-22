@@ -42,7 +42,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -54,7 +54,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
+    get => GetProperty(ref _Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -66,7 +66,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Href))]
   public string? Href
   {
-    get => GetProperty(ref _Href, GetBackstageObject()?.Href);
+    get => GetProperty(ref _Href);
     set => SetProperty(ref _Href, value);
   }
   private string? _Href;
@@ -78,7 +78,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Target))]
   public string? Target
   {
-    get => GetProperty(ref _Target, GetBackstageObject()?.Target);
+    get => GetProperty(ref _Target);
     set => SetProperty(ref _Target, value);
   }
   private string? _Target;
@@ -90,7 +90,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Class))]
   public string? Class
   {
-    get => GetProperty(ref _Class, GetBackstageObject()?.Class);
+    get => GetProperty(ref _Class);
     set => SetProperty(ref _Class, value);
   }
   private string? _Class;
@@ -102,7 +102,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Title))]
   public string? Title
   {
-    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
+    get => GetProperty(ref _Title);
     set => SetProperty(ref _Title, value);
   }
   private string? _Title;
@@ -114,7 +114,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Alternate))]
   public string? Alternate
   {
-    get => GetProperty(ref _Alternate, GetBackstageObject()?.Alternate);
+    get => GetProperty(ref _Alternate);
     set => SetProperty(ref _Alternate, value);
   }
   private string? _Alternate;
@@ -126,7 +126,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => GetProperty(ref _CoordinateSize, GetBackstageObject()?.CoordinateSize);
+    get => GetProperty(ref _CoordinateSize);
     set => SetProperty(ref _CoordinateSize, value);
   }
   private string? _CoordinateSize;
@@ -138,7 +138,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => GetProperty(ref _CoordinateOrigin, GetBackstageObject()?.CoordinateOrigin);
+    get => GetProperty(ref _CoordinateOrigin);
     set => SetProperty(ref _CoordinateOrigin, value);
   }
   private string? _CoordinateOrigin;
@@ -150,7 +150,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => GetProperty(ref _WrapCoordinates, GetBackstageObject()?.WrapCoordinates);
+    get => GetProperty(ref _WrapCoordinates);
     set => SetProperty(ref _WrapCoordinates, value);
   }
   private string? _WrapCoordinates;
@@ -162,7 +162,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Print))]
   public bool? Print
   {
-    get => GetProperty(ref _Print, GetBackstageObject()?.Print);
+    get => GetProperty(ref _Print);
     set => SetProperty(ref _Print, value);
   }
   private bool? _Print;
@@ -174,7 +174,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.OptionalString))]
   public string? OptionalString
   {
-    get => GetProperty(ref _OptionalString, GetBackstageObject()?.OptionalString);
+    get => GetProperty(ref _OptionalString);
     set => SetProperty(ref _OptionalString, value);
   }
   private string? _OptionalString;
@@ -186,7 +186,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Oned))]
   public bool? Oned
   {
-    get => GetProperty(ref _Oned, GetBackstageObject()?.Oned);
+    get => GetProperty(ref _Oned);
     set => SetProperty(ref _Oned, value);
   }
   private bool? _Oned;
@@ -198,7 +198,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.RegroupId))]
   public Int64? RegroupId
   {
-    get => GetProperty(ref _RegroupId, GetBackstageObject()?.RegroupId);
+    get => GetProperty(ref _RegroupId);
     set => SetProperty(ref _RegroupId, value);
   }
   private Int64? _RegroupId;
@@ -210,7 +210,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
-    get => GetProperty(ref _DoubleClickNotify, GetBackstageObject()?.DoubleClickNotify);
+    get => GetProperty(ref _DoubleClickNotify);
     set => SetProperty(ref _DoubleClickNotify, value);
   }
   private bool? _DoubleClickNotify;
@@ -222,7 +222,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Button))]
   public bool? Button
   {
-    get => GetProperty(ref _Button, GetBackstageObject()?.Button);
+    get => GetProperty(ref _Button);
     set => SetProperty(ref _Button, value);
   }
   private bool? _Button;
@@ -234,7 +234,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.UserHidden))]
   public bool? UserHidden
   {
-    get => GetProperty(ref _UserHidden, GetBackstageObject()?.UserHidden);
+    get => GetProperty(ref _UserHidden);
     set => SetProperty(ref _UserHidden, value);
   }
   private bool? _UserHidden;
@@ -246,7 +246,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Bullet))]
   public bool? Bullet
   {
-    get => GetProperty(ref _Bullet, GetBackstageObject()?.Bullet);
+    get => GetProperty(ref _Bullet);
     set => SetProperty(ref _Bullet, value);
   }
   private bool? _Bullet;
@@ -258,7 +258,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Horizontal))]
   public bool? Horizontal
   {
-    get => GetProperty(ref _Horizontal, GetBackstageObject()?.Horizontal);
+    get => GetProperty(ref _Horizontal);
     set => SetProperty(ref _Horizontal, value);
   }
   private bool? _Horizontal;
@@ -270,7 +270,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.HorizontalStandard))]
   public bool? HorizontalStandard
   {
-    get => GetProperty(ref _HorizontalStandard, GetBackstageObject()?.HorizontalStandard);
+    get => GetProperty(ref _HorizontalStandard);
     set => SetProperty(ref _HorizontalStandard, value);
   }
   private bool? _HorizontalStandard;
@@ -282,7 +282,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
-    get => GetProperty(ref _HorizontalNoShade, GetBackstageObject()?.HorizontalNoShade);
+    get => GetProperty(ref _HorizontalNoShade);
     set => SetProperty(ref _HorizontalNoShade, value);
   }
   private bool? _HorizontalNoShade;
@@ -294,7 +294,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => GetProperty(ref _HorizontalPercentage, GetBackstageObject()?.HorizontalPercentage);
+    get => GetProperty(ref _HorizontalPercentage);
     set => SetProperty(ref _HorizontalPercentage, value);
   }
   private Single? _HorizontalPercentage;
@@ -306,7 +306,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => GetProperty(ref _HorizontalAlignment, GetBackstageObject()?.HorizontalAlignment);
+    get => GetProperty(ref _HorizontalAlignment);
     set => SetProperty(ref _HorizontalAlignment, value);
   }
   private HorizontalRuleAlignment? _HorizontalAlignment;
@@ -318,7 +318,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.AllowInCell))]
   public bool? AllowInCell
   {
-    get => GetProperty(ref _AllowInCell, GetBackstageObject()?.AllowInCell);
+    get => GetProperty(ref _AllowInCell);
     set => SetProperty(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
@@ -330,7 +330,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => GetProperty(ref _AllowOverlap, GetBackstageObject()?.AllowOverlap);
+    get => GetProperty(ref _AllowOverlap);
     set => SetProperty(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
@@ -342,7 +342,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.UserDrawn))]
   public bool? UserDrawn
   {
-    get => GetProperty(ref _UserDrawn, GetBackstageObject()?.UserDrawn);
+    get => GetProperty(ref _UserDrawn);
     set => SetProperty(ref _UserDrawn, value);
   }
   private bool? _UserDrawn;
@@ -354,7 +354,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => GetProperty(ref _DiagramLayout, GetBackstageObject()?.DiagramLayout);
+    get => GetProperty(ref _DiagramLayout);
     set => SetProperty(ref _DiagramLayout, value);
   }
   private Int64? _DiagramLayout;
@@ -366,7 +366,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => GetProperty(ref _DiagramNodeKind, GetBackstageObject()?.DiagramNodeKind);
+    get => GetProperty(ref _DiagramNodeKind);
     set => SetProperty(ref _DiagramNodeKind, value);
   }
   private Int64? _DiagramNodeKind;
@@ -378,7 +378,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => GetProperty(ref _DiagramLayoutMostRecentUsed, GetBackstageObject()?.DiagramLayoutMostRecentUsed);
+    get => GetProperty(ref _DiagramLayoutMostRecentUsed);
     set => SetProperty(ref _DiagramLayoutMostRecentUsed, value);
   }
   private Int64? _DiagramLayoutMostRecentUsed;
@@ -390,7 +390,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => GetProperty(ref _InsetMode, GetBackstageObject()?.InsetMode);
+    get => GetProperty(ref _InsetMode);
     set => SetProperty(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
@@ -402,7 +402,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => GetProperty(ref _GfxData, GetBackstageObject()?.Gfxdata);
+    get => GetProperty(ref _GfxData);
     set => SetProperty(ref _GfxData, value);
   }
   private Base64Binary? _GfxData;
@@ -414,7 +414,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.EditAs))]
   public EditAs? EditAs
   {
-    get => GetProperty(ref _EditAs, GetBackstageObject()?.EditAs);
+    get => GetProperty(ref _EditAs);
     set => SetProperty(ref _EditAs, value);
   }
   private EditAs? _EditAs;
@@ -426,7 +426,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.TableProperties))]
   public string? TableProperties
   {
-    get => GetProperty(ref _TableProperties, GetBackstageObject()?.TableProperties);
+    get => GetProperty(ref _TableProperties);
     set => SetProperty(ref _TableProperties, value);
   }
   private string? _TableProperties;
@@ -438,7 +438,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlProperty(nameof(DXV.Group.TableLimits))]
   public string? TableLimits
   {
-    get => GetProperty(ref _TableLimits, GetBackstageObject()?.TableLimits);
+    get => GetProperty(ref _TableLimits);
     set => SetProperty(ref _TableLimits, value);
   }
   private string? _TableLimits;
@@ -451,7 +451,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock
   {
-    get => GetElement(ref _Lock, GetBackstageObject(), typeof(DXVO.Lock));
+    get => GetProperty(ref _Lock);
     set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
@@ -463,7 +463,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath
   {
-    get => GetElement(ref _ClipPath, GetBackstageObject(), typeof(DXVO.ClipPath));
+    get => GetProperty(ref _ClipPath);
     set => SetProperty(ref _ClipPath, value);
   }
   private ClipPath? _ClipPath;
@@ -475,7 +475,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap
   {
-    get => GetElement(ref _TextWrap, GetBackstageObject(), typeof(DXVW.TextWrap));
+    get => GetProperty(ref _TextWrap);
     set => SetProperty(ref _TextWrap, value);
   }
   private TextWrap? _TextWrap;
@@ -487,7 +487,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock
   {
-    get => GetElement(ref _AnchorLock, GetBackstageObject(), typeof(DXVW.AnchorLock));
+    get => GetProperty(ref _AnchorLock);
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
@@ -499,7 +499,7 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   [OpenXmlAttribute("w14:anchorId")]
   public HexBinary? AnchorId
   {
-    get => GetAttribute(ref _AnchorId);
+    get => GetProperty(ref _AnchorId);
     set => SetProperty(ref _AnchorId, value);
   }
   private HexBinary? _AnchorId;

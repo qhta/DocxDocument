@@ -23,7 +23,7 @@ public partial class PresetTextWarp : ModelElement<DXD.PresetTextWarp>
   [OpenXmlProperty(nameof(DXD.PresetTextWarp.Preset))]
   public TextShape? Preset
   {
-    get => GetProperty(ref _Preset, GetBackstageObject()?.Preset);
+    get => GetProperty(ref _Preset);
     set => SetProperty(ref _Preset, value);
   }
   private TextShape? _Preset;
@@ -35,7 +35,7 @@ public partial class PresetTextWarp : ModelElement<DXD.PresetTextWarp>
   [OpenXmlProperty(nameof(DXD.PresetTextWarp.AdjustValueList))]
   public AdjustValueList? AdjustValueList
   {
-    get => GetProperty(ref _AdjustValueList, GetBackstageObject()?.AdjustValueList);
+    get => GetProperty(ref _AdjustValueList);
     set => SetProperty(ref _AdjustValueList, value);
   }
   private AdjustValueList? _AdjustValueList;

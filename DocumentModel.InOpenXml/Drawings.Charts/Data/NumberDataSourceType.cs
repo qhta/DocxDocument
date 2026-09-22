@@ -23,7 +23,7 @@ public partial class NumberDataSourceType: ModelElement<DXDC.NumberDataSourceTyp
   [OpenXmlProperty(nameof(DXDC.NumberDataSourceType.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => GetProperty(ref _NumberReference, GetBackstageObject()?.NumberReference);
+    get => GetProperty(ref _NumberReference);
     set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
@@ -35,7 +35,7 @@ public partial class NumberDataSourceType: ModelElement<DXDC.NumberDataSourceTyp
   [OpenXmlProperty(nameof(DXDC.NumberDataSourceType.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => GetProperty(ref _NumberLiteral, GetBackstageObject()?.NumberLiteral);
+    get => GetProperty(ref _NumberLiteral);
     set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;

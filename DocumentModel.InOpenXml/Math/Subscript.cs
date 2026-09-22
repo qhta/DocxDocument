@@ -43,7 +43,7 @@ public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
   {
     get
     {
-      var result = GetProperty(ref _SubscriptProperties, GetBackstageObject()?.SubscriptProperties);
+      var result = GetProperty(ref _SubscriptProperties);
       return result;
     }
     set => SetProperty(ref _SubscriptProperties, value);
@@ -59,7 +59,7 @@ public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
   {
     get
     {
-      var result = GetProperty(ref _Base, GetBackstageObject()?.Base); 
+      var result = GetProperty(ref _Base); 
       return result;
     }
     set => SetProperty(ref _Base, value);
@@ -73,7 +73,7 @@ public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Subscript.SubArgument))]
   public SubArgument? SubArgument
   {
-    get => GetProperty(ref _SubArgument, GetBackstageObject()?.SubArgument);
+    get => GetProperty(ref _SubArgument);
     set => SetProperty(ref _SubArgument, value);
   }
   private SubArgument? _SubArgument;

@@ -33,7 +33,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -45,7 +45,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -57,7 +57,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -69,7 +69,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -81,7 +81,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
+    get => GetProperty(ref _IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -93,7 +93,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -105,7 +105,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -117,7 +117,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -129,7 +129,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -141,7 +141,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
+    get => GetProperty(ref _Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -153,7 +153,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -165,7 +165,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -177,7 +177,7 @@ public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedSplitButton.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetProperty(ref _GetShowLabel, GetBackstageObject()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel);
     set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;

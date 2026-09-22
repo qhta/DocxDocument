@@ -13,7 +13,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElementWithItems
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageObject()?.NonVisualDrawingProperties);
+    get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -25,7 +25,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElementWithItems
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualGroupDrawingShapeProperties))]
   public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties
   {
-    get => GetProperty(ref _NonVisualGroupDrawingShapeProperties, GetBackstageObject()?.NonVisualGroupDrawingShapeProperties);
+    get => GetProperty(ref _NonVisualGroupDrawingShapeProperties);
     set => SetProperty(ref _NonVisualGroupDrawingShapeProperties, value);
   }
   private NonVisualGroupDrawingShapeProperties? _NonVisualGroupDrawingShapeProperties;
@@ -37,7 +37,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElementWithItems
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
-    get => GetProperty(ref _GroupShapeProperties, GetBackstageObject()?.GroupShapeProperties);
+    get => GetProperty(ref _GroupShapeProperties);
     set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;

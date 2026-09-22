@@ -17,7 +17,7 @@ public partial class ArtisticWatercolorSponge: ArtisticEEffectWithTransparency<D
   [OpenXmlProperty(nameof(DXO10D.ArtisticWatercolorSponge.BrushSize))]
   public Int32? BrushSize
   {
-    get => GetProperty(ref _BrushSize, GetBackstageObject()?.BrushSize);
+    get => GetProperty(ref _BrushSize);
     set => SetProperty(ref _BrushSize, value);
   }
   private Int32? _BrushSize;

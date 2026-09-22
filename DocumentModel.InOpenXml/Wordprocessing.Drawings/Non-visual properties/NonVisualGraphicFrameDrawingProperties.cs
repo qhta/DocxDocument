@@ -20,7 +20,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
   public DMD.GraphicFrameLocks? GraphicFrameLocks
   {
-    get => GetProperty(ref _GraphicFrameLocks, GetBackstageObject()?.GraphicFrameLocks);
+    get => GetProperty(ref _GraphicFrameLocks);
     set => SetProperty(ref _GraphicFrameLocks, value);
   }
   private DMD.GraphicFrameLocks? _GraphicFrameLocks;

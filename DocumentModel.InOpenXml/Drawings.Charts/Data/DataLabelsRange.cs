@@ -30,7 +30,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRange.Formula))]
   public string? Formula
   {
-    get => GetProperty(ref _Formula, GetBackstageObject()?.Formula);
+    get => GetProperty(ref _Formula);
     set => SetProperty(ref _Formula, value);
   }
   private string? _Formula;
@@ -42,7 +42,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRangeChache))]
   public DataLabelsRangeCache? DataLabelsRangeCache
   {
-    get => GetElement(ref _DataLabelsRangeCache, GetBackstageObject(), typeof(DXO13DC.DataLabelsRangeChache));
+    get => GetProperty(ref _DataLabelsRangeCache);
     set => SetProperty(ref _DataLabelsRangeCache, value);
   }
   private DataLabelsRangeCache? _DataLabelsRangeCache;

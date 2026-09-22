@@ -43,7 +43,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.OptionalString))]
   public string? OptionalString
   {
-    get => GetProperty(ref _OptionalString, GetBackstageObject()?.OptionalString);
+    get => GetProperty(ref _OptionalString);
     set => SetProperty(ref _OptionalString, value);
   }
   private string? _OptionalString;
@@ -55,7 +55,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Oned))]
   public bool? Oned
   {
-    get => GetProperty(ref _Oned, GetBackstageObject()?.Oned);
+    get => GetProperty(ref _Oned);
     set => SetProperty(ref _Oned, value);
   }
   private bool? _Oned;
@@ -67,7 +67,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.RegroupId))]
   public Int64? RegroupId
   {
-    get => GetProperty(ref _RegroupId, GetBackstageObject()?.RegroupId);
+    get => GetProperty(ref _RegroupId);
     set => SetProperty(ref _RegroupId, value);
   }
   private Int64? _RegroupId;
@@ -79,7 +79,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
-    get => GetProperty(ref _DoubleClickNotify, GetBackstageObject()?.DoubleClickNotify);
+    get => GetProperty(ref _DoubleClickNotify);
     set => SetProperty(ref _DoubleClickNotify, value);
   }
   private bool? _DoubleClickNotify;
@@ -91,7 +91,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Button))]
   public bool? Button
   {
-    get => GetProperty(ref _Button, GetBackstageObject()?.Button);
+    get => GetProperty(ref _Button);
     set => SetProperty(ref _Button, value);
   }
   private bool? _Button;
@@ -103,7 +103,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.UserHidden))]
   public bool? UserHidden
   {
-    get => GetProperty(ref _UserHidden, GetBackstageObject()?.UserHidden);
+    get => GetProperty(ref _UserHidden);
     set => SetProperty(ref _UserHidden, value);
   }
   private bool? _UserHidden;
@@ -115,7 +115,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Bullet))]
   public bool? Bullet
   {
-    get => GetProperty(ref _Bullet, GetBackstageObject()?.Bullet);
+    get => GetProperty(ref _Bullet);
     set => SetProperty(ref _Bullet, value);
   }
   private bool? _Bullet;
@@ -127,7 +127,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Horizontal))]
   public bool? Horizontal
   {
-    get => GetProperty(ref _Horizontal, GetBackstageObject()?.Horizontal);
+    get => GetProperty(ref _Horizontal);
     set => SetProperty(ref _Horizontal, value);
   }
   private bool? _Horizontal;
@@ -139,7 +139,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalStandard))]
   public bool? HorizontalStandard
   {
-    get => GetProperty(ref _HorizontalStandard, GetBackstageObject()?.HorizontalStandard);
+    get => GetProperty(ref _HorizontalStandard);
     set => SetProperty(ref _HorizontalStandard, value);
   }
   private bool? _HorizontalStandard;
@@ -151,7 +151,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
-    get => GetProperty(ref _HorizontalNoShade, GetBackstageObject()?.HorizontalNoShade);
+    get => GetProperty(ref _HorizontalNoShade);
     set => SetProperty(ref _HorizontalNoShade, value);
   }
   private bool? _HorizontalNoShade;
@@ -163,7 +163,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => GetProperty(ref _HorizontalPercentage, GetBackstageObject()?.HorizontalPercentage);
+    get => GetProperty(ref _HorizontalPercentage);
     set => SetProperty(ref _HorizontalPercentage, value);
   }
   private Single? _HorizontalPercentage;
@@ -175,7 +175,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => GetProperty(ref _HorizontalAlignment, GetBackstageObject()?.HorizontalAlignment);
+    get => GetProperty(ref _HorizontalAlignment);
     set => SetProperty(ref _HorizontalAlignment, value);
   }
   private HorizontalRuleAlignment? _HorizontalAlignment;
@@ -187,7 +187,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.AllowInCell))]
   public bool? AllowInCell
   {
-    get => GetProperty(ref _AllowInCell, GetBackstageObject()?.AllowInCell);
+    get => GetProperty(ref _AllowInCell);
     set => SetProperty(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
@@ -199,7 +199,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => GetProperty(ref _AllowOverlap, GetBackstageObject()?.AllowOverlap);
+    get => GetProperty(ref _AllowOverlap);
     set => SetProperty(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
@@ -211,7 +211,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.UserDrawn))]
   public bool? UserDrawn
   {
-    get => GetProperty(ref _UserDrawn, GetBackstageObject()?.UserDrawn);
+    get => GetProperty(ref _UserDrawn);
     set => SetProperty(ref _UserDrawn, value);
   }
   private bool? _UserDrawn;
@@ -223,7 +223,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
-    get => GetProperty(ref _BorderTopColor, GetBackstageObject()?.BorderTopColor);
+    get => GetProperty(ref _BorderTopColor);
     set => SetProperty(ref _BorderTopColor, value);
   }
   private VmlColor? _BorderTopColor;
@@ -235,7 +235,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
-    get => GetProperty(ref _BorderLeftColor, GetBackstageObject()?.BorderLeftColor);
+    get => GetProperty(ref _BorderLeftColor);
     set => SetProperty(ref _BorderLeftColor, value);
   }
   private VmlColor? _BorderLeftColor;
@@ -247,7 +247,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
-    get => GetProperty(ref _BorderBottomColor, GetBackstageObject()?.BorderBottomColor);
+    get => GetProperty(ref _BorderBottomColor);
     set => SetProperty(ref _BorderBottomColor, value);
   }
   private VmlColor? _BorderBottomColor;
@@ -259,7 +259,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
-    get => GetProperty(ref _BorderRightColor, GetBackstageObject()?.BorderRightColor);
+    get => GetProperty(ref _BorderRightColor);
     set => SetProperty(ref _BorderRightColor, value);
   }
   private VmlColor? _BorderRightColor;
@@ -271,7 +271,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => GetProperty(ref _DiagramLayout, GetBackstageObject()?.DiagramLayout);
+    get => GetProperty(ref _DiagramLayout);
     set => SetProperty(ref _DiagramLayout, value);
   }
   private Int64? _DiagramLayout;
@@ -283,7 +283,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => GetProperty(ref _DiagramNodeKind, GetBackstageObject()?.DiagramNodeKind);
+    get => GetProperty(ref _DiagramNodeKind);
     set => SetProperty(ref _DiagramNodeKind, value);
   }
   private Int64? _DiagramNodeKind;
@@ -295,7 +295,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => GetProperty(ref _DiagramLayoutMostRecentUsed, GetBackstageObject()?.DiagramLayoutMostRecentUsed);
+    get => GetProperty(ref _DiagramLayoutMostRecentUsed);
     set => SetProperty(ref _DiagramLayoutMostRecentUsed, value);
   }
   private Int64? _DiagramLayoutMostRecentUsed;
@@ -307,7 +307,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => GetProperty(ref _InsetMode, GetBackstageObject()?.InsetMode);
+    get => GetProperty(ref _InsetMode);
     set => SetProperty(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
@@ -319,7 +319,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Filled))]
   public bool? Filled
   {
-    get => GetProperty(ref _Filled, GetBackstageObject()?.Filled);
+    get => GetProperty(ref _Filled);
     set => SetProperty(ref _Filled, value);
   }
   private bool? _Filled;
@@ -331,7 +331,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.FillColor))]
   public VmlColor? FillColor
   {
-    get => GetProperty(ref _FillColor, GetBackstageObject()?.FillColor);
+    get => GetProperty(ref _FillColor);
     set => SetProperty(ref _FillColor, value);
   }
   private VmlColor? _FillColor;
@@ -343,7 +343,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Stroked))]
   public bool? Stroked
   {
-    get => GetProperty(ref _Stroked, GetBackstageObject()?.Stroked);
+    get => GetProperty(ref _Stroked);
     set => SetProperty(ref _Stroked, value);
   }
   private bool? _Stroked;
@@ -355,7 +355,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.StrokeColor))]
   public VmlColor? StrokeColor
   {
-    get => GetProperty(ref _StrokeColor, GetBackstageObject()?.StrokeColor);
+    get => GetProperty(ref _StrokeColor);
     set => SetProperty(ref _StrokeColor, value);
   }
   private VmlColor? _StrokeColor;
@@ -367,7 +367,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => GetProperty(ref _StrokeWeight, GetBackstageObject()?.StrokeWeight);
+    get => GetProperty(ref _StrokeWeight);
     set => SetProperty(ref _StrokeWeight, value);
   }
   private string? _StrokeWeight;
@@ -379,7 +379,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.InsetPen))]
   public bool? InsetPen
   {
-    get => GetProperty(ref _InsetPen, GetBackstageObject()?.InsetPen);
+    get => GetProperty(ref _InsetPen);
     set => SetProperty(ref _InsetPen, value);
   }
   private bool? _InsetPen;
@@ -391,7 +391,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.OptionalNumber))]
   public Int32? OptionalNumber
   {
-    get => GetProperty(ref _OptionalNumber, GetBackstageObject()?.OptionalNumber);
+    get => GetProperty(ref _OptionalNumber);
     set => SetProperty(ref _OptionalNumber, value);
   }
   private Int32? _OptionalNumber;
@@ -403,7 +403,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.ConnectorType))]
   public ConnectorType? ConnectorType
   {
-    get => GetProperty(ref _ConnectorType, GetBackstageObject()?.ConnectorType);
+    get => GetProperty(ref _ConnectorType);
     set => SetProperty(ref _ConnectorType, value);
   }
   private ConnectorType? _ConnectorType;
@@ -415,7 +415,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
+    get => GetProperty(ref _BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _BlackWhiteMode;
@@ -427,7 +427,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => GetProperty(ref _PureBlackWhiteMode, GetBackstageObject()?.PureBlackWhiteMode);
+    get => GetProperty(ref _PureBlackWhiteMode);
     set => SetProperty(ref _PureBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _PureBlackWhiteMode;
@@ -439,7 +439,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => GetProperty(ref _NormalBlackWhiteMode, GetBackstageObject()?.NormalBlackWhiteMode);
+    get => GetProperty(ref _NormalBlackWhiteMode);
     set => SetProperty(ref _NormalBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
@@ -451,7 +451,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.ForceDash))]
   public bool? ForceDash
   {
-    get => GetProperty(ref _ForceDash, GetBackstageObject()?.ForceDash);
+    get => GetProperty(ref _ForceDash);
     set => SetProperty(ref _ForceDash, value);
   }
   private bool? _ForceDash;
@@ -463,7 +463,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.OleIcon))]
   public bool? OleIcon
   {
-    get => GetProperty(ref _OleIcon, GetBackstageObject()?.OleIcon);
+    get => GetProperty(ref _OleIcon);
     set => SetProperty(ref _OleIcon, value);
   }
   private bool? _OleIcon;
@@ -475,7 +475,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Ole))]
   public bool? Ole
   {
-    get => GetProperty(ref _Ole, GetBackstageObject()?.Ole);
+    get => GetProperty(ref _Ole);
     set => SetProperty(ref _Ole, value);
   }
   private bool? _Ole;
@@ -487,7 +487,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.PreferRelative))]
   public bool? PreferRelative
   {
-    get => GetProperty(ref _PreferRelative, GetBackstageObject()?.PreferRelative);
+    get => GetProperty(ref _PreferRelative);
     set => SetProperty(ref _PreferRelative, value);
   }
   private bool? _PreferRelative;
@@ -499,7 +499,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.ClipToWrap))]
   public bool? ClipToWrap
   {
-    get => GetProperty(ref _ClipToWrap, GetBackstageObject()?.ClipToWrap);
+    get => GetProperty(ref _ClipToWrap);
     set => SetProperty(ref _ClipToWrap, value);
   }
   private bool? _ClipToWrap;
@@ -511,7 +511,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Clip))]
   public bool? Clip
   {
-    get => GetProperty(ref _Clip, GetBackstageObject()?.Clip);
+    get => GetProperty(ref _Clip);
     set => SetProperty(ref _Clip, value);
   }
   private bool? _Clip;
@@ -523,7 +523,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => GetProperty(ref _GfxData, GetBackstageObject()?.Gfxdata);
+    get => GetProperty(ref _GfxData);
     set => SetProperty(ref _GfxData, value);
   }
   private Base64Binary? _GfxData;
@@ -535,7 +535,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -547,7 +547,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
+    get => GetProperty(ref _Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -559,7 +559,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Href))]
   public string? Href
   {
-    get => GetProperty(ref _Href, GetBackstageObject()?.Href);
+    get => GetProperty(ref _Href);
     set => SetProperty(ref _Href, value);
   }
   private string? _Href;
@@ -571,7 +571,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Target))]
   public string? Target
   {
-    get => GetProperty(ref _Target, GetBackstageObject()?.Target);
+    get => GetProperty(ref _Target);
     set => SetProperty(ref _Target, value);
   }
   private string? _Target;
@@ -583,7 +583,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Title))]
   public string? Title
   {
-    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
+    get => GetProperty(ref _Title);
     set => SetProperty(ref _Title, value);
   }
   private string? _Title;
@@ -595,7 +595,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Alternate))]
   public string? Alternate
   {
-    get => GetProperty(ref _Alternate, GetBackstageObject()?.Alternate);
+    get => GetProperty(ref _Alternate);
     set => SetProperty(ref _Alternate, value);
   }
   private string? _Alternate;
@@ -607,7 +607,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => GetProperty(ref _CoordinateSize, GetBackstageObject()?.CoordinateSize);
+    get => GetProperty(ref _CoordinateSize);
     set => SetProperty(ref _CoordinateSize, value);
   }
   private string? _CoordinateSize;
@@ -619,7 +619,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => GetProperty(ref _CoordinateOrigin, GetBackstageObject()?.CoordinateOrigin);
+    get => GetProperty(ref _CoordinateOrigin);
     set => SetProperty(ref _CoordinateOrigin, value);
   }
   private string? _CoordinateOrigin;
@@ -631,7 +631,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Wrapcoords))]
   public string? WrapCoords
   {
-    get => GetProperty(ref _wrapCoords, GetBackstageObject()?.Wrapcoords);
+    get => GetProperty(ref _wrapCoords);
     set => SetProperty(ref _wrapCoords, value);
   }
   private string? _wrapCoords;
@@ -643,7 +643,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Print))]
   public bool? Print
   {
-    get => GetProperty(ref _Print, GetBackstageObject()?.Print);
+    get => GetProperty(ref _Print);
     set => SetProperty(ref _Print, value);
   }
   private bool? _Print;
@@ -655,7 +655,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.StartAngle))]
   public Decimal? StartAngle
   {
-    get => GetProperty(ref _StartAngle, GetBackstageObject()?.StartAngle);
+    get => GetProperty(ref _StartAngle);
     set => SetProperty(ref _StartAngle, value);
   }
   private Decimal? _StartAngle;
@@ -667,7 +667,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.EndAngle))]
   public Decimal? EndAngle
   {
-    get => GetProperty(ref _EndAngle, GetBackstageObject()?.EndAngle);
+    get => GetProperty(ref _EndAngle);
     set => SetProperty(ref _EndAngle, value);
   }
   private Decimal? _EndAngle;
@@ -679,7 +679,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.Path))]
   public Path? Path
   {
-    get => GetElement(ref _Path, GetBackstageObject(), typeof(DXV.Path));
+    get => GetProperty(ref _Path);
     set => SetProperty(ref _Path, value);
   }
   private Path? _Path;
@@ -691,7 +691,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.Formulas))]
   public Formulas? Formulas
   {
-    get => GetElement(ref _Formulas, GetBackstageObject(), typeof(DXV.Formulas));
+    get => GetProperty(ref _Formulas);
     set => SetProperty(ref _Formulas, value);
   }
   private Formulas? _Formulas;
@@ -702,7 +702,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElementCollection(typeof(DXV.ShapeHandle))]
   public ShapeHandles? ShapeHandles
   {
-    get => GetElement(ref _ShapeHandles, GetBackstageObject(), typeof(DXV.ShapeHandles));
+    get => GetProperty(ref _ShapeHandles);
     set => SetProperty(ref _ShapeHandles, value);
   }
   private ShapeHandles? _ShapeHandles;
@@ -714,7 +714,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXV.Fill));
+    get => GetProperty(ref _Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -726,7 +726,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.Stroke))]
   public Stroke? Stroke
   {
-    get => GetElement(ref _Stroke, GetBackstageObject(), typeof(DXV.Stroke));
+    get => GetProperty(ref _Stroke);
     set => SetProperty(ref _Stroke, value);
   }
   private Stroke? _Stroke;
@@ -738,7 +738,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.Shadow))]
   public Shadow? Shadow
   {
-    get => GetElement(ref _Shadow, GetBackstageObject(), typeof(DXV.Shadow));
+    get => GetProperty(ref _Shadow);
     set => SetProperty(ref _Shadow, value);
   }
   private Shadow? _Shadow;
@@ -750,7 +750,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.TextBox))]
   public TextBox? TextBox
   {
-    get => GetElement(ref _TextBox, GetBackstageObject(), typeof(DXV.TextBox));
+    get => GetProperty(ref _TextBox);
     set => SetProperty(ref _TextBox, value);
   }
   private TextBox? _TextBox;
@@ -762,7 +762,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.TextPath))]
   public TextPath? TextPath
   {
-    get => GetElement(ref _TextPath, GetBackstageObject(), typeof(DXV.TextPath));
+    get => GetProperty(ref _TextPath);
     set => SetProperty(ref _TextPath, value);
   }
   private TextPath? _TextPath;
@@ -774,7 +774,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXV.ImageData))]
   public ImageData? ImageData
   {
-    get => GetElement(ref _ImageData, GetBackstageObject(), typeof(DXV.ImageData));
+    get => GetProperty(ref _ImageData);
     set => SetProperty(ref _ImageData, value);
   }
   private ImageData? _ImageData;
@@ -786,7 +786,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVO.Skew))]
   public Skew? Skew
   {
-    get => GetElement(ref _Skew, GetBackstageObject(), typeof(DXVO.Skew));
+    get => GetProperty(ref _Skew);
     set => SetProperty(ref _Skew, value);
   }
   private Skew? _Skew;
@@ -798,7 +798,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVO.Extrusion))]
   public Extrusion? Extrusion
   {
-    get => GetElement(ref _Extrusion, GetBackstageObject(), typeof(DXVO.Extrusion));
+    get => GetProperty(ref _Extrusion);
     set => SetProperty(ref _Extrusion, value);
   }
   private Extrusion? _Extrusion;
@@ -810,7 +810,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVO.Callout))]
   public Callout? Callout
   {
-    get => GetElement(ref _Callout, GetBackstageObject(), typeof(DXVO.Callout));
+    get => GetProperty(ref _Callout);
     set => SetProperty(ref _Callout, value);
   }
   private Callout? _Callout;
@@ -822,7 +822,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock
   {
-    get => GetElement(ref _Lock, GetBackstageObject(), typeof(DXVO.Lock));
+    get => GetProperty(ref _Lock);
     set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
@@ -834,7 +834,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath
   {
-    get => GetElement(ref _ClipPath, GetBackstageObject(), typeof(DXVO.ClipPath));
+    get => GetProperty(ref _ClipPath);
     set => SetProperty(ref _ClipPath, value);
   }
   private ClipPath? _ClipPath;
@@ -846,7 +846,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVO.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => GetElement(ref _SignatureLine, GetBackstageObject(), typeof(DXVO.SignatureLine));
+    get => GetProperty(ref _SignatureLine);
     set => SetProperty(ref _SignatureLine, value);
   }
   private SignatureLine? _SignatureLine;
@@ -858,7 +858,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap
   {
-    get => GetElement(ref _TextWrap, GetBackstageObject(), typeof(DXVW.TextWrap));
+    get => GetProperty(ref _TextWrap);
     set => SetProperty(ref _TextWrap, value);
   }
   private TextWrap? _TextWrap;
@@ -870,7 +870,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock
   {
-    get => GetElement(ref _AnchorLock, GetBackstageObject(), typeof(DXVW.AnchorLock));
+    get => GetProperty(ref _AnchorLock);
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
@@ -882,7 +882,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVW.TopBorder))]
   public BorderType? TopBorder
   {
-    get => GetElement(ref _TopBorder, GetBackstageObject(), typeof(DXVW.TopBorder));
+    get => GetProperty(ref _TopBorder);
     set => SetProperty(ref _TopBorder, value);
   }
   private BorderType? _TopBorder;
@@ -894,7 +894,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVW.BottomBorder))]
   public BorderType? BottomBorder
   {
-    get => GetElement(ref _BottomBorder, GetBackstageObject(), typeof(DXVW.BottomBorder));
+    get => GetProperty(ref _BottomBorder);
     set => SetProperty(ref _BottomBorder, value);
   }
   private BorderType? _BottomBorder;
@@ -906,7 +906,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVW.LeftBorder))]
   public BorderType? LeftBorder
   {
-    get => GetElement(ref _LeftBorder, GetBackstageObject(), typeof(DXVW.LeftBorder));
+    get => GetProperty(ref _LeftBorder);
     set => SetProperty(ref _LeftBorder, value);
   }
   private BorderType? _LeftBorder;
@@ -918,7 +918,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlElement(typeof(DXVW.RightBorder))]
   public BorderType? RightBorder
   {
-    get => GetElement(ref _RightBorder, GetBackstageObject(), typeof(DXVW.RightBorder));
+    get => GetProperty(ref _RightBorder);
     set => SetProperty(ref _RightBorder, value);
   }
   private BorderType? _RightBorder;

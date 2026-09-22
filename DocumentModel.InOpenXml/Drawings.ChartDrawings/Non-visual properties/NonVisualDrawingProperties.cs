@@ -24,7 +24,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -36,7 +36,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -48,7 +48,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Description))]
   public string? Description
   {
-    get => GetProperty(ref _Description, GetBackstageObject()?.Description);
+    get => GetProperty(ref _Description);
     set => SetProperty(ref _Description, value);
   }
   private string? _Description;
@@ -60,7 +60,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Hidden))]
   public bool? Hidden
   {
-    get => GetProperty(ref _Hidden, GetBackstageObject()?.Hidden);
+    get => GetProperty(ref _Hidden);
     set => SetProperty(ref _Hidden, value);
   }
   private bool? _Hidden;
@@ -72,7 +72,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Title))]
   public string? Title
   {
-    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
+    get => GetProperty(ref _Title);
     set => SetProperty(ref _Title, value);
   }
   private string? _Title;
@@ -84,7 +84,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
-    get => GetProperty(ref _HyperlinkOnClick, GetBackstageObject()?.HyperlinkOnClick);
+    get => GetProperty(ref _HyperlinkOnClick);
     set => SetProperty(ref _HyperlinkOnClick, value);
   }
   private HyperlinkOnClick? _HyperlinkOnClick;
@@ -96,7 +96,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.HyperlinkOnHover))]
   public HyperlinkOnHover? HyperlinkOnHover
   {
-    get => GetProperty(ref _HyperlinkOnHover, GetBackstageObject()?.HyperlinkOnHover);
+    get => GetProperty(ref _HyperlinkOnHover);
     set => SetProperty(ref _HyperlinkOnHover, value);
   }
   private HyperlinkOnHover? _HyperlinkOnHover;
@@ -108,8 +108,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
   public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
   {
-    get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList, GetBackstageObject()
-        ?.NonVisualDrawingPropertiesExtensionList);
+    get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList);
     set => SetProperty(ref _NonVisualDrawingPropertiesExtensionList, value);
   }
   private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;

@@ -13,7 +13,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXW.Inserted))]
   public Inserted? Inserted
   {
-    get => GetElement(ref _Inserted, GetBackstageObject(), typeof(DXW.Inserted));
+    get => GetProperty(ref _Inserted);
     set => SetProperty(ref _Inserted, value);
   }
   private Inserted? _Inserted;
@@ -25,7 +25,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXW.Deleted))]
   public Deleted? Deleted
   {
-    get => GetElement(ref _Deleted, GetBackstageObject(), typeof(DXW.Deleted));
+    get => GetProperty(ref _Deleted);
     set => SetProperty(ref _Deleted, value);
   }
   private Deleted? _Deleted;
@@ -37,7 +37,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXW.MoveFrom))]
   public MoveFrom? MoveFrom
   {
-    get => GetElement(ref _MoveFrom, GetBackstageObject(), typeof(DXW.MoveFrom));
+    get => GetProperty(ref _MoveFrom);
     set => SetProperty(ref _MoveFrom, value);
   }
   private MoveFrom? _MoveFrom;
@@ -49,7 +49,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXW.MoveTo))]
   public MoveTo? MoveTo
   {
-    get => GetElement(ref _MoveTo, GetBackstageObject(), typeof(DXW.MoveTo));
+    get => GetProperty(ref _MoveTo);
     set => SetProperty(ref _MoveTo, value);
   }
   private MoveTo? _MoveTo;
@@ -61,7 +61,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXO10W.ConflictInsertion))]
   public ConflictInsertion? ConflictInsertion
   {
-    get => GetElement(ref _ConflictInsertion, GetBackstageObject(), typeof(DXO10W.ConflictInsertion));
+    get => GetProperty(ref _ConflictInsertion);
     set => SetProperty(ref _ConflictInsertion, value);
   }
   private ConflictInsertion? _ConflictInsertion;
@@ -73,7 +73,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXO10W.ConflictDeletion))]
   public ConflictDeletion? ConflictDeletion
   {
-    get => GetElement(ref _ConflictDeletion, GetBackstageObject(), typeof(DXO10W.ConflictDeletion));
+    get => GetProperty(ref _ConflictDeletion);
     set => SetProperty(ref _ConflictDeletion, value);
   }
   private ConflictDeletion? _ConflictDeletion;
@@ -86,7 +86,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
 
   public bool? IsMath
   {
-    get => GetElement(ref _IsMath, GetBackstageObject(), typeof(DXW.OfficeMath));
+    get => GetProperty(ref _IsMath);
     set => SetProperty(ref _IsMath, value);
   }
   private bool? _IsMath;

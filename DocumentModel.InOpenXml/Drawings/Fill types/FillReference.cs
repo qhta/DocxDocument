@@ -33,7 +33,7 @@ public partial class FillReference : ModelElement<DXD.FillReference>
   [OpenXmlProperty(nameof(DXD.FillReference.Index))]
   public int? StyleMatrixIndex
   {
-    get => GetProperty(ref _StyleMatrixIndex, GetBackstageObject()?.Index);
+    get => GetProperty(ref _StyleMatrixIndex);
     set => SetProperty(ref _StyleMatrixIndex, value);
   }
   private int? _StyleMatrixIndex;
@@ -50,13 +50,7 @@ public partial class FillReference : ModelElement<DXD.FillReference>
   [OpenXmlElement(typeof(DXD.SystemColor))]
   public Color? Color
   {
-    get => GetElement(ref _Color, GetBackstageObject(), 
-      typeof(DXD.HslColor),
-      typeof(DXD.PresetColor),
-      typeof(DXD.RgbColorModelHex),
-      typeof(DXD.RgbColorModelPercentage),
-      typeof(DXD.SchemeColor),
-      typeof(DXD.SystemColor));
+    get => GetProperty(ref _Color);
     set => SetProperty(ref _Color, value);
   }
   private Color? _Color;

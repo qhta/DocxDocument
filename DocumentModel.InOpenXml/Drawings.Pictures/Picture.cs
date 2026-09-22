@@ -29,7 +29,7 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDP.NonVisualPictureProperties))]
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
-    get => GetElement(ref _NonVisualPictureProperties, GetBackstageObject(), typeof(DXDP.NonVisualPictureProperties));
+    get => GetProperty(ref _NonVisualPictureProperties);
     set => SetProperty(ref _NonVisualPictureProperties, value);
   }
   private NonVisualPictureProperties? _NonVisualPictureProperties;
@@ -41,7 +41,7 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDP.BlipFill))]
   public BlipFill? BlipFill
   {
-    get => GetElement(ref _BlipFill, GetBackstageObject(), typeof(DXDP.BlipFill));
+    get => GetProperty(ref _BlipFill);
     set { SetProperty(ref _BlipFill, value); }
   }
   private BlipFill? _BlipFill;
@@ -53,7 +53,7 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDP.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDP.ShapeProperties));
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -65,7 +65,7 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXD.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => GetElement(ref _ShapeStyle, GetBackstageObject(), typeof(DXD.ShapeStyle));
+    get => GetProperty(ref _ShapeStyle);
     set => SetProperty(ref _ShapeStyle, value);
   }
   private ShapeStyle? _ShapeStyle;
@@ -77,7 +77,7 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

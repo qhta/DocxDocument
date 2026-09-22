@@ -27,7 +27,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO10D.CameraTool))]
   public CameraTool? CameraTool
   {
-    get => GetElement(ref _CameraTool, GetBackstageObject(), typeof(DXO10D.CameraTool));
+    get => GetProperty(ref _CameraTool);
     set => SetProperty(ref _CameraTool, value);
   }
   private CameraTool? _CameraTool;
@@ -39,7 +39,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => GetElement(ref _SignatureLine, GetBackstageObject(), typeof(DXO13D.SignatureLine));
+    get => GetProperty(ref _SignatureLine);
     set => SetProperty(ref _SignatureLine, value);
   }
   private SignatureLine? _SignatureLine;
@@ -51,7 +51,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO13D.ObjectProperties))]
   public ObjectProperties? ObjectProperties
   {
-    get => GetElement(ref _ObjectProperties, GetBackstageObject(), typeof(DXO13D.ObjectProperties));
+    get => GetProperty(ref _ObjectProperties);
     set => SetProperty(ref _ObjectProperties, value);
   }
   private ObjectProperties? _ObjectProperties;
@@ -63,7 +63,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO21DL.LiveFeedProperties))]
   public LiveFeedProperties? LiveFeedProperties
   {
-    get => GetElement(ref _LiveFeedProperties, GetBackstageObject(), typeof(DXO21DL.LiveFeedProperties));
+    get => GetProperty(ref _LiveFeedProperties);
     set => SetProperty(ref _LiveFeedProperties, value);
   }
   private LiveFeedProperties? _LiveFeedProperties;
@@ -75,7 +75,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlProperty(nameof(DXD.NonVisualPicturePropertiesExtension.Uri))]
   public UriString? Uri
   {
-    get => GetProperty(ref _Uri, GetBackstageObject()?.Uri);
+    get => GetProperty(ref _Uri);
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;

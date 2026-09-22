@@ -24,7 +24,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => GetProperty(ref _NoGrouping, GetBackstageObject()?.NoGrouping);
+    get => GetProperty(ref _NoGrouping);
     set => SetProperty(ref _NoGrouping, value);
   }
   private bool? _NoGrouping;
@@ -36,7 +36,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoDrilldown))]
   public bool? NoDrilldown
   {
-    get => GetProperty(ref _NoDrilldown, GetBackstageObject()?.NoDrilldown);
+    get => GetProperty(ref _NoDrilldown);
     set => SetProperty(ref _NoDrilldown, value);
   }
   private bool? _NoDrilldown;
@@ -48,7 +48,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => GetProperty(ref _NoSelection, GetBackstageObject()?.NoSelection);
+    get => GetProperty(ref _NoSelection);
     set => SetProperty(ref _NoSelection, value);
   }
   private bool? _NoSelection;
@@ -60,7 +60,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => GetProperty(ref _NoChangeAspect, GetBackstageObject()?.NoChangeAspect);
+    get => GetProperty(ref _NoChangeAspect);
     set => SetProperty(ref _NoChangeAspect, value);
   }
   private bool? _NoChangeAspect;
@@ -72,7 +72,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoMove))]
   public bool? NoMove
   {
-    get => GetProperty(ref _NoMove, GetBackstageObject()?.NoMove);
+    get => GetProperty(ref _NoMove);
     set => SetProperty(ref _NoMove, value);
   }
   private bool? _NoMove;
@@ -84,7 +84,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoResize))]
   public bool? NoResize
   {
-    get => GetProperty(ref _NoResize, GetBackstageObject()?.NoResize);
+    get => GetProperty(ref _NoResize);
     set => SetProperty(ref _NoResize, value);
   }
   private bool? _NoResize;
@@ -96,7 +96,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

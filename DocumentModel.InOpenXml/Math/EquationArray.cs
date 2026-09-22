@@ -49,7 +49,7 @@ public partial class EquationArray: ModelElement<DXM.EquationArray>, IArgumentCo
   [OpenXmlProperty(nameof(DXM.EquationArray.EquationArrayProperties))]
   public EquationArrayProperties? EquationArrayProperties
   {
-    get => GetProperty(ref _EquationArrayProperties, GetBackstageObject()?.EquationArrayProperties);
+    get => GetProperty(ref _EquationArrayProperties);
     set => SetProperty(ref _EquationArrayProperties, value);
   }
   private EquationArrayProperties? _EquationArrayProperties;

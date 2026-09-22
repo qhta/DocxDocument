@@ -16,7 +16,7 @@ public partial class Rotation : ModelElement<DXD.Rotation>
   [OpenXmlProperty(nameof(DXD.Rotation.Latitude))]
   public Int32? Latitude
   {
-    get => GetProperty(ref _Latitude, GetBackstageObject()?.Latitude);
+    get => GetProperty(ref _Latitude);
     set => SetProperty(ref _Latitude, value);
   }
   private Int32? _Latitude;
@@ -28,7 +28,7 @@ public partial class Rotation : ModelElement<DXD.Rotation>
   [OpenXmlProperty(nameof(DXD.Rotation.Longitude))]
   public Int32? Longitude
   {
-    get => GetProperty(ref _Longitude, GetBackstageObject()?.Longitude);
+    get => GetProperty(ref _Longitude);
     set => SetProperty(ref _Longitude, value);
   }
   private Int32? _Longitude;
@@ -40,7 +40,7 @@ public partial class Rotation : ModelElement<DXD.Rotation>
   [OpenXmlProperty(nameof(DXD.Rotation.Revolution))]
   public Int32? Revolution
   {
-    get => GetProperty(ref _Revolution, GetBackstageObject()?.Revolution);
+    get => GetProperty(ref _Revolution);
     set => SetProperty(ref _Revolution, value);
   }
   private Int32? _Revolution;

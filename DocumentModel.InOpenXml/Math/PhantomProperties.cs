@@ -27,7 +27,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ShowPhantom))]
   public bool? ShowPhantom
   {
-    get => GetProperty(ref _ShowPhantom, GetBackstageObject()?.ShowPhantom);
+    get => GetProperty(ref _ShowPhantom);
     set => SetProperty(ref _ShowPhantom, value);
   }
   private bool? _ShowPhantom;
@@ -44,7 +44,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroWidth))]
   public bool? ZeroWidth
   {
-    get => GetProperty(ref _ZeroWidth, GetBackstageObject()?.ZeroWidth);
+    get => GetProperty(ref _ZeroWidth);
     set => SetProperty(ref _ZeroWidth, value);
   }
   private bool? _ZeroWidth;
@@ -61,7 +61,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroAscent))]
   public bool? ZeroAscent
   {
-    get => GetProperty(ref _ZeroAscent, GetBackstageObject()?.ZeroAscent);
+    get => GetProperty(ref _ZeroAscent);
     set => SetProperty(ref _ZeroAscent, value);
   }
   private bool? _ZeroAscent;
@@ -78,7 +78,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroDescent))]
   public bool? ZeroDescent
   {
-    get => GetProperty(ref _ZeroDescent, GetBackstageObject()?.ZeroDescent);
+    get => GetProperty(ref _ZeroDescent);
     set => SetProperty(ref _ZeroDescent, value);
   }
   private bool? _ZeroDescent;
@@ -98,7 +98,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.Transparent))]
   public bool? Transparent
   {
-    get => GetProperty(ref _Transparent, GetBackstageObject()?.Transparent);
+    get => GetProperty(ref _Transparent);
     set => SetProperty(ref _Transparent, value);
   }
   private bool? _Transparent;
@@ -110,7 +110,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

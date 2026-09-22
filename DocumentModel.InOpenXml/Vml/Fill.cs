@@ -32,7 +32,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -44,7 +44,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Type))]
   public FillType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private FillType? _Type;
@@ -56,7 +56,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.On))]
   public bool? On
   {
-    get => GetProperty(ref _On, GetBackstageObject()?.On);
+    get => GetProperty(ref _On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -68,7 +68,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Color))]
   public DMV.VmlColor? Color
   {
-    get => GetProperty(ref _Color, GetBackstageObject()?.Color);
+    get => GetProperty(ref _Color);
     set => SetProperty(ref _Color, value);
   }
   private DMV.VmlColor? _Color;
@@ -80,7 +80,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Opacity))]
   public string? Opacity
   {
-    get => GetProperty(ref _Opacity, GetBackstageObject()?.Opacity);
+    get => GetProperty(ref _Opacity);
     set => SetProperty(ref _Opacity, value);
   }
   private string? _Opacity;
@@ -92,7 +92,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Color2))]
   public string? Color2
   {
-    get => GetProperty(ref _Color2, GetBackstageObject()?.Color2);
+    get => GetProperty(ref _Color2);
     set => SetProperty(ref _Color2, value);
   }
   private string? _Color2;
@@ -104,7 +104,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Source))]
   public string? Source
   {
-    get => GetProperty(ref _Source, GetBackstageObject()?.Source);
+    get => GetProperty(ref _Source);
     set => SetProperty(ref _Source, value);
   }
   private string? _Source;
@@ -116,7 +116,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Href))]
   public string? Href
   {
-    get => GetProperty(ref _Href, GetBackstageObject()?.Href);
+    get => GetProperty(ref _Href);
     set => SetProperty(ref _Href, value);
   }
   private string? _Href;
@@ -128,7 +128,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.AlternateImageReference))]
   public string? AlternateImageReference
   {
-    get => GetProperty(ref _AlternateImageReference, GetBackstageObject()?.AlternateImageReference);
+    get => GetProperty(ref _AlternateImageReference);
     set => SetProperty(ref _AlternateImageReference, value);
   }
   private string? _AlternateImageReference;
@@ -140,7 +140,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Size))]
   public string? Size
   {
-    get => GetProperty(ref _Size, GetBackstageObject()?.Size);
+    get => GetProperty(ref _Size);
     set => SetProperty(ref _Size, value);
   }
   private string? _Size;
@@ -152,7 +152,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Origin))]
   public string? Origin
   {
-    get => GetProperty(ref _Origin, GetBackstageObject()?.Origin);
+    get => GetProperty(ref _Origin);
     set => SetProperty(ref _Origin, value);
   }
   private string? _Origin;
@@ -164,7 +164,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Position))]
   public string? Position
   {
-    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
+    get => GetProperty(ref _Position);
     set => SetProperty(ref _Position, value);
   }
   private string? _Position;
@@ -176,7 +176,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Aspect))]
   public ImageAspectType? Aspect
   {
-    get => GetProperty(ref _Aspect, GetBackstageObject()?.Aspect);
+    get => GetProperty(ref _Aspect);
     set => SetProperty(ref _Aspect, value);
   }
   private ImageAspectType? _Aspect;
@@ -188,7 +188,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Colors))]
   public string? Colors
   {
-    get => GetProperty(ref _Colors, GetBackstageObject()?.Colors);
+    get => GetProperty(ref _Colors);
     set => SetProperty(ref _Colors, value);
   }
   private string? _Colors;
@@ -200,7 +200,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Angle))]
   public Decimal? Angle
   {
-    get => GetProperty(ref _Angle, GetBackstageObject()?.Angle);
+    get => GetProperty(ref _Angle);
     set => SetProperty(ref _Angle, value);
   }
   private Decimal? _Angle;
@@ -212,7 +212,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.AlignShape))]
   public bool? AlignShape
   {
-    get => GetProperty(ref _AlignShape, GetBackstageObject()?.AlignShape);
+    get => GetProperty(ref _AlignShape);
     set => SetProperty(ref _AlignShape, value);
   }
   private bool? _AlignShape;
@@ -224,7 +224,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Focus))]
   public string? Focus
   {
-    get => GetProperty(ref _Focus, GetBackstageObject()?.Focus);
+    get => GetProperty(ref _Focus);
     set => SetProperty(ref _Focus, value);
   }
   private string? _Focus;
@@ -236,7 +236,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.FocusSize))]
   public string? FocusSize
   {
-    get => GetProperty(ref _FocusSize, GetBackstageObject()?.FocusSize);
+    get => GetProperty(ref _FocusSize);
     set => SetProperty(ref _FocusSize, value);
   }
   private string? _FocusSize;
@@ -248,7 +248,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.FocusPosition))]
   public string? FocusPosition
   {
-    get => GetProperty(ref _FocusPosition, GetBackstageObject()?.FocusPosition);
+    get => GetProperty(ref _FocusPosition);
     set => SetProperty(ref _FocusPosition, value);
   }
   private string? _FocusPosition;
@@ -260,7 +260,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Method))]
   public FillMethod? Method
   {
-    get => GetProperty(ref _Method, GetBackstageObject()?.Method);
+    get => GetProperty(ref _Method);
     set => SetProperty(ref _Method, value);
   }
   private FillMethod? _Method;
@@ -272,7 +272,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.DetectMouseClick))]
   public bool? DetectMouseClick
   {
-    get => GetProperty(ref _DetectMouseClick, GetBackstageObject()?.DetectMouseClick);
+    get => GetProperty(ref _DetectMouseClick);
     set => SetProperty(ref _DetectMouseClick, value);
   }
   private bool? _DetectMouseClick;
@@ -284,7 +284,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Title))]
   public string? Title
   {
-    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
+    get => GetProperty(ref _Title);
     set => SetProperty(ref _Title, value);
   }
   private string? _Title;
@@ -296,7 +296,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Opacity2))]
   public string? Opacity2
   {
-    get => GetProperty(ref _Opacity2, GetBackstageObject()?.Opacity2);
+    get => GetProperty(ref _Opacity2);
     set => SetProperty(ref _Opacity2, value);
   }
   private string? _Opacity2;
@@ -308,7 +308,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Recolor))]
   public bool? Recolor
   {
-    get => GetProperty(ref _Recolor, GetBackstageObject()?.Recolor);
+    get => GetProperty(ref _Recolor);
     set => SetProperty(ref _Recolor, value);
   }
   private bool? _Recolor;
@@ -320,7 +320,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Rotate))]
   public bool? Rotate
   {
-    get => GetProperty(ref _Rotate, GetBackstageObject()?.Rotate);
+    get => GetProperty(ref _Rotate);
     set => SetProperty(ref _Rotate, value);
   }
   private bool? _Rotate;
@@ -332,7 +332,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.RelationshipId))]
   public string? RelationshipId
   {
-    get => GetProperty(ref _RelationshipId, GetBackstageObject()?.RelationshipId);
+    get => GetProperty(ref _RelationshipId);
     set => SetProperty(ref _RelationshipId, value);
   }
   private string? _RelationshipId;
@@ -344,7 +344,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.FillExtendedProperties))]
   public FillExtendedProperties? FillExtendedProperties
   {
-    get => GetProperty(ref _FillExtendedProperties, GetBackstageObject()?.FillExtendedProperties);
+    get => GetProperty(ref _FillExtendedProperties);
     set => SetProperty(ref _FillExtendedProperties, value);
   }
   private FillExtendedProperties? _FillExtendedProperties;

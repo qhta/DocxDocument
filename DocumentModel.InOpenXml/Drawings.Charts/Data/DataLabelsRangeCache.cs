@@ -24,7 +24,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRangeChache.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty(ref _PointCount, GetBackstageObject()?.PointCount);
+    get => GetProperty(ref _PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -36,7 +36,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
-    get => GetElement(ref _StringPoints, GetBackstageObject(), typeof(DXDC.StringPoint));
+    get => GetProperty(ref _StringPoints);
     set => SetProperty(ref _StringPoints, value);
   }
   private StringPoints? _StringPoints;
@@ -48,7 +48,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {
-    get => GetElement(ref _StrDataExtension, GetBackstageObject(), typeof(DXDC.StrDataExtensionList));
+    get => GetProperty(ref _StrDataExtension);
     set => SetProperty(ref _StrDataExtension, value);
   }
   private StrDataExtension? _StrDataExtension;

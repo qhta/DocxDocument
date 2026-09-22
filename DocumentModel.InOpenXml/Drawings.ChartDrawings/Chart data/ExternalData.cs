@@ -35,7 +35,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   [OpenXmlProperty(nameof(DXO16DCD.ExternalData.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -47,7 +47,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   [OpenXmlProperty(nameof(DXO16DCD.ExternalData.AutoUpdate))]
   public bool? AutoUpdate
   {
-    get => GetProperty(ref _AutoUpdate, GetBackstageObject()?.AutoUpdate);
+    get => GetProperty(ref _AutoUpdate);
     set => SetProperty(ref _AutoUpdate, value);
   }
   private bool? _AutoUpdate;

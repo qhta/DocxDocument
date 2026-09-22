@@ -23,7 +23,7 @@ public partial class PictureBullet: ModelElement<DXD.PictureBullet>
   [OpenXmlProperty(nameof(DXD.PictureBullet.Blip))]
   public Blip? Blip
   {
-    get => GetProperty(ref _Blip, GetBackstageObject()?.Blip);
+    get => GetProperty(ref _Blip);
     set => SetProperty(ref _Blip, value);
   }
   private Blip? _Blip;

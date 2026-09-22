@@ -27,7 +27,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.MultiLevelStringReference))]
   public MultiLevelStringReference? MultiLevelStringReference
   {
-    get => GetProperty(ref _MultiLevelStringReference, GetBackstageObject()?.MultiLevelStringReference);
+    get => GetProperty(ref _MultiLevelStringReference);
     set => SetProperty(ref _MultiLevelStringReference, value);
   }
   private MultiLevelStringReference? _MultiLevelStringReference;
@@ -39,7 +39,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => GetProperty(ref _NumberReference, GetBackstageObject()?.NumberReference);
+    get => GetProperty(ref _NumberReference);
     set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
@@ -51,7 +51,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => GetProperty(ref _NumberLiteral, GetBackstageObject()?.NumberLiteral);
+    get => GetProperty(ref _NumberLiteral);
     set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;
@@ -63,7 +63,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.StringReference))]
   public StringReference? StringReference
   {
-    get => GetProperty(ref _StringReference, GetBackstageObject()?.StringReference);
+    get => GetProperty(ref _StringReference);
     set => SetProperty(ref _StringReference, value);
   }
   private StringReference? _StringReference;
@@ -75,7 +75,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.StringLiteral))]
   public StringLiteral? StringLiteral
   {
-    get => GetProperty(ref _StringLiteral, GetBackstageObject()?.StringLiteral);
+    get => GetProperty(ref _StringLiteral);
     set => SetProperty(ref _StringLiteral, value);
   }
   private StringLiteral? _StringLiteral;

@@ -30,7 +30,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
+    get => GetProperty(ref _IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -42,7 +42,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -54,7 +54,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;

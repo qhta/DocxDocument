@@ -21,7 +21,7 @@ public partial class Break : ModelElement<DXD.Break>
   [OpenXmlElement(typeof(DXW.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => GetElement(ref _RunProperties, GetBackstageObject(), typeof(DXW.RunProperties));
+    get => GetProperty(ref _RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;

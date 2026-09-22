@@ -17,7 +17,7 @@ public partial class Complex: ModelElement<DXVO.Complex>
   [OpenXmlProperty(nameof(DXVO.Complex.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;

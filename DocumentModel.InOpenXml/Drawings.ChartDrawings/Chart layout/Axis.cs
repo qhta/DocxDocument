@@ -33,7 +33,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Id))]
   public UInt32? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -45,7 +45,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Hidden))]
   public bool? Hidden
   {
-    get => GetProperty(ref _Hidden, GetBackstageObject()?.Hidden);
+    get => GetProperty(ref _Hidden);
     set => SetProperty(ref _Hidden, value);
   }
   private bool? _Hidden;
@@ -57,7 +57,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.CategoryAxisScaling))]
   public CategoryAxisScaling? CategoryAxisScaling
   {
-    get => GetElement(ref _CategoryAxisScaling, GetBackstageObject(), typeof(DXO16DCD.CategoryAxisScaling));
+    get => GetProperty(ref _CategoryAxisScaling);
     set => SetProperty(ref _CategoryAxisScaling, value);
   }
   private CategoryAxisScaling? _CategoryAxisScaling;
@@ -69,7 +69,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.ValueAxisScaling))]
   public ValueAxisScaling? ValueAxisScaling
   {
-    get => GetElement(ref _ValueAxisScaling, GetBackstageObject(), typeof(DXO16DCD.ValueAxisScaling));
+    get => GetProperty(ref _ValueAxisScaling);
     set => SetProperty(ref _ValueAxisScaling, value);
   }
   private ValueAxisScaling? _ValueAxisScaling;
@@ -81,7 +81,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.AxisTitle))]
   public AxisTitle? AxisTitle
   {
-    get => GetElement(ref _AxisTitle, GetBackstageObject(), typeof(DXO16DCD.AxisTitle));
+    get => GetProperty(ref _AxisTitle);
     set => SetProperty(ref _AxisTitle, value);
   }
   private AxisTitle? _AxisTitle;
@@ -93,7 +93,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.AxisUnits))]
   public AxisUnits? AxisUnits
   {
-    get => GetElement(ref _AxisUnits, GetBackstageObject(), typeof(DXO16DCD.AxisUnits));
+    get => GetProperty(ref _AxisUnits);
     set => SetProperty(ref _AxisUnits, value);
   }
   private AxisUnits? _AxisUnits;
@@ -105,7 +105,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.MajorGridlinesGridlines))]
   public MajorGridlinesGridlines? MajorGridlinesGridlines
   {
-    get => GetElement(ref _MajorGridlinesGridlines, GetBackstageObject(), typeof(DXO16DCD.MajorGridlinesGridlines));
+    get => GetProperty(ref _MajorGridlinesGridlines);
     set => SetProperty(ref _MajorGridlinesGridlines, value);
   }
   private MajorGridlinesGridlines? _MajorGridlinesGridlines;
@@ -117,7 +117,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.MinorGridlinesGridlines))]
   public MinorGridlinesGridlines? MinorGridlinesGridlines
   {
-    get => GetElement(ref _MinorGridlinesGridlines, GetBackstageObject(), typeof(DXO16DCD.MinorGridlinesGridlines));
+    get => GetProperty(ref _MinorGridlinesGridlines);
     set => SetProperty(ref _MinorGridlinesGridlines, value);
   }
   private MinorGridlinesGridlines? _MinorGridlinesGridlines;
@@ -129,7 +129,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.MajorTickMarksTickMarks))]
   public MajorTickMarksTickMarks? MajorTickMarksTickMarks
   {
-    get => GetElement(ref _MajorTickMarksTickMarks, GetBackstageObject(), typeof(DXO16DCD.MajorTickMarksTickMarks));
+    get => GetProperty(ref _MajorTickMarksTickMarks);
     set => SetProperty(ref _MajorTickMarksTickMarks, value);
   }
   private MajorTickMarksTickMarks? _MajorTickMarksTickMarks;
@@ -141,7 +141,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.MinorTickMarksTickMarks))]
   public MinorTickMarksTickMarks? MinorTickMarksTickMarks
   {
-    get => GetElement(ref _MinorTickMarksTickMarks, GetBackstageObject(), typeof(DXO16DCD.MinorTickMarksTickMarks));
+    get => GetProperty(ref _MinorTickMarksTickMarks);
     set => SetProperty(ref _MinorTickMarksTickMarks, value);
   }
   private MinorTickMarksTickMarks? _MinorTickMarksTickMarks;
@@ -153,7 +153,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.TickLabels))]
   public TickLabels? TickLabels
   {
-    get => GetElement(ref _TickLabels, GetBackstageObject(), typeof(DXO16DCD.TickLabels));
+    get => GetProperty(ref _TickLabels);
     set => SetProperty(ref _TickLabels, value);
   }
   private TickLabels? _TickLabels;
@@ -165,7 +165,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.NumberFormat))]
   public NumberFormat? NumberFormat
   {
-    get => GetElement(ref _NumberFormat, GetBackstageObject(), typeof(DXO16DCD.NumberFormat));
+    get => GetProperty(ref _NumberFormat);
     set => SetProperty(ref _NumberFormat, value);
   }
   private NumberFormat? _NumberFormat;
@@ -177,7 +177,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXO16DCD.ShapeProperties));
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -189,7 +189,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetElement(ref _TxPrTextBody, GetBackstageObject(), typeof(DXO16DCD.TxPrTextBody));
+    get => GetProperty(ref _TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
@@ -201,7 +201,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXO16DCD.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

@@ -85,7 +85,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragra
   [OpenXmlProperty(nameof(DXW.Hyperlink.TargetFrame))]
   public string? TargetFrame
   {
-    get => GetProperty(ref _TargetFrame, GetBackstageObject(),"TargetFrame");
+    get => GetProperty(ref _TargetFrame);
     set => SetProperty(ref _TargetFrame, value);
   }
   private string? _TargetFrame;
@@ -97,7 +97,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragra
   [OpenXmlProperty(nameof(DXW.Hyperlink.Tooltip))]
   public string? Tooltip
   {
-    get => GetProperty(ref _Tooltip, GetBackstageObject(),"Tooltip");
+    get => GetProperty(ref _Tooltip);
     set => SetProperty(ref _Tooltip, value);
   }
   private string? _Tooltip;
@@ -109,7 +109,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragra
   [OpenXmlProperty(nameof(DXW.Hyperlink.DocLocation))]
   public string? DocLocation
   {
-    get => GetProperty(ref _DocLocation, GetBackstageObject(),"DocLocation");
+    get => GetProperty(ref _DocLocation);
     set => SetProperty(ref _DocLocation, value);
   }
   private string? _DocLocation;
@@ -121,7 +121,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragra
   [OpenXmlProperty(nameof(DXW.Hyperlink.History))]
   public bool? History
   {
-    get => GetProperty(ref _History, GetBackstageObject(),"History");
+    get => GetProperty(ref _History);
     set => SetProperty(ref _History, value);
   }
   private bool? _History;
@@ -133,7 +133,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragra
   [OpenXmlProperty(nameof(DXW.Hyperlink.Anchor))]
   public string? Anchor
   {
-    get => GetProperty(ref _Anchor, GetBackstageObject(),"Anchor");
+    get => GetProperty(ref _Anchor);
     set => SetProperty(ref _Anchor, value);
   }
   private string? _Anchor;
@@ -145,7 +145,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragra
   [OpenXmlProperty(nameof(DXW.Hyperlink.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(),"Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;

@@ -16,7 +16,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   [OpenXmlProperty(nameof(DXVW.BorderType.Type))]
   public BorderType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private BorderType? _Type;
@@ -28,7 +28,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   [OpenXmlProperty(nameof(DXVW.BorderType.Width))]
   public Int64? Width
   {
-    get => GetProperty(ref _Width, GetBackstageObject()?.Width);
+    get => GetProperty(ref _Width);
     set => SetProperty(ref _Width, value);
   }
   private Int64? _Width;
@@ -40,7 +40,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
-    get => GetProperty(ref _Shadow, GetBackstageObject()?.Shadow);
+    get => GetProperty(ref _Shadow);
     set => SetProperty(ref _Shadow, value);
   }
   private bool? _Shadow;

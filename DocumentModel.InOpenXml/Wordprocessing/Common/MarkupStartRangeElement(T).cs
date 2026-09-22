@@ -13,9 +13,10 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   ///   This property only has an effect when the custom XML element is block-level (i.e., surrounds an entire paragraph), as the logical and physical placement of the annotation and custom XML element can differ in this scenario.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty("DisplacedByCustomXml")]
   public DisplacedByCustomXml? DisplacedByCustomXml 
   { 
-    get => GetProperty(ref _DisplacedByCustomXml, GetBackstageObject(), "DisplacedByCustomXml"); 
+    get => GetProperty(ref _DisplacedByCustomXml); 
     set => SetProperty(ref _DisplacedByCustomXml, value); 
   }
   private DisplacedByCustomXml? _DisplacedByCustomXml;
@@ -41,7 +42,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(), "Id"); 
+    get => GetProperty(ref _Id); 
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;
@@ -53,7 +54,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   //[OpenXmlProperty("Author")]
   //public string? Author
   //{
-  //  get => GetProperty(ref _Author,GetBackstageObject(), "Author"); 
+  //  get => GetProperty(ref _Author); 
   //  set => SetProperty(ref _Author, value);
   //}
   //private string? _Author;
@@ -65,7 +66,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   //[OpenXmlProperty("Date")]
   //public DateTime? Date
   //{
-  //  get => GetProperty(ref _Date, GetBackstageObject(), "Date"); 
+  //  get => GetProperty(ref _Date); 
   //  set => SetProperty(ref _Date, value);
   //}
   //private DateTime? _Date;

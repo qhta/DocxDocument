@@ -27,7 +27,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   [OpenXmlProperty(nameof(DXM.NaryProperties.LimitLocation))]
   public LimitLocation? LimitLocation
   {
-    get => GetProperty(ref _LimitLocation, GetBackstageObject()?.LimitLocation);
+    get => GetProperty(ref _LimitLocation);
     set => SetProperty(ref _LimitLocation, value);
   }
   private LimitLocation? _LimitLocation;
@@ -42,7 +42,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   [OpenXmlProperty(nameof(DXM.NaryProperties.GrowOperators))]
   public bool? GrowOperators
   {
-    get => GetProperty(ref _GrowOperators, GetBackstageObject()?.GrowOperators);
+    get => GetProperty(ref _GrowOperators);
     set => SetProperty(ref _GrowOperators, value);
   }
   private bool? _GrowOperators;
@@ -55,7 +55,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   [OpenXmlProperty(nameof(DXM.NaryProperties.HideSubArgument))]
   public bool? HideSubArgument
   {
-    get => GetProperty(ref _HideSubArgument, GetBackstageObject()?.HideSubArgument);
+    get => GetProperty(ref _HideSubArgument);
     set => SetProperty(ref _HideSubArgument, value);
   }
   private bool? _HideSubArgument;
@@ -68,7 +68,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   [OpenXmlProperty(nameof(DXM.NaryProperties.HideSuperArgument))]
   public bool? HideSuperArgument
   {
-    get => GetProperty(ref _HideSuperArgument, GetBackstageObject()?.HideSuperArgument);
+    get => GetProperty(ref _HideSuperArgument);
     set => SetProperty(ref _HideSuperArgument, value);
   }
   private bool? _HideSuperArgument;
@@ -80,7 +80,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   [OpenXmlProperty(nameof(DXM.NaryProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

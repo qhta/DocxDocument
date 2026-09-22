@@ -17,7 +17,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.TextBox))]
   public bool? TextBox
   {
-    get => GetProperty(ref _TextBox, GetBackstageObject()?.TextBox);
+    get => GetProperty(ref _TextBox);
     set => SetProperty(ref _TextBox, value);
   }
   private bool? _TextBox;
@@ -29,7 +29,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.ShapeLocks))]
   public ShapeLocks? ShapeLocks
   {
-    get => GetProperty(ref _ShapeLocks, GetBackstageObject()?.ShapeLocks);
+    get => GetProperty(ref _ShapeLocks);
     set => SetProperty(ref _ShapeLocks, value);
   }
   private ShapeLocks? _ShapeLocks;

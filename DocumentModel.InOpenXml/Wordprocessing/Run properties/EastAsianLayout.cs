@@ -23,7 +23,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Id))]
   public Int32? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;
@@ -35,7 +35,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Combine))]
   public bool? Combine
   {
-    get => GetProperty(ref _Combine, GetBackstageObject()?.Combine);
+    get => GetProperty(ref _Combine);
     set => SetProperty(ref _Combine, value);
   }
   private bool? _Combine;
@@ -47,7 +47,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.CombineBrackets))]
   public CombineBracket? CombineBrackets
   {
-    get => GetProperty(ref _CombineBrackets, GetBackstageObject()?.CombineBrackets);
+    get => GetProperty(ref _CombineBrackets);
     set => SetProperty(ref _CombineBrackets, value);
   }
   private CombineBracket? _CombineBrackets;
@@ -59,7 +59,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Vertical))]
   public bool? Vertical
   {
-    get => GetProperty(ref _Vertical, GetBackstageObject()?.Vertical);
+    get => GetProperty(ref _Vertical);
     set => SetProperty(ref _Vertical, value);
   }
   private bool? _Vertical;
@@ -71,7 +71,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.VerticalCompress))]
   public bool? VerticalCompress
   {
-    get => GetProperty(ref _VerticalCompress, GetBackstageObject()?.VerticalCompress);
+    get => GetProperty(ref _VerticalCompress);
     set => SetProperty(ref _VerticalCompress, value);
   }
   private bool? _VerticalCompress;

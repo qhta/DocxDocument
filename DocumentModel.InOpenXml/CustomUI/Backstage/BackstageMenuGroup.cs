@@ -37,7 +37,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -49,7 +49,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -61,7 +61,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -73,7 +73,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
+    get => GetProperty(ref _Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -85,7 +85,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
+    get => GetProperty(ref _GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -97,7 +97,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => GetProperty(ref _ItemSize, GetBackstageObject()?.ItemSize);
+    get => GetProperty(ref _ItemSize);
     set => SetProperty(ref _ItemSize, value);
   }
   private ItemSize? _ItemSize;

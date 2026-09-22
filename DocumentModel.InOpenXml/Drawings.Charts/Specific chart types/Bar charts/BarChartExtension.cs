@@ -20,7 +20,7 @@ public partial class BarChartExtension : Extension<DXDC.BarChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredBarSeries))]
   public FilteredBarSeries? FilteredBarSeries
   {
-    get => GetElement(ref _FilteredBarSeries, GetBackstageObject(), typeof(DXO13DC.FilteredBarSeries));
+    get => GetProperty(ref _FilteredBarSeries);
     set => SetProperty(ref _FilteredBarSeries, value);
   }
   private FilteredBarSeries? _FilteredBarSeries;

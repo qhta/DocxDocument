@@ -33,7 +33,7 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>
   [OpenXmlProperty(nameof(DXD.ColorMappingType.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

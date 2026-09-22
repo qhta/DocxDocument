@@ -43,7 +43,7 @@ public partial class Fraction: ModelElement<DXM.Fraction>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Fraction.FractionProperties))]
   public FractionProperties? FractionProperties
   {
-    get => GetProperty(ref _FractionProperties, GetBackstageObject()?.FractionProperties);
+    get => GetProperty(ref _FractionProperties);
     set => SetProperty(ref _FractionProperties, value);
   }
   private FractionProperties? _FractionProperties;
@@ -55,7 +55,7 @@ public partial class Fraction: ModelElement<DXM.Fraction>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Fraction.Numerator))]
   public Numerator? Numerator
   {
-    get => GetProperty(ref _Numerator, GetBackstageObject()?.Numerator);
+    get => GetProperty(ref _Numerator);
     set => SetProperty(ref _Numerator, value);
   }
   private Numerator? _Numerator;
@@ -67,7 +67,7 @@ public partial class Fraction: ModelElement<DXM.Fraction>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Fraction.Denominator))]
   public Denominator? Denominator
   {
-    get => GetProperty(ref _Denominator, GetBackstageObject()?.Denominator);
+    get => GetProperty(ref _Denominator);
     set => SetProperty(ref _Denominator, value);
   }
   private Denominator? _Denominator;

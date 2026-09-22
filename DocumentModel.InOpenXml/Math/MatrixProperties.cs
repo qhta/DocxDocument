@@ -25,7 +25,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.BaseJustification))]
  public VertAlignmentType? BaseJustification
  {
-   get => GetProperty(ref _BaseJustification, GetBackstageObject()?.BaseJustification);
+   get => GetProperty(ref _BaseJustification);
    set => SetProperty(ref _BaseJustification, value);
  }
  private VertAlignmentType? _BaseJustification;
@@ -37,7 +37,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.HidePlaceholder))]
  public bool? HidePlaceholder
  {
-   get => GetProperty(ref _HidePlaceholder, GetBackstageObject()?.HidePlaceholder);
+   get => GetProperty(ref _HidePlaceholder);
    set => SetProperty(ref _HidePlaceholder, value);
  }
  private bool? _HidePlaceholder;
@@ -49,7 +49,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.RowSpacing))]
  public RowSpacing? RowSpacing
  {
-   get => GetProperty(ref _RowSpacing, GetBackstageObject()?.RowSpacing);
+   get => GetProperty(ref _RowSpacing);
    set => SetProperty(ref _RowSpacing, value);
  }
  private RowSpacing? _RowSpacing;
@@ -61,7 +61,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ColumnGapRule))]
  public Int64? ColumnGapRule
  {
-   get => GetProperty(ref _ColumnGapRule, GetBackstageObject()?.ColumnGapRule);
+   get => GetProperty(ref _ColumnGapRule);
    set => SetProperty(ref _ColumnGapRule, value);
  }
  private Int64? _ColumnGapRule;
@@ -73,7 +73,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ColumnSpacing))]
  public UInt32? ColumnSpacing
  {
-   get => GetProperty(ref _ColumnSpacing, GetBackstageObject()?.ColumnSpacing);
+   get => GetProperty(ref _ColumnSpacing);
    set => SetProperty(ref _ColumnSpacing, value);
  }
  private UInt32? _ColumnSpacing;
@@ -85,7 +85,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ColumnGap))]
  public UInt16? ColumnGap
  {
-   get => GetProperty(ref _ColumnGap, GetBackstageObject()?.ColumnGap);
+   get => GetProperty(ref _ColumnGap);
    set => SetProperty(ref _ColumnGap, value);
  }
  private UInt16? _ColumnGap;
@@ -97,7 +97,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.MatrixColumns))]
  public MatrixColumns? MatrixColumns
  {
-   get => GetProperty(ref _MatrixColumns, GetBackstageObject()?.MatrixColumns);
+   get => GetProperty(ref _MatrixColumns);
    set => SetProperty(ref _MatrixColumns, value);
  }
  private MatrixColumns? _MatrixColumns;
@@ -109,7 +109,7 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ControlProperties))]
  public ControlProperties? ControlProperties
  {
-   get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+   get => GetProperty(ref _ControlProperties);
    set => SetProperty(ref _ControlProperties, value);
  }
  private ControlProperties? _ControlProperties;

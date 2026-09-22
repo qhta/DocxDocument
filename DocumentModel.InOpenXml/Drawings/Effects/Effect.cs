@@ -18,7 +18,7 @@ public partial class Effect: ModelElement<DXD.Effect>
   [OpenXmlProperty(nameof(DXD.Effect.Reference))]
   public string? Reference
   {
-    get => GetProperty(ref _Reference, GetBackstageObject()?.Reference);
+    get => GetProperty(ref _Reference);
     set => SetProperty(ref _Reference, value);
   }
   private string? _Reference;

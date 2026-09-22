@@ -20,7 +20,7 @@ public partial class LineChartExtension : Extension<DXDC.LineChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredLineSeriesExtension))]
  public FilteredLineSeriesExtension? FilteredLineSeriesExtension
  {
-   get => GetElement(ref _FilteredLineSeriesExtension, GetBackstageObject(), typeof(DXO13DC.FilteredLineSeriesExtension));
+   get => GetProperty(ref _FilteredLineSeriesExtension);
    set => SetProperty(ref _FilteredLineSeriesExtension, value);
  }
  private FilteredLineSeriesExtension? _FilteredLineSeriesExtension;

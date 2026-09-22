@@ -46,7 +46,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   [OpenXmlProperty(nameof(DXO10W.SchemeColor.Val))]
   public DMD.SchemeColors? Index
   {
-    get => GetProperty(ref _index, GetBackstageObject()?.Val);
+    get => GetProperty(ref _index);
     set => SetProperty(ref _index, value);
   }
   private DMD.SchemeColors? _index;
@@ -85,7 +85,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   [OpenXmlElement(typeof(DXO10W.Tint))]
   public override Percentage? Tint
   {
-    get => GetElement(ref _Tint, GetBackstageObject(), typeof(DXO10W.Tint));
+    get => GetProperty(ref _Tint);
     set => SetProperty(ref _Tint, value);
   }
   private Percentage? _Tint;
@@ -111,7 +111,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   [OpenXmlElement(typeof(DXO10W.Shade))]
   public override Percentage? Shade
   {
-    get => GetElement(ref _Shade, GetBackstageObject(), typeof(DXO10W.Shade));
+    get => GetProperty(ref _Shade);
     set => SetProperty(ref _Shade, value);
   }
   private Percentage? _Shade;

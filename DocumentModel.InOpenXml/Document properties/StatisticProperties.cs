@@ -97,7 +97,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Pages))]
   public int? Pages
   {
-    get => GetProperty(ref _Pages, OpenXmlProperties?.Pages);
+    get => GetProperty(ref _Pages);
     set => SetProperty(ref _Pages, value);
   }
   private int? _Pages;
@@ -110,7 +110,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Words))]
   public int? Words
   {
-    get => GetProperty(ref _Words, OpenXmlProperties?.Words);
+    get => GetProperty(ref _Words);
     set => SetProperty(ref _Words, value);
   }
   private int? _Words;
@@ -123,7 +123,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Characters))]
   public int? Characters
   {
-    get => GetProperty(ref _Characters, OpenXmlProperties?.Characters);
+    get => GetProperty(ref _Characters);
     set => SetProperty(ref _Characters, value);
   }
   private int? _Characters;
@@ -136,7 +136,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Lines))]
   public int? Lines
   {
-    get => GetProperty(ref _Lines, OpenXmlProperties?.Lines);
+    get => GetProperty(ref _Lines);
     set => SetProperty(ref _Lines, value);
   }
   private int? _Lines;
@@ -149,7 +149,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Paragraphs))]
   public int? Paragraphs
   {
-    get => GetProperty(ref _Paragraphs, OpenXmlProperties?.Paragraphs);
+    get => GetProperty(ref _Paragraphs);
     set => SetProperty(ref _Paragraphs, value);
   }
   private int? _Paragraphs;
@@ -162,7 +162,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.CharactersWithSpaces))]
   public int? CharactersWithSpaces
   {
-    get => GetProperty(ref _CharactersWithSpaces, OpenXmlProperties?.CharactersWithSpaces);
+    get => GetProperty(ref _CharactersWithSpaces);
     set => SetProperty(ref _CharactersWithSpaces, value);
   }
   private int? _CharactersWithSpaces;
@@ -175,7 +175,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Slides))]
   public int? Slides
   {
-    get => GetProperty(ref _Slides, OpenXmlProperties?.Slides);
+    get => GetProperty(ref _Slides);
     set => SetProperty(ref _Slides, value);
   }
   private int? _Slides;
@@ -188,7 +188,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Notes))]
   public int? Notes
   {
-    get => GetProperty(ref _Notes, OpenXmlProperties?.Notes);
+    get => GetProperty(ref _Notes);
     set => SetProperty(ref _Notes, value);
   }
   private int? _Notes;
@@ -201,7 +201,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HiddenSlides))]
   public int? HiddenSlides
   {
-    get => GetProperty(ref _HiddenSlides, OpenXmlProperties?.HiddenSlides);
+    get => GetProperty(ref _HiddenSlides);
     set => SetProperty(ref _HiddenSlides, value);
   }
   private int? _HiddenSlides;
@@ -214,7 +214,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.MultimediaClips))]
   public int? MultimediaClips
   {
-    get => GetProperty(ref _MultimediaClips, OpenXmlProperties?.MultimediaClips);
+    get => GetProperty(ref _MultimediaClips);
     set => SetProperty(ref _MultimediaClips, value);
   }
   private int? _MultimediaClips;
@@ -228,7 +228,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.TotalTime))]
   public int? TotalTime
   {
-    get => GetProperty(ref _TotalTime, OpenXmlProperties?.TotalTime);
+    get => GetProperty(ref _TotalTime);
     set => SetProperty(ref _TotalTime, value);
   }
   private int? _TotalTime;

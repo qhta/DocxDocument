@@ -34,7 +34,7 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQuery.EntityId))]
   public string? EntityId
   {
-    get => GetProperty(ref _EntityId, GetBackstageObject()?.EntityId);
+    get => GetProperty(ref _EntityId);
     set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;
@@ -46,7 +46,7 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQuery.GeoChildTypes))]
   public StringList? GeoChildTypes
   {
-    get => GetProperty(ref _GeoChildTypes, GetBackstageObject()?.GeoChildTypes);
+    get => GetProperty(ref _GeoChildTypes);
     set => SetProperty(ref _GeoChildTypes, value);
   }
   private StringList? _GeoChildTypes;

@@ -34,7 +34,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   [OpenXmlProperty(nameof(DXO13W.Person.Author))]
   public string? Author
   {
-    get => GetProperty(ref _Author, GetBackstageObject()?.Author);
+    get => GetProperty(ref _Author);
     set => SetProperty(ref _Author, value);
   }
   private string? _Author;
@@ -46,7 +46,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   [OpenXmlProperty(nameof(DXO13W.Person.PresenceInfo))]
   public PresenceInfo? PresenceInfo
   {
-    get => GetProperty(ref _PresenceInfo, GetBackstageObject()?.PresenceInfo);
+    get => GetProperty(ref _PresenceInfo);
     set => SetProperty(ref _PresenceInfo, value);
   }
   private PresenceInfo? _PresenceInfo;

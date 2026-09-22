@@ -23,7 +23,7 @@ public partial class DataModelExtension : Extension<DXD.DataModelExtension>
   [OpenXmlElement(typeof(DXOD.DataModelExtensionBlock))]
   public DataModelExtensionBlock? DataModelExtensionBlock
   {
-    get => GetElement(ref _DataModelExtensionBlock, GetBackstageObject(), typeof(DXOD.DataModelExtensionBlock));
+    get => GetProperty(ref _DataModelExtensionBlock);
     set => SetProperty(ref _DataModelExtensionBlock, value);
   }
   private DataModelExtensionBlock? _DataModelExtensionBlock;
@@ -35,7 +35,7 @@ public partial class DataModelExtension : Extension<DXD.DataModelExtension>
   [OpenXmlElement(typeof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.RecolorImages))]
   public bool? RecolorImages
   {
-    get => GetElement(ref _RecolorImages, GetBackstageObject(), typeof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.RecolorImages));
+    get => GetProperty(ref _RecolorImages);
     set => SetProperty(ref _RecolorImages, value);
   }
   private bool? _RecolorImages;

@@ -17,7 +17,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneFilter))]
   public bool? DropZoneFilter
   {
-    get => GetProperty(ref _DropZoneFilter, GetBackstageObject()?.DropZoneFilter);
+    get => GetProperty(ref _DropZoneFilter);
     set => SetProperty(ref _DropZoneFilter, value);
   }
   private bool? _DropZoneFilter;
@@ -29,7 +29,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneCategories))]
   public bool? DropZoneCategories
   {
-    get => GetProperty(ref _DropZoneCategories, GetBackstageObject()?.DropZoneCategories);
+    get => GetProperty(ref _DropZoneCategories);
     set => SetProperty(ref _DropZoneCategories, value);
   }
   private bool? _DropZoneCategories;
@@ -41,7 +41,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneData))]
   public bool? DropZoneData
   {
-    get => GetProperty(ref _DropZoneData, GetBackstageObject()?.DropZoneData);
+    get => GetProperty(ref _DropZoneData);
     set => SetProperty(ref _DropZoneData, value);
   }
   private bool? _DropZoneData;
@@ -53,7 +53,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneSeries))]
   public bool? DropZoneSeries
   {
-    get => GetProperty(ref _DropZoneSeries, GetBackstageObject()?.DropZoneSeries);
+    get => GetProperty(ref _DropZoneSeries);
     set => SetProperty(ref _DropZoneSeries, value);
   }
   private bool? _DropZoneSeries;
@@ -65,7 +65,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZonesVisible))]
   public bool? DropZonesVisible
   {
-    get => GetProperty(ref _DropZonesVisible, GetBackstageObject()?.DropZonesVisible);
+    get => GetProperty(ref _DropZonesVisible);
     set => SetProperty(ref _DropZonesVisible, value);
   }
   private bool? _DropZonesVisible;

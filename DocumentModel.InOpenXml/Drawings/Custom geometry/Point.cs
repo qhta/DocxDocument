@@ -29,7 +29,7 @@ public partial class Point: ModelElement<DXD.Point>
   [OpenXmlProperty(nameof(DXD.AdjustPoint2DType.X))]
   public EMU? X
   {
-    get => GetProperty(ref _X, GetBackstageObject()?.X);
+    get => GetProperty(ref _X);
     set => SetProperty(ref _X, value);
   }
   private EMU? _X;
@@ -41,7 +41,7 @@ public partial class Point: ModelElement<DXD.Point>
   [OpenXmlProperty(nameof(DXD.AdjustPoint2DType.Y))]
   public EMU? Y
   {
-    get => GetProperty(ref _Y, GetBackstageObject()?.Y);
+    get => GetProperty(ref _Y);
     set => SetProperty(ref _Y, value);
   }
   private EMU? _Y;

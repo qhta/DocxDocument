@@ -23,7 +23,7 @@ public partial class NonVisualShapeProperties: ModelElement<DXDCD.NonVisualShape
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageObject()?.NonVisualDrawingProperties);
+    get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -35,7 +35,7 @@ public partial class NonVisualShapeProperties: ModelElement<DXDCD.NonVisualShape
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeProperties.NonVisualShapeDrawingProperties))]
   public NonVisualShapeDrawingProperties? NonVisualShapeDrawingProperties
   {
-    get => GetProperty(ref _NonVisualShapeDrawingProperties, GetBackstageObject()?.NonVisualShapeDrawingProperties);
+    get => GetProperty(ref _NonVisualShapeDrawingProperties);
     set => SetProperty(ref _NonVisualShapeDrawingProperties, value);
   }
   private NonVisualShapeDrawingProperties? _NonVisualShapeDrawingProperties;

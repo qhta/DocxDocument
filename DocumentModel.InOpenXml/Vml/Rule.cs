@@ -22,7 +22,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -34,7 +34,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.Type))]
   public RuleType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private RuleType? _Type;
@@ -46,7 +46,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.How))]
   public Alignment? How
   {
-    get => GetProperty(ref _How, GetBackstageObject()?.How);
+    get => GetProperty(ref _How);
     set => SetProperty(ref _How, value);
   }
   private Alignment? _How;
@@ -58,7 +58,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.ShapeReference))]
   public string? ShapeReference
   {
-    get => GetProperty(ref _ShapeReference, GetBackstageObject()?.ShapeReference);
+    get => GetProperty(ref _ShapeReference);
     set => SetProperty(ref _ShapeReference, value);
   }
   private string? _ShapeReference;

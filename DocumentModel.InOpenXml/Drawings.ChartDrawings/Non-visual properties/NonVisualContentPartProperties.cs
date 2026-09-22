@@ -23,7 +23,7 @@ public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVi
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualContentPartProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageObject()?.NonVisualDrawingProperties);
+    get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -35,7 +35,7 @@ public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVi
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualContentPartProperties.NonVisualInkContentPartProperties))]
   public NonVisualInkContentPartProperties? NonVisualInkContentPartProperties
   {
-    get => GetProperty(ref _NonVisualInkContentPartProperties, GetBackstageObject()?.NonVisualInkContentPartProperties);
+    get => GetProperty(ref _NonVisualInkContentPartProperties);
     set => SetProperty(ref _NonVisualInkContentPartProperties, value);
   }
   private NonVisualInkContentPartProperties? _NonVisualInkContentPartProperties;

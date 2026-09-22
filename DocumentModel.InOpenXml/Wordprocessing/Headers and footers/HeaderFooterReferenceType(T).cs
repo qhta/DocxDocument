@@ -11,7 +11,7 @@ public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IC
   [OpenXmlProperty(nameof(HeaderReference.Type))]
   public HeaderFooterType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject(),"Type");
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private HeaderFooterType? _Type;
@@ -23,7 +23,7 @@ public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IC
   [OpenXmlProperty(nameof(HeaderReference.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(),"Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;

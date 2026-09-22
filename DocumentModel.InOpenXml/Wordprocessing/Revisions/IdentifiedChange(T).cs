@@ -12,7 +12,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;
@@ -24,7 +24,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   [OpenXmlProperty("Author")]
   public string? Author
   {
-    get => GetProperty(ref _Author, GetBackstageObject(), "Author");
+    get => GetProperty(ref _Author);
     set => SetProperty(ref _Author, value);
   }
   private string? _Author;
@@ -36,7 +36,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   [OpenXmlProperty("Date")]
   public DateTime? Date
   {
-    get => GetProperty(ref _Date, GetBackstageObject(), "Date");
+    get => GetProperty(ref _Date);
     set => SetProperty(ref _Date, value);
   }
   private DateTime? _Date;

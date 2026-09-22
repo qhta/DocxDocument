@@ -28,7 +28,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.Width))]
   public Int32? Width
   {
-    get => GetProperty(ref _Width, GetBackstageObject()?.Width);
+    get => GetProperty(ref _Width);
     set => SetProperty(ref _Width, value);
   }
   private Int32? _Width;
@@ -40,7 +40,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.CapType))]
   public LineCap? CapType
   {
-    get => GetProperty(ref _CapType, GetBackstageObject()?.CapType);
+    get => GetProperty(ref _CapType);
     set => SetProperty(ref _CapType, value);
   }
   private LineCap? _CapType;
@@ -52,7 +52,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.CompoundLineType))]
   public CompoundLine? CompoundLineType
   {
-    get => GetProperty(ref _CompoundLineType, GetBackstageObject()?.CompoundLineType);
+    get => GetProperty(ref _CompoundLineType);
     set => SetProperty(ref _CompoundLineType, value);
   }
   private CompoundLine? _CompoundLineType;
@@ -64,7 +64,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.Alignment))]
   public PenAlignment? Alignment
   {
-    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
+    get => GetProperty(ref _Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private PenAlignment? _Alignment;
@@ -79,27 +79,11 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.SolidFill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), 
-      typeof(DXD.GradientFill),
-      typeof(DXD.NoFill),
-      typeof(DXD.PatternFill),
-      typeof(DXD.SolidFill));
+    get => GetProperty(ref _Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 
-
-  ///// <summary>
-  ///// Specifies the fill formatting for the line.
-  ///// </summary>
-  //[DataMember]
-  //[OpenXmlElement(typeof(DXD.Fill))]
-  //public NoFill? NoFill
-  //{
-  //  get => GetElement(ref _NoFill, GetBackstageObject(), typeof(DXD.NoFill));
-  //  set => SetProperty(ref _NoFill, value);
-  //}
-  //private NoFill? _NoFill;
 
   /// <summary>
   /// Specifies the preset dash style for the line.
@@ -108,7 +92,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.PresetDash))]
   public PresetLineDash? PresetDash
   {
-    get => GetElement(ref _PresetDash, GetBackstageObject(), typeof(DXD.PresetDash));
+    get => GetProperty(ref _PresetDash);
     set => SetProperty(ref _PresetDash, value);
   }
   private PresetLineDash? _PresetDash;
@@ -120,7 +104,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.CustomDash))]
   public CustomDash? CustomDash
   {
-    get => GetElement(ref _CustomDash, GetBackstageObject(), typeof(DXD.CustomDash));
+    get => GetProperty(ref _CustomDash);
     set => SetProperty(ref _CustomDash, value);
   }
   private CustomDash? _CustomDash;
@@ -132,7 +116,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.Round))]
   public bool? Round
   {
-    get => GetElement(ref _Round, GetBackstageObject(), typeof(DXD.Round));
+    get => GetProperty(ref _Round);
     set => SetProperty(ref _Round, value);
   }
   private bool? _Round;
@@ -144,7 +128,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.LineJoinBevel))]
   public bool? LineJoinBevel
   {
-    get => GetElement(ref _LineJoinBevel, GetBackstageObject(), typeof(DXD.LineJoinBevel));
+    get => GetProperty(ref _LineJoinBevel);
     set => SetProperty(ref _LineJoinBevel, value);
   }
   private bool? _LineJoinBevel;
@@ -156,7 +140,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.Miter))]
   public Miter? Miter
   {
-    get => GetElement(ref _Miter, GetBackstageObject(), typeof(DXD.Miter));
+    get => GetProperty(ref _Miter);
     set => SetProperty(ref _Miter, value);
   }
   private Miter? _Miter;
@@ -165,25 +149,25 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// Specifies properties for the head end of the line.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.LineEndPropertiesType))]
-  public LineEndPropertiesType? HeadEnd
+  [OpenXmlElement(typeof(DXD.HeadEnd))]
+  public HeadEnd? HeadEnd
   {
-    get => GetElement(ref _HeadEnd, GetBackstageObject(), typeof(DXD.LineEndPropertiesType));
+    get => GetProperty(ref _HeadEnd);
     set => SetProperty(ref _HeadEnd, value);
   }
-  private LineEndPropertiesType? _HeadEnd;
+  private HeadEnd? _HeadEnd;
 
   /// <summary>
   /// Specifies properties for the tail end of the line.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.LineEndPropertiesType))]
-  public LineEndPropertiesType? TailEnd
+  [OpenXmlElement(typeof(DXD.TailEnd))]
+  public TailEnd? TailEnd
   {
-    get => GetElement(ref _TailEnd, GetBackstageObject(), typeof(DXD.LineEndPropertiesType));
+    get => GetProperty(ref _TailEnd);
     set => SetProperty(ref _TailEnd, value);
   }
-  private LineEndPropertiesType? _TailEnd;
+  private TailEnd? _TailEnd;
 
   /// <summary>
   /// Specifies the extension list for additional line properties.
@@ -192,7 +176,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlElement(typeof(DXD.LinePropertiesExtensionList))]
   public LinePropertiesExtensionList? LinePropertiesExtensionList
   {
-    get => GetElement(ref _LinePropertiesExtensionList, GetBackstageObject(), typeof(DXD.LinePropertiesExtensionList));
+    get => GetProperty(ref _LinePropertiesExtensionList);
     set => SetProperty(ref _LinePropertiesExtensionList, value);
   }
   private LinePropertiesExtensionList? _LinePropertiesExtensionList;

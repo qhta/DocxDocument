@@ -17,7 +17,7 @@ public partial class ArtisticMosaicBubbles: ArtisticEEffectWithTransparency<DXO1
   [OpenXmlProperty(nameof(DXO10D.ArtisticMosaicBubbles.Pressure))]
   public Int32? Pressure
   {
-    get => GetProperty(ref _Pressure, GetBackstageObject()?.Pressure);
+    get => GetProperty(ref _Pressure);
     set => SetProperty(ref _Pressure, value);
   }
   private Int32? _Pressure;

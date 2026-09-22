@@ -17,7 +17,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
-    get => GetProperty(ref _IsSignatureLine, GetBackstageObject()?.IsSignatureLine);
+    get => GetProperty(ref _IsSignatureLine);
     set => SetProperty(ref _IsSignatureLine, value);
   }
   private bool? _IsSignatureLine;
@@ -29,7 +29,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -41,7 +41,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.ProviderId))]
   public string? ProviderId
   {
-    get => GetProperty(ref _ProviderId, GetBackstageObject()?.ProviderId);
+    get => GetProperty(ref _ProviderId);
     set => SetProperty(ref _ProviderId, value);
   }
   private string? _ProviderId;
@@ -53,7 +53,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
-    get => GetProperty(ref _SigningInstructionsSet, GetBackstageObject()?.SigningInstructionsSet);
+    get => GetProperty(ref _SigningInstructionsSet);
     set => SetProperty(ref _SigningInstructionsSet, value);
   }
   private bool? _SigningInstructionsSet;
@@ -65,7 +65,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
-    get => GetProperty(ref _AllowComments, GetBackstageObject()?.AllowComments);
+    get => GetProperty(ref _AllowComments);
     set => SetProperty(ref _AllowComments, value);
   }
   private bool? _AllowComments;
@@ -77,7 +77,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
-    get => GetProperty(ref _ShowSignDate, GetBackstageObject()?.ShowSignDate);
+    get => GetProperty(ref _ShowSignDate);
     set => SetProperty(ref _ShowSignDate, value);
   }
   private bool? _ShowSignDate;
@@ -89,7 +89,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSigner))]
   public string? SuggestedSigner
   {
-    get => GetProperty(ref _SuggestedSigner, GetBackstageObject()?.SuggestedSigner);
+    get => GetProperty(ref _SuggestedSigner);
     set => SetProperty(ref _SuggestedSigner, value);
   }
   private string? _SuggestedSigner;
@@ -101,7 +101,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSigner2))]
   public string? SuggestedSigner2
   {
-    get => GetProperty(ref _SuggestedSigner2, GetBackstageObject()?.SuggestedSigner2);
+    get => GetProperty(ref _SuggestedSigner2);
     set => SetProperty(ref _SuggestedSigner2, value);
   }
   private string? _SuggestedSigner2;
@@ -113,7 +113,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSignerEmail))]
   public string? SuggestedSignerEmail
   {
-    get => GetProperty(ref _SuggestedSignerEmail, GetBackstageObject()?.SuggestedSignerEmail);
+    get => GetProperty(ref _SuggestedSignerEmail);
     set => SetProperty(ref _SuggestedSignerEmail, value);
   }
   private string? _SuggestedSignerEmail;
@@ -125,7 +125,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SigningInstructions))]
   public string? SigningInstructions
   {
-    get => GetProperty(ref _SigningInstructions, GetBackstageObject()?.SigningInstructions);
+    get => GetProperty(ref _SigningInstructions);
     set => SetProperty(ref _SigningInstructions, value);
   }
   private string? _SigningInstructions;
@@ -137,7 +137,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.AdditionalXml))]
   public string? AdditionalXml
   {
-    get => GetProperty(ref _AdditionalXml, GetBackstageObject()?.AdditionalXml);
+    get => GetProperty(ref _AdditionalXml);
     set => SetProperty(ref _AdditionalXml, value);
   }
   private string? _AdditionalXml;
@@ -149,7 +149,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SignatureProviderUrl))]
   public string? SignatureProviderUrl
   {
-    get => GetProperty(ref _SignatureProviderUrl, GetBackstageObject()?.SignatureProviderUrl);
+    get => GetProperty(ref _SignatureProviderUrl);
     set => SetProperty(ref _SignatureProviderUrl, value);
   }
   private string? _SignatureProviderUrl;

@@ -25,7 +25,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Rotation))]
   public Double? Rotation
   {
-    get => GetProperty(ref _Rotation, GetBackstageObject()?.Rotation);
+    get => GetProperty(ref _Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Double? _Rotation;
@@ -37,7 +37,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Type))]
   public string? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private string? _Type;
@@ -49,7 +49,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Blip))]
   public string? Blip
   {
-    get => GetProperty(ref _Blip, GetBackstageObject()?.Blip);
+    get => GetProperty(ref _Blip);
     set => SetProperty(ref _Blip, value);
   }
   private string? _Blip;
@@ -61,7 +61,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ZOrderOffset))]
   public Int32? ZOrderOffset
   {
-    get => GetProperty(ref _ZOrderOffset, GetBackstageObject()?.ZOrderOffset);
+    get => GetProperty(ref _ZOrderOffset);
     set => SetProperty(ref _ZOrderOffset, value);
   }
   private Int32? _ZOrderOffset;
@@ -73,7 +73,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.HideGeometry))]
   public bool? HideGeometry
   {
-    get => GetProperty(ref _HideGeometry, GetBackstageObject()?.HideGeometry);
+    get => GetProperty(ref _HideGeometry);
     set => SetProperty(ref _HideGeometry, value);
   }
   private bool? _HideGeometry;
@@ -85,7 +85,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.LockedText))]
   public bool? LockedText
   {
-    get => GetProperty(ref _LockedText, GetBackstageObject()?.LockedText);
+    get => GetProperty(ref _LockedText);
     set => SetProperty(ref _LockedText, value);
   }
   private bool? _LockedText;
@@ -97,7 +97,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.BlipPlaceholder))]
   public bool? BlipPlaceholder
   {
-    get => GetProperty(ref _BlipPlaceholder, GetBackstageObject()?.BlipPlaceholder);
+    get => GetProperty(ref _BlipPlaceholder);
     set => SetProperty(ref _BlipPlaceholder, value);
   }
   private bool? _BlipPlaceholder;
@@ -109,7 +109,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.AdjustList))]
   public AdjustList? AdjustList
   {
-    get => GetProperty(ref _AdjustList, GetBackstageObject()?.AdjustList);
+    get => GetProperty(ref _AdjustList);
     set => SetProperty(ref _AdjustList, value);
   }
   private AdjustList? _AdjustList;
@@ -121,7 +121,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

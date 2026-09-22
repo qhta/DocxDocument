@@ -26,7 +26,7 @@ public partial class FontReference : DocumentModel.Drawings.FontReference
   [OpenXmlElement(typeof(DXO13DCS.StyleColor))]
   public StyleColor? StyleColor
   {
-    get => GetElement(ref _StyleColor, GetBackstageObject(), typeof(DXO13DCS.StyleColor));
+    get => GetProperty(ref _StyleColor);
     set => SetProperty(ref _StyleColor, value);
   }
   private StyleColor? _StyleColor;

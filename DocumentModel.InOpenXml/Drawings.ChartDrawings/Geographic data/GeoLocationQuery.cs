@@ -40,7 +40,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.CountryRegion))]
   public string? CountryRegion
   {
-    get => GetProperty(ref _CountryRegion, GetBackstageObject()?.CountryRegion);
+    get => GetProperty(ref _CountryRegion);
     set => SetProperty(ref _CountryRegion, value);
   }
   private string? _CountryRegion;
@@ -52,7 +52,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict1))]
   public string? AdminDistrict1
   {
-    get => GetProperty(ref _AdminDistrict1, GetBackstageObject()?.AdminDistrict1);
+    get => GetProperty(ref _AdminDistrict1);
     set => SetProperty(ref _AdminDistrict1, value);
   }
   private string? _AdminDistrict1;
@@ -64,7 +64,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict2))]
   public string? AdminDistrict2
   {
-    get => GetProperty(ref _AdminDistrict2, GetBackstageObject()?.AdminDistrict2);
+    get => GetProperty(ref _AdminDistrict2);
     set => SetProperty(ref _AdminDistrict2, value);
   }
   private string? _AdminDistrict2;
@@ -76,7 +76,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.PostalCode))]
   public string? PostalCode
   {
-    get => GetProperty(ref _PostalCode, GetBackstageObject()?.PostalCode);
+    get => GetProperty(ref _PostalCode);
     set => SetProperty(ref _PostalCode, value);
   }
   private string? _PostalCode;
@@ -88,7 +88,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetProperty(ref _EntityType, GetBackstageObject()?.EntityType);
+    get => GetProperty(ref _EntityType);
     set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;

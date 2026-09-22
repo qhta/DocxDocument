@@ -90,7 +90,7 @@ public partial class RgbColorModelHex : DrawingColor<DXD.RgbColorModelHex>, ISch
   [OpenXmlProperty(nameof(DXD.RgbColorModelHex.Val))]
   public HexColor? Value
   {
-    get => GetProperty(ref _value, GetBackstageObject()?.Val);
+    get => GetProperty(ref _value);
     set => SetProperty(ref _value, value);
   }
   private HexColor? _value;

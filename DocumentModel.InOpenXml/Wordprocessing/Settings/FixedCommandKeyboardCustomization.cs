@@ -16,7 +16,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.CommandName))]
   public string? CommandName
   {
-    get => GetProperty(ref _CommandName, GetBackstageObject()?.CommandName);
+    get => GetProperty(ref _CommandName);
     set => SetProperty(ref _CommandName, value);
   }
   private string? _CommandName;
@@ -28,7 +28,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.CommandIndex))]
   public HexChar? CommandIndex
   {
-    get => GetProperty(ref _CommandIndex, GetBackstageObject()?.CommandIndex);
+    get => GetProperty(ref _CommandIndex);
     set => SetProperty(ref _CommandIndex, value);
   }
   private HexChar? _CommandIndex;
@@ -40,7 +40,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.Argument))]
   public HexChar? Argument
   {
-    get => GetProperty(ref _Argument, GetBackstageObject()?.Argument);
+    get => GetProperty(ref _Argument);
     set => SetProperty(ref _Argument, value);
   }
   private HexChar? _Argument;

@@ -21,7 +21,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -33,7 +33,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -45,7 +45,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -57,7 +57,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -69,7 +69,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -81,7 +81,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -93,7 +93,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -105,7 +105,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Image))]
   public String? Image
   {
-    get => GetProperty(ref _Image, GetBackstageObject()?.Image);
+    get => GetProperty(ref _Image);
     set => SetProperty(ref _Image, value);
   }
   private String? _Image;
@@ -117,7 +117,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.ImageMso))]
   public String? ImageMso
   {
-    get => GetProperty(ref _ImageMso, GetBackstageObject()?.ImageMso);
+    get => GetProperty(ref _ImageMso);
     set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -129,7 +129,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetImage))]
   public String? GetImage
   {
-    get => GetProperty(ref _GetImage, GetBackstageObject()?.GetImage);
+    get => GetProperty(ref _GetImage);
     set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -141,7 +141,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.AltText))]
   public String? AltText
   {
-    get => GetProperty(ref _AltText, GetBackstageObject()?.AltText);
+    get => GetProperty(ref _AltText);
     set => SetProperty(ref _AltText, value);
   }
   private String? _AltText;
@@ -153,7 +153,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetAltText))]
   public String? GetAltText
   {
-    get => GetProperty(ref _GetAltText, GetBackstageObject()?.GetAltText);
+    get => GetProperty(ref _GetAltText);
     set => SetProperty(ref _GetAltText, value);
   }
   private String? _GetAltText;

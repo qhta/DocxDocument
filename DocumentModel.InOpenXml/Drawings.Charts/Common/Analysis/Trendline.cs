@@ -29,7 +29,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.TrendlineName))]
   public string? TrendlineName
   {
-    get => GetElement(ref _TrendlineName, GetBackstageObject(), typeof(DXDC.TrendlineName));
+    get => GetProperty(ref _TrendlineName);
     set => SetProperty(ref _TrendlineName, value);
   }
   private string? _TrendlineName;
@@ -41,7 +41,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetElement(ref _ChartShapeProperties, GetBackstageObject(), typeof(DXDC.ChartShapeProperties));
+    get => GetProperty(ref _ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -53,7 +53,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.TrendlineType))]
   public TrendlineType? TrendlineType
   {
-    get => GetElement(ref _TrendlineType, GetBackstageObject(), typeof(DXDC.TrendlineType));
+    get => GetProperty(ref _TrendlineType);
     set => SetProperty(ref _TrendlineType, value);
   }
   private TrendlineType? _TrendlineType;
@@ -65,7 +65,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.PolynomialOrder))]
   public Byte? PolynomialOrder
   {
-    get => GetElement(ref _PolynomialOrder, GetBackstageObject(), typeof(DXDC.PolynomialOrder));
+    get => GetProperty(ref _PolynomialOrder);
     set => SetProperty(ref _PolynomialOrder, value);
   }
   private Byte? _PolynomialOrder;
@@ -77,7 +77,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.Period))]
   public UInt32? Period
   {
-    get => GetElement(ref _Period, GetBackstageObject(), typeof(DXDC.Period));
+    get => GetProperty(ref _Period);
     set => SetProperty(ref _Period, value);
   }
   private UInt32? _Period;
@@ -89,7 +89,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.Forward))]
   public Double? Forward
   {
-    get => GetElement(ref _Forward, GetBackstageObject(), typeof(DXDC.Forward));
+    get => GetProperty(ref _Forward);
     set => SetProperty(ref _Forward, value);
   }
   private Double? _Forward;
@@ -101,7 +101,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.Backward))]
   public Double? Backward
   {
-    get => GetElement(ref _Backward, GetBackstageObject(), typeof(DXDC.Backward));
+    get => GetProperty(ref _Backward);
     set => SetProperty(ref _Backward, value);
   }
   private Double? _Backward;
@@ -113,7 +113,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.Intercept))]
   public Double? Intercept
   {
-    get => GetElement(ref _Intercept, GetBackstageObject(), typeof(DXDC.Intercept));
+    get => GetProperty(ref _Intercept);
     set => SetProperty(ref _Intercept, value);
   }
   private Double? _Intercept;
@@ -125,7 +125,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.DisplayRSquaredValue))]
   public bool? DisplayRSquaredValue
   {
-    get => GetElement(ref _DisplayRSquaredValue, GetBackstageObject(), typeof(DXDC.DisplayRSquaredValue));
+    get => GetProperty(ref _DisplayRSquaredValue);
     set => SetProperty(ref _DisplayRSquaredValue, value);
   }
   private bool? _DisplayRSquaredValue;
@@ -137,7 +137,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.DisplayEquation))]
   public bool? DisplayEquation
   {
-    get => GetElement(ref _DisplayEquation, GetBackstageObject(), typeof(DXDC.DisplayEquation));
+    get => GetProperty(ref _DisplayEquation);
     set => SetProperty(ref _DisplayEquation, value);
   }
   private bool? _DisplayEquation;
@@ -149,7 +149,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.TrendlineLabel))]
   public TrendlineLabel? TrendlineLabel
   {
-    get => GetElement(ref _TrendlineLabel, GetBackstageObject(), typeof(DXDC.TrendlineLabel));
+    get => GetProperty(ref _TrendlineLabel);
     set => SetProperty(ref _TrendlineLabel, value);
   }
   private TrendlineLabel? _TrendlineLabel;
@@ -161,7 +161,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

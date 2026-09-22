@@ -19,7 +19,7 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   [OpenXmlProperty(nameof(DXW.RelationshipType.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;

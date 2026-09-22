@@ -22,7 +22,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityName))]
   public string? EntityName
   {
-    get => GetProperty(ref _EntityName, GetBackstageObject()?.EntityName);
+    get => GetProperty(ref _EntityName);
     set => SetProperty(ref _EntityName, value);
   }
   private string? _EntityName;
@@ -34,7 +34,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityId))]
   public string? EntityId
   {
-    get => GetProperty(ref _EntityId, GetBackstageObject()?.EntityId);
+    get => GetProperty(ref _EntityId);
     set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;
@@ -46,7 +46,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.East))]
   public Double? East
   {
-    get => GetProperty(ref _East, GetBackstageObject()?.East);
+    get => GetProperty(ref _East);
     set => SetProperty(ref _East, value);
   }
   private Double? _East;
@@ -58,7 +58,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.West))]
   public Double? West
   {
-    get => GetProperty(ref _West, GetBackstageObject()?.West);
+    get => GetProperty(ref _West);
     set => SetProperty(ref _West, value);
   }
   private Double? _West;
@@ -70,7 +70,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.North))]
   public Double? North
   {
-    get => GetProperty(ref _North, GetBackstageObject()?.North);
+    get => GetProperty(ref _North);
     set => SetProperty(ref _North, value);
   }
   private Double? _North;
@@ -82,7 +82,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.South))]
   public Double? South
   {
-    get => GetProperty(ref _South, GetBackstageObject()?.South);
+    get => GetProperty(ref _South);
     set => SetProperty(ref _South, value);
   }
   private Double? _South;
@@ -94,7 +94,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.GeoPolygons))]
   public GeoPolygons? GeoPolygons
   {
-    get => GetProperty(ref _GeoPolygons, GetBackstageObject()?.GeoPolygons);
+    get => GetProperty(ref _GeoPolygons);
     set => SetProperty(ref _GeoPolygons, value);
   }
   private GeoPolygons? _GeoPolygons;
@@ -106,7 +106,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.Copyrights))]
   public Copyrights? Copyrights
   {
-    get => GetProperty(ref _Copyrights, GetBackstageObject()?.Copyrights);
+    get => GetProperty(ref _Copyrights);
     set => SetProperty(ref _Copyrights, value);
   }
   private Copyrights? _Copyrights;

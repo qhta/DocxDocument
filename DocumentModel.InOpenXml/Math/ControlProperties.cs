@@ -58,7 +58,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   [OpenXmlElement(typeof(DXW.RunProperties))]
   public DMW.RunProperties? RunProperties
   {
-    get => GetElement(ref _RunProperties, GetBackstageObject(), typeof(DXW.RunProperties));
+    get => GetProperty(ref _RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
   private DMW.RunProperties? _RunProperties;
@@ -70,7 +70,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   [OpenXmlElement(typeof(DXW.InsertedMathControl))]
   public DMW.InsertedMathControl? InsertedMathControl
   {
-    get => GetElement(ref _InsertedMathControl, GetBackstageObject(), typeof(DXW.InsertedMathControl));
+    get => GetProperty(ref _InsertedMathControl);
     set => SetProperty(ref _InsertedMathControl, value);
   }
   private DMW.InsertedMathControl? _InsertedMathControl;
@@ -82,7 +82,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   [OpenXmlElement(typeof(DXW.DeletedMathControl))]
   public DMW.DeletedMathControl? DeletedMathControl
   {
-    get => GetElement(ref _DeletedMathControl, GetBackstageObject(), typeof(DXW.DeletedMathControl));
+    get => GetProperty(ref _DeletedMathControl);
     set => SetProperty(ref _DeletedMathControl, value);
   }
   private DMW.DeletedMathControl? _DeletedMathControl;
@@ -94,7 +94,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   [OpenXmlElement(typeof(DXW.MoveFromMathControl))]
   public DMW.MoveFromMathControl? MoveFromMathControl
   {
-    get => GetElement(ref _MoveFromMathControl, GetBackstageObject(), typeof(DXW.MoveFromMathControl));
+    get => GetProperty(ref _MoveFromMathControl);
     set => SetProperty(ref _MoveFromMathControl, value);
   }
   private DMW.MoveFromMathControl? _MoveFromMathControl;
@@ -106,7 +106,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   [OpenXmlElement(typeof(DXW.MoveToMathControl))]
   public DMW.MoveToMathControl? MoveToMathControl
   {
-    get => GetElement(ref _MoveToMathControl, GetBackstageObject(), typeof(DXW.MoveToMathControl));
+    get => GetProperty(ref _MoveToMathControl);
     set => SetProperty(ref _MoveToMathControl, value);
   }
   private DMW.MoveToMathControl? _MoveToMathControl;

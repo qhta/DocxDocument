@@ -27,7 +27,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

@@ -30,7 +30,7 @@ public partial class DialogBoxLauncher: ModelElement<DXO10CUI.DialogBoxLauncher>
   [OpenXmlProperty(nameof(DXO10CUI.DialogBoxLauncher.ButtonRegular))]
   public ButtonRegular? ButtonRegular
   {
-    get => GetProperty(ref _ButtonRegular, GetBackstageObject()?.ButtonRegular);
+    get => GetProperty(ref _ButtonRegular);
     set => SetProperty(ref _ButtonRegular, value);
   }
   private ButtonRegular? _ButtonRegular;

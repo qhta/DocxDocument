@@ -21,7 +21,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.Rotation))]
   public Int32? Rotation
   {
-    get => GetProperty(ref _Rotation, GetBackstageObject(),"Rotation");
+    get => GetProperty(ref _Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
@@ -33,7 +33,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => GetProperty(ref _HorizontalFlip, GetBackstageObject(),"HorizontalFlip");
+    get => GetProperty(ref _HorizontalFlip);
     set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
@@ -45,7 +45,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => GetProperty(ref _VerticalFlip, GetBackstageObject(),"VerticalFlip");
+    get => GetProperty(ref _VerticalFlip);
     set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
@@ -57,7 +57,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.Offset))]
   public Offset? Offset
   {
-    get => GetProperty(ref _Offset, GetBackstageObject(),"Offset");
+    get => GetProperty(ref _Offset);
     set => SetProperty(ref _Offset, value);
   }
   private Offset? _Offset;
@@ -69,7 +69,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.Extents))]
   public Extents? Extents
   {
-    get => GetProperty(ref _Extents, GetBackstageObject(),"Extents");
+    get => GetProperty(ref _Extents);
     set => SetProperty(ref _Extents, value);
   }
   private Extents? _Extents;

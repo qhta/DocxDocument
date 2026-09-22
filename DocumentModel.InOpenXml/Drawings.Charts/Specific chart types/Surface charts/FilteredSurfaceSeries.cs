@@ -18,7 +18,7 @@ public partial class FilteredSurfaceSeries : ModelElement<DXO13DC.FilteredSurfac
   [OpenXmlProperty(nameof(DXO13DC.FilteredSurfaceSeries.SurfaceChartSeries))]
   public SurfaceChartSeries? SurfaceChartSeries
   {
-    get => GetProperty(ref _SurfaceChartSeries, GetBackstageObject()?.SurfaceChartSeries);
+    get => GetProperty(ref _SurfaceChartSeries);
     set => SetProperty(ref _SurfaceChartSeries, value);
   }
   private SurfaceChartSeries? _SurfaceChartSeries;

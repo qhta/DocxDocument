@@ -26,7 +26,7 @@ public partial class GroupShapeNonVisualProperties: ModelElement<DXOD.GroupShape
   [OpenXmlProperty(nameof(DXOD.GroupShapeNonVisualProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageObject()?.NonVisualDrawingProperties);
+    get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -38,7 +38,7 @@ public partial class GroupShapeNonVisualProperties: ModelElement<DXOD.GroupShape
   [OpenXmlProperty(nameof(DXOD.GroupShapeNonVisualProperties.NonVisualGroupDrawingShapeProperties))]
   public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties
   {
-    get => GetProperty(ref _NonVisualGroupDrawingShapeProperties, GetBackstageObject()?.NonVisualGroupDrawingShapeProperties);
+    get => GetProperty(ref _NonVisualGroupDrawingShapeProperties);
     set => SetProperty(ref _NonVisualGroupDrawingShapeProperties, value);
   }
   private NonVisualGroupDrawingShapeProperties? _NonVisualGroupDrawingShapeProperties;

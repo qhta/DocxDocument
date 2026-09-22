@@ -24,7 +24,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.Width))]
   public Int32? Width
   {
-    get => GetProperty(ref _Width, GetBackstageObject()?.Width);
+    get => GetProperty(ref _Width);
     set => SetProperty(ref _Width, value);
   }
   private Int32? _Width;
@@ -36,7 +36,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.CapType))]
   public LineCap? CapType
   {
-    get => GetProperty(ref _CapType, GetBackstageObject()?.CapType);
+    get => GetProperty(ref _CapType);
     set => SetProperty(ref _CapType, value);
   }
   private LineCap? _CapType;
@@ -48,7 +48,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.CompoundLineType))]
   public CompoundLine? CompoundLineType
   {
-    get => GetProperty(ref _CompoundLineType, GetBackstageObject()?.CompoundLineType);
+    get => GetProperty(ref _CompoundLineType);
     set => SetProperty(ref _CompoundLineType, value);
   }
   private CompoundLine? _CompoundLineType;
@@ -60,7 +60,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.Alignment))]
   public PenAlignment? Alignment
   {
-    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
+    get => GetProperty(ref _Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private PenAlignment? _Alignment;
@@ -75,7 +75,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.PatternFill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.NoFill), typeof(DXD.SolidFill),typeof(DXD.GradientFill),typeof(DXD.PatternFill));
+    get => GetProperty(ref _Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -87,7 +87,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.PresetDash))]
   public PresetLineDash? PresetDash
   {
-    get => GetElement(ref _PresetDash, GetBackstageObject(), typeof(DXD.PresetDash));
+    get => GetProperty(ref _PresetDash);
     set => SetProperty(ref _PresetDash, value);
   }
   private PresetLineDash? _PresetDash;
@@ -99,7 +99,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.CustomDash))]
   public CustomDash? CustomDash
   {
-    get => GetElement(ref _CustomDash, GetBackstageObject(), typeof(DXD.CustomDash));
+    get => GetProperty(ref _CustomDash);
     set => SetProperty(ref _CustomDash, value);
   }
   private CustomDash? _CustomDash;
@@ -112,7 +112,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.Round))]
   public Boolean? Round
   {
-    get => GetElement(ref _Round, GetBackstageObject(), typeof(DXD.Round));
+    get => GetProperty(ref _Round);
     set => SetProperty(ref _Round, value);
   }
   private bool? _Round;
@@ -125,7 +125,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.LineJoinBevel))]
   public Boolean? LineJoinBevel
   {
-    get => GetElement(ref _LineJoinBevel, GetBackstageObject(), typeof(DXD.LineJoinBevel));
+    get => GetProperty(ref _LineJoinBevel);
     set => SetProperty(ref _LineJoinBevel, value);
   }
   private bool? _LineJoinBevel;
@@ -137,7 +137,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.Miter))]
   public Miter? Miter
   {
-    get => GetElement(ref _Miter, GetBackstageObject(), typeof(DXD.Miter));
+    get => GetProperty(ref _Miter);
     set => SetProperty(ref _Miter, value);
   }
   private Miter? _Miter;
@@ -147,24 +147,24 @@ where T: DXD.LinePropertiesType
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.HeadEnd))]
-  public LineEndPropertiesType? HeadEnd
+  public HeadEnd? HeadEnd
   {
-    get => GetElement(ref _HeadEnd, GetBackstageObject(), typeof(DXD.HeadEnd));
+    get => GetProperty(ref _HeadEnd);
     set => SetProperty(ref _HeadEnd, value);
   }
-  private LineEndPropertiesType? _HeadEnd;
+  private HeadEnd? _HeadEnd;
 
   /// <summary>
   ///   Specifies properties for the tail end of the line.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.TailEnd))]
-  public LineEndPropertiesType? TailEnd
+  public TailEnd? TailEnd
   {
-    get => GetElement(ref _TailEnd, GetBackstageObject(), typeof(DXD.TailEnd));
+    get => GetProperty(ref _TailEnd);
     set => SetProperty(ref _TailEnd, value);
   }
-  private LineEndPropertiesType? _TailEnd;
+  private TailEnd? _TailEnd;
 
   /// <summary>
   ///   Specifies the extension list for additional line properties.
@@ -173,7 +173,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.LinePropertiesExtensionList))]
   public LinePropertiesExtensionList? LinePropertiesExtensionList
   {
-    get => GetElement(ref _LinePropertiesExtensionList, GetBackstageObject(), typeof(DXD.LinePropertiesExtensionList));
+    get => GetProperty(ref _LinePropertiesExtensionList);
     set => SetProperty(ref _LinePropertiesExtensionList, value);
   }
   private LinePropertiesExtensionList? _LinePropertiesExtensionList;

@@ -27,7 +27,7 @@ public class SdtEndCharProperties : ModelElement<DXW.SdtEndCharProperties>
   [OpenXmlElement(typeof(DXW.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => GetElement(ref _RunProperties, GetBackstageObject(), typeof(DXW.RunProperties));
+    get => GetProperty(ref _RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
 

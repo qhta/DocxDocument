@@ -40,7 +40,7 @@ public partial class ContentPart: ModelElement<DXW.ContentPart>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.ContentPart.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;

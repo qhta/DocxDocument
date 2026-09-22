@@ -20,7 +20,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.OnAction))]
   public String? OnAction
   {
-    get => GetProperty(ref _OnAction, GetBackstageObject()?.OnAction);
+    get => GetProperty(ref _OnAction);
     set => SetProperty(ref _OnAction, value);
   }
   private String? _OnAction;
@@ -32,7 +32,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -44,7 +44,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -56,7 +56,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Description))]
   public String? Description
   {
-    get => GetProperty(ref _Description, GetBackstageObject()?.Description);
+    get => GetProperty(ref _Description);
     set => SetProperty(ref _Description, value);
   }
   private String? _Description;
@@ -68,7 +68,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetDescription))]
   public String? GetDescription
   {
-    get => GetProperty(ref _GetDescription, GetBackstageObject()?.GetDescription);
+    get => GetProperty(ref _GetDescription);
     set => SetProperty(ref _GetDescription, value);
   }
   private String? _GetDescription;
@@ -80,7 +80,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Image))]
   public String? Image
   {
-    get => GetProperty(ref _Image, GetBackstageObject()?.Image);
+    get => GetProperty(ref _Image);
     set => SetProperty(ref _Image, value);
   }
   private String? _Image;
@@ -92,7 +92,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.ImageMso))]
   public String? ImageMso
   {
-    get => GetProperty(ref _ImageMso, GetBackstageObject()?.ImageMso);
+    get => GetProperty(ref _ImageMso);
     set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -104,7 +104,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetImage))]
   public String? GetImage
   {
-    get => GetProperty(ref _GetImage, GetBackstageObject()?.GetImage);
+    get => GetProperty(ref _GetImage);
     set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -116,7 +116,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -128,7 +128,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -140,7 +140,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
+    get => GetProperty(ref _IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -152,7 +152,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Screentip))]
   public String? Screentip
   {
-    get => GetProperty(ref _Screentip, GetBackstageObject()?.Screentip);
+    get => GetProperty(ref _Screentip);
     set => SetProperty(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -164,7 +164,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetScreentip))]
   public String? GetScreentip
   {
-    get => GetProperty(ref _GetScreentip, GetBackstageObject()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip);
     set => SetProperty(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -176,7 +176,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Supertip))]
   public String? Supertip
   {
-    get => GetProperty(ref _Supertip, GetBackstageObject()?.Supertip);
+    get => GetProperty(ref _Supertip);
     set => SetProperty(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -188,7 +188,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetSupertip))]
   public String? GetSupertip
   {
-    get => GetProperty(ref _GetSupertip, GetBackstageObject()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip);
     set => SetProperty(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -200,7 +200,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
+    get => GetProperty(ref _Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -212,7 +212,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
+    get => GetProperty(ref _GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -224,7 +224,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -236,7 +236,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -248,7 +248,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -260,7 +260,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -272,7 +272,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
+    get => GetProperty(ref _Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -284,7 +284,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -296,7 +296,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -308,7 +308,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetProperty(ref _GetShowLabel, GetBackstageObject()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel);
     set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
@@ -320,7 +320,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -332,7 +332,7 @@ public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedButton.GetShowImage))]
   public String? GetShowImage
   {
-    get => GetProperty(ref _GetShowImage, GetBackstageObject()?.GetShowImage);
+    get => GetProperty(ref _GetShowImage);
     set => SetProperty(ref _GetShowImage, value);
   }
   private String? _GetShowImage;

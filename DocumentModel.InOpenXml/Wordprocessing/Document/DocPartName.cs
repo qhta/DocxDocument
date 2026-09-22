@@ -17,7 +17,7 @@ public partial class DocPartName: ModelElement<DXW.DocPartName>
   [OpenXmlProperty(nameof(DXW.DocPartName.Val))]
   public string? Val
   {
-    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val);
     set => SetProperty(ref _Val, value);
   }
   private string? _Val;
@@ -29,7 +29,7 @@ public partial class DocPartName: ModelElement<DXW.DocPartName>
   [OpenXmlProperty(nameof(DXW.DocPartName.Decorated))]
   public bool? Decorated
   {
-    get => GetProperty(ref _Decorated, GetBackstageObject()?.Decorated);
+    get => GetProperty(ref _Decorated);
     set => SetProperty(ref _Decorated, value);
   }
   private bool? _Decorated;

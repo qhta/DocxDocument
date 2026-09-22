@@ -18,7 +18,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.Checked))]
   public Boolean? Checked
   {
-    get => GetProperty(ref _Checked, GetBackstageObject()?.Checked);
+    get => GetProperty(ref _Checked);
     set => SetProperty(ref _Checked, value);
   }
   private Boolean? _Checked;
@@ -30,7 +30,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.CheckedState))]
   public CheckBoxSymbolType? CheckedState
   {
-    get => GetProperty(ref _CheckedState, GetBackstageObject()?.CheckedState);
+    get => GetProperty(ref _CheckedState);
     set => SetProperty(ref _CheckedState, value);
   }
   private CheckBoxSymbolType? _CheckedState;
@@ -42,7 +42,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.UncheckedState))]
   public CheckBoxSymbolType? UncheckedState
   {
-    get => GetProperty(ref _UncheckedState, GetBackstageObject()?.UncheckedState);
+    get => GetProperty(ref _UncheckedState);
     set => SetProperty(ref _UncheckedState, value);
   }
   private CheckBoxSymbolType? _UncheckedState;

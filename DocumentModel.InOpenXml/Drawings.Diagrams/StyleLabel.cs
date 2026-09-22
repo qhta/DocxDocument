@@ -25,7 +25,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -37,7 +37,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Scene3D))]
   public Scene3D? Scene3D
   {
-    get => GetProperty(ref _Scene3D, GetBackstageObject()?.Scene3D);
+    get => GetProperty(ref _Scene3D);
     set => SetProperty(ref _Scene3D, value);
   }
   private Scene3D? _Scene3D;
@@ -49,7 +49,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Shape3D))]
   public Shape3D? Shape3D
   {
-    get => GetProperty(ref _Shape3D, GetBackstageObject()?.Shape3D);
+    get => GetProperty(ref _Shape3D);
     set => SetProperty(ref _Shape3D, value);
   }
   private Shape3D? _Shape3D;
@@ -61,7 +61,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetProperty(ref _TextProperties, GetBackstageObject()?.TextProperties);
+    get => GetProperty(ref _TextProperties);
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -73,7 +73,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Style))]
   public Style? Style
   {
-    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
+    get => GetProperty(ref _Style);
     set => SetProperty(ref _Style, value);
   }
   private Style? _Style;
@@ -85,7 +85,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

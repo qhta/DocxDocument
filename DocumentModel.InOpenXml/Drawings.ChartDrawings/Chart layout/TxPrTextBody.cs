@@ -30,7 +30,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   [OpenXmlProperty(nameof(DXO16DCD.TxPrTextBody.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
+    get => GetProperty(ref _BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -42,7 +42,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   [OpenXmlProperty(nameof(DXO16DCD.TxPrTextBody.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty(ref _ListStyle, GetBackstageObject()?.ListStyle);
+    get => GetProperty(ref _ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
@@ -54,7 +54,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {
-    get => GetElement(ref _Paragraph, GetBackstageObject(), typeof(DXD.Paragraph));
+    get => GetProperty(ref _Paragraph);
     set => SetProperty(ref _Paragraph, value);
   }
   private Paragraph? _Paragraph;

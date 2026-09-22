@@ -22,7 +22,7 @@ public partial class NonVisualPictureProperties : ModelElement<DXDP.NonVisualPic
   [OpenXmlElement(typeof(DXDP.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetElement(ref _NonVisualDrawingProperties, GetBackstageObject(), typeof(DXDP.NonVisualDrawingProperties));
+    get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -34,7 +34,7 @@ public partial class NonVisualPictureProperties : ModelElement<DXDP.NonVisualPic
   [OpenXmlElement(typeof(DXDP.NonVisualPictureDrawingProperties))]
   public NonVisualPictureDrawingProperties? NonVisualPictureDrawingProperties
   {
-    get => GetElement(ref _NonVisualPictureDrawingProperties, GetBackstageObject(), typeof(DXDP.NonVisualPictureDrawingProperties));
+    get => GetProperty(ref _NonVisualPictureDrawingProperties);
     set => SetProperty(ref _NonVisualPictureDrawingProperties, value);
   }
   private NonVisualPictureDrawingProperties? _NonVisualPictureDrawingProperties;

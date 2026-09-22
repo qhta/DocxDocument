@@ -15,7 +15,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Type))]
   public string? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private string? _Type;
@@ -27,7 +27,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Priority))]
   public UInt32? Priority
   {
-    get => GetProperty(ref _Priority, GetBackstageObject()?.Priority);
+    get => GetProperty(ref _Priority);
     set => SetProperty(ref _Priority, value);
   }
   private UInt32? _Priority;

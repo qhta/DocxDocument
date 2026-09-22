@@ -18,7 +18,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   [Required]
   public TabStopType? Type
   {
-    get => GetProperty(ref _type, GetBackstageObject()?.Val);
+    get => GetProperty(ref _type);
     set => SetProperty(ref _type, value);
   }
   private TabStopType? _type;
@@ -31,7 +31,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   [Required]
   public Twips? Position
   {
-    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
+    get => GetProperty(ref _Position);
     set => SetProperty(ref _Position, value);
   }
   private Twips? _Position;
@@ -43,7 +43,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   [OpenXmlProperty(nameof(DXW.TabStop.Leader))]
   public TabStopLeader? Leader
   {
-    get => GetProperty(ref _Leader, GetBackstageObject()?.Leader);
+    get => GetProperty(ref _Leader);
     set => SetProperty(ref _Leader, value);
   }
   private TabStopLeader? _Leader;

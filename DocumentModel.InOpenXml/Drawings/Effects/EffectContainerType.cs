@@ -62,7 +62,7 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
   [OpenXmlProperty(nameof(DXD.EffectContainerType.Type))]
   public EffectContainment? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private EffectContainment? _Type;
@@ -89,7 +89,7 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
   [OpenXmlProperty(nameof(DXD.EffectContainerType.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;

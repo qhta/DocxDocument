@@ -29,7 +29,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.FromAnchor))]
   public FromAnchor? FromAnchor
   {
-    get => GetElement(ref _FromAnchor, GetBackstageObject(), typeof(DXDCD.FromAnchor));
+    get => GetProperty(ref _FromAnchor);
     set => SetProperty(ref _FromAnchor, value);
   }
   private FromAnchor? _FromAnchor;
@@ -41,7 +41,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.ToAnchor))]
   public ToAnchor? ToAnchor
   {
-    get => GetElement(ref _ToAnchor, GetBackstageObject(), typeof(DXDCD.ToAnchor));
+    get => GetProperty(ref _ToAnchor);
     set => SetProperty(ref _ToAnchor, value);
   }
   private ToAnchor? _ToAnchor;
@@ -53,7 +53,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
-    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXDCD.Shape));
+    get => GetProperty(ref _Shape);
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -65,7 +65,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.GroupShape))]
   public GroupShape? GroupShape
   {
-    get => GetElement(ref _GroupShape, GetBackstageObject(), typeof(DXDCD.GroupShape));
+    get => GetProperty(ref _GroupShape);
     set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
@@ -77,7 +77,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement(ref _GraphicFrame, GetBackstageObject(), typeof(DXDCD.GraphicFrame));
+    get => GetProperty(ref _GraphicFrame);
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -89,7 +89,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
   public ConnectionShape? ConnectionShape
   {
-    get => GetElement(ref _ConnectionShape, GetBackstageObject(), typeof(DXDCD.ConnectionShape));
+    get => GetProperty(ref _ConnectionShape);
     set => SetProperty(ref _ConnectionShape, value);
   }
   private ConnectionShape? _ConnectionShape;
@@ -101,7 +101,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Picture))]
   public Picture? Picture
   {
-    get => GetElement(ref _Picture, GetBackstageObject(), typeof(DXDCD.Picture));
+    get => GetProperty(ref _Picture);
     set => SetProperty(ref _Picture, value);
   }
   private Picture? _Picture;

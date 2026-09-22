@@ -25,7 +25,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -37,7 +37,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>
   [OpenXmlProperty(nameof(DXD.ShapeDefault.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
+    get => GetProperty(ref _BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -49,7 +49,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty(ref _ListStyle, GetBackstageObject()?.ListStyle);
+    get => GetProperty(ref _ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
@@ -61,7 +61,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => GetProperty(ref _ShapeStyle, GetBackstageObject()?.ShapeStyle);
+    get => GetProperty(ref _ShapeStyle);
     set => SetProperty(ref _ShapeStyle, value);
   }
   private ShapeStyle? _ShapeStyle;
@@ -73,7 +73,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

@@ -22,7 +22,7 @@ public partial class MatrixColumn: ModelElement<DXM.MatrixColumn>
   [OpenXmlProperty(nameof(DXM.MatrixColumn.MatrixColumnProperties))]
   public MatrixColumnProperties? MatrixColumnProperties
   {
-    get => GetProperty(ref _MatrixColumnProperties, GetBackstageObject()?.MatrixColumnProperties);
+    get => GetProperty(ref _MatrixColumnProperties);
     set => SetProperty(ref _MatrixColumnProperties, value);
   }
   private MatrixColumnProperties? _MatrixColumnProperties;

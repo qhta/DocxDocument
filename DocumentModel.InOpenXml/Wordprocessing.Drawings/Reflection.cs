@@ -23,7 +23,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.BlurRadius))]
   public Int64? BlurRadius
   {
-    get => GetProperty(ref _BlurRadius, GetBackstageObject()?.BlurRadius);
+    get => GetProperty(ref _BlurRadius);
     set => SetProperty(ref _BlurRadius, value);
   }
   private Int64? _BlurRadius;
@@ -35,7 +35,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.StartingOpacity))]
   public Int32? StartingOpacity
   {
-    get => GetProperty(ref _StartingOpacity, GetBackstageObject()?.StartingOpacity);
+    get => GetProperty(ref _StartingOpacity);
     set => SetProperty(ref _StartingOpacity, value);
   }
   private Int32? _StartingOpacity;
@@ -47,7 +47,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.StartPosition))]
   public Int32? StartPosition
   {
-    get => GetProperty(ref _StartPosition, GetBackstageObject()?.StartPosition);
+    get => GetProperty(ref _StartPosition);
     set => SetProperty(ref _StartPosition, value);
   }
   private Int32? _StartPosition;
@@ -59,7 +59,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.EndingOpacity))]
   public Int32? EndingOpacity
   {
-    get => GetProperty(ref _EndingOpacity, GetBackstageObject()?.EndingOpacity);
+    get => GetProperty(ref _EndingOpacity);
     set => SetProperty(ref _EndingOpacity, value);
   }
   private Int32? _EndingOpacity;
@@ -71,7 +71,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.EndPosition))]
   public Int32? EndPosition
   {
-    get => GetProperty(ref _EndPosition, GetBackstageObject()?.EndPosition);
+    get => GetProperty(ref _EndPosition);
     set => SetProperty(ref _EndPosition, value);
   }
   private Int32? _EndPosition;
@@ -83,7 +83,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.DistanceFromText))]
   public Int64? DistanceFromText
   {
-    get => GetProperty(ref _DistanceFromText, GetBackstageObject()?.DistanceFromText);
+    get => GetProperty(ref _DistanceFromText);
     set => SetProperty(ref _DistanceFromText, value);
   }
   private Int64? _DistanceFromText;
@@ -95,7 +95,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.DirectionAngle))]
   public Int32? DirectionAngle
   {
-    get => GetProperty(ref _DirectionAngle, GetBackstageObject()?.DirectionAngle);
+    get => GetProperty(ref _DirectionAngle);
     set => SetProperty(ref _DirectionAngle, value);
   }
   private Int32? _DirectionAngle;
@@ -107,7 +107,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.FadeDirection))]
   public Int32? FadeDirection
   {
-    get => GetProperty(ref _FadeDirection, GetBackstageObject()?.FadeDirection);
+    get => GetProperty(ref _FadeDirection);
     set => SetProperty(ref _FadeDirection, value);
   }
   private Int32? _FadeDirection;
@@ -119,7 +119,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.HorizontalScalingFactor))]
   public Int32? HorizontalScalingFactor
   {
-    get => GetProperty(ref _HorizontalScalingFactor, GetBackstageObject()?.HorizontalScalingFactor);
+    get => GetProperty(ref _HorizontalScalingFactor);
     set => SetProperty(ref _HorizontalScalingFactor, value);
   }
   private Int32? _HorizontalScalingFactor;
@@ -131,7 +131,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.VerticalScalingFactor))]
   public Int32? VerticalScalingFactor
   {
-    get => GetProperty(ref _VerticalScalingFactor, GetBackstageObject()?.VerticalScalingFactor);
+    get => GetProperty(ref _VerticalScalingFactor);
     set => SetProperty(ref _VerticalScalingFactor, value);
   }
   private Int32? _VerticalScalingFactor;
@@ -143,7 +143,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.HorizontalSkewAngle))]
   public Int32? HorizontalSkewAngle
   {
-    get => GetProperty(ref _HorizontalSkewAngle, GetBackstageObject()?.HorizontalSkewAngle);
+    get => GetProperty(ref _HorizontalSkewAngle);
     set => SetProperty(ref _HorizontalSkewAngle, value);
   }
   private Int32? _HorizontalSkewAngle;
@@ -155,7 +155,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.VerticalSkewAngle))]
   public Int32? VerticalSkewAngle
   {
-    get => GetProperty(ref _VerticalSkewAngle, GetBackstageObject()?.VerticalSkewAngle);
+    get => GetProperty(ref _VerticalSkewAngle);
     set => SetProperty(ref _VerticalSkewAngle, value);
   }
   private Int32? _VerticalSkewAngle;
@@ -167,7 +167,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.Alignment))]
   public RectangleAlignment? Alignment
   {
-    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
+    get => GetProperty(ref _Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private RectangleAlignment? _Alignment;

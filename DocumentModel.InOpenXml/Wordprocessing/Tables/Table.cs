@@ -53,7 +53,7 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, IChildItem<T
   [OpenXmlProperty(nameof(DXW.Table.TableProperties))]
   public TableProperties? TableProperties
   {
-    get => GetProperty(ref _TableProperties, GetBackstageObject()?.TableProperties);
+    get => GetProperty(ref _TableProperties);
     set => SetProperty(ref _TableProperties, value);
   }
   private TableProperties? _TableProperties;
@@ -65,7 +65,7 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, IChildItem<T
   [OpenXmlProperty(nameof(DXW.Table.TableGrid))]
   public TableGrid? TableGrid
   {
-    get => GetProperty(ref _TableGrid, GetBackstageObject()?.TableGrid);
+    get => GetProperty(ref _TableGrid);
     set => SetProperty(ref _TableGrid, value);
   }
   private TableGrid? _TableGrid;

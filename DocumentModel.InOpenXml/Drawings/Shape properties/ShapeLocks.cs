@@ -25,7 +25,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => GetProperty(ref _NoGrouping, GetBackstageObject()?.NoGrouping);
+    get => GetProperty(ref _NoGrouping);
     set => SetProperty(ref _NoGrouping, value);
   }
   private bool? _NoGrouping;
@@ -37,7 +37,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => GetProperty(ref _NoSelection, GetBackstageObject()?.NoSelection);
+    get => GetProperty(ref _NoSelection);
     set => SetProperty(ref _NoSelection, value);
   }
   private bool? _NoSelection;
@@ -49,7 +49,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoRotation))]
   public bool? NoRotation
   {
-    get => GetProperty(ref _NoRotation, GetBackstageObject()?.NoRotation);
+    get => GetProperty(ref _NoRotation);
     set => SetProperty(ref _NoRotation, value);
   }
   private bool? _NoRotation;
@@ -61,7 +61,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => GetProperty(ref _NoChangeAspect, GetBackstageObject()?.NoChangeAspect);
+    get => GetProperty(ref _NoChangeAspect);
     set => SetProperty(ref _NoChangeAspect, value);
   }
   private bool? _NoChangeAspect;
@@ -73,7 +73,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoMove))]
   public bool? NoMove
   {
-    get => GetProperty(ref _NoMove, GetBackstageObject()?.NoMove);
+    get => GetProperty(ref _NoMove);
     set => SetProperty(ref _NoMove, value);
   }
   private bool? _NoMove;
@@ -85,7 +85,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoResize))]
   public bool? NoResize
   {
-    get => GetProperty(ref _NoResize, GetBackstageObject()?.NoResize);
+    get => GetProperty(ref _NoResize);
     set => SetProperty(ref _NoResize, value);
   }
   private bool? _NoResize;
@@ -97,7 +97,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
-    get => GetProperty(ref _NoEditPoints, GetBackstageObject()?.NoEditPoints);
+    get => GetProperty(ref _NoEditPoints);
     set => SetProperty(ref _NoEditPoints, value);
   }
   private bool? _NoEditPoints;
@@ -109,7 +109,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
-    get => GetProperty(ref _NoAdjustHandles, GetBackstageObject()?.NoAdjustHandles);
+    get => GetProperty(ref _NoAdjustHandles);
     set => SetProperty(ref _NoAdjustHandles, value);
   }
   private bool? _NoAdjustHandles;
@@ -121,7 +121,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
-    get => GetProperty(ref _NoChangeArrowheads, GetBackstageObject()?.NoChangeArrowheads);
+    get => GetProperty(ref _NoChangeArrowheads);
     set => SetProperty(ref _NoChangeArrowheads, value);
   }
   private bool? _NoChangeArrowheads;
@@ -133,7 +133,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
-    get => GetProperty(ref _NoChangeShapeType, GetBackstageObject()?.NoChangeShapeType);
+    get => GetProperty(ref _NoChangeShapeType);
     set => SetProperty(ref _NoChangeShapeType, value);
   }
   private bool? _NoChangeShapeType;
@@ -145,7 +145,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoTextEdit))]
   public bool? NoTextEdit
   {
-    get => GetProperty(ref _NoTextEdit, GetBackstageObject()?.NoTextEdit);
+    get => GetProperty(ref _NoTextEdit);
     set => SetProperty(ref _NoTextEdit, value);
   }
   private bool? _NoTextEdit;
@@ -157,7 +157,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
   [OpenXmlProperty(nameof(DXD.ShapeLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

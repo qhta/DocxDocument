@@ -26,7 +26,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.Id))]
  public string? Id
  {
-   get => GetProperty(ref _Id, GetBackstageObject(),"Id");
+   get => GetProperty(ref _Id);
    set => SetProperty(ref _Id, value);
  }
  private string? _Id;
@@ -38,7 +38,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.Frozen))]
  public bool? Frozen
  {
-   get => GetProperty(ref _Frozen, GetBackstageObject(),"Frozen");
+   get => GetProperty(ref _Frozen);
    set => SetProperty(ref _Frozen, value);
  }
  private bool? _Frozen;
@@ -50,7 +50,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.WebExtensionStoreReference))]
  public WebExtensionStoreReference? WebExtensionStoreReference
  {
-   get => GetProperty(ref _WebExtensionStoreReference, GetBackstageObject(),"WebExtensionStoreReference");
+   get => GetProperty(ref _WebExtensionStoreReference);
    set => SetProperty(ref _WebExtensionStoreReference, value);
  }
  private WebExtensionStoreReference? _WebExtensionStoreReference;
@@ -62,7 +62,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.WebExtensionReferenceList))]
  public WebExtensionReferenceList? WebExtensionReferenceList
  {
-   get => GetProperty(ref _WebExtensionReferenceList, GetBackstageObject(),"WebExtensionReferenceList");
+   get => GetProperty(ref _WebExtensionReferenceList);
    set => SetProperty(ref _WebExtensionReferenceList, value);
  }
  private WebExtensionReferenceList? _WebExtensionReferenceList;
@@ -74,7 +74,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.WebExtensionPropertyBag))]
  public WebExtensionPropertyBag? WebExtensionPropertyBag
  {
-   get => GetProperty(ref _WebExtensionPropertyBag, GetBackstageObject(),"WebExtensionPropertyBag");
+   get => GetProperty(ref _WebExtensionPropertyBag);
    set => SetProperty(ref _WebExtensionPropertyBag, value);
  }
  private WebExtensionPropertyBag? _WebExtensionPropertyBag;
@@ -86,7 +86,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.WebExtensionBindingList))]
  public WebExtensionBindingList? WebExtensionBindingList
  {
-   get => GetProperty(ref _WebExtensionBindingList, GetBackstageObject(),"WebExtensionBindingList");
+   get => GetProperty(ref _WebExtensionBindingList);
    set => SetProperty(ref _WebExtensionBindingList, value);
  }
  private WebExtensionBindingList? _WebExtensionBindingList;
@@ -98,7 +98,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.Snapshot))]
  public Snapshot? Snapshot
  {
-   get => GetProperty(ref _Snapshot, GetBackstageObject(),"Snapshot");
+   get => GetProperty(ref _Snapshot);
    set => SetProperty(ref _Snapshot, value);
  }
  private Snapshot? _Snapshot;
@@ -110,7 +110,7 @@ public class WebExtension : DMD.Extension
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.OfficeArtExtensionList))]
  public DMD.OfficeArtExtensionList? OfficeArtExtensionList
  {
-   get => GetProperty(ref _OfficeArtExtensionList, GetBackstageObject(),"OfficeArtExtensionList");
+   get => GetProperty(ref _OfficeArtExtensionList);
    set => SetProperty(ref _OfficeArtExtensionList, value);
  }
  private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

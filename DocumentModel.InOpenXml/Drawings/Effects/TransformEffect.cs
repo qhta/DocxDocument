@@ -17,7 +17,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  [OpenXmlProperty(nameof(DXD.TransformEffect.HorizontalRatio))]
  public Int32? HorizontalRatio
  {
-   get => GetProperty(ref _HorizontalRatio, GetBackstageObject()?.HorizontalRatio);
+   get => GetProperty(ref _HorizontalRatio);
    set => SetProperty(ref _HorizontalRatio, value);
  }
  private Int32? _HorizontalRatio;
@@ -29,7 +29,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  [OpenXmlProperty(nameof(DXD.TransformEffect.VerticalRatio))]
  public Int32? VerticalRatio
  {
-   get => GetProperty(ref _VerticalRatio, GetBackstageObject()?.VerticalRatio);
+   get => GetProperty(ref _VerticalRatio);
    set => SetProperty(ref _VerticalRatio, value);
  }
  private Int32? _VerticalRatio;
@@ -41,7 +41,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  [OpenXmlProperty(nameof(DXD.TransformEffect.HorizontalSkew))]
  public Int32? HorizontalSkew
  {
-   get => GetProperty(ref _HorizontalSkew, GetBackstageObject()?.HorizontalSkew);
+   get => GetProperty(ref _HorizontalSkew);
    set => SetProperty(ref _HorizontalSkew, value);
  }
  private Int32? _HorizontalSkew;
@@ -53,7 +53,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  [OpenXmlProperty(nameof(DXD.TransformEffect.VerticalSkew))]
  public Int32? VerticalSkew
  {
-   get => GetProperty(ref _VerticalSkew, GetBackstageObject()?.VerticalSkew);
+   get => GetProperty(ref _VerticalSkew);
    set => SetProperty(ref _VerticalSkew, value);
  }
  private Int32? _VerticalSkew;
@@ -65,7 +65,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  [OpenXmlProperty(nameof(DXD.TransformEffect.HorizontalShift))]
  public Int64? HorizontalShift
  {
-   get => GetProperty(ref _HorizontalShift, GetBackstageObject()?.HorizontalShift);
+   get => GetProperty(ref _HorizontalShift);
    set => SetProperty(ref _HorizontalShift, value);
  }
  private Int64? _HorizontalShift;
@@ -77,7 +77,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  [OpenXmlProperty(nameof(DXD.TransformEffect.VerticalShift))]
  public Int64? VerticalShift
  {
-   get => GetProperty(ref _VerticalShift, GetBackstageObject()?.VerticalShift);
+   get => GetProperty(ref _VerticalShift);
    set => SetProperty(ref _VerticalShift, value);
  }
  private Int64? _VerticalShift;

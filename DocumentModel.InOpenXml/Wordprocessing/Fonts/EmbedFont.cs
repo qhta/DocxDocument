@@ -17,7 +17,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -31,7 +31,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.FontKey))]
   public Guid? FontKey
   {
-    get => GetProperty(ref _FontKey, GetBackstageObject()?.FontKey);
+    get => GetProperty(ref _FontKey);
     set => SetProperty(ref _FontKey, value);
   }
   private Guid? _FontKey;
@@ -47,7 +47,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Subsetted))]
   public bool? Subsetted
   {
-    get => GetProperty(ref _Subsetted, GetBackstageObject()?.Subsetted);
+    get => GetProperty(ref _Subsetted);
     set => SetProperty(ref _Subsetted, value);
   }
   private bool? _Subsetted;

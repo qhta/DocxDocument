@@ -30,7 +30,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -42,7 +42,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -54,7 +54,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -66,7 +66,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
+    get => GetProperty(ref _IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -78,7 +78,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -90,7 +90,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -102,7 +102,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageObject()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId);
     set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -114,7 +114,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageObject()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId);
     set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -126,7 +126,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -138,7 +138,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -150,7 +150,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
+    get => GetProperty(ref _Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -162,7 +162,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
+    get => GetProperty(ref _GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;

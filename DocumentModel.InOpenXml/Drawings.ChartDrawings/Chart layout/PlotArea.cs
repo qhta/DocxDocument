@@ -24,7 +24,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   [OpenXmlProperty(nameof(DXO16DCD.PlotArea.PlotAreaRegion))]
   public PlotAreaRegion? PlotAreaRegion
   {
-    get => GetProperty(ref _PlotAreaRegion, GetBackstageObject()?.PlotAreaRegion);
+    get => GetProperty(ref _PlotAreaRegion);
     set => SetProperty(ref _PlotAreaRegion, value);
   }
   private PlotAreaRegion? _PlotAreaRegion;
@@ -47,7 +47,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   [OpenXmlElement(typeof(DXO16DCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXO16DCD.ShapeProperties));
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -59,7 +59,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXO16DCD.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

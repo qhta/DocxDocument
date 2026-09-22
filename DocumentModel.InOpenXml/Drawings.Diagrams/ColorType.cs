@@ -25,7 +25,7 @@ public partial class ColorType : Drawings.ColorType
   [OpenXmlProperty(nameof(DXDD.ColorsType.Method))]
   public ColorApplicationMethod? Method
   {
-    get => GetProperty(ref _Method, GetBackstageObject(), "Method");
+    get => GetProperty(ref _Method);
     set => SetProperty(ref _Method, value);
   }
   private ColorApplicationMethod? _Method;
@@ -37,7 +37,7 @@ public partial class ColorType : Drawings.ColorType
   [OpenXmlProperty(nameof(DXDD.ColorsType.HueDirection))]
   public HueDirection? HueDirection
   {
-    get => GetProperty(ref _HueDirection, GetBackstageObject(), "HueDirection");
+    get => GetProperty(ref _HueDirection);
     set => SetProperty(ref _HueDirection, value);
   }
   private HueDirection? _HueDirection;

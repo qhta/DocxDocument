@@ -14,7 +14,7 @@ public partial class TextSpacingType : ModelElement<DXD.TextSpacingType>
   [OpenXmlProperty(nameof(DXD.TextSpacingType.SpacingPercent))]
   public Int32? SpacingPercent
   {
-    get => GetProperty(ref _SpacingPercent, GetBackstageObject()?.SpacingPercent);
+    get => GetProperty(ref _SpacingPercent);
     set => SetProperty(ref _SpacingPercent, value);
   }
   private Int32? _SpacingPercent;
@@ -26,7 +26,7 @@ public partial class TextSpacingType : ModelElement<DXD.TextSpacingType>
   [OpenXmlProperty(nameof(DXD.TextSpacingType.SpacingPoints))]
   public Int32? SpacingPoints
   {
-    get => GetProperty(ref _SpacingPoints, GetBackstageObject()?.SpacingPoints);
+    get => GetProperty(ref _SpacingPoints);
     set => SetProperty(ref _SpacingPoints, value);
   }
   private Int32? _SpacingPoints;

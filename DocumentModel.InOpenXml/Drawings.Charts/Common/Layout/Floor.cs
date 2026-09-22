@@ -26,7 +26,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   [OpenXmlProperty(nameof(DXDC.Floor.Thickness))]
   public Byte? Thickness
   {
-    get => GetProperty(ref _Thickness, GetBackstageObject()?.Thickness);
+    get => GetProperty(ref _Thickness);
     set => SetProperty(ref _Thickness, value);
   }
   private Byte? _Thickness;
@@ -38,7 +38,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   [OpenXmlProperty(nameof(DXDC.Floor.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -50,7 +50,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   [OpenXmlProperty(nameof(DXDC.Floor.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => GetProperty(ref _PictureOptions, GetBackstageObject()?.PictureOptions);
+    get => GetProperty(ref _PictureOptions);
     set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
@@ -62,7 +62,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   [OpenXmlProperty(nameof(DXDC.Floor.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

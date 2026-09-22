@@ -24,7 +24,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlProperty(nameof(DXDD.Whole.Outline))]
   public Outline? Outline
   {
-    get => GetProperty(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty(ref _Outline);
     set => SetProperty(ref _Outline, value);
   }
   private Outline? _Outline;
@@ -36,7 +36,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement(ref _EffectList, GetBackstageObject(), typeof(DXD.EffectList));
+    get => GetProperty(ref _EffectList);
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -48,7 +48,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement(ref _EffectDag, GetBackstageObject(), typeof(DXD.EffectDag));
+    get => GetProperty(ref _EffectDag);
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;

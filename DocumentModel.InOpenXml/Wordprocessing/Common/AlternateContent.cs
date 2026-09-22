@@ -45,7 +45,7 @@ public partial class AlternateContent : ModelElementWithItems<DX.AlternateConten
   //[OpenXmlElement(typeof(DX.AlternateContentFallback))]
   //public AlternateContentFallback? Fallback
   //{
-  //  get => GetElement(ref _Fallback, GetBackstageObject(), typeof(DX.AlternateContentFallback));
+  //  get => GetProperty(ref _Fallback);
   //  set => SetProperty(ref _Fallback, value);
   //}
   //private AlternateContentFallback? _Fallback;

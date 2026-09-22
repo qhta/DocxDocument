@@ -16,7 +16,7 @@ public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionProperty.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -28,7 +28,7 @@ public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionProperty.Value))]
   public string? Value
   {
-    get => GetProperty(ref _Value, GetBackstageObject()?.Value);
+    get => GetProperty(ref _Value);
     set => SetProperty(ref _Value, value);
   }
   private string? _Value;

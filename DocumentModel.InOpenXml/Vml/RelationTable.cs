@@ -33,7 +33,7 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   [OpenXmlProperty(nameof(DXVO.RelationTable.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;

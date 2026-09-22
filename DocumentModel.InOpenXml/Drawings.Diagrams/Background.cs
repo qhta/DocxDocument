@@ -35,13 +35,7 @@ public partial class Background: ModelElement<DXDD.Background>
   [OpenXmlElement(typeof(DXD.SolidFill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), 
-      typeof(DXD.BlipFill),
-      typeof(DXD.GradientFill),
-      typeof(DXD.GroupFill),
-      typeof(DXD.NoFill),
-      typeof(DXD.PatternFill),
-      typeof(DXD.SolidFill));
+    get => GetProperty(ref _Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -53,7 +47,7 @@ public partial class Background: ModelElement<DXDD.Background>
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement(ref _EffectList, GetBackstageObject(), typeof(DXD.EffectList));
+    get => GetProperty(ref _EffectList);
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -65,7 +59,7 @@ public partial class Background: ModelElement<DXDD.Background>
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement(ref _EffectDag, GetBackstageObject(), typeof(DXD.EffectDag));
+    get => GetProperty(ref _EffectDag);
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;

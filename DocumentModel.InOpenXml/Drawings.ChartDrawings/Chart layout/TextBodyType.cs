@@ -22,7 +22,7 @@ public partial class TextBodyType: ModelElement<DXO16DCD.TextBodyType>
   [OpenXmlProperty(nameof(DXO16DCD.TextBodyType.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
+    get => GetProperty(ref _BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -34,7 +34,7 @@ public partial class TextBodyType: ModelElement<DXO16DCD.TextBodyType>
   [OpenXmlProperty(nameof(DXO16DCD.TextBodyType.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty(ref _ListStyle, GetBackstageObject()?.ListStyle);
+    get => GetProperty(ref _ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;

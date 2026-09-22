@@ -17,7 +17,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   [OpenXmlProperty(nameof(DXO10W.StyleSet.Id))]
   public UInt32? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -29,7 +29,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   [OpenXmlProperty(nameof(DXO10W.StyleSet.Val))]
   public Boolean? Val
   {
-    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val);
     set => SetProperty(ref _Val, value);
   }
   private Boolean? _Val;

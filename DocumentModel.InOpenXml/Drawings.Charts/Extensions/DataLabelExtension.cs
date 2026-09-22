@@ -22,7 +22,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.DataLabelFieldTable))]
  public DataLabelFieldTable? DataLabelFieldTable
  {
-   get => GetElement(ref _DataLabelFieldTable, GetBackstageObject(), typeof(DXO13DC.DataLabelFieldTable));
+   get => GetProperty(ref _DataLabelFieldTable);
    set => SetProperty(ref _DataLabelFieldTable, value);
  }
  private DataLabelFieldTable? _DataLabelFieldTable;
@@ -34,7 +34,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.ExceptionForSave))]
  public bool? ExceptionForSave
  {
-   get => GetElement(ref _ExceptionForSave, GetBackstageObject(), typeof(DXO13DC.ExceptionForSave));
+   get => GetProperty(ref _ExceptionForSave);
    set => SetProperty(ref _ExceptionForSave, value);
  }
  private bool? _ExceptionForSave;
@@ -46,7 +46,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.ShowDataLabelsRange))]
  public bool? ShowDataLabelsRange
  {
-   get => GetElement(ref _ShowDataLabelsRange, GetBackstageObject(), typeof(DXO13DC.ShowDataLabelsRange));
+   get => GetProperty(ref _ShowDataLabelsRange);
    set => SetProperty(ref _ShowDataLabelsRange, value);
  }
  private bool? _ShowDataLabelsRange;
@@ -58,7 +58,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
  public ShapeProperties? ShapeProperties
  {
-   get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXO13DC.ShapeProperties));
+   get => GetProperty(ref _ShapeProperties);
    set => SetProperty(ref _ShapeProperties, value);
  }
  private ShapeProperties? _ShapeProperties;
@@ -71,7 +71,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  [OpenXmlType(typeof(DXO13DC.Layout))]
  public Layout? Layout
  {
-   get => GetElement(ref _Layout, GetBackstageObject(), typeof(DXO13DC.Layout));
+   get => GetProperty(ref _Layout);
    set => SetProperty(ref _Layout, value);
  }
  private Layout? _Layout;

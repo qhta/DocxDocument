@@ -28,7 +28,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.Shape))]
   public WordprocessingShape? WordprocessingShape
   {
-    get => GetElement(ref _WordprocessingShape, GetBackstageObject(), typeof(DXD.Shape));
+    get => GetProperty(ref _WordprocessingShape);
     set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
@@ -40,7 +40,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
-    get => GetElement(ref _ChildGroupShape, GetBackstageObject(), typeof(DXD.GroupShape));
+    get => GetProperty(ref _ChildGroupShape);
     set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
@@ -52,7 +52,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement(ref _GraphicFrame, GetBackstageObject(), typeof(DXD.GraphicFrame));
+    get => GetProperty(ref _GraphicFrame);
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -64,7 +64,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

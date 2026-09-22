@@ -31,7 +31,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.MultiLevelStringReference))]
   public MultiLevelStringReference? MultiLevelStringReference
   {
-    get => GetElement(ref _MultiLevelStringReference, GetBackstageObject(), typeof(DXDC.MultiLevelStringReference));
+    get => GetProperty(ref _MultiLevelStringReference);
     set => SetProperty(ref _MultiLevelStringReference, value);
   }
   private MultiLevelStringReference? _MultiLevelStringReference;
@@ -43,7 +43,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => GetElement(ref _NumberReference, GetBackstageObject(), typeof(DXDC.NumberReference));
+    get => GetProperty(ref _NumberReference);
     set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
@@ -55,7 +55,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => GetElement(ref _NumberLiteral, GetBackstageObject(), typeof(DXDC.NumberLiteral));
+    get => GetProperty(ref _NumberLiteral);
     set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;
@@ -67,7 +67,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.StringReference))]
   public StringReference? StringReference
   {
-    get => GetElement(ref _StringReference, GetBackstageObject(), typeof(DXDC.StringReference));
+    get => GetProperty(ref _StringReference);
     set => SetProperty(ref _StringReference, value);
   }
   private StringReference? _StringReference;
@@ -79,7 +79,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.StringLiteral))]
   public StringLiteral? StringLiteral
   {
-    get => GetElement(ref _StringLiteral, GetBackstageObject(), typeof(DXDC.StringLiteral));
+    get => GetProperty(ref _StringLiteral);
     set => SetProperty(ref _StringLiteral, value);
   }
   private StringLiteral? _StringLiteral;

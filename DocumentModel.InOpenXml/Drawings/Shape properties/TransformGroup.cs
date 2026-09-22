@@ -18,7 +18,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.Rotation))]
   public Int32? Rotation
   {
-    get => GetProperty(ref _Rotation, GetBackstageObject()?.Rotation);
+    get => GetProperty(ref _Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
@@ -30,7 +30,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => GetProperty(ref _HorizontalFlip, GetBackstageObject()?.HorizontalFlip);
+    get => GetProperty(ref _HorizontalFlip);
     set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
@@ -42,7 +42,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => GetProperty(ref _VerticalFlip, GetBackstageObject()?.VerticalFlip);
+    get => GetProperty(ref _VerticalFlip);
     set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
@@ -54,7 +54,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.Offset))]
   public Offset? Offset
   {
-    get => GetProperty(ref _Offset, GetBackstageObject()?.Offset);
+    get => GetProperty(ref _Offset);
     set => SetProperty(ref _Offset, value);
   }
   private Offset? _Offset;
@@ -66,7 +66,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.Extents))]
   public Extents? Extents
   {
-    get => GetProperty(ref _Extents, GetBackstageObject()?.Extents);
+    get => GetProperty(ref _Extents);
     set => SetProperty(ref _Extents, value);
   }
   private Extents? _Extents;
@@ -78,7 +78,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildOffset))]
   public Offset? ChildOffset
   {
-    get => GetProperty(ref _ChildOffset, GetBackstageObject()?.ChildOffset);
+    get => GetProperty(ref _ChildOffset);
     set => SetProperty(ref _ChildOffset, value);
   }
   private Offset? _ChildOffset;
@@ -90,7 +90,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildExtents))]
   public ChildExtents? ChildExtents
   {
-    get => GetProperty(ref _ChildExtents, GetBackstageObject()?.ChildExtents);
+    get => GetProperty(ref _ChildExtents);
     set => SetProperty(ref _ChildExtents, value);
   }
   private ChildExtents? _ChildExtents;

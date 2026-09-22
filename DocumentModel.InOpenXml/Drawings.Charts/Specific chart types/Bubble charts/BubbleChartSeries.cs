@@ -30,7 +30,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -42,7 +42,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetProperty(ref _Order, GetBackstageObject()?.Order);
+    get => GetProperty(ref _Order);
     set => SetProperty(ref _Order, value);
   }
   private UInt32? _Order;
@@ -54,7 +54,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => GetProperty(ref _SeriesText, GetBackstageObject()?.SeriesText);
+    get => GetProperty(ref _SeriesText);
     set => SetProperty(ref _SeriesText, value);
   }
   private SeriesText? _SeriesText;
@@ -66,7 +66,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+    get => GetProperty(ref _ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -78,7 +78,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => GetProperty(ref _PictureOptions, GetBackstageObject()?.PictureOptions);
+    get => GetProperty(ref _PictureOptions);
     set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
@@ -90,7 +90,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.InvertIfNegative))]
   public bool? InvertIfNegative
   {
-    get => GetProperty(ref _InvertIfNegative, GetBackstageObject()?.InvertIfNegative);
+    get => GetProperty(ref _InvertIfNegative);
     set => SetProperty(ref _InvertIfNegative, value);
   }
   private bool? _InvertIfNegative;
@@ -102,7 +102,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => GetElement(ref _DataPoints, GetBackstageObject(), typeof(DXDC.DataPoint));
+    get => GetProperty(ref _DataPoints);
     set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
@@ -114,7 +114,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
+    get => GetProperty(ref _DataLabels);
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -126,7 +126,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
-    get => GetElement(ref _Trendline, GetBackstageObject(), typeof(DXDC.Trendline));
+    get => GetProperty(ref _Trendline);
     set => SetProperty(ref _Trendline, value);
   }
   private Trendline? _Trendline;
@@ -138,7 +138,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
-    get => GetElement(ref _ErrorBars, GetBackstageObject(), typeof(DXDC.ErrorBars));
+    get => GetProperty(ref _ErrorBars);
     set => SetProperty(ref _ErrorBars, value);
   }
   private ErrorBars? _ErrorBars;
@@ -150,7 +150,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.XValues))]
   public XValues? XValues
   {
-    get => GetElement(ref _XValues, GetBackstageObject(), typeof(DXDC.XValues));
+    get => GetProperty(ref _XValues);
     set => SetProperty(ref _XValues, value);
   }
   private XValues? _XValues;
@@ -162,7 +162,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.YValues))]
   public YValues? YValues
   {
-    get => GetElement(ref _YValues, GetBackstageObject(), typeof(DXDC.YValues));
+    get => GetProperty(ref _YValues);
     set => SetProperty(ref _YValues, value);
   }
   private YValues? _YValues;
@@ -174,7 +174,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.BubbleSize))]
   public BubbleSize? BubbleSize
   {
-    get => GetElement(ref _BubbleSize, GetBackstageObject(), typeof(DXDC.BubbleSize));
+    get => GetProperty(ref _BubbleSize);
     set => SetProperty(ref _BubbleSize, value);
   }
   private BubbleSize? _BubbleSize;
@@ -186,7 +186,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.Bubble3D))]
   public bool? Bubble3D
   {
-    get => GetElement(ref _Bubble3D, GetBackstageObject(), typeof(DXDC.Bubble3D));
+    get => GetProperty(ref _Bubble3D);
     set => SetProperty(ref _Bubble3D, value);
   }
   private bool? _Bubble3D;
@@ -198,7 +198,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlElement(typeof(DXDC.BubbleSerExtensionList))]
   public BubbleSerExtensionList? BubbleSerExtensionList
   {
-    get => GetElement(ref _BubbleSerExtensionList, GetBackstageObject(), typeof(DXDC.BubbleSerExtensionList));
+    get => GetProperty(ref _BubbleSerExtensionList);
     set => SetProperty(ref _BubbleSerExtensionList, value);
   }
   private BubbleSerExtensionList? _BubbleSerExtensionList;

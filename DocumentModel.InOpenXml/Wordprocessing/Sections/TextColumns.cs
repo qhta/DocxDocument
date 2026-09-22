@@ -25,7 +25,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.EqualWidth))]
   public bool? EqualWidth
   {
-    get => GetProperty(ref _EqualWidth, GetBackstageObject()?.EqualWidth);
+    get => GetProperty(ref _EqualWidth);
     set => SetProperty(ref _EqualWidth, value);
   }
   private bool? _EqualWidth;
@@ -37,7 +37,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.Space))]
   public Twips? Space
   {
-    get => GetProperty(ref _Space, GetBackstageObject()?.Space);
+    get => GetProperty(ref _Space);
     set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
@@ -49,7 +49,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.ColumnCount))]
   public int? ColumnCount
   {
-    get => GetProperty(ref _ColumnCount, GetBackstageObject()?.ColumnCount);
+    get => GetProperty(ref _ColumnCount);
     set => SetProperty(ref _ColumnCount, value);
   }
   private int? _ColumnCount;
@@ -61,7 +61,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.Separator))]
   public bool? Separator
   {
-    get => GetProperty(ref _Separator, GetBackstageObject()?.Separator);
+    get => GetProperty(ref _Separator);
     set => SetProperty(ref _Separator, value);
   }
   private bool? _Separator;

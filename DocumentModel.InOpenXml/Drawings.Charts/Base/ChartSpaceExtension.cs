@@ -22,7 +22,7 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   [OpenXmlElement(typeof(DXO10DC.PivotOptions))]
   public PivotOptions? PivotOptions
   {
-    get => GetElement(ref _PivotOptions, GetBackstageObject(), typeof(DXO10DC.PivotOptions));
+    get => GetProperty(ref _PivotOptions);
     set => SetProperty(ref _PivotOptions, value);
   }
   private PivotOptions? _PivotOptions;
@@ -34,7 +34,7 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   [OpenXmlElement(typeof(DXO10DC.SketchOptions))]
   public SketchOptions? SketchOptions
   {
-    get => GetElement(ref _SketchOptions, GetBackstageObject(), typeof(DXO10DC.SketchOptions));
+    get => GetProperty(ref _SketchOptions);
     set => SetProperty(ref _SketchOptions, value);
   }
   private SketchOptions? _SketchOptions;
@@ -46,7 +46,7 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   [OpenXmlElement(typeof(DXO13DC.PivotSource))]
   public PivotSource? PivotSource
   {
-    get => GetElement(ref _PivotSource, GetBackstageObject(), typeof(DXO13DC.PivotSource));
+    get => GetProperty(ref _PivotSource);
     set => SetProperty(ref _PivotSource, value);
   }
   private PivotSource? _PivotSource;

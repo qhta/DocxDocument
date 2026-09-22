@@ -22,7 +22,7 @@ public partial class Drawing: ModelElement<DXOD.Drawing>
   [OpenXmlProperty(nameof(DXOD.Drawing.ShapeTree))]
   public ShapeTree? ShapeTree
   {
-    get => GetProperty(ref _ShapeTree, GetBackstageObject()?.ShapeTree);
+    get => GetProperty(ref _ShapeTree);
     set => SetProperty(ref _ShapeTree, value);
   }
   private ShapeTree? _ShapeTree;

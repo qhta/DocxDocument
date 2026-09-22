@@ -31,7 +31,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO10D.ImageProperties))]
   public ImageProperties? ImageProperties
   {
-    get => GetElement(ref _ImageProperties, GetBackstageObject(), typeof(DXO10D.ImageProperties));
+    get => GetProperty(ref _ImageProperties);
     set => SetProperty(ref _ImageProperties, value);
   }
   private ImageProperties? _ImageProperties;
@@ -43,7 +43,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO10D.UseLocalDpi))]
   public bool? UseLocalDpi
   {
-    get => GetElement(ref _UseLocalDpi, GetBackstageObject(), typeof(DXO10D.UseLocalDpi));
+    get => GetProperty(ref _UseLocalDpi);
     set => SetProperty(ref _UseLocalDpi, value);
   }
   private bool? _UseLocalDpi;
@@ -55,7 +55,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO13WD.WebVideoProperty))]
   public WebVideoProperty? WebVideoProperty
   {
-    get => GetElement(ref _WebVideoProperty, GetBackstageObject(), typeof(DXO13WD.WebVideoProperty));
+    get => GetProperty(ref _WebVideoProperty);
     set => SetProperty(ref _WebVideoProperty, value);
   }
   private WebVideoProperty? _WebVideoProperty;
@@ -67,7 +67,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO19DS.SVGBlip))]
   public SVGBlip? SVGBlip
   {
-    get => GetElement(ref _SVGBlip, GetBackstageObject(), typeof(DXO19DS.SVGBlip));
+    get => GetProperty(ref _SVGBlip);
     set => SetProperty(ref _SVGBlip, value);
   }
   private SVGBlip? _SVGBlip;
@@ -79,7 +79,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO19D.PictureAttributionSourceURL))]
   public PictureAttributionSourceURL? PictureAttributionSourceURL
   {
-    get => GetElement(ref _PictureAttributionSourceURL, GetBackstageObject(), typeof(DXO19D.PictureAttributionSourceURL));
+    get => GetProperty(ref _PictureAttributionSourceURL);
     set => SetProperty(ref _PictureAttributionSourceURL, value);
   }
   private PictureAttributionSourceURL? _PictureAttributionSourceURL;
@@ -91,7 +91,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXOWY20OE.OEmbed))]
   public OEmbed? OEmbed
   {
-    get => GetElement(ref _OEmbed, GetBackstageObject(), typeof(DXOWY20OE.OEmbed));
+    get => GetProperty(ref _OEmbed);
     set => SetProperty(ref _OEmbed, value);
   }
   private OEmbed? _OEmbed;
@@ -103,7 +103,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXODY21OE.OEmbedShared))]
   public OEmbedShared? OEmbedShared
   {
-    get => GetElement(ref _OEmbedShared, GetBackstageObject(), typeof(DXODY21OE.OEmbedShared));
+    get => GetProperty(ref _OEmbedShared);
     set => SetProperty(ref _OEmbedShared, value);
   }
   private OEmbedShared? _OEmbedShared;
@@ -115,7 +115,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlProperty(nameof(DXD.BlipExtension.Uri))]
   public UriString? Uri
   {
-    get => GetProperty(ref _Uri, GetBackstageObject()?.Uri);
+    get => GetProperty(ref _Uri);
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;

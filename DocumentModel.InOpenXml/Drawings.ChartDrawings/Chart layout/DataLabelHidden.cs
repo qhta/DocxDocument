@@ -28,7 +28,7 @@ public partial class DataLabelHidden: ModelElement<DXO16DCD.DataLabelHidden>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelHidden.Idx))]
   public UInt32? Idx
   {
-    get => GetProperty(ref _Idx, GetBackstageObject()?.Idx);
+    get => GetProperty(ref _Idx);
     set => SetProperty(ref _Idx, value);
   }
   private UInt32? _Idx;

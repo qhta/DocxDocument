@@ -21,7 +21,7 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
   [OpenXmlProperty(nameof(DXDD.SampleDataType.UseDefault))]
   public bool? UseDefault
   {
-    get => GetProperty(ref _UseDefault, GetBackstageObject()?.UseDefault);
+    get => GetProperty(ref _UseDefault);
     set => SetProperty(ref _UseDefault, value);
   }
   private bool? _UseDefault;
@@ -33,7 +33,7 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
   [OpenXmlProperty(nameof(DXDD.SampleDataType.DataModel))]
   public DataModel? DataModel
   {
-    get => GetProperty(ref _DataModel, GetBackstageObject()?.DataModel);
+    get => GetProperty(ref _DataModel);
     set => SetProperty(ref _DataModel, value);
   }
   private DataModel? _DataModel;

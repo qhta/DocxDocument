@@ -24,7 +24,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.Text))]
   public Text? Text
   {
-    get => GetProperty(ref _Text, GetBackstageObject()?.Text);
+    get => GetProperty(ref _Text);
     set => SetProperty(ref _Text, value);
   }
   private Text? _Text;
@@ -36,7 +36,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -48,7 +48,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetProperty(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
+    get => GetProperty(ref _TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
@@ -60,7 +60,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

@@ -23,7 +23,7 @@ public partial class NonVisualPictureDrawingProperties : NonVisualDrawingPropert
   [OpenXmlElement(typeof(DXD.PictureLocks))]
   public PictureLocks? PictureLocks
   {
-    get => GetElement(ref _PictureLocks, GetBackstageObject(), typeof(DXD.PictureLocks));
+    get => GetProperty(ref _PictureLocks);
     set => SetProperty(ref _PictureLocks, value);
   }
   private PictureLocks? _PictureLocks;
@@ -35,7 +35,7 @@ public partial class NonVisualPictureDrawingProperties : NonVisualDrawingPropert
   [OpenXmlElement(typeof(DXD.NonVisualPicturePropertiesExtensionList))]
   public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList
   {
-    get => GetElement(ref _NonVisualPicturePropertiesExtensionList, GetBackstageObject(), typeof(DXD.NonVisualPicturePropertiesExtensionList));
+    get => GetProperty(ref _NonVisualPicturePropertiesExtensionList);
     set => SetProperty(ref _NonVisualPicturePropertiesExtensionList, value);
   }
   private NonVisualPicturePropertiesExtensionList? _NonVisualPicturePropertiesExtensionList;

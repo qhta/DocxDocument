@@ -28,7 +28,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -40,7 +40,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
+    get => GetProperty(ref _Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -52,7 +52,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Inset))]
   public string? Inset
   {
-    get => GetProperty(ref _Inset, GetBackstageObject()?.Inset);
+    get => GetProperty(ref _Inset);
     set => SetProperty(ref _Inset, value);
   }
   private string? _Inset;
@@ -64,7 +64,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.SingleClick))]
   public bool? SingleClick
   {
-    get => GetProperty(ref _SingleClick, GetBackstageObject()?.SingleClick);
+    get => GetProperty(ref _SingleClick);
     set => SetProperty(ref _SingleClick, value);
   }
   private bool? _SingleClick;
@@ -76,7 +76,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlElement(typeof(DXW.TextBoxContent))]
   public DMW.TextBoxContent? TextBoxContent
   {
-    get => GetElement(ref _TextBoxContent, GetBackstageObject(), typeof(DXW.TextBoxContent));
+    get => GetProperty(ref _TextBoxContent);
     set => SetProperty(ref _TextBoxContent, value);
   }
   private DMW.TextBoxContent? _TextBoxContent;

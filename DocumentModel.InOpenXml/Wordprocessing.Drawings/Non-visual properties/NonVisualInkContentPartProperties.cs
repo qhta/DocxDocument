@@ -24,7 +24,7 @@ public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.Non
   [OpenXmlProperty(nameof(DXO10W.NonVisualInkContentPartProperties.IsComment))]
  public bool? IsComment
  {
-   get => GetProperty(ref _IsComment, GetBackstageObject()?.IsComment);
+   get => GetProperty(ref _IsComment);
    set => SetProperty(ref _IsComment, value);
  }
  private bool? _IsComment;
@@ -36,7 +36,7 @@ public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.Non
   [OpenXmlProperty(nameof(DXO10W.NonVisualInkContentPartProperties.ContentPartLocks))]
  public ContentPartLocks? ContentPartLocks
  {
-   get => GetProperty(ref _ContentPartLocks, GetBackstageObject()?.ContentPartLocks);
+   get => GetProperty(ref _ContentPartLocks);
    set => SetProperty(ref _ContentPartLocks, value);
  }
  private ContentPartLocks? _ContentPartLocks;
@@ -48,7 +48,7 @@ public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.Non
   [OpenXmlProperty(nameof(DXO10W.NonVisualInkContentPartProperties.OfficeArtExtensionList))]
  public OfficeArtExtensionList? OfficeArtExtensionList
  {
-   get => GetProperty(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
+   get => GetProperty(ref _OfficeArtExtensionList);
    set => SetProperty(ref _OfficeArtExtensionList, value);
  }
  private OfficeArtExtensionList? _OfficeArtExtensionList;

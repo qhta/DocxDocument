@@ -26,7 +26,7 @@ public partial class BlipFill: Fill<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.Dpi))]
   public UInt32? Dpi
   {
-    get => GetProperty(ref _Dpi, GetBackstageObject()?.Dpi);
+    get => GetProperty(ref _Dpi);
     set => SetProperty(ref _Dpi, value);
   }
   private UInt32? _Dpi;
@@ -38,7 +38,7 @@ public partial class BlipFill: Fill<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => GetProperty(ref _RotateWithShape, GetBackstageObject()?.RotateWithShape);
+    get => GetProperty(ref _RotateWithShape);
     set => SetProperty(ref _RotateWithShape, value);
   }
   private bool? _RotateWithShape;
@@ -50,7 +50,7 @@ public partial class BlipFill: Fill<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.Blip))]
   public Blip? Blip
   {
-    get => GetProperty(ref _Blip, GetBackstageObject()?.Blip);
+    get => GetProperty(ref _Blip);
     set { SetProperty(ref _Blip, value); }
   }
   private Blip? _Blip;
@@ -62,7 +62,7 @@ public partial class BlipFill: Fill<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.SourceRectangle))]
   public SourceRectangle? SourceRectangle
   {
-    get => GetProperty(ref _SourceRectangle, GetBackstageObject()?.SourceRectangle);
+    get => GetProperty(ref _SourceRectangle);
     set => SetProperty(ref _SourceRectangle, value);
   }
   private SourceRectangle? _SourceRectangle;
@@ -74,7 +74,7 @@ public partial class BlipFill: Fill<DXDP.BlipFill>
   [OpenXmlElement(typeof(DXD.Tile))]
   public Tile? Tile
   {
-    get => GetElement(ref _Tile, GetBackstageObject(), typeof(DXD.Tile));
+    get => GetProperty(ref _Tile);
     set => SetProperty(ref _Tile, value);
   }
   private Tile? _Tile;
@@ -86,7 +86,7 @@ public partial class BlipFill: Fill<DXDP.BlipFill>
   [OpenXmlElement(typeof(DXD.Stretch))]
   public Stretch? Stretch
   {
-    get => GetElement(ref _Stretch, GetBackstageObject(), typeof(DXD.Stretch));
+    get => GetProperty(ref _Stretch);
     set => SetProperty(ref _Stretch, value);
   }
   private Stretch? _Stretch;

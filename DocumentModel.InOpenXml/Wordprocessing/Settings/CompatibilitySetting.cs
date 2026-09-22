@@ -17,7 +17,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -29,7 +29,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Uri))]
   public string? UriString
   {
-    get => GetProperty(ref _UriString, GetBackstageObject()?.Uri);
+    get => GetProperty(ref _UriString);
     set => SetProperty(ref _UriString, value);
   }
   private string? _UriString;
@@ -41,7 +41,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Val))]
   public string? Val
   {
-    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val);
     set => SetProperty(ref _Val, value);
   }
   private string? _Val;

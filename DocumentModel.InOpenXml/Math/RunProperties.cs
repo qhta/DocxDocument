@@ -26,7 +26,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlProperty(nameof(DXM.RunProperties.Literal))]
   public bool? Literal
   {
-    get => GetProperty(ref _Literal, GetBackstageObject()?.Literal);
+    get => GetProperty(ref _Literal);
     set => SetProperty(ref _Literal, value);
   }
   private bool? _Literal;
@@ -39,7 +39,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.NormalText))]
   public bool? NormalText
   {
-    get => GetElement(ref _NormalText, GetBackstageObject(), typeof(DXM.NormalText));
+    get => GetProperty(ref _NormalText);
     set => SetProperty(ref _NormalText, value);
   }
   private bool? _NormalText;
@@ -51,7 +51,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Script))]
   public RunScript? Script
   {
-    get => GetElement(ref _Script, GetBackstageObject(), typeof(DXM.Script));
+    get => GetProperty(ref _Script);
     set => SetProperty(ref _Script, value);
   }
   private RunScript? _Script;
@@ -63,7 +63,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Style))]
   public RunStyle? Style
   {
-    get => GetElement(ref _Style, GetBackstageObject(), typeof(DXM.Style));
+    get => GetProperty(ref _Style);
     set => SetProperty(ref _Style, value);
   }
   private RunStyle? _Style;
@@ -76,7 +76,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Break))]
   public Break? Break
   {
-    get => GetElement(ref _Break, GetBackstageObject(), typeof(DXM.Break));
+    get => GetProperty(ref _Break);
     set => SetProperty(ref _Break, value);
   }
   private Break? _Break;
@@ -91,7 +91,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Alignment))]
   public bool? Alignment
   {
-    get => GetElement(ref _Alignment, GetBackstageObject(), typeof(DXM.Alignment));
+    get => GetProperty(ref _Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private bool? _Alignment;

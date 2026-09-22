@@ -21,7 +21,7 @@ public partial class ImageLayer : ModelElementCollection<ImageEffect, DXO10D.Ima
   [OpenXmlProperty(nameof(DXO10D.ImageLayer.Embed))]
   public string? Embed
   {
-    get => GetProperty(ref _Embed, GetBackstageObject(), "Embed");
+    get => GetProperty(ref _Embed);
     set => SetProperty(ref _Embed, value, "Embed");
   }
   private string? _Embed;

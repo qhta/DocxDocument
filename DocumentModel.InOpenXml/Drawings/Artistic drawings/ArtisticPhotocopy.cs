@@ -17,7 +17,7 @@ public partial class ArtisticPhotocopy: ArtisticEEffectWithTransparency<DXO10D.A
   [OpenXmlProperty(nameof(DXO10D.ArtisticPhotocopy.Detail))]
   public Int32? Detail
   {
-    get => GetProperty(ref _Detail, GetBackstageObject()?.Detail);
+    get => GetProperty(ref _Detail);
     set => SetProperty(ref _Detail, value);
   }
   private Int32? _Detail;

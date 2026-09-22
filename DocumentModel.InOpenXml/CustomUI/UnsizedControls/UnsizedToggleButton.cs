@@ -18,7 +18,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetPressed))]
   public string? GetPressed
   {
-    get => GetProperty(ref _GetPressed, GetBackstageObject()?.GetPressed);
+    get => GetProperty(ref _GetPressed);
     set => SetProperty(ref _GetPressed, value);
   }
   private string? _GetPressed;
@@ -30,7 +30,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.OnAction))]
   public string? OnAction
   {
-    get => GetProperty(ref _OnAction, GetBackstageObject()?.OnAction);
+    get => GetProperty(ref _OnAction);
     set => SetProperty(ref _OnAction, value);
   }
   private string? _OnAction;
@@ -42,7 +42,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Enabled))]
   public bool? Enabled
   {
-    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -54,7 +54,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetEnabled))]
   public string? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private string? _GetEnabled;
@@ -66,7 +66,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Description))]
   public string? Description
   {
-    get => GetProperty(ref _Description, GetBackstageObject()?.Description);
+    get => GetProperty(ref _Description);
     set => SetProperty(ref _Description, value);
   }
   private string? _Description;
@@ -78,7 +78,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetDescription))]
   public string? GetDescription
   {
-    get => GetProperty(ref _GetDescription, GetBackstageObject()?.GetDescription);
+    get => GetProperty(ref _GetDescription);
     set => SetProperty(ref _GetDescription, value);
   }
   private string? _GetDescription;
@@ -90,7 +90,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Image))]
   public string? Image
   {
-    get => GetProperty(ref _Image, GetBackstageObject()?.Image);
+    get => GetProperty(ref _Image);
     set => SetProperty(ref _Image, value);
   }
   private string? _Image;
@@ -102,7 +102,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.ImageMso))]
   public string? ImageMso
   {
-    get => GetProperty(ref _ImageMso, GetBackstageObject()?.ImageMso);
+    get => GetProperty(ref _ImageMso);
     set => SetProperty(ref _ImageMso, value);
   }
   private string? _ImageMso;
@@ -114,7 +114,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetImage))]
   public string? GetImage
   {
-    get => GetProperty(ref _GetImage, GetBackstageObject()?.GetImage);
+    get => GetProperty(ref _GetImage);
     set => SetProperty(ref _GetImage, value);
   }
   private string? _GetImage;
@@ -126,7 +126,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -138,7 +138,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Tag))]
   public string? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private string? _Tag;
@@ -150,7 +150,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.IdMso))]
   public string? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
+    get => GetProperty(ref _IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private string? _IdMso;
@@ -162,7 +162,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Screentip))]
   public string? Screentip
   {
-    get => GetProperty(ref _Screentip, GetBackstageObject()?.Screentip);
+    get => GetProperty(ref _Screentip);
     set => SetProperty(ref _Screentip, value);
   }
   private string? _Screentip;
@@ -174,7 +174,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetScreentip))]
   public string? GetScreentip
   {
-    get => GetProperty(ref _GetScreentip, GetBackstageObject()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip);
     set => SetProperty(ref _GetScreentip, value);
   }
   private string? _GetScreentip;
@@ -186,7 +186,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Supertip))]
   public string? Supertip
   {
-    get => GetProperty(ref _Supertip, GetBackstageObject()?.Supertip);
+    get => GetProperty(ref _Supertip);
     set => SetProperty(ref _Supertip, value);
   }
   private string? _Supertip;
@@ -198,7 +198,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetSupertip))]
   public string? GetSupertip
   {
-    get => GetProperty(ref _GetSupertip, GetBackstageObject()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip);
     set => SetProperty(ref _GetSupertip, value);
   }
   private string? _GetSupertip;
@@ -210,7 +210,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Label))]
   public string? Label
   {
-    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
+    get => GetProperty(ref _Label);
     set => SetProperty(ref _Label, value);
   }
   private string? _Label;
@@ -222,7 +222,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetLabel))]
   public string? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
+    get => GetProperty(ref _GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private string? _GetLabel;
@@ -234,7 +234,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.InsertAfterMso))]
   public string? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private string? _InsertAfterMso;
@@ -246,7 +246,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.InsertBeforeMso))]
   public string? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private string? _InsertBeforeMso;
@@ -258,7 +258,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Visible))]
   public bool? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private bool? _Visible;
@@ -270,7 +270,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetVisible))]
   public string? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private string? _GetVisible;
@@ -282,7 +282,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Keytip))]
   public string? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
+    get => GetProperty(ref _Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private string? _Keytip;
@@ -294,7 +294,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetKeytip))]
   public string? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private string? _GetKeytip;
@@ -306,7 +306,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.ShowLabel))]
   public bool? ShowLabel
   {
-    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private bool? _ShowLabel;
@@ -318,7 +318,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetShowLabel))]
   public string? GetShowLabel
   {
-    get => GetProperty(ref _GetShowLabel, GetBackstageObject()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel);
     set => SetProperty(ref _GetShowLabel, value);
   }
   private string? _GetShowLabel;
@@ -330,7 +330,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.ShowImage))]
   public bool? ShowImage
   {
-    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private bool? _ShowImage;
@@ -342,7 +342,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.GetShowImage))]
   public string? GetShowImage
   {
-    get => GetProperty(ref _GetShowImage, GetBackstageObject()?.GetShowImage);
+    get => GetProperty(ref _GetShowImage);
     set => SetProperty(ref _GetShowImage, value);
   }
   private string? _GetShowImage;

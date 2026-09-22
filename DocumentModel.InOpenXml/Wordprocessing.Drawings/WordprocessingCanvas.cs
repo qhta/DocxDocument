@@ -28,7 +28,7 @@ public partial class WordprocessingCanvas : ModelElementWithItems<DXO10WDC.Wordp
   //[OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.BackgroundFormatting))]
   //public BackgroundFormatting? BackgroundFormatting
   //{
-  //  get => GetProperty(ref _BackgroundFormatting, GetBackstageObject()?.BackgroundFormatting);
+  //  get => GetProperty(ref _BackgroundFormatting);
   //  set => SetProperty(ref _BackgroundFormatting, value);
   //}
   //private BackgroundFormatting? _BackgroundFormatting;
@@ -40,7 +40,7 @@ public partial class WordprocessingCanvas : ModelElementWithItems<DXO10WDC.Wordp
   //[OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.WholeFormatting))]
   //public WholeFormatting? WholeFormatting
   //{
-  //  get => GetProperty(ref _WholeFormatting, GetBackstageObject()?.WholeFormatting);
+  //  get => GetProperty(ref _WholeFormatting);
   //  set => SetProperty(ref _WholeFormatting, value);
   //}
   //private WholeFormatting? _WholeFormatting;
@@ -52,7 +52,7 @@ public partial class WordprocessingCanvas : ModelElementWithItems<DXO10WDC.Wordp
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

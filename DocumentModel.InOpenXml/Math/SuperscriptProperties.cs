@@ -21,7 +21,7 @@ public partial class SuperscriptProperties : ModelElement<DXM.SuperscriptPropert
  [OpenXmlProperty(nameof(DXM.SuperscriptProperties.ControlProperties))]
  public ControlProperties? ControlProperties
  {
-   get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+   get => GetProperty(ref _ControlProperties);
    set => SetProperty(ref _ControlProperties, value);
  }
  private ControlProperties? _ControlProperties;

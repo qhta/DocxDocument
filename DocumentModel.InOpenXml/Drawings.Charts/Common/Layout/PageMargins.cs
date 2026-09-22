@@ -16,7 +16,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Left))]
   public Double? Left
   {
-    get => GetProperty(ref _Left, GetBackstageObject()?.Left);
+    get => GetProperty(ref _Left);
     set => SetProperty(ref _Left, value);
   }
   private Double? _Left;
@@ -28,7 +28,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Right))]
   public Double? Right
   {
-    get => GetProperty(ref _Right, GetBackstageObject()?.Right);
+    get => GetProperty(ref _Right);
     set => SetProperty(ref _Right, value);
   }
   private Double? _Right;
@@ -40,7 +40,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Top))]
   public Double? Top
   {
-    get => GetProperty(ref _Top, GetBackstageObject()?.Top);
+    get => GetProperty(ref _Top);
     set => SetProperty(ref _Top, value);
   }
   private Double? _Top;
@@ -52,7 +52,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Bottom))]
   public Double? Bottom
   {
-    get => GetProperty(ref _Bottom, GetBackstageObject()?.Bottom);
+    get => GetProperty(ref _Bottom);
     set => SetProperty(ref _Bottom, value);
   }
   private Double? _Bottom;
@@ -64,7 +64,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Header))]
   public Double? Header
   {
-    get => GetProperty(ref _Header, GetBackstageObject()?.Header);
+    get => GetProperty(ref _Header);
     set => SetProperty(ref _Header, value);
   }
   private Double? _Header;
@@ -76,7 +76,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Footer))]
   public Double? Footer
   {
-    get => GetProperty(ref _Footer, GetBackstageObject()?.Footer);
+    get => GetProperty(ref _Footer);
     set => SetProperty(ref _Footer, value);
   }
   private Double? _Footer;

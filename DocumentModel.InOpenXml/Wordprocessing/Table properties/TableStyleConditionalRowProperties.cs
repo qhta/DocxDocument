@@ -14,7 +14,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
   [OpenXmlElement(typeof(DXW.Hidden))]
  public bool? Hidden
  {
-   get => GetElement(ref _Hidden, GetBackstageObject(), typeof(DXW.Hidden));
+   get => GetProperty(ref _Hidden);
    set => SetProperty(ref _Hidden, value);
  }
  private bool? _Hidden;
@@ -26,7 +26,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.CantSplit))]
  public bool? CantSplit
  {
-   get => GetElement(ref _CantSplit, GetBackstageObject(), typeof(DXW.CantSplit));
+   get => GetProperty(ref _CantSplit);
    set => SetProperty(ref _CantSplit, value);
  }
  private bool? _CantSplit;
@@ -38,7 +38,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.TableHeader))]
  public bool? TableHeader
  {
-   get => GetElement(ref _TableHeader, GetBackstageObject(), typeof(DXW.TableHeader));
+   get => GetProperty(ref _TableHeader);
    set => SetProperty(ref _TableHeader, value);
  }
  private bool? _TableHeader;
@@ -50,7 +50,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.TableCellSpacing))]
  public TableMeasure? TableCellSpacing
  {
-   get => GetElement(ref _TableCellSpacing, GetBackstageObject(), typeof(DXW.TableCellSpacing));
+   get => GetProperty(ref _TableCellSpacing);
    set => SetProperty(ref _TableCellSpacing, value);
  }
  private TableMeasure? _TableCellSpacing;
@@ -62,7 +62,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.TableJustification))]
  public TableRowAlignment? TableJustification
  {
-   get => GetElement(ref _TableJustification, GetBackstageObject(), typeof(DXW.TableJustification));
+   get => GetProperty(ref _TableJustification);
    set => SetProperty(ref _TableJustification, value);
  }
  private TableRowAlignment? _TableJustification;

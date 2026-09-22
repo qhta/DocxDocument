@@ -19,7 +19,7 @@ public abstract partial class FootnoteEndnoteSeparatorReferenceType<T> : ModelEl
   [OpenXmlProperty(nameof(DXW.FootnoteEndnoteSeparatorReferenceType.Id))]
   public Int32? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;

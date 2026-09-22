@@ -46,7 +46,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   [OpenXmlProperty(nameof(DXW.BookmarkStart.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject(), "Name");
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -58,7 +58,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   [OpenXmlProperty(nameof(DXW.BookmarkStart.ColumnFirst))]
   public Int32? ColumnFirst
   {
-    get => GetProperty(ref _ColumnFirst, GetBackstageObject(), "ColumnFirst");
+    get => GetProperty(ref _ColumnFirst);
     set => SetProperty(ref _ColumnFirst, value);
   }
   private int? _ColumnFirst;
@@ -70,7 +70,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   [OpenXmlProperty(nameof(DXW.BookmarkStart.ColumnLast))]
   public Int32? ColumnLast
   {
-    get => GetProperty(ref _ColumnLast, GetBackstageObject(), "ColumnLast");
+    get => GetProperty(ref _ColumnLast);
     set => SetProperty(ref _ColumnLast, value);
   }
   private int? _ColumnLast;

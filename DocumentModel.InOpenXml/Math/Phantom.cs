@@ -42,7 +42,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Phantom.PhantomProperties))]
   public PhantomProperties? PhantomProperties
   {
-    get => GetProperty(ref _PhantomProperties, GetBackstageObject()?.PhantomProperties);
+    get => GetProperty(ref _PhantomProperties);
     set => SetProperty(ref _PhantomProperties, value);
   }
   private PhantomProperties? _PhantomProperties;
@@ -54,7 +54,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Phantom.Base))]
   public Base? Base
   {
-    get => GetProperty(ref _Base, GetBackstageObject()?.Base);
+    get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;

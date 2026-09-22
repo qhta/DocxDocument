@@ -27,7 +27,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => GetElement(ref _Layout, GetBackstageObject(), typeof(DXDC.Layout));
+    get => GetProperty(ref _Layout);
     set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
@@ -39,7 +39,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   [OpenXmlElement(typeof(DXDC.ChartText))]
   public ChartText? ChartText
   {
-    get => GetElement(ref _ChartText, GetBackstageObject(), typeof(DXDC.ChartText));
+    get => GetProperty(ref _ChartText);
     set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;
@@ -51,7 +51,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => GetElement(ref _NumberingFormat, GetBackstageObject(), typeof(DXDC.NumberingFormat));
+    get => GetProperty(ref _NumberingFormat);
     set => SetProperty(ref _NumberingFormat, value);
   }
   private NumberingFormat? _NumberingFormat;
@@ -63,7 +63,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetElement(ref _ChartShapeProperties, GetBackstageObject(), typeof(DXDC.ChartShapeProperties));
+    get => GetProperty(ref _ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -75,7 +75,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetElement(ref _TextProperties, GetBackstageObject(), typeof(DXDC.TextProperties));
+    get => GetProperty(ref _TextProperties);
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -87,7 +87,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

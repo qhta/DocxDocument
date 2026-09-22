@@ -17,7 +17,7 @@ public partial class SdtPlaceholder: ModelElement<DXW.SdtPlaceholder>
   [OpenXmlProperty(nameof(DXW.SdtPlaceholder.DocPartReference))]
   public string? DocPartReference
   {
-    get => GetProperty(ref _DocPartReference, GetBackstageObject()?.DocPartReference);
+    get => GetProperty(ref _DocPartReference);
     set => SetProperty(ref _DocPartReference, value);
   }
   private string? _DocPartReference;

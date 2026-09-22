@@ -29,7 +29,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
-    get => GetProperty(ref _GroupShapeNonVisualProperties, GetBackstageObject()?.GroupShapeNonVisualProperties);
+    get => GetProperty(ref _GroupShapeNonVisualProperties);
     set => SetProperty(ref _GroupShapeNonVisualProperties, value);
   }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -41,7 +41,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
-    get => GetProperty(ref _GroupShapeProperties, GetBackstageObject()?.GroupShapeProperties);
+    get => GetProperty(ref _GroupShapeProperties);
     set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
@@ -53,7 +53,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlElement(typeof(DXOD.Shape))]
   public Shape? Shape
   {
-    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXOD.Shape));
+    get => GetProperty(ref _Shape);
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -65,7 +65,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlElement(typeof(DXOD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
-    get => GetElement(ref _ChildGroupShape, GetBackstageObject(), typeof(DXOD.GroupShape));
+    get => GetProperty(ref _ChildGroupShape);
     set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
@@ -77,7 +77,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

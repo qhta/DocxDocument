@@ -23,7 +23,7 @@ public partial class AreaSerExtension : Extension<DXDC.AreaSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredSeriesTitle))]
   public FilteredSeriesTitle? FilteredSeriesTitle
   {
-    get => GetElement(ref _FilteredSeriesTitle, GetBackstageObject(), typeof(DXO13DC.FilteredSeriesTitle));
+    get => GetProperty(ref _FilteredSeriesTitle);
     set => SetProperty(ref _FilteredSeriesTitle, value);
   }
   private FilteredSeriesTitle? _FilteredSeriesTitle;
@@ -35,7 +35,7 @@ public partial class AreaSerExtension : Extension<DXDC.AreaSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredCategoryTitle))]
   public FilteredCategoryTitle? FilteredCategoryTitle
   {
-    get => GetElement(ref _FilteredCategoryTitle, GetBackstageObject(), typeof(DXO13DC.FilteredCategoryTitle));
+    get => GetProperty(ref _FilteredCategoryTitle);
     set => SetProperty(ref _FilteredCategoryTitle, value);
   }
   private FilteredCategoryTitle? _FilteredCategoryTitle;
@@ -47,7 +47,7 @@ public partial class AreaSerExtension : Extension<DXDC.AreaSerExtension>
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRange))]
   public DataLabelsRange? DataLabelsRange
   {
-    get => GetElement(ref _DataLabelsRange, GetBackstageObject(), typeof(DXO13DC.DataLabelsRange));
+    get => GetProperty(ref _DataLabelsRange);
     set => SetProperty(ref _DataLabelsRange, value);
   }
   private DataLabelsRange? _DataLabelsRange;
@@ -59,7 +59,7 @@ public partial class AreaSerExtension : Extension<DXDC.AreaSerExtension>
   [OpenXmlElement(typeof(DXO13DC.CategoryFilterExceptions))]
   public CategoryFilterExceptions? CategoryFilterExceptions
   {
-    get => GetElement(ref _CategoryFilterExceptions, GetBackstageObject(), typeof(DXO13DC.CategoryFilterExceptions));
+    get => GetProperty(ref _CategoryFilterExceptions);
     set => SetProperty(ref _CategoryFilterExceptions, value);
   }
   private CategoryFilterExceptions? _CategoryFilterExceptions;

@@ -44,7 +44,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [Required]
   public Int32? AbstractNumId
   {
-    get => GetProperty(ref _abstractNumId, GetBackstageObject()?.AbstractNumberId);
+    get => GetProperty(ref _abstractNumId);
     set => SetProperty(ref _abstractNumId, value);
   }
   private Int32? _abstractNumId;
@@ -58,7 +58,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.Nsid))]
   public HexInt? NsId
   {
-    get => GetProperty(ref _NsId, GetBackstageObject()?.Nsid);
+    get => GetProperty(ref _NsId);
     set => SetProperty(ref _NsId, value);
   }
   private HexInt? _NsId;
@@ -72,7 +72,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.AbstractNumDefinitionName))]
   public string? Name
   {
-    get => GetProperty(ref _name, GetBackstageObject()?.AbstractNumDefinitionName);
+    get => GetProperty(ref _name);
     set => SetProperty(ref _name, value);
   }
   private string? _name;
@@ -87,7 +87,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.MultiLevelType))]
   public MultiLevel? MultiLevelType
   {
-    get => GetProperty(ref _MultiLevelType, GetBackstageObject()?.MultiLevelType);
+    get => GetProperty(ref _MultiLevelType);
     set => SetProperty(ref _MultiLevelType, value);
   }
   private MultiLevel? _MultiLevelType;
@@ -100,7 +100,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.TemplateCode))]
   public HexInt? TemplateCode
   {
-    get => GetProperty(ref _TemplateCode, GetBackstageObject()?.TemplateCode);
+    get => GetProperty(ref _TemplateCode);
     set => SetProperty(ref _TemplateCode, value);
   }
   private HexInt? _TemplateCode;
@@ -113,7 +113,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.StyleLink))]
   public string? StyleLink
   {
-    get => GetProperty(ref _StyleLink, GetBackstageObject()?.StyleLink);
+    get => GetProperty(ref _StyleLink);
     set => SetProperty(ref _StyleLink, value);
   }
   private string? _StyleLink;
@@ -127,7 +127,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.NumberingStyleLink))]
   public string? NumberingStyleLink
   {
-    get => GetProperty(ref _NumberingStyleLink, GetBackstageObject()?.NumberingStyleLink);
+    get => GetProperty(ref _NumberingStyleLink);
     set => SetProperty(ref _NumberingStyleLink, value);
   }
   private string? _NumberingStyleLink;

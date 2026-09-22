@@ -21,7 +21,7 @@ public partial class DiagramDefinitionExtension : Extension<DXDD.DiagramDefiniti
   [OpenXmlElement(typeof(DXO19DD1.NumberDiagramInfoList))]
   public NumberDiagramInfoList? NumberDiagramInfoList
   {
-    get => GetElement(ref _NumberDiagramInfoList, GetBackstageObject(), typeof(DXO19DD1.NumberDiagramInfoList));
+    get => GetProperty(ref _NumberDiagramInfoList);
     set => SetProperty(ref _NumberDiagramInfoList, value);
   }
   private NumberDiagramInfoList? _NumberDiagramInfoList;
@@ -33,7 +33,7 @@ public partial class DiagramDefinitionExtension : Extension<DXDD.DiagramDefiniti
   [OpenXmlElement(typeof(DocumentFormat.OpenXml.Office2019.Drawing.Diagram12.TextListStyleType))]
   public ListStyle? TextListStyleType
   {
-    get => GetElement(ref _TextListStyleType, GetBackstageObject(), typeof(DocumentFormat.OpenXml.Office2019.Drawing.Diagram12.TextListStyleType));
+    get => GetProperty(ref _TextListStyleType);
     set => SetProperty(ref _TextListStyleType, value);
   }
   private ListStyle? _TextListStyleType;

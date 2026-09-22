@@ -50,7 +50,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [OpenXmlProperty(nameof(DXW.Color.Val))]
   public HexColor? Value
   {
-    get => GetProperty(ref _value, GetBackstageObject()?.Val);
+    get => GetProperty(ref _value);
     set => SetProperty(ref _value, value);
   }
   private HexColor? _value;
@@ -62,7 +62,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [OpenXmlProperty(nameof(DXW.Color.ThemeColor))]
   public DMD.SchemeColors? ThemeColor
   {
-    get => GetProperty(ref _ThemeColor, GetBackstageObject()?.ThemeColor);
+    get => GetProperty(ref _ThemeColor);
     set => SetProperty(ref _ThemeColor, value);
   }
   private DMD.SchemeColors? _ThemeColor;
@@ -76,7 +76,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [JsonIgnore]
   public HexPercent? ThemeTint
   {
-    get => GetProperty(ref _tint, GetBackstageObject()?.ThemeTint);
+    get => GetProperty(ref _tint);
     set => SetProperty(ref _tint, value);
   }
   private HexPercent? _tint;
@@ -99,7 +99,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [JsonIgnore]
   public HexPercent? ThemeShade
   {
-    get => GetProperty(ref _shade, GetBackstageObject()?.ThemeShade);
+    get => GetProperty(ref _shade);
     set => SetProperty(ref _shade, value);
   }
   private HexPercent? _shade;

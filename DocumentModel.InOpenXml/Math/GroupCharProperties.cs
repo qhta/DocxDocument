@@ -22,7 +22,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.AccentChar))]
   public string? AccentChar
   {
-    get => GetProperty(ref _AccentChar, GetBackstageObject()?.AccentChar);
+    get => GetProperty(ref _AccentChar);
     set => SetProperty(ref _AccentChar, value);
   }
   private string? _AccentChar;
@@ -34,7 +34,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.Position))]
   public VerticalJustification? Position
   {
-    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
+    get => GetProperty(ref _Position);
     set => SetProperty(ref _Position, value);
   }
   private VerticalJustification? _Position;
@@ -46,7 +46,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.VerticalJustification))]
   public VerticalJustification? VerticalJustification
   {
-    get => GetProperty(ref _VerticalJustification, GetBackstageObject()?.VerticalJustification);
+    get => GetProperty(ref _VerticalJustification);
     set => SetProperty(ref _VerticalJustification, value);
   }
   private VerticalJustification? _VerticalJustification;
@@ -58,7 +58,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

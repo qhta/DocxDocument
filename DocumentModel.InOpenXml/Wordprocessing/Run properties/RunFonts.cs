@@ -23,7 +23,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.Hint))]
   public FontTypeHint? Hint
   {
-    get => GetProperty(ref _Hint, GetBackstageObject()?.Hint);
+    get => GetProperty(ref _Hint);
     set => SetProperty(ref _Hint, value);
   }
   private FontTypeHint? _Hint;
@@ -35,7 +35,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.Ascii))]
   public String? Ascii
   {
-    get => GetProperty(ref _Ascii, GetBackstageObject()?.Ascii);
+    get => GetProperty(ref _Ascii);
     set => SetProperty(ref _Ascii, value);
   }
   private String? _Ascii;
@@ -47,7 +47,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.HighAnsi))]
   public String? HighAnsi
   {
-    get => GetProperty(ref _highAnsi, GetBackstageObject()?.HighAnsi);
+    get => GetProperty(ref _highAnsi);
     set => SetProperty(ref _highAnsi, value);
   }
   private String? _highAnsi;
@@ -59,7 +59,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.EastAsia))]
   public String? EastAsia
   {
-    get => GetProperty(ref _EastAsia, GetBackstageObject()?.EastAsia);
+    get => GetProperty(ref _EastAsia);
     set => SetProperty(ref _EastAsia, value);
   }
   private String? _EastAsia;
@@ -71,7 +71,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.ComplexScript))]
   public String? ComplexScript
   {
-    get => GetProperty(ref _ComplexScript, GetBackstageObject()?.ComplexScript);
+    get => GetProperty(ref _ComplexScript);
     set => SetProperty(ref _ComplexScript, value);
   }
   private String? _ComplexScript;
@@ -83,7 +83,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.AsciiTheme))]
   public ThemeFont? AsciiTheme
   {
-    get => GetProperty(ref _AsciiTheme, GetBackstageObject()?.AsciiTheme);
+    get => GetProperty(ref _AsciiTheme);
     set => SetProperty(ref _AsciiTheme, value);
   }
   private ThemeFont? _AsciiTheme;
@@ -95,7 +95,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.HighAnsiTheme))]
   public ThemeFont? HighAnsiTheme
   {
-    get => GetProperty(ref _HighAnsiTheme, GetBackstageObject()?.HighAnsiTheme);
+    get => GetProperty(ref _HighAnsiTheme);
     set => SetProperty(ref _HighAnsiTheme, value);
   }
   private ThemeFont? _HighAnsiTheme;
@@ -107,7 +107,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.EastAsiaTheme))]
   public ThemeFont? EastAsiaTheme
   {
-    get => GetProperty(ref _EastAsiaTheme, GetBackstageObject()?.EastAsiaTheme);
+    get => GetProperty(ref _EastAsiaTheme);
     set => SetProperty(ref _EastAsiaTheme, value);
   }
   private ThemeFont? _EastAsiaTheme;
@@ -119,7 +119,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.ComplexScriptTheme))]
   public ThemeFont? ComplexScriptTheme
   {
-    get => GetProperty(ref _ComplexScriptTheme, GetBackstageObject()?.ComplexScriptTheme);
+    get => GetProperty(ref _ComplexScriptTheme);
     set => SetProperty(ref _ComplexScriptTheme, value);
   }
   private ThemeFont? _ComplexScriptTheme;

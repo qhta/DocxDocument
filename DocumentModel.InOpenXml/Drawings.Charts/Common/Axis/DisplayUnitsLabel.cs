@@ -24,7 +24,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.Layout))]
  public Layout? Layout
  {
-   get => GetProperty(ref _Layout, GetBackstageObject()?.Layout);
+   get => GetProperty(ref _Layout);
    set => SetProperty(ref _Layout, value);
  }
  private Layout? _Layout;
@@ -36,7 +36,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.ChartText))]
  public ChartText? ChartText
  {
-   get => GetProperty(ref _ChartText, GetBackstageObject()?.ChartText);
+   get => GetProperty(ref _ChartText);
    set => SetProperty(ref _ChartText, value);
  }
  private ChartText? _ChartText;
@@ -48,7 +48,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.ChartShapeProperties))]
  public ChartShapeProperties? ChartShapeProperties
  {
-   get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+   get => GetProperty(ref _ChartShapeProperties);
    set => SetProperty(ref _ChartShapeProperties, value);
  }
  private ChartShapeProperties? _ChartShapeProperties;
@@ -60,7 +60,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.TextProperties))]
  public TextProperties? TextProperties
  {
-   get => GetProperty(ref _TextProperties, GetBackstageObject()?.TextProperties);
+   get => GetProperty(ref _TextProperties);
    set => SetProperty(ref _TextProperties, value);
  }
  private TextProperties? _TextProperties;

@@ -69,7 +69,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.EffectContainer))]
  public EffectContainer? EffectContainer
  {
-   get => GetElement(ref _EffectContainer, GetBackstageObject(), typeof(DXD.EffectContainer));
+   get => GetProperty(ref _EffectContainer);
    set => SetProperty(ref _EffectContainer, value);
  }
  private EffectContainer? _EffectContainer;
@@ -81,7 +81,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Effect))]
  public Effect? Effect
  {
-   get => GetElement(ref _Effect, GetBackstageObject(), typeof(DXD.Effect));
+   get => GetProperty(ref _Effect);
    set => SetProperty(ref _Effect, value);
  }
  private Effect? _Effect;
@@ -93,7 +93,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaBiLevel))]
  public AlphaBiLevel? AlphaBiLevel
  {
-   get => GetElement(ref _AlphaBiLevel, GetBackstageObject(), typeof(DXD.AlphaBiLevel));
+   get => GetProperty(ref _AlphaBiLevel);
    set => SetProperty(ref _AlphaBiLevel, value);
  }
  private AlphaBiLevel? _AlphaBiLevel;
@@ -105,7 +105,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaCeiling))]
  public bool? AlphaCeiling
  {
-   get => GetElement(ref _AlphaCeiling, GetBackstageObject(), typeof(DXD.AlphaCeiling));
+   get => GetProperty(ref _AlphaCeiling);
    set => SetProperty(ref _AlphaCeiling, value);
  }
  private bool? _AlphaCeiling;
@@ -117,7 +117,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaFloor))]
  public bool? AlphaFloor
  {
-   get => GetElement(ref _AlphaFloor, GetBackstageObject(), typeof(DXD.AlphaFloor));
+   get => GetProperty(ref _AlphaFloor);
    set => SetProperty(ref _AlphaFloor, value);
  }
  private bool? _AlphaFloor;
@@ -129,7 +129,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaInverse))]
  public AlphaInverse? AlphaInverse
  {
-   get => GetElement(ref _AlphaInverse, GetBackstageObject(), typeof(DXD.AlphaInverse));
+   get => GetProperty(ref _AlphaInverse);
    set => SetProperty(ref _AlphaInverse, value);
  }
  private AlphaInverse? _AlphaInverse;
@@ -141,7 +141,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaModulationEffect))]
  public AlphaModulationEffect? AlphaModulationEffect
  {
-   get => GetElement(ref _AlphaModulationEffect, GetBackstageObject(), typeof(DXD.AlphaModulationEffect));
+   get => GetProperty(ref _AlphaModulationEffect);
    set => SetProperty(ref _AlphaModulationEffect, value);
  }
  private AlphaModulationEffect? _AlphaModulationEffect;
@@ -153,7 +153,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaModulationFixed))]
  public AlphaModulationFixed? AlphaModulationFixed
  {
-   get => GetElement(ref _AlphaModulationFixed, GetBackstageObject(), typeof(DXD.AlphaModulationFixed));
+   get => GetProperty(ref _AlphaModulationFixed);
    set => SetProperty(ref _AlphaModulationFixed, value);
  }
  private AlphaModulationFixed? _AlphaModulationFixed;
@@ -165,7 +165,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaOutset))]
  public AlphaOutset? AlphaOutset
  {
-   get => GetElement(ref _AlphaOutset, GetBackstageObject(), typeof(DXD.AlphaOutset));
+   get => GetProperty(ref _AlphaOutset);
    set => SetProperty(ref _AlphaOutset, value);
  }
  private AlphaOutset? _AlphaOutset;
@@ -177,7 +177,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.AlphaReplace))]
  public AlphaReplace? AlphaReplace
  {
-   get => GetElement(ref _AlphaReplace, GetBackstageObject(), typeof(DXD.AlphaReplace));
+   get => GetProperty(ref _AlphaReplace);
    set => SetProperty(ref _AlphaReplace, value);
  }
  private AlphaReplace? _AlphaReplace;
@@ -189,7 +189,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.BiLevel))]
  public BiLevel? BiLevel
  {
-   get => GetElement(ref _BiLevel, GetBackstageObject(), typeof(DXD.BiLevel));
+   get => GetProperty(ref _BiLevel);
    set => SetProperty(ref _BiLevel, value);
  }
  private BiLevel? _BiLevel;
@@ -201,7 +201,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Blend))]
  public Blend? Blend
  {
-   get => GetElement(ref _Blend, GetBackstageObject(), typeof(DXD.Blend));
+   get => GetProperty(ref _Blend);
    set => SetProperty(ref _Blend, value);
  }
  private Blend? _Blend;
@@ -213,7 +213,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Blur))]
  public Blur? Blur
  {
-   get => GetElement(ref _Blur, GetBackstageObject(), typeof(DXD.Blur));
+   get => GetProperty(ref _Blur);
    set => SetProperty(ref _Blur, value);
  }
  private Blur? _Blur;
@@ -225,7 +225,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.ColorChange))]
  public ColorChange? ColorChange
  {
-   get => GetElement(ref _ColorChange, GetBackstageObject(), typeof(DXD.ColorChange));
+   get => GetProperty(ref _ColorChange);
    set => SetProperty(ref _ColorChange, value);
  }
  private ColorChange? _ColorChange;
@@ -237,7 +237,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.ColorReplacement))]
  public ColorReplacement? ColorReplacement
  {
-   get => GetElement(ref _ColorReplacement, GetBackstageObject(), typeof(DXD.ColorReplacement));
+   get => GetProperty(ref _ColorReplacement);
    set => SetProperty(ref _ColorReplacement, value);
  }
  private ColorReplacement? _ColorReplacement;
@@ -249,7 +249,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Duotone))]
  public Duotone? Duotone
  {
-   get => GetElement(ref _Duotone, GetBackstageObject(), typeof(DXD.Duotone));
+   get => GetProperty(ref _Duotone);
    set => SetProperty(ref _Duotone, value);
  }
  private Duotone? _Duotone;
@@ -261,7 +261,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.FillOverlay))]
  public FillOverlay? FillOverlay
  {
-   get => GetElement(ref _FillOverlay, GetBackstageObject(), typeof(DXD.FillOverlay));
+   get => GetProperty(ref _FillOverlay);
    set => SetProperty(ref _FillOverlay, value);
  }
  private FillOverlay? _FillOverlay;
@@ -273,7 +273,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Glow))]
  public Glow? Glow
  {
-   get => GetElement(ref _Glow, GetBackstageObject(), typeof(DXD.Glow));
+   get => GetProperty(ref _Glow);
    set => SetProperty(ref _Glow, value);
  }
  private Glow? _Glow;
@@ -285,7 +285,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Grayscale))]
  public Boolean? Grayscale
  {
-   get => GetElement(ref _Grayscale, GetBackstageObject(), typeof(DXD.Grayscale));
+   get => GetProperty(ref _Grayscale);
    set => SetProperty(ref _Grayscale, value);
  }
  private Boolean? _Grayscale;
@@ -297,7 +297,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Hsl))]
  public Hsl? Hsl
  {
-   get => GetElement(ref _Hsl, GetBackstageObject(), typeof(DXD.Hsl));
+   get => GetProperty(ref _Hsl);
    set => SetProperty(ref _Hsl, value);
  }
  private Hsl? _Hsl;
@@ -309,7 +309,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.InnerShadow))]
  public InnerShadow? InnerShadow
  {
-   get => GetElement(ref _InnerShadow, GetBackstageObject(), typeof(DXD.InnerShadow));
+   get => GetProperty(ref _InnerShadow);
    set => SetProperty(ref _InnerShadow, value);
  }
  private InnerShadow? _InnerShadow;
@@ -321,7 +321,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.LuminanceEffect))]
  public LuminanceEffect? LuminanceEffect
  {
-   get => GetElement(ref _LuminanceEffect, GetBackstageObject(), typeof(DXD.LuminanceEffect));
+   get => GetProperty(ref _LuminanceEffect);
    set => SetProperty(ref _LuminanceEffect, value);
  }
  private LuminanceEffect? _LuminanceEffect;
@@ -333,7 +333,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.OuterShadow))]
  public OuterShadow? OuterShadow
  {
-   get => GetElement(ref _OuterShadow, GetBackstageObject(), typeof(DXD.OuterShadow));
+   get => GetProperty(ref _OuterShadow);
    set => SetProperty(ref _OuterShadow, value);
  }
  private OuterShadow? _OuterShadow;
@@ -345,7 +345,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.PresetShadow))]
  public PresetShadow? PresetShadow
  {
-   get => GetElement(ref _PresetShadow, GetBackstageObject(), typeof(DXD.PresetShadow));
+   get => GetProperty(ref _PresetShadow);
    set => SetProperty(ref _PresetShadow, value);
  }
  private PresetShadow? _PresetShadow;
@@ -357,7 +357,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.Reflection))]
  public Reflection? Reflection
  {
-   get => GetElement(ref _Reflection, GetBackstageObject(), typeof(DXD.Reflection));
+   get => GetProperty(ref _Reflection);
    set => SetProperty(ref _Reflection, value);
  }
  private Reflection? _Reflection;
@@ -369,7 +369,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.RelativeOffset))]
  public RelativeOffset? RelativeOffset
  {
-   get => GetElement(ref _RelativeOffset, GetBackstageObject(), typeof(DXD.RelativeOffset));
+   get => GetProperty(ref _RelativeOffset);
    set => SetProperty(ref _RelativeOffset, value);
  }
  private RelativeOffset? _RelativeOffset;
@@ -381,7 +381,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.SoftEdge))]
  public SoftEdge? SoftEdge
  {
-   get => GetElement(ref _SoftEdge, GetBackstageObject(), typeof(DXD.SoftEdge));
+   get => GetProperty(ref _SoftEdge);
    set => SetProperty(ref _SoftEdge, value);
  }
  private SoftEdge? _SoftEdge;
@@ -393,7 +393,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.TintEffect))]
  public TintEffect? TintEffect
  {
-   get => GetElement(ref _TintEffect, GetBackstageObject(), typeof(DXD.TintEffect));
+   get => GetProperty(ref _TintEffect);
    set => SetProperty(ref _TintEffect, value);
  }
  private TintEffect? _TintEffect;
@@ -405,7 +405,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  [OpenXmlElement(typeof(DXD.TransformEffect))]
  public TransformEffect? TransformEffect
  {
-   get => GetElement(ref _TransformEffect, GetBackstageObject(), typeof(DXD.TransformEffect));
+   get => GetProperty(ref _TransformEffect);
    set => SetProperty(ref _TransformEffect, value);
  }
  private TransformEffect? _TransformEffect;

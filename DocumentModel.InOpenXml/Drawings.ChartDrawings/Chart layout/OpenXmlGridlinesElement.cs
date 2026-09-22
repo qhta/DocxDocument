@@ -21,7 +21,7 @@ public partial class OpenXmlGridlinesElement: ModelElement<DXO16DCD.OpenXmlGridl
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlGridlinesElement.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -33,7 +33,7 @@ public partial class OpenXmlGridlinesElement: ModelElement<DXO16DCD.OpenXmlGridl
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlGridlinesElement.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

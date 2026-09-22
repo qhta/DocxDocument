@@ -18,7 +18,7 @@ public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
   [OpenXmlProperty(nameof(DXW.DocumentVariable.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -31,7 +31,7 @@ public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
   [OpenXmlProperty(nameof(DXW.DocumentVariable.Val))]
   public string? Value
   {
-    get => GetProperty(ref _value, GetBackstageObject()?.Val);
+    get => GetProperty(ref _value);
     set => SetProperty(ref _value, value);
   }
   private string? _value;

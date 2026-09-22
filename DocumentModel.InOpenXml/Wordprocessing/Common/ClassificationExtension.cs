@@ -13,7 +13,7 @@ public class ClassificationExtension : ModelElement<DXO21MLMD.ClassificationExte
   /// </summary>
   public UriString? Uri
   {
-    get => GetProperty(ref _Uri, GetBackstageObject()?.Uri);
+    get => GetProperty(ref _Uri);
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;

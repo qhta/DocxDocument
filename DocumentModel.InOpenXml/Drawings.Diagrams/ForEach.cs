@@ -32,7 +32,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -44,7 +44,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Reference))]
   public string? Reference
   {
-    get => GetProperty(ref _Reference, GetBackstageObject()?.Reference);
+    get => GetProperty(ref _Reference);
     set => SetProperty(ref _Reference, value);
   }
   private string? _Reference;
@@ -56,7 +56,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Axis))]
   public AxisType? Axis
   {
-    get => GetProperty(ref _Axis, GetBackstageObject()?.Axis);
+    get => GetProperty(ref _Axis);
     set => SetProperty(ref _Axis, value);
   }
   private AxisType? _Axis;
@@ -68,7 +68,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.PointType))]
   public ElementType? PointType
   {
-    get => GetProperty(ref _PointType, GetBackstageObject()?.PointType);
+    get => GetProperty(ref _PointType);
     set => SetProperty(ref _PointType, value);
   }
   private ElementType? _PointType;
@@ -80,7 +80,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.HideLastTrans))]
   public Boolean? HideLastTrans
   {
-    get => GetProperty(ref _HideLastTrans, GetBackstageObject()?.HideLastTrans);
+    get => GetProperty(ref _HideLastTrans);
     set => SetProperty(ref _HideLastTrans, value);
   }
   private Boolean? _HideLastTrans;
@@ -92,7 +92,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Start))]
   public Int32? Start
   {
-    get => GetProperty(ref _Start, GetBackstageObject()?.Start);
+    get => GetProperty(ref _Start);
     set => SetProperty(ref _Start, value);
   }
   private Int32? _Start;
@@ -104,7 +104,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Count))]
   public UInt32? Count
   {
-    get => GetProperty(ref _Count, GetBackstageObject()?.Count);
+    get => GetProperty(ref _Count);
     set => SetProperty(ref _Count, value);
   }
   private UInt32? _Count;
@@ -116,7 +116,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Step))]
   public Int32? Step
   {
-    get => GetProperty(ref _Step, GetBackstageObject()?.Step);
+    get => GetProperty(ref _Step);
     set => SetProperty(ref _Step, value);
   }
   private Int32? _Step;
@@ -128,7 +128,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
-    get => GetElement(ref _Algorithm, GetBackstageObject(), typeof(DXDD.Algorithm));
+    get => GetProperty(ref _Algorithm);
     set => SetProperty(ref _Algorithm, value);
   }
   private Algorithm? _Algorithm;
@@ -140,7 +140,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
-    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXDD.Shape));
+    get => GetProperty(ref _Shape);
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -152,7 +152,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
-    get => GetElement(ref _PresentationOf, GetBackstageObject(), typeof(DXDD.PresentationOf));
+    get => GetProperty(ref _PresentationOf);
     set => SetProperty(ref _PresentationOf, value);
   }
   private PresentationOf? _PresentationOf;
@@ -164,7 +164,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
-    get => GetElement(ref _Constraints, GetBackstageObject(), typeof(DXDD.Constraints));
+    get => GetProperty(ref _Constraints);
     set => SetProperty(ref _Constraints, value);
   }
   private Constraints? _Constraints;
@@ -176,7 +176,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
-    get => GetElement(ref _RuleList, GetBackstageObject(), typeof(DXDD.RuleList));
+    get => GetProperty(ref _RuleList);
     set => SetProperty(ref _RuleList, value);
   }
   private RuleList? _RuleList;
@@ -188,7 +188,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ChildForEach
   {
-    get => GetElement(ref _ChildForEach, GetBackstageObject(), typeof(DXDD.ForEach));
+    get => GetProperty(ref _ChildForEach);
     set => SetProperty(ref _ChildForEach, value);
   }
   private ForEach? _ChildForEach;
@@ -200,7 +200,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
-    get => GetElement(ref _LayoutNode, GetBackstageObject(), typeof(DXDD.LayoutNode));
+    get => GetProperty(ref _LayoutNode);
     set => SetProperty(ref _LayoutNode, value);
   }
   private LayoutNode? _LayoutNode;
@@ -212,7 +212,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
-    get => GetElement(ref _Choose, GetBackstageObject(), typeof(DXDD.Choose));
+    get => GetProperty(ref _Choose);
     set => SetProperty(ref _Choose, value);
   }
   private Choose? _Choose;
@@ -224,7 +224,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDD.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

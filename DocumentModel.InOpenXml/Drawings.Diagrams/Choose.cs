@@ -26,7 +26,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   [OpenXmlProperty(nameof(DXDD.Choose.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -38,7 +38,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   [OpenXmlElement(typeof(DXDD.DiagramChooseIf))]
   public DiagramChooseIf? DiagramChooseIf
   {
-    get => GetElement(ref _DiagramChooseIf, GetBackstageObject(), typeof(DXDD.DiagramChooseIf));
+    get => GetProperty(ref _DiagramChooseIf);
     set => SetProperty(ref _DiagramChooseIf, value);
   }
   private DiagramChooseIf? _DiagramChooseIf;
@@ -50,7 +50,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   [OpenXmlElement(typeof(DXDD.DiagramChooseElse))]
   public DiagramChooseElse? DiagramChooseElse
   {
-    get => GetElement(ref _DiagramChooseElse, GetBackstageObject(), typeof(DXDD.DiagramChooseElse));
+    get => GetProperty(ref _DiagramChooseElse);
     set => SetProperty(ref _DiagramChooseElse, value);
   }
   private DiagramChooseElse? _DiagramChooseElse;

@@ -16,7 +16,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -28,7 +28,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Type))]
   public string? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private string? _Type;
@@ -40,7 +40,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.AppReference))]
   public string? AppReference
   {
-    get => GetProperty(ref _AppReference, GetBackstageObject()?.AppReference);
+    get => GetProperty(ref _AppReference);
     set => SetProperty(ref _AppReference, value);
   }
   private string? _AppReference;
@@ -52,7 +52,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.OfficeArtExtensionList))]
   public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

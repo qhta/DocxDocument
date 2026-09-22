@@ -23,7 +23,7 @@ public partial class CubicBezierCurveTo : ModelElementWithItems<DXD.CubicBezierC
  //[OpenXmlElementCollection(typeof(DXD.Point))]
  //public AdjustPoints? Points
  //{
- //  get => GetElement(ref _Points, GetBackstageObject(), typeof(DXD.AdjustPoint2DType));
+ //  get => GetProperty(ref _Points);
  //  set => SetProperty(ref _Points, value);
  //}
  //private AdjustPoints? _Points;

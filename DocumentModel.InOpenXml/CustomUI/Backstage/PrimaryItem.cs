@@ -32,7 +32,7 @@ public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
   [OpenXmlProperty(nameof(DXO10CUI.PrimaryItem.BackstageRegularButton))]
   public BackstageRegularButton? BackstageRegularButton
   {
-    get => GetProperty(ref _BackstageRegularButton, GetBackstageObject()?.BackstageRegularButton);
+    get => GetProperty(ref _BackstageRegularButton);
     set => SetProperty(ref _BackstageRegularButton, value);
   }
   private BackstageRegularButton? _BackstageRegularButton;
@@ -44,7 +44,7 @@ public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
   [OpenXmlProperty(nameof(DXO10CUI.PrimaryItem.BackstagePrimaryMenu))]
   public BackstagePrimaryMenu? BackstagePrimaryMenu
   {
-    get => GetProperty(ref _BackstagePrimaryMenu, GetBackstageObject()?.BackstagePrimaryMenu);
+    get => GetProperty(ref _BackstagePrimaryMenu);
     set => SetProperty(ref _BackstagePrimaryMenu, value);
   }
   private BackstagePrimaryMenu? _BackstagePrimaryMenu;

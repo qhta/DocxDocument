@@ -39,7 +39,7 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   [OpenXmlProperty(nameof(DXD.Blip.Embed))]
   public string? Embed
   {
-    get => GetProperty(ref _Embed, GetBackstageObject()?.Embed);
+    get => GetProperty(ref _Embed);
     set => SetProperty(ref _Embed, value);
   }
   private string? _Embed;
@@ -51,7 +51,7 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   [OpenXmlProperty(nameof(DXD.Blip.Link))]
   public string? Link
   {
-    get => GetProperty(ref _Link, GetBackstageObject()?.Link);
+    get => GetProperty(ref _Link);
     set => SetProperty(ref _Link, value);
   }
   private string? _Link;
@@ -63,7 +63,7 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   [OpenXmlProperty(nameof(DXD.Blip.CompressionState))]
   public BlipCompression? CompressionState
   {
-    get => GetProperty(ref _CompressionState, GetBackstageObject()?.CompressionState);
+    get => GetProperty(ref _CompressionState);
     set => SetProperty(ref _CompressionState, value);
   }
   private BlipCompression? _CompressionState;
@@ -75,7 +75,7 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   [OpenXmlElement(typeof(DXD.BlipExtensionList))]
   public BlipExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.BlipExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private BlipExtensionList? _ExtensionList;

@@ -22,7 +22,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlProperty(nameof(DXDC.DoughnutChart.VaryColors))]
  public bool? VaryColors
  {
-   get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
+   get => GetProperty(ref _VaryColors);
    set => SetProperty(ref _VaryColors, value);
  }
  private bool? _VaryColors;
@@ -34,7 +34,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
  public PieChartSeriesList? PieChartSeries
  {
-   get => GetElement(ref _PieChartSeries, GetBackstageObject(), typeof(DXDC.PieChartSeries));
+   get => GetProperty(ref _PieChartSeries);
    set => SetProperty(ref _PieChartSeries, value);
  }
  private PieChartSeriesList? _PieChartSeries;
@@ -46,7 +46,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
  public DataLabels? DataLabels
  {
-   get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
+   get => GetProperty(ref _DataLabels);
    set => SetProperty(ref _DataLabels, value);
  }
  private DataLabels? _DataLabels;
@@ -58,7 +58,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlElement(typeof(DXDC.FirstSliceAngle))]
  public UInt16? FirstSliceAngle
  {
-   get => GetElement(ref _FirstSliceAngle, GetBackstageObject(), typeof(DXDC.FirstSliceAngle));
+   get => GetProperty(ref _FirstSliceAngle);
    set => SetProperty(ref _FirstSliceAngle, value);
  }
  private UInt16? _FirstSliceAngle;
@@ -70,7 +70,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlElement(typeof(DXDC.HoleSize))]
  public Byte? HoleSize
  {
-   get => GetElement(ref _HoleSize, GetBackstageObject(), typeof(DXDC.HoleSize));
+   get => GetProperty(ref _HoleSize);
    set => SetProperty(ref _HoleSize, value);
  }
  private Byte? _HoleSize;
@@ -82,7 +82,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
  public IExtensionList? ExtensionList
  {
-   get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
+   get => GetProperty(ref _ExtensionList);
    set => SetProperty(ref _ExtensionList, value);
  }
  private IExtensionList? _ExtensionList;

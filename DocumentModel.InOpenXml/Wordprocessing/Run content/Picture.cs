@@ -37,7 +37,7 @@ public class Picture: ModelElementWithItems<DXW.Picture>
   [OpenXmlProperty("AnchorId")]
   public HexBinary? AnchorId
   {
-    get => GetProperty(ref _AnchorId, GetBackstageObject()?.AnchorId);
+    get => GetProperty(ref _AnchorId);
     set => SetProperty(ref _AnchorId, value);
   }
   private HexBinary? _AnchorId;

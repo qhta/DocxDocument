@@ -18,7 +18,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.TopBorder))]
   public Border<DXW.TopBorder>? TopBorder
   {
-    get => GetProperty(ref _TopBorder, GetBackstageObject(nameof(TopBorder))?.TopBorder);
+    get => GetProperty(ref _TopBorder);
     set => SetProperty(ref _TopBorder, value);
   }
   private Border<DXW.TopBorder>? _TopBorder;
@@ -30,7 +30,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.LeftBorder))]
   public Border<DXW.LeftBorder>? LeftBorder
   {
-    get => GetProperty(ref _LeftBorder, GetBackstageObject(nameof(LeftBorder))?.LeftBorder);
+    get => GetProperty(ref _LeftBorder);
     set => SetProperty(ref _LeftBorder, value);
   }
   private Border<DXW.LeftBorder>? _LeftBorder;
@@ -42,7 +42,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BottomBorder))]
   public Border<DXW.BottomBorder>? BottomBorder
   {
-    get => GetProperty(ref _BottomBorder, GetBackstageObject(nameof(BottomBorder))?.BottomBorder);
+    get => GetProperty(ref _BottomBorder);
     set => SetProperty(ref _BottomBorder, value);
   }
   private Border<DXW.BottomBorder>? _BottomBorder;
@@ -54,7 +54,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.RightBorder))]
   public Border<DXW.RightBorder>? RightBorder
   {
-    get => GetProperty(ref _RightBorder, GetBackstageObject(nameof(RightBorder))?.RightBorder);
+    get => GetProperty(ref _RightBorder);
     set => SetProperty(ref _RightBorder, value);
   }
   private Border<DXW.RightBorder>? _RightBorder;
@@ -66,7 +66,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BetweenBorder))]
   public Border<DXW.BetweenBorder>? BetweenBorder
   {
-    get => GetProperty(ref _BetweenBorder, GetBackstageObject(nameof(BetweenBorder))?.BetweenBorder);
+    get => GetProperty(ref _BetweenBorder);
     set => SetProperty(ref _BetweenBorder, value);
   }
   private Border<DXW.BetweenBorder>? _BetweenBorder;
@@ -78,7 +78,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BarBorder))]
   public Border<DXW.BarBorder>? BarBorder
   {
-    get => GetProperty(ref _BarBorder, GetBackstageObject(nameof(BarBorder))?.BarBorder);
+    get => GetProperty(ref _BarBorder);
     set => SetProperty(ref _BarBorder, value);
   }
   private Border<DXW.BarBorder>? _BarBorder;

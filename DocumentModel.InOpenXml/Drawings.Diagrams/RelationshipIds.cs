@@ -17,7 +17,7 @@ public class RelationshipIds: ModelElement<DXDD.RelationshipIds>
   [OpenXmlProperty(nameof(DXDD.RelationshipIds.DataPart))]
   public string? DataPart 
   {
-    get => GetProperty(ref _DataPart, GetBackstageObject()?.DataPart);
+    get => GetProperty(ref _DataPart);
     set => SetProperty(ref _DataPart, value);
   }
   private string? _DataPart;
@@ -29,7 +29,7 @@ public class RelationshipIds: ModelElement<DXDD.RelationshipIds>
   [OpenXmlProperty(nameof(DXDD.RelationshipIds.LayoutPart))]
   public string? LayoutPart 
   {
-    get => GetProperty(ref _LayoutPart, GetBackstageObject()?.LayoutPart);
+    get => GetProperty(ref _LayoutPart);
     set => SetProperty(ref _LayoutPart, value);
   }
   private string? _LayoutPart;
@@ -44,7 +44,7 @@ public class RelationshipIds: ModelElement<DXDD.RelationshipIds>
   [OpenXmlProperty(nameof(DXDD.RelationshipIds.StylePart))]
   public string? StylePart 
   {
-    get => GetProperty(ref _StylePart, GetBackstageObject()?.StylePart);
+    get => GetProperty(ref _StylePart);
     set => SetProperty(ref _StylePart, value);
   }
   private string? _StylePart;
@@ -56,7 +56,7 @@ public class RelationshipIds: ModelElement<DXDD.RelationshipIds>
   [OpenXmlProperty(nameof(DXDD.RelationshipIds.ColorPart))]
   public string? ColorPart 
   {
-    get => GetProperty(ref _ColorPart, GetBackstageObject()?.ColorPart);
+    get => GetProperty(ref _ColorPart);
     set => SetProperty(ref _ColorPart, value);
   }
   private string? _ColorPart;

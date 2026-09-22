@@ -23,7 +23,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   [OpenXmlProperty(nameof(DXM.BarProperties.Position))]
   public VerticalJustification? Position
   {
-    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
+    get => GetProperty(ref _Position);
     set => SetProperty(ref _Position, value);
   }
   private VerticalJustification? _Position;
@@ -35,7 +35,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   [OpenXmlProperty(nameof(DXM.BarProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

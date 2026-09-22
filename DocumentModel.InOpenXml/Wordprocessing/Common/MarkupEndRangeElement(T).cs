@@ -15,7 +15,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;

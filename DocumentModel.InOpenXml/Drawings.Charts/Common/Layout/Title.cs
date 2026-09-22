@@ -29,7 +29,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ChartText))]
   public ChartText? ChartText
   {
-    get => GetProperty(ref _ChartText, GetBackstageObject()?.ChartText);
+    get => GetProperty(ref _ChartText);
     set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;
@@ -41,7 +41,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.Layout))]
   public Layout? Layout
   {
-    get => GetProperty(ref _Layout, GetBackstageObject()?.Layout);
+    get => GetProperty(ref _Layout);
     set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
@@ -53,7 +53,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.Overlay))]
   public bool? Overlay
   {
-    get => GetProperty(ref _Overlay, GetBackstageObject()?.Overlay);
+    get => GetProperty(ref _Overlay);
     set => SetProperty(ref _Overlay, value);
   }
   private bool? _Overlay;
@@ -65,7 +65,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+    get => GetProperty(ref _ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -77,7 +77,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetProperty(ref _TextProperties, GetBackstageObject()?.TextProperties);
+    get => GetProperty(ref _TextProperties);
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -89,7 +89,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

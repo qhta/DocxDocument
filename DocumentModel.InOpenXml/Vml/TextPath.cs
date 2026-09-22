@@ -26,7 +26,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -38,7 +38,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
+    get => GetProperty(ref _Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -50,7 +50,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.On))]
   public bool? On
   {
-    get => GetProperty(ref _On, GetBackstageObject()?.On);
+    get => GetProperty(ref _On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -62,7 +62,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.FitShape))]
   public bool? FitShape
   {
-    get => GetProperty(ref _FitShape, GetBackstageObject()?.FitShape);
+    get => GetProperty(ref _FitShape);
     set => SetProperty(ref _FitShape, value);
   }
   private bool? _FitShape;
@@ -74,7 +74,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.FitPath))]
   public bool? FitPath
   {
-    get => GetProperty(ref _FitPath, GetBackstageObject()?.FitPath);
+    get => GetProperty(ref _FitPath);
     set => SetProperty(ref _FitPath, value);
   }
   private bool? _FitPath;
@@ -86,7 +86,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Trim))]
   public bool? Trim
   {
-    get => GetProperty(ref _Trim, GetBackstageObject()?.Trim);
+    get => GetProperty(ref _Trim);
     set => SetProperty(ref _Trim, value);
   }
   private bool? _Trim;
@@ -98,7 +98,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.XScale))]
   public bool? XScale
   {
-    get => GetProperty(ref _XScale, GetBackstageObject()?.XScale);
+    get => GetProperty(ref _XScale);
     set => SetProperty(ref _XScale, value);
   }
   private bool? _XScale;
@@ -110,7 +110,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.String))]
   public string? String
   {
-    get => GetProperty(ref _String, GetBackstageObject()?.String);
+    get => GetProperty(ref _String);
     set => SetProperty(ref _String, value);
   }
   private string? _String;

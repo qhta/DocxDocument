@@ -22,7 +22,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.RadialAdjustmentGuide))]
   public string? RadialAdjustmentGuide
   {
-    get => GetProperty(ref _RadialAdjustmentGuide, GetBackstageObject()?.RadialAdjustmentGuide);
+    get => GetProperty(ref _RadialAdjustmentGuide);
     set => SetProperty(ref _RadialAdjustmentGuide, value);
   }
   private string? _RadialAdjustmentGuide;
@@ -34,7 +34,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MinRadial))]
   public string? MinRadial
   {
-    get => GetProperty(ref _MinRadial, GetBackstageObject()?.MinRadial);
+    get => GetProperty(ref _MinRadial);
     set => SetProperty(ref _MinRadial, value);
   }
   private string? _MinRadial;
@@ -46,7 +46,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MaxRadial))]
   public string? MaxRadial
   {
-    get => GetProperty(ref _MaxRadial, GetBackstageObject()?.MaxRadial);
+    get => GetProperty(ref _MaxRadial);
     set => SetProperty(ref _MaxRadial, value);
   }
   private string? _MaxRadial;
@@ -58,7 +58,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.AngleAdjustmentGuide))]
   public string? AngleAdjustmentGuide
   {
-    get => GetProperty(ref _AngleAdjustmentGuide, GetBackstageObject()?.AngleAdjustmentGuide);
+    get => GetProperty(ref _AngleAdjustmentGuide);
     set => SetProperty(ref _AngleAdjustmentGuide, value);
   }
   private string? _AngleAdjustmentGuide;
@@ -70,7 +70,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MinAngle))]
   public string? MinAngle
   {
-    get => GetProperty(ref _MinAngle, GetBackstageObject()?.MinAngle);
+    get => GetProperty(ref _MinAngle);
     set => SetProperty(ref _MinAngle, value);
   }
   private string? _MinAngle;
@@ -82,7 +82,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MaxAngle))]
   public string? MaxAngle
   {
-    get => GetProperty(ref _MaxAngle, GetBackstageObject()?.MaxAngle);
+    get => GetProperty(ref _MaxAngle);
     set => SetProperty(ref _MaxAngle, value);
   }
   private string? _MaxAngle;
@@ -94,7 +94,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.Position))]
   public Point? Position
   {
-    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
+    get => GetProperty(ref _Position);
     set => SetProperty(ref _Position, value);
   }
   private Point? _Position;

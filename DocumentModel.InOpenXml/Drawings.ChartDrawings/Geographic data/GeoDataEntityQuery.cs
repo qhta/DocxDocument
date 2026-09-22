@@ -37,7 +37,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetProperty(ref _EntityType, GetBackstageObject()?.EntityType);
+    get => GetProperty(ref _EntityType);
     set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;
@@ -49,7 +49,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQuery.EntityId))]
   public string? EntityId
   {
-    get => GetProperty(ref _EntityId, GetBackstageObject()?.EntityId);
+    get => GetProperty(ref _EntityId);
     set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;

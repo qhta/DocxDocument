@@ -43,7 +43,7 @@ public partial class GradientFill : Fill<DXD.GradientFill>
   [OpenXmlProperty(nameof(DXD.GradientFill.Flip))]
   public TileFlip? Flip
   {
-    get => GetProperty(ref _Flip, GetBackstageObject(), "Flip");
+    get => GetProperty(ref _Flip);
     set => SetProperty(ref _Flip, value);
   }
   private TileFlip? _Flip;
@@ -55,7 +55,7 @@ public partial class GradientFill : Fill<DXD.GradientFill>
   [OpenXmlProperty(nameof(DXD.GradientFill.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => GetProperty(ref _RotateWithShape, GetBackstageObject(), "RotateWithShape");
+    get => GetProperty(ref _RotateWithShape);
     set => SetProperty(ref _RotateWithShape, value);
   }
   private bool? _RotateWithShape;
@@ -67,7 +67,7 @@ public partial class GradientFill : Fill<DXD.GradientFill>
   [OpenXmlProperty(nameof(DXD.GradientFill.GradientStopList))]
   public GradientStopList? GradientStopList
   {
-    get => GetProperty(ref _GradientStopList, GetBackstageObject(), "GradientStopList");
+    get => GetProperty(ref _GradientStopList);
     set => SetProperty(ref _GradientStopList, value);
   }
   private GradientStopList? _GradientStopList;
@@ -79,7 +79,7 @@ public partial class GradientFill : Fill<DXD.GradientFill>
   [OpenXmlElement(typeof(DXD.TileRectangle))]
   public TileRectangle? TileRectangle
   {
-    get => GetElement(ref _TileRectangle, GetBackstageObject(), typeof(DXD.TileRectangle));
+    get => GetProperty(ref _TileRectangle);
     set => SetProperty(ref _TileRectangle, value);
   }
   private TileRectangle? _TileRectangle;
@@ -91,7 +91,7 @@ public partial class GradientFill : Fill<DXD.GradientFill>
   [OpenXmlElement(typeof(DXD.LinearGradientFill))]
   public LinearGradient? LinearGradient
   {
-    get => GetElement(ref _LinearGradient, GetBackstageObject(), typeof(DXD.LinearGradientFill));
+    get => GetProperty(ref _LinearGradient);
     set => SetProperty(ref _LinearGradient, value);
   }
   private LinearGradient? _LinearGradient;
@@ -103,7 +103,7 @@ public partial class GradientFill : Fill<DXD.GradientFill>
   [OpenXmlElement(typeof(DXD.PathGradientFill))]
   public PathGradient? PathGradient
   {
-    get => GetElement(ref _PathGradient, GetBackstageObject(), typeof(DXD.PathGradientFill));
+    get => GetProperty(ref _PathGradient);
     set => SetProperty(ref _PathGradient, value);
   }
   private PathGradient? _PathGradient;

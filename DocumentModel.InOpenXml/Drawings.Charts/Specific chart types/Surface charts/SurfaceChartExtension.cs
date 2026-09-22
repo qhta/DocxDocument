@@ -20,7 +20,7 @@ public partial class SurfaceChartExtension : Extension<DXDC.SurfaceChartExtensio
   [OpenXmlElement(typeof(DXO13DC.FilteredSurfaceSeries))]
   public FilteredSurfaceSeries? FilteredSurfaceSeries
   {
-    get => GetElement(ref _FilteredSurfaceSeries, GetBackstageObject(), typeof(DXO13DC.FilteredSurfaceSeries));
+    get => GetProperty(ref _FilteredSurfaceSeries);
     set => SetProperty(ref _FilteredSurfaceSeries, value);
   }
   private FilteredSurfaceSeries? _FilteredSurfaceSeries;

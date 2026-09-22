@@ -18,7 +18,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.DropCap))]
   public DropCapLocation? DropCap
   {
-    get => GetProperty(ref _dropCap, GetBackstageObject()?.DropCap);
+    get => GetProperty(ref _dropCap);
     set => SetProperty(ref _dropCap, value);
   }
   private DropCapLocation? _dropCap;
@@ -30,7 +30,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Lines))]
   public Int32? DropCapLines
   {
-    get => GetProperty(ref _dropCapLines, GetBackstageObject()?.Lines);
+    get => GetProperty(ref _dropCapLines);
     set => SetProperty(ref _dropCapLines, value);
   }
   private Int32? _dropCapLines;
@@ -42,7 +42,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Width))]
   public Twips? Width
   {
-    get => GetProperty(ref _Width, GetBackstageObject()?.Width);
+    get => GetProperty(ref _Width);
     set => SetProperty(ref _Width, value);
   }
   private Twips? _Width;
@@ -91,7 +91,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.VerticalSpace))]
   public Twips? VerticalSpace
   {
-    get => GetProperty(ref _VerticalSpace, GetBackstageObject()?.VerticalSpace);
+    get => GetProperty(ref _VerticalSpace);
     set => SetProperty(ref _VerticalSpace, value);
   }
   private Twips? _VerticalSpace;
@@ -103,7 +103,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.HorizontalSpace))]
   public Twips? HorizontalSpace
   {
-    get => GetProperty(ref _HorizontalSpace, GetBackstageObject()?.HorizontalSpace);
+    get => GetProperty(ref _HorizontalSpace);
     set => SetProperty(ref _HorizontalSpace, value);
   }
   private Twips? _HorizontalSpace;
@@ -115,7 +115,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Wrap))]
   public DMW.TextWrapping? Wrap
   {
-    get => GetProperty(ref _Wrap, GetBackstageObject()?.Wrap);
+    get => GetProperty(ref _Wrap);
     set => SetProperty(ref _Wrap, value);
   }
   private DMW.TextWrapping? _Wrap;
@@ -127,7 +127,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.HorizontalPosition))]
   public HorizontalAnchor? HorizontalPosition
   {
-    get => GetProperty(ref _HorizontalPosition, GetBackstageObject()?.HorizontalPosition);
+    get => GetProperty(ref _HorizontalPosition);
     set => SetProperty(ref _HorizontalPosition, value);
   }
   private HorizontalAnchor? _HorizontalPosition;
@@ -139,7 +139,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.VerticalPosition))]
   public VerticalAnchor? VerticalPosition
   {
-    get => GetProperty(ref _VerticalPosition, GetBackstageObject()?.VerticalPosition);
+    get => GetProperty(ref _VerticalPosition);
     set => SetProperty(ref _VerticalPosition, value);
   }
   private VerticalAnchor? _VerticalPosition;
@@ -151,7 +151,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.X))]
   public Twips? X
   {
-    get => GetProperty(ref _X, GetBackstageObject()?.X);
+    get => GetProperty(ref _X);
     set => SetProperty(ref _X, value);
   }
   private Twips? _X;
@@ -163,7 +163,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.XAlign))]
   public HorizontalAlignment? XAlign
   {
-    get => GetProperty(ref _XAlign, GetBackstageObject()?.XAlign);
+    get => GetProperty(ref _XAlign);
     set => SetProperty(ref _XAlign, value);
   }
   private HorizontalAlignment? _XAlign;
@@ -175,7 +175,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Y))]
   public Twips? Y
   {
-    get => GetProperty(ref _Y, GetBackstageObject()?.Y);
+    get => GetProperty(ref _Y);
     set => SetProperty(ref _Y, value);
   }
   private Twips? _Y;
@@ -187,7 +187,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.YAlign))]
   public VerticalAlignment? YAlign
   {
-    get => GetProperty(ref _YAlign, GetBackstageObject()?.YAlign);
+    get => GetProperty(ref _YAlign);
     set => SetProperty(ref _YAlign, value);
   }
   private VerticalAlignment? _YAlign;
@@ -199,7 +199,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.AnchorLock))]
   public bool? AnchorLock
   {
-    get => GetProperty(ref _AnchorLock, GetBackstageObject()?.AnchorLock);
+    get => GetProperty(ref _AnchorLock);
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;

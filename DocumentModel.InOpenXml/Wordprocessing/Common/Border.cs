@@ -100,7 +100,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   [OpenXmlProperty(nameof(DXW.BorderType.Color))]
   public DMW.WordColor? Color
   {
-    get => GetProperty(ref _Color, GetBackstageObject()?.Color);
+    get => GetProperty(ref _Color);
     set => SetProperty(ref _Color, value);
   }
   private DMW.WordColor? _Color;
@@ -112,7 +112,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   [OpenXmlProperty(nameof(DXW.BorderType.Size))]
   public Twips? Width
   {
-    get => GetProperty(ref _Width, GetBackstageObject()?.Size);
+    get => GetProperty(ref _Width);
     set => SetProperty(ref _Width, value);
   }
   private Twips? _Width;
@@ -124,7 +124,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   [OpenXmlProperty(nameof(DXW.BorderType.Space))]
   public Twips? Space
   {
-    get => GetProperty(ref _Space, GetBackstageObject()?.Space);
+    get => GetProperty(ref _Space);
     set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
@@ -136,7 +136,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
-    get => GetProperty(ref _Shadow, GetBackstageObject()?.Shadow);
+    get => GetProperty(ref _Shadow);
     set => SetProperty(ref _Shadow, value);
   }
   private bool? _Shadow;
@@ -148,7 +148,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   [OpenXmlProperty(nameof(DXW.BorderType.Frame))]
   public bool? Frame
   {
-    get => GetProperty(ref _Frame, GetBackstageObject()?.Frame);
+    get => GetProperty(ref _Frame);
     set => SetProperty(ref _Frame, value);
   }
   private bool? _Frame;

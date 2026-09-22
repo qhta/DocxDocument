@@ -17,7 +17,7 @@ public partial class ArtisticLineDrawing: ArtisticEEffectWithTransparency<DXO10D
   [OpenXmlProperty(nameof(DXO10D.ArtisticLineDrawing.PencilSize))]
   public Int32? PencilSize
   {
-    get => GetProperty(ref _PencilSize, GetBackstageObject()?.PencilSize);
+    get => GetProperty(ref _PencilSize);
     set => SetProperty(ref _PencilSize, value);
   }
   private Int32? _PencilSize;

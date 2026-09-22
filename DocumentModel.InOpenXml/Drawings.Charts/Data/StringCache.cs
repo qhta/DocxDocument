@@ -23,7 +23,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   [OpenXmlProperty(nameof(DXDC.StringCache.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty(ref _PointCount, GetBackstageObject()?.PointCount);
+    get => GetProperty(ref _PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -35,7 +35,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
-    get => GetElement(ref _StringPoints, GetBackstageObject(), typeof(DXDC.StringPoint));
+    get => GetProperty(ref _StringPoints);
     set => SetProperty(ref _StringPoints, value);
   }
   private StringPoints? _StringPoints;
@@ -47,7 +47,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {
-    get => GetElement(ref _StrDataExtension, GetBackstageObject(), typeof(DXDC.StrDataExtensionList));
+    get => GetProperty(ref _StrDataExtension);
     set => SetProperty(ref _StrDataExtension, value);
   }
   private StrDataExtension? _StrDataExtension;

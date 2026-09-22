@@ -13,7 +13,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   [OpenXmlElement(typeof(DXD.LatinFont))]
   public TextFontType? LatinFont 
   {
-    get => GetElement(ref _LatinFont, GetBackstageObject(), typeof(DXD.LatinFont));
+    get => GetProperty(ref _LatinFont);
     set => SetProperty(ref _LatinFont, value);
   }
   private TextFontType? _LatinFont;
@@ -25,7 +25,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   [OpenXmlElement(typeof(DXD.EastAsianFont))]
   public TextFontType? EastAsianFont 
   {
-    get => GetElement(ref _EastAsianFont, GetBackstageObject(), typeof(DXD.EastAsianFont));
+    get => GetProperty(ref _EastAsianFont);
     set => SetProperty(ref _EastAsianFont, value);
   }
   private TextFontType? _EastAsianFont;
@@ -37,7 +37,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   [OpenXmlElement(typeof(DXD.ComplexScriptFont))]
   public TextFontType? ComplexScriptFont 
   {
-    get => GetElement(ref _ComplexScriptFont, GetBackstageObject(), typeof(DXD.ComplexScriptFont));
+    get => GetProperty(ref _ComplexScriptFont);
     set => SetProperty(ref _ComplexScriptFont, value);
   }
   private TextFontType? _ComplexScriptFont;
@@ -97,7 +97,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList 
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

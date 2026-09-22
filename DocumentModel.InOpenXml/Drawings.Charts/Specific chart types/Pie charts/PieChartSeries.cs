@@ -31,7 +31,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -43,7 +43,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetProperty(ref _Order, GetBackstageObject()?.Order);
+    get => GetProperty(ref _Order);
     set => SetProperty(ref _Order, value);
   }
   private UInt32? _Order;
@@ -55,7 +55,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => GetProperty(ref _SeriesText, GetBackstageObject()?.SeriesText);
+    get => GetProperty(ref _SeriesText);
     set => SetProperty(ref _SeriesText, value);
   }
   private SeriesText? _SeriesText;
@@ -67,7 +67,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+    get => GetProperty(ref _ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -79,7 +79,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => GetProperty(ref _PictureOptions, GetBackstageObject()?.PictureOptions);
+    get => GetProperty(ref _PictureOptions);
     set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
@@ -91,7 +91,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Explosion))]
   public UInt32? Explosion
   {
-    get => GetProperty(ref _Explosion, GetBackstageObject()?.Explosion);
+    get => GetProperty(ref _Explosion);
     set => SetProperty(ref _Explosion, value);
   }
   private UInt32? _Explosion;
@@ -103,7 +103,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => GetElement(ref _DataPoints, GetBackstageObject(), typeof(DXDC.DataPoint));
+    get => GetProperty(ref _DataPoints);
     set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
@@ -115,7 +115,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
+    get => GetProperty(ref _DataLabels);
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -127,7 +127,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => GetElement(ref _CategoryAxisData, GetBackstageObject(), typeof(DXDC.CategoryAxisData));
+    get => GetProperty(ref _CategoryAxisData);
     set => SetProperty(ref _CategoryAxisData, value);
   }
   private CategoryAxisData? _CategoryAxisData;
@@ -139,7 +139,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
-    get => GetElement(ref _Values, GetBackstageObject(), typeof(DXDC.Values));
+    get => GetProperty(ref _Values);
     set => SetProperty(ref _Values, value);
   }
   private Values? _Values;
@@ -151,7 +151,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.PieSerExtensionList))]
   public PieSerExtensionList? PieSerExtensionList
   {
-    get => GetElement(ref _PieSerExtensionList, GetBackstageObject(), typeof(DXDC.PieSerExtensionList));
+    get => GetProperty(ref _PieSerExtensionList);
     set => SetProperty(ref _PieSerExtensionList, value);
   }
   private PieSerExtensionList? _PieSerExtensionList;

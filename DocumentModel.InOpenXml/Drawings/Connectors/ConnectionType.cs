@@ -13,7 +13,7 @@ public abstract partial class ConnectionType<T>: ModelElement<T> where T: DXD.Co
   [OpenXmlProperty(nameof(DXD.ConnectionType.Id))]
   public UInt32? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -25,7 +25,7 @@ public abstract partial class ConnectionType<T>: ModelElement<T> where T: DXD.Co
   [OpenXmlProperty(nameof(DXD.ConnectionType.Index))]
   public UInt32? Index
   {
-    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;

@@ -23,7 +23,7 @@ public partial class AccentProperties : MathElementProperties<DXM.AccentProperti
   [OpenXmlProperty(nameof(DXM.AccentProperties.AccentChar))]
   public string? AccentChar
   {
-    get => GetProperty(ref _AccentChar, GetBackstageObject()?.AccentChar);
+    get => GetProperty(ref _AccentChar);
     set => SetProperty(ref _AccentChar, value);
   }
   private string? _AccentChar;

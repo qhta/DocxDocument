@@ -23,7 +23,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.BeginChar))]
   public string? BeginChar
   {
-    get => GetProperty(ref _BeginChar, GetBackstageObject()?.BeginChar);
+    get => GetProperty(ref _BeginChar);
     set => SetProperty(ref _BeginChar, value);
   }
   private string? _BeginChar;
@@ -35,7 +35,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.SeparatorChar))]
   public string? SeparatorChar
   {
-    get => GetProperty(ref _SeparatorChar, GetBackstageObject()?.SeparatorChar);
+    get => GetProperty(ref _SeparatorChar);
     set => SetProperty(ref _SeparatorChar, value);
   }
   private string? _SeparatorChar;
@@ -47,7 +47,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.EndChar))]
   public string? EndChar
   {
-    get => GetProperty(ref _EndChar, GetBackstageObject()?.EndChar);
+    get => GetProperty(ref _EndChar);
     set => SetProperty(ref _EndChar, value);
   }
   private string? _EndChar;
@@ -59,7 +59,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.GrowOperators))]
   public bool? GrowOperators
   {
-    get => GetProperty(ref _GrowOperators, GetBackstageObject()?.GrowOperators);
+    get => GetProperty(ref _GrowOperators);
     set => SetProperty(ref _GrowOperators, value);
   }
   private bool? _GrowOperators;
@@ -72,7 +72,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.Shape))]
   public ShapeDelimiter? Shape
   {
-    get => GetProperty(ref _Shape, GetBackstageObject()?.Shape);
+    get => GetProperty(ref _Shape);
     set => SetProperty(ref _Shape, value);
   }
   private ShapeDelimiter? _Shape;
@@ -84,7 +84,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

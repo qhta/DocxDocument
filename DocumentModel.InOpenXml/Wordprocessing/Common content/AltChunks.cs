@@ -40,7 +40,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   [Required]
   public ShadingPattern? Pattern
   {
-    get => GetProperty(ref _Pattern, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Pattern);
     set => SetProperty(ref _Pattern, value);
   }
   private ShadingPattern? _Pattern;

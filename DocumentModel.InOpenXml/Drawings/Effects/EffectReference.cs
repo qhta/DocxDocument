@@ -32,7 +32,7 @@ public partial class EffectReference: ModelElement<DXD.EffectReference>
   [OpenXmlProperty(nameof(DXD.EffectReference.Index))]
   public int? StyleMatrixIndex
   {
-    get => GetProperty(ref _StyleMatrixIndex, GetBackstageObject()?.Index);
+    get => GetProperty(ref _StyleMatrixIndex);
     set => SetProperty(ref _StyleMatrixIndex, value);
   }
   private int? _StyleMatrixIndex;
@@ -41,7 +41,6 @@ public partial class EffectReference: ModelElement<DXD.EffectReference>
   /// RGB color model using percentage values.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.EffectReference.RgbColorModelPercentage))]
   [OpenXmlElement(typeof(DXD.HslColor))]
   [OpenXmlElement(typeof(DXD.PresetColor))]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
@@ -50,13 +49,7 @@ public partial class EffectReference: ModelElement<DXD.EffectReference>
   [OpenXmlElement(typeof(DXD.SystemColor))]
   public Color? Color
   {
-    get => GetElement(ref _Color, GetBackstageObject(), 
-      typeof(DXD.HslColor),
-      typeof(DXD.PresetColor),
-      typeof(DXD.RgbColorModelHex),
-      typeof(DXD.RgbColorModelPercentage),
-      typeof(DXD.SchemeColor),
-      typeof(DXD.SystemColor));
+    get => GetProperty(ref _Color);
     set => SetProperty(ref _Color, value);
   }
   private Color? _Color;

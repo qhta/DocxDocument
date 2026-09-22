@@ -21,7 +21,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -33,7 +33,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -45,7 +45,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -57,7 +57,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -69,7 +69,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -81,7 +81,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageObject()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId);
     set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -93,7 +93,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageObject()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId);
     set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -105,7 +105,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Title))]
   public String? Title
   {
-    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
+    get => GetProperty(ref _Title);
     set => SetProperty(ref _Title, value);
   }
   private String? _Title;
@@ -117,7 +117,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.GetTitle))]
   public String? GetTitle
   {
-    get => GetProperty(ref _GetTitle, GetBackstageObject()?.GetTitle);
+    get => GetProperty(ref _GetTitle);
     set => SetProperty(ref _GetTitle, value);
   }
   private String? _GetTitle;

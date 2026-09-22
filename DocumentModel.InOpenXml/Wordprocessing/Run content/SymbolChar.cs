@@ -29,7 +29,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.SymbolChar.Font))]
   public string? Font
   {
-    get => GetProperty(ref _Font, GetBackstageObject()?.Font);
+    get => GetProperty(ref _Font);
     set => SetProperty(ref _Font, value);
   }
   private string? _Font;
@@ -41,7 +41,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.SymbolChar.Char))]
   public HexChar? Char
   {
-    get => GetProperty(ref _Char, GetBackstageObject()?.Char);
+    get => GetProperty(ref _Char);
     set => SetProperty(ref _Char, value);
   }
   private HexChar? _Char;

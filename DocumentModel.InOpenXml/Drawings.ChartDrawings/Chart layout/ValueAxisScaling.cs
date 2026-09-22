@@ -16,7 +16,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.Max))]
   public string? Max
   {
-    get => GetProperty(ref _Max, GetBackstageObject()?.Max);
+    get => GetProperty(ref _Max);
     set => SetProperty(ref _Max, value);
   }
   private string? _Max;
@@ -28,7 +28,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.Min))]
   public string? Min
   {
-    get => GetProperty(ref _Min, GetBackstageObject()?.Min);
+    get => GetProperty(ref _Min);
     set => SetProperty(ref _Min, value);
   }
   private string? _Min;
@@ -40,7 +40,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.MajorUnit))]
   public string? MajorUnit
   {
-    get => GetProperty(ref _MajorUnit, GetBackstageObject()?.MajorUnit);
+    get => GetProperty(ref _MajorUnit);
     set => SetProperty(ref _MajorUnit, value);
   }
   private string? _MajorUnit;
@@ -52,7 +52,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.MinorUnit))]
   public string? MinorUnit
   {
-    get => GetProperty(ref _MinorUnit, GetBackstageObject()?.MinorUnit);
+    get => GetProperty(ref _MinorUnit);
     set => SetProperty(ref _MinorUnit, value);
   }
   private string? _MinorUnit;

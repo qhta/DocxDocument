@@ -22,7 +22,7 @@ public partial class FunctionProperties: ModelElement<DXM.FunctionProperties>
   [OpenXmlProperty(nameof(DXM.FunctionProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

@@ -26,7 +26,7 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.AlignScripts))]
   public bool? AlignScripts
   {
-    get => GetProperty(ref _AlignScripts, GetBackstageObject()?.AlignScripts);
+    get => GetProperty(ref _AlignScripts);
     set => SetProperty(ref _AlignScripts, value);
   }
   private bool? _AlignScripts;
@@ -38,7 +38,7 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

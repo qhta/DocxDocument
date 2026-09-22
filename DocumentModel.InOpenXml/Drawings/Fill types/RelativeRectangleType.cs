@@ -12,7 +12,7 @@ public abstract partial class RelativeRectangleType<T> : ModelElement<T> where T
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Left))]
   public Int32? Left
   {
-    get => GetProperty(ref _Left, GetBackstageObject()?.Left);
+    get => GetProperty(ref _Left);
     set => SetProperty(ref _Left, value);
   }
   private Int32? _Left;
@@ -24,7 +24,7 @@ public abstract partial class RelativeRectangleType<T> : ModelElement<T> where T
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Top))]
   public Int32? Top
   {
-    get => GetProperty(ref _Top, GetBackstageObject()?.Top);
+    get => GetProperty(ref _Top);
     set => SetProperty(ref _Top, value);
   }
   private Int32? _Top;
@@ -36,7 +36,7 @@ public abstract partial class RelativeRectangleType<T> : ModelElement<T> where T
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Right))]
   public Int32? Right
   {
-    get => GetProperty(ref _Right, GetBackstageObject()?.Right);
+    get => GetProperty(ref _Right);
     set => SetProperty(ref _Right, value);
   }
   private Int32? _Right;
@@ -48,7 +48,7 @@ public abstract partial class RelativeRectangleType<T> : ModelElement<T> where T
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Bottom))]
   public Int32? Bottom
   {
-    get => GetProperty(ref _Bottom, GetBackstageObject()?.Bottom);
+    get => GetProperty(ref _Bottom);
     set => SetProperty(ref _Bottom, value);
   }
   private Int32? _Bottom;

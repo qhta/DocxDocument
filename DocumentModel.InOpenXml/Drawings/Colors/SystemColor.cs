@@ -85,7 +85,7 @@ public partial class SystemColor : DrawingColor<DXD.SystemColor>, ISchemeBaseCol
   [OpenXmlProperty(nameof(DXD.SystemColor.Val))]
   public SystemColors? Index
   {
-    get => GetProperty(ref _index, GetBackstageObject()?.Val);
+    get => GetProperty(ref _index);
     set => SetProperty(ref _index, value);
   }
   private SystemColors? _index;
@@ -123,7 +123,7 @@ public partial class SystemColor : DrawingColor<DXD.SystemColor>, ISchemeBaseCol
   [OpenXmlProperty(nameof(DXD.SystemColor.LastColor))]
   public HexColor? LastColor
   {
-    get => GetProperty(ref _LastColor, GetBackstageObject()?.LastColor);
+    get => GetProperty(ref _LastColor);
     set => SetProperty(ref _LastColor, value);
   }
   private HexColor? _LastColor;

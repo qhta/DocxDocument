@@ -27,7 +27,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.IntervalClosed))]
   public IntervalClosedSide? IntervalClosed
   {
-    get => GetProperty(ref _IntervalClosed, GetBackstageObject()?.IntervalClosed);
+    get => GetProperty(ref _IntervalClosed);
     set => SetProperty(ref _IntervalClosed, value);
   }
   private IntervalClosedSide? _IntervalClosed;
@@ -39,7 +39,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Underflow))]
   public string? Underflow
   {
-    get => GetProperty(ref _Underflow, GetBackstageObject()?.Underflow);
+    get => GetProperty(ref _Underflow);
     set => SetProperty(ref _Underflow, value);
   }
   private string? _Underflow;
@@ -51,7 +51,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Overflow))]
   public string? Overflow
   {
-    get => GetProperty(ref _Overflow, GetBackstageObject()?.Overflow);
+    get => GetProperty(ref _Overflow);
     set => SetProperty(ref _Overflow, value);
   }
   private string? _Overflow;
@@ -63,7 +63,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Xsddouble))]
   public string? Xsddouble
   {
-    get => GetProperty(ref _Xsddouble, GetBackstageObject()?.Xsddouble);
+    get => GetProperty(ref _Xsddouble);
     set => SetProperty(ref _Xsddouble, value);
   }
   private string? _Xsddouble;
@@ -75,7 +75,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.BinCountXsdunsignedInt))]
   public string? BinCountXsdunsignedInt
   {
-    get => GetProperty(ref _BinCountXsdunsignedInt, GetBackstageObject()?.BinCountXsdunsignedInt);
+    get => GetProperty(ref _BinCountXsdunsignedInt);
     set => SetProperty(ref _BinCountXsdunsignedInt, value);
   }
   private string? _BinCountXsdunsignedInt;

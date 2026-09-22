@@ -16,7 +16,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Rotation))]
   public Int32? Rotation
   {
-    get => GetProperty(ref _Rotation, GetBackstageObject()?.Rotation);
+    get => GetProperty(ref _Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
@@ -28,7 +28,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => GetProperty(ref _HorizontalFlip, GetBackstageObject()?.HorizontalFlip);
+    get => GetProperty(ref _HorizontalFlip);
     set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
@@ -40,7 +40,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => GetProperty(ref _VerticalFlip, GetBackstageObject()?.VerticalFlip);
+    get => GetProperty(ref _VerticalFlip);
     set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
@@ -52,7 +52,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Offset))]
   public Offset? Offset
   {
-    get => GetProperty(ref _Offset, GetBackstageObject()?.Offset);
+    get => GetProperty(ref _Offset);
     set => SetProperty(ref _Offset, value);
   }
   private Offset? _Offset;
@@ -64,7 +64,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Extents))]
   public Extents? Extents
   {
-    get => GetProperty(ref _Extents, GetBackstageObject()?.Extents);
+    get => GetProperty(ref _Extents);
     set => SetProperty(ref _Extents, value);
   }
   private Extents? _Extents;

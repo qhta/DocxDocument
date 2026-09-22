@@ -19,7 +19,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -31,7 +31,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -43,7 +43,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Image))]
   public String? Image
   {
-    get => GetProperty(ref _Image, GetBackstageObject()?.Image);
+    get => GetProperty(ref _Image);
     set => SetProperty(ref _Image, value);
   }
   private String? _Image;
@@ -55,7 +55,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ImageMso))]
   public String? ImageMso
   {
-    get => GetProperty(ref _ImageMso, GetBackstageObject()?.ImageMso);
+    get => GetProperty(ref _ImageMso);
     set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -67,7 +67,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetImage))]
   public String? GetImage
   {
-    get => GetProperty(ref _GetImage, GetBackstageObject()?.GetImage);
+    get => GetProperty(ref _GetImage);
     set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -79,7 +79,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.MaxLength))]
   public int? MaxLength
   {
-    get => GetProperty(ref _MaxLength, GetBackstageObject()?.MaxLength);
+    get => GetProperty(ref _MaxLength);
     set => SetProperty(ref _MaxLength, value);
   }
   private int? _MaxLength;
@@ -91,7 +91,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetText))]
   public String? GetText
   {
-    get => GetProperty(ref _GetText, GetBackstageObject()?.GetText);
+    get => GetProperty(ref _GetText);
     set => SetProperty(ref _GetText, value);
   }
   private String? _GetText;
@@ -103,7 +103,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.OnChange))]
   public String? OnChange
   {
-    get => GetProperty(ref _OnChange, GetBackstageObject()?.OnChange);
+    get => GetProperty(ref _OnChange);
     set => SetProperty(ref _OnChange, value);
   }
   private String? _OnChange;
@@ -115,7 +115,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.SizeString))]
   public String? SizeString
   {
-    get => GetProperty(ref _SizeString, GetBackstageObject()?.SizeString);
+    get => GetProperty(ref _SizeString);
     set => SetProperty(ref _SizeString, value);
   }
   private String? _SizeString;
@@ -127,7 +127,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -139,7 +139,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -151,7 +151,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -163,7 +163,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
+    get => GetProperty(ref _IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -175,7 +175,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Screentip))]
   public String? Screentip
   {
-    get => GetProperty(ref _Screentip, GetBackstageObject()?.Screentip);
+    get => GetProperty(ref _Screentip);
     set => SetProperty(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -187,7 +187,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetScreentip))]
   public String? GetScreentip
   {
-    get => GetProperty(ref _GetScreentip, GetBackstageObject()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip);
     set => SetProperty(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -199,7 +199,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Supertip))]
   public String? Supertip
   {
-    get => GetProperty(ref _Supertip, GetBackstageObject()?.Supertip);
+    get => GetProperty(ref _Supertip);
     set => SetProperty(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -211,7 +211,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetSupertip))]
   public String? GetSupertip
   {
-    get => GetProperty(ref _GetSupertip, GetBackstageObject()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip);
     set => SetProperty(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -223,7 +223,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
+    get => GetProperty(ref _Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -235,7 +235,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
+    get => GetProperty(ref _GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -247,7 +247,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -259,7 +259,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -271,7 +271,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageObject()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId);
     set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -283,7 +283,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageObject()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId);
     set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -295,7 +295,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -307,7 +307,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -319,7 +319,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
+    get => GetProperty(ref _Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -331,7 +331,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -343,7 +343,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -355,7 +355,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetProperty(ref _GetShowLabel, GetBackstageObject()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel);
     set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
@@ -367,7 +367,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -379,7 +379,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetShowImage))]
   public String? GetShowImage
   {
-    get => GetProperty(ref _GetShowImage, GetBackstageObject()?.GetShowImage);
+    get => GetProperty(ref _GetShowImage);
     set => SetProperty(ref _GetShowImage, value);
   }
   private String? _GetShowImage;

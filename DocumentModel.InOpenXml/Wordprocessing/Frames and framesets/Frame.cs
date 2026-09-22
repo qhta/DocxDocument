@@ -23,7 +23,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameSize))]
   public UInt32? FrameSize
   {
-    get => GetProperty(ref _FrameSize, GetBackstageObject()?.FrameSize);
+    get => GetProperty(ref _FrameSize);
     set => SetProperty(ref _FrameSize, value);
   }
   private UInt32? _FrameSize;
@@ -35,7 +35,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameName))]
   public string? FrameName
   {
-    get => GetProperty(ref _FrameName, GetBackstageObject()?.FrameName);
+    get => GetProperty(ref _FrameName);
     set => SetProperty(ref _FrameName, value);
   }
   private string? _FrameName;
@@ -47,7 +47,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.SourceFileReference))]
   public SourceReference? SourceFileReference
   {
-    get => GetProperty(ref _SourceFileReference, GetBackstageObject()?.SourceFileReference);
+    get => GetProperty(ref _SourceFileReference);
     set => SetProperty(ref _SourceFileReference, value);
   }
   private SourceReference? _SourceFileReference;
@@ -59,7 +59,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.MarginWidth))]
   public UInt32? MarginWidth
   {
-    get => GetProperty(ref _MarginWidth, GetBackstageObject()?.MarginWidth);
+    get => GetProperty(ref _MarginWidth);
     set => SetProperty(ref _MarginWidth, value);
   }
   private UInt32? _MarginWidth;
@@ -71,7 +71,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.MarginHeight))]
   public UInt32? MarginHeight
   {
-    get => GetProperty(ref _MarginHeight, GetBackstageObject()?.MarginHeight);
+    get => GetProperty(ref _MarginHeight);
     set => SetProperty(ref _MarginHeight, value);
   }
   private UInt32? _MarginHeight;
@@ -83,7 +83,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.ScrollbarVisibility))]
   public FrameScrollbarVisibility? ScrollbarVisibility
   {
-    get => GetProperty(ref _ScrollbarVisibility, GetBackstageObject()?.ScrollbarVisibility);
+    get => GetProperty(ref _ScrollbarVisibility);
     set => SetProperty(ref _ScrollbarVisibility, value);
   }
   private FrameScrollbarVisibility? _ScrollbarVisibility;
@@ -95,7 +95,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.NoResizeAllowed))]
   public bool? NoResizeAllowed
   {
-    get => GetProperty(ref _NoResizeAllowed, GetBackstageObject()?.NoResizeAllowed);
+    get => GetProperty(ref _NoResizeAllowed);
     set => SetProperty(ref _NoResizeAllowed, value);
   }
   private bool? _NoResizeAllowed;
@@ -107,7 +107,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.LinkedToFile))]
   public bool? LinkedToFile
   {
-    get => GetProperty(ref _LinkedToFile, GetBackstageObject()?.LinkedToFile);
+    get => GetProperty(ref _LinkedToFile);
     set => SetProperty(ref _LinkedToFile, value);
   }
   private bool? _LinkedToFile;

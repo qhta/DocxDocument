@@ -15,7 +15,7 @@ public partial class PathGradient : ModelElement<DXD.PathGradientFill>
   [OpenXmlProperty(nameof(DXD.PathGradientFill.Path))]
   public PathShade? Path
   {
-    get => GetProperty(ref _Path, GetBackstageObject()?.Path);
+    get => GetProperty(ref _Path);
     set => SetProperty(ref _Path, value);
   }
   private PathShade? _Path;
@@ -27,7 +27,7 @@ public partial class PathGradient : ModelElement<DXD.PathGradientFill>
   [OpenXmlProperty(nameof(DXD.PathGradientFill.FillToRectangle))]
   public FillToRectangle? FillToRectangle
   {
-    get => GetProperty(ref _FillToRectangle, (GetBackstageObject() as DXD.PathGradientFill)?.FillToRectangle);
+    get => GetProperty(ref _FillToRectangle);
     set => SetProperty(ref _FillToRectangle, value);
   }
   private FillToRectangle? _FillToRectangle;

@@ -12,7 +12,7 @@ public abstract partial class NonVisualDrawingShapeProperties<T> : ModelElement<
   [OpenXmlProperty(nameof(DXOD.NonVisualDrawingShapeProperties.TextBox))]
   public bool? TextBox
   {
-    get => GetProperty(ref _TextBox, GetBackstageObject(), "TextBox");
+    get => GetProperty(ref _TextBox);
     set => SetProperty(ref _TextBox, value);
   }
   private bool? _TextBox;
@@ -24,7 +24,7 @@ public abstract partial class NonVisualDrawingShapeProperties<T> : ModelElement<
   [OpenXmlProperty(nameof(DXOD.NonVisualDrawingShapeProperties.ShapeLocks))]
   public ShapeLocks? ShapeLocks
   {
-    get => GetProperty(ref _ShapeLocks, GetBackstageObject(), "ShapeLocks");
+    get => GetProperty(ref _ShapeLocks);
     set => SetProperty(ref _ShapeLocks, value);
   }
   private ShapeLocks? _ShapeLocks;
@@ -36,7 +36,7 @@ public abstract partial class NonVisualDrawingShapeProperties<T> : ModelElement<
   [OpenXmlProperty(nameof(DXOD.NonVisualDrawingShapeProperties.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject(), "ExtensionList");
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

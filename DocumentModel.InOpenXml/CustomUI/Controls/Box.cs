@@ -57,7 +57,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -69,7 +69,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -81,7 +81,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
+    get => GetProperty(ref _Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -93,7 +93,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -105,7 +105,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
+    get => GetProperty(ref _GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -117,7 +117,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -129,7 +129,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -141,7 +141,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageObject()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId);
     set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -153,7 +153,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageObject()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId);
     set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -165,7 +165,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.BoxStyle))]
   public BoxStyle? BoxStyle
   {
-    get => GetProperty(ref _BoxStyle, GetBackstageObject()?.BoxStyle);
+    get => GetProperty(ref _BoxStyle);
     set => SetProperty(ref _BoxStyle, value);
   }
   private BoxStyle? _BoxStyle;

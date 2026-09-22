@@ -26,7 +26,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.UniqueId))]
   public string? UniqueId
   {
-    get => GetProperty(ref _UniqueId, GetBackstageObject()?.UniqueId);
+    get => GetProperty(ref _UniqueId);
     set => SetProperty(ref _UniqueId, value);
   }
   private string? _UniqueId;
@@ -38,7 +38,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.MinVersion))]
   public string? MinVersion
   {
-    get => GetProperty(ref _MinVersion, GetBackstageObject()?.MinVersion);
+    get => GetProperty(ref _MinVersion);
     set => SetProperty(ref _MinVersion, value);
   }
   private string? _MinVersion;
@@ -50,7 +50,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlElement(typeof(DXDD.StyleDefinitionTitle))]
   public StyleDefinitionTitles? StyleDefinitionTitles
   {
-    get => GetElement(ref _StyleDefinitionTitles, GetBackstageObject(), typeof(DXDD.StyleDefinitionTitle));
+    get => GetProperty(ref _StyleDefinitionTitles);
     set => SetProperty(ref _StyleDefinitionTitles, value);
   }
   private StyleDefinitionTitles? _StyleDefinitionTitles;
@@ -62,7 +62,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlElement(typeof(DXDD.StyleLabelDescription))]
   public StyleLabelDescriptions? StyleLabelDescriptions
   {
-    get => GetElement(ref _StyleLabelDescriptions, GetBackstageObject(), typeof(DXDD.StyleLabelDescription));
+    get => GetProperty(ref _StyleLabelDescriptions);
     set => SetProperty(ref _StyleLabelDescriptions, value);
   }
   private StyleLabelDescriptions? _StyleLabelDescriptions;
@@ -74,7 +74,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlElement(typeof(DXDD.StyleDisplayCategories))]
   public StyleDisplayCategories? StyleDisplayCategories
   {
-    get => GetElement(ref _StyleDisplayCategories, GetBackstageObject(), typeof(DXDD.StyleDisplayCategories));
+    get => GetProperty(ref _StyleDisplayCategories);
     set => SetProperty(ref _StyleDisplayCategories, value);
   }
   private StyleDisplayCategories? _StyleDisplayCategories;
@@ -86,7 +86,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlElement(typeof(DXDD.Scene3D))]
   public Scene3D? Scene3D
   {
-    get => GetElement(ref _Scene3D, GetBackstageObject(), typeof(DXDD.Scene3D));
+    get => GetProperty(ref _Scene3D);
     set => SetProperty(ref _Scene3D, value);
   }
   private Scene3D? _Scene3D;
@@ -98,7 +98,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlElement(typeof(DXDD.StyleLabel))]
   public StyleLabel? StyleLabel
   {
-    get => GetElement(ref _StyleLabel, GetBackstageObject(), typeof(DXDD.StyleLabel));
+    get => GetProperty(ref _StyleLabel);
     set => SetProperty(ref _StyleLabel, value);
   }
   private StyleLabel? _StyleLabel;
@@ -110,7 +110,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDD.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

@@ -32,7 +32,7 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   [OpenXmlProperty(nameof(DXD.FontReference.Index))]
   public FontCollectionIndex? Index
   {
-    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index);
     set => SetProperty(ref _Index, value);
   }
   private FontCollectionIndex? _Index;
@@ -41,7 +41,6 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   ///   Color specified using the RGB color model with percentage values.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.FontReference.RgbColorModelPercentage))]
   [OpenXmlElement(typeof(DXD.HslColor))]
   [OpenXmlElement(typeof(DXD.PresetColor))]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
@@ -50,13 +49,7 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   [OpenXmlElement(typeof(DXD.SystemColor))]
   public Color? Color
   {
-    get => GetElement(ref _Color, GetBackstageObject(), 
-      typeof(DXD.HslColor),
-      typeof(DXD.PresetColor),
-      typeof(DXD.RgbColorModelHex),
-      typeof(DXD.RgbColorModelPercentage),
-      typeof(DXD.SchemeColor),
-      typeof(DXD.SystemColor));
+    get => GetProperty(ref _Color);
     set => SetProperty(ref _Color, value);
   }
   private Color? _Color;

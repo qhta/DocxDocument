@@ -35,7 +35,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Outline))]
   public Outline? Outline
   {
-    get => GetProperty(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty(ref _Outline);
     set => SetProperty(ref _Outline, value);
   }
   private Outline? _Outline;
@@ -52,13 +52,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.SolidFill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), 
-      typeof(DXD.BlipFill),
-      typeof(DXD.GradientFill),
-      typeof(DXD.GroupFill),
-      typeof(DXD.NoFill),
-      typeof(DXD.PatternFill),
-      typeof(DXD.SolidFill));
+    get => GetProperty(ref _Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -70,7 +64,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement(ref _EffectList, GetBackstageObject(), typeof(DXD.EffectList));
+    get => GetProperty(ref _EffectList);
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -82,7 +76,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement(ref _EffectDag, GetBackstageObject(), typeof(DXD.EffectDag));
+    get => GetProperty(ref _EffectDag);
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
@@ -94,7 +88,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.Highlight))]
   public Highlight? Highlight
   {
-    get => GetElement(ref _Highlight, GetBackstageObject(), typeof(DXD.Highlight));
+    get => GetProperty(ref _Highlight);
     set => SetProperty(ref _Highlight, value);
   }
   private Highlight? _Highlight;
@@ -106,7 +100,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.UnderlineFollowsText))]
   public bool? UnderlineFollowsText
   {
-    get => GetElement(ref _UnderlineFollowsText, GetBackstageObject(), typeof(DXD.UnderlineFollowsText));
+    get => GetProperty(ref _UnderlineFollowsText);
     set => SetProperty(ref _UnderlineFollowsText, value);
   }
   private bool? _UnderlineFollowsText;
@@ -118,7 +112,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Underline))]
   public Underline? Underline
   {
-    get => GetProperty(ref _Underline, GetBackstageObject()?.Underline);
+    get => GetProperty(ref _Underline);
     set => SetProperty(ref _Underline, value);
   }
   private Underline? _Underline;
@@ -130,7 +124,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.UnderlineFillText))]
   public bool? UnderlineFillText
   {
-    get => GetElement(ref _UnderlineFillText, GetBackstageObject(), typeof(DXD.UnderlineFillText));
+    get => GetProperty(ref _UnderlineFillText);
     set => SetProperty(ref _UnderlineFillText, value);
   }
   private bool? _UnderlineFillText;
@@ -142,7 +136,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? UnderlineFill
   {
-    get => GetElement(ref _UnderlineFill, GetBackstageObject(), typeof(DXV.Fill));
+    get => GetProperty(ref _UnderlineFill);
     set => SetProperty(ref _UnderlineFill, value);
   }
   private Fill? _UnderlineFill;
@@ -154,7 +148,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? LatinFont
   {
-    get => GetElement(ref _LatinFont, GetBackstageObject(), typeof(DXD.TextFontType));
+    get => GetProperty(ref _LatinFont);
     set => SetProperty(ref _LatinFont, value);
   }
   private TextFontType? _LatinFont;
@@ -166,7 +160,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? EastAsianFont
   {
-    get => GetElement(ref _EastAsianFont, GetBackstageObject(), typeof(DXD.TextFontType));
+    get => GetProperty(ref _EastAsianFont);
     set => SetProperty(ref _EastAsianFont, value);
   }
   private TextFontType? _EastAsianFont;
@@ -178,7 +172,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? ComplexScriptFont
   {
-    get => GetElement(ref _ComplexScriptFont, GetBackstageObject(), typeof(DXD.TextFontType));
+    get => GetProperty(ref _ComplexScriptFont);
     set => SetProperty(ref _ComplexScriptFont, value);
   }
   private TextFontType? _ComplexScriptFont;
@@ -190,7 +184,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? SymbolFont
   {
-    get => GetElement(ref _SymbolFont, GetBackstageObject(), typeof(DXD.TextFontType));
+    get => GetProperty(ref _SymbolFont);
     set => SetProperty(ref _SymbolFont, value);
   }
   private TextFontType? _SymbolFont;
@@ -202,7 +196,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
-    get => GetElement(ref _HyperlinkOnClick, GetBackstageObject(), typeof(DXD.HyperlinkOnClick));
+    get => GetProperty(ref _HyperlinkOnClick);
     set => SetProperty(ref _HyperlinkOnClick, value);
   }
   private HyperlinkOnClick? _HyperlinkOnClick;
@@ -214,7 +208,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.HyperlinkOnMouseOver))]
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
-    get => GetElement(ref _HyperlinkOnMouseOver, GetBackstageObject(), typeof(DXD.HyperlinkOnMouseOver));
+    get => GetProperty(ref _HyperlinkOnMouseOver);
     set => SetProperty(ref _HyperlinkOnMouseOver, value);
   }
   private HyperlinkOnMouseOver? _HyperlinkOnMouseOver;
@@ -226,7 +220,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.RightToLeft))]
   public bool? RightToLeft
   {
-    get => GetElement(ref _RightToLeft, GetBackstageObject(), typeof(DXD.RightToLeft));
+    get => GetProperty(ref _RightToLeft);
     set => SetProperty(ref _RightToLeft, value);
   }
   private bool? _RightToLeft;
@@ -238,7 +232,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

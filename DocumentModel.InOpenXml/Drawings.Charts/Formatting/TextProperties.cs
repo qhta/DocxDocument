@@ -36,7 +36,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   [OpenXmlProperty(nameof(DXDC.TextProperties.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
+    get => GetProperty(ref _BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -48,7 +48,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   [OpenXmlProperty(nameof(DXDC.TextProperties.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty(ref _ListStyle, GetBackstageObject()?.ListStyle);
+    get => GetProperty(ref _ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
@@ -60,7 +60,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {
-    get => GetElement(ref _Paragraph, GetBackstageObject(), typeof(DXD.Paragraph));
+    get => GetProperty(ref _Paragraph);
     set => SetProperty(ref _Paragraph, value);
   }
   private Paragraph? _Paragraph;

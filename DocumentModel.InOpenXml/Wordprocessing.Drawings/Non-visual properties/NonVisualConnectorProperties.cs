@@ -26,7 +26,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
-    get => GetProperty(ref _ConnectionShapeLocks, GetBackstageObject()?.ConnectionShapeLocks);
+    get => GetProperty(ref _ConnectionShapeLocks);
     set => SetProperty(ref _ConnectionShapeLocks, value);
   }
   private ConnectionShapeLocks? _ConnectionShapeLocks;
@@ -38,7 +38,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.StartConnection))]
   public StartConnection? StartConnection
   {
-    get => GetProperty(ref _StartConnection, GetBackstageObject()?.StartConnection);
+    get => GetProperty(ref _StartConnection);
     set => SetProperty(ref _StartConnection, value);
   }
   private StartConnection? _StartConnection;
@@ -50,7 +50,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.EndConnection))]
   public EndConnection? EndConnection
   {
-    get => GetProperty(ref _EndConnection, GetBackstageObject()?.EndConnection);
+    get => GetProperty(ref _EndConnection);
     set => SetProperty(ref _EndConnection, value);
   }
   private EndConnection? _EndConnection;
@@ -62,7 +62,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

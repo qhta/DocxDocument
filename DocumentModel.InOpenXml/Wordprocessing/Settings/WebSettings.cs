@@ -23,7 +23,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.Frameset))]
   public Frameset? Frameset
   {
-    get => GetProperty(ref _Frameset, GetBackstageObject()?.Frameset);
+    get => GetProperty(ref _Frameset);
     set => SetProperty(ref _Frameset, value);
   }
   private Frameset? _Frameset;
@@ -35,7 +35,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.Divs))]
   public Div? Divs
   {
-    get => GetProperty(ref _Divs, GetBackstageObject()?.Divs);
+    get => GetProperty(ref _Divs);
     set => SetProperty(ref _Divs, value);
   }
   private Div? _Divs;
@@ -47,7 +47,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.WebPageEncoding))]
   public string? WebPageEncoding
   {
-    get => GetProperty(ref _WebPageEncoding, GetBackstageObject()?.WebPageEncoding);
+    get => GetProperty(ref _WebPageEncoding);
     set => SetProperty(ref _WebPageEncoding, value);
   }
   private string? _WebPageEncoding;
@@ -59,7 +59,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.OptimizeForBrowser))]
   public bool? OptimizeForBrowser
   {
-    get => GetProperty(ref _OptimizeForBrowser, GetBackstageObject()?.OptimizeForBrowser);
+    get => GetProperty(ref _OptimizeForBrowser);
     set => SetProperty(ref _OptimizeForBrowser, value);
   }
   private bool? _OptimizeForBrowser;
@@ -71,7 +71,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.RelyOnVML))]
   public bool? RelyOnVML
   {
-    get => GetProperty(ref _RelyOnVML, GetBackstageObject()?.RelyOnVML);
+    get => GetProperty(ref _RelyOnVML);
     set => SetProperty(ref _RelyOnVML, value);
   }
   private bool? _RelyOnVML;
@@ -83,7 +83,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.AllowPNG))]
   public bool? AllowPNG
   {
-    get => GetProperty(ref _AllowPNG, GetBackstageObject()?.AllowPNG);
+    get => GetProperty(ref _AllowPNG);
     set => SetProperty(ref _AllowPNG, value);
   }
   private bool? _AllowPNG;
@@ -95,7 +95,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotRelyOnCSS))]
   public bool? DoNotRelyOnCSS
   {
-    get => GetProperty(ref _DoNotRelyOnCSS, GetBackstageObject()?.DoNotRelyOnCSS);
+    get => GetProperty(ref _DoNotRelyOnCSS);
     set => SetProperty(ref _DoNotRelyOnCSS, value);
   }
   private bool? _DoNotRelyOnCSS;
@@ -107,7 +107,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotSaveAsSingleFile))]
   public bool? DoNotSaveAsSingleFile
   {
-    get => GetProperty(ref _DoNotSaveAsSingleFile, GetBackstageObject()?.DoNotSaveAsSingleFile);
+    get => GetProperty(ref _DoNotSaveAsSingleFile);
     set => SetProperty(ref _DoNotSaveAsSingleFile, value);
   }
   private bool? _DoNotSaveAsSingleFile;
@@ -119,7 +119,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotOrganizeInFolder))]
   public bool? DoNotOrganizeInFolder
   {
-    get => GetProperty(ref _DoNotOrganizeInFolder, GetBackstageObject()?.DoNotOrganizeInFolder);
+    get => GetProperty(ref _DoNotOrganizeInFolder);
     set => SetProperty(ref _DoNotOrganizeInFolder, value);
   }
   private bool? _DoNotOrganizeInFolder;
@@ -131,7 +131,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotUseLongFileNames))]
   public bool? DoNotUseLongFileNames
   {
-    get => GetProperty(ref _DoNotUseLongFileNames, GetBackstageObject()?.DoNotUseLongFileNames);
+    get => GetProperty(ref _DoNotUseLongFileNames);
     set => SetProperty(ref _DoNotUseLongFileNames, value);
   }
   private bool? _DoNotUseLongFileNames;
@@ -143,7 +143,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.PixelsPerInch))]
   public int? PixelsPerInch
   {
-    get => GetProperty(ref _PixelsPerInch, GetBackstageObject()?.PixelsPerInch);
+    get => GetProperty(ref _PixelsPerInch);
     set => SetProperty(ref _PixelsPerInch, value);
   }
   private int? _PixelsPerInch;
@@ -155,7 +155,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {
-    get => GetProperty(ref _TargetScreenSize, GetBackstageObject()?.TargetScreenSize);
+    get => GetProperty(ref _TargetScreenSize);
     set => SetProperty(ref _TargetScreenSize, value);
   }
   private TargetScreenSize? _TargetScreenSize;

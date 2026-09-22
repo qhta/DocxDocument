@@ -12,7 +12,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.OrganizationChart))]
   public bool? OrganizationChart
   {
-    get => GetProperty(ref _OrganizationChart, GetBackstageObject()?.OrganizationChart);
+    get => GetProperty(ref _OrganizationChart);
     set => SetProperty(ref _OrganizationChart, value);
   }
   private bool? _OrganizationChart;
@@ -24,7 +24,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.MaxNumberOfChildren))]
   public Int32? MaxNumberOfChildren
   {
-    get => GetProperty(ref _MaxNumberOfChildren, GetBackstageObject()?.MaxNumberOfChildren);
+    get => GetProperty(ref _MaxNumberOfChildren);
     set => SetProperty(ref _MaxNumberOfChildren, value);
   }
   private Int32? _MaxNumberOfChildren;
@@ -36,7 +36,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.PreferredNumberOfChildren))]
   public Int32? PreferredNumberOfChildren
   {
-    get => GetProperty(ref _PreferredNumberOfChildren, GetBackstageObject()?.PreferredNumberOfChildren);
+    get => GetProperty(ref _PreferredNumberOfChildren);
     set => SetProperty(ref _PreferredNumberOfChildren, value);
   }
   private Int32? _PreferredNumberOfChildren;
@@ -48,7 +48,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.BulletEnabled))]
   public bool? BulletEnabled
   {
-    get => GetProperty(ref _BulletEnabled, GetBackstageObject()?.BulletEnabled);
+    get => GetProperty(ref _BulletEnabled);
     set => SetProperty(ref _BulletEnabled, value);
   }
   private bool? _BulletEnabled;
@@ -60,7 +60,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.Direction))]
   public Direction? Direction
   {
-    get => GetProperty(ref _Direction, GetBackstageObject()?.Direction);
+    get => GetProperty(ref _Direction);
     set => SetProperty(ref _Direction, value);
   }
   private Direction? _Direction;
@@ -72,7 +72,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.HierarchyBranch))]
   public HierarchyBranchStyle? HierarchyBranch
   {
-    get => GetProperty(ref _HierarchyBranch, GetBackstageObject()?.HierarchyBranch);
+    get => GetProperty(ref _HierarchyBranch);
     set => SetProperty(ref _HierarchyBranch, value);
   }
   private HierarchyBranchStyle? _HierarchyBranch;
@@ -84,7 +84,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.AnimateOneByOne))]
   public AnimateOneByOne? AnimateOneByOne
   {
-    get => GetProperty(ref _AnimateOneByOne, GetBackstageObject()?.AnimateOneByOne);
+    get => GetProperty(ref _AnimateOneByOne);
     set => SetProperty(ref _AnimateOneByOne, value);
   }
   private AnimateOneByOne? _AnimateOneByOne;
@@ -96,7 +96,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.AnimationLevel))]
   public AnimationLevelString? AnimationLevel
   {
-    get => GetProperty(ref _AnimationLevel, GetBackstageObject()?.AnimationLevel);
+    get => GetProperty(ref _AnimationLevel);
     set => SetProperty(ref _AnimationLevel, value);
   }
   private AnimationLevelString? _AnimationLevel;
@@ -108,7 +108,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.ResizeHandles))]
   public ResizeHandlesString? ResizeHandles
   {
-    get => GetProperty(ref _ResizeHandles, GetBackstageObject()?.ResizeHandles);
+    get => GetProperty(ref _ResizeHandles);
     set => SetProperty(ref _ResizeHandles, value);
   }
   private ResizeHandlesString? _ResizeHandles;

@@ -22,7 +22,7 @@ public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
   [OpenXmlProperty(nameof(DXW.GlossaryDocument.DocumentBackground))]
   public DocumentBackground? DocumentBackground
   {
-    get => GetProperty(ref _DocumentBackground, GetBackstageObject()?.DocumentBackground);
+    get => GetProperty(ref _DocumentBackground);
     set => SetProperty(ref _DocumentBackground, value);
   }
   private DocumentBackground? _DocumentBackground;
@@ -34,7 +34,7 @@ public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
   [OpenXmlProperty(nameof(DXW.GlossaryDocument.DocParts))]
   public DocParts? DocParts
   {
-    get => GetProperty(ref _DocParts, GetBackstageObject()?.DocParts);
+    get => GetProperty(ref _DocParts);
     set => SetProperty(ref _DocParts, value);
   }
   private DocParts? _DocParts;

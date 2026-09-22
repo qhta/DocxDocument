@@ -28,7 +28,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlProperty(nameof(DXOD.ShapeTree.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
-    get => GetProperty(ref _GroupShapeNonVisualProperties, GetBackstageObject()?.GroupShapeNonVisualProperties);
+    get => GetProperty(ref _GroupShapeNonVisualProperties);
     set => SetProperty(ref _GroupShapeNonVisualProperties, value);
   }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -40,7 +40,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlProperty(nameof(DXOD.ShapeTree.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
-    get => GetProperty(ref _GroupShapeProperties, GetBackstageObject()?.GroupShapeProperties);
+    get => GetProperty(ref _GroupShapeProperties);
     set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
@@ -52,7 +52,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.Shape))]
   public Shape? Shape
   {
-    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXOD.Shape));
+    get => GetProperty(ref _Shape);
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -64,7 +64,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.GroupShape))]
   public GroupShape? GroupShape
   {
-    get => GetElement(ref _GroupShape, GetBackstageObject(), typeof(DXOD.GroupShape));
+    get => GetProperty(ref _GroupShape);
     set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
@@ -76,7 +76,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

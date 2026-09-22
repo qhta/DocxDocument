@@ -15,7 +15,7 @@ public partial class Vector3DType: ModelElement<DXD.Vector3DType>
   [OpenXmlProperty(nameof(DXD.Vector3DType.Dx))]
   public Int64? Dx
   {
-    get => GetProperty(ref _Dx, GetBackstageObject()?.Dx);
+    get => GetProperty(ref _Dx);
     set => SetProperty(ref _Dx, value);
   }
   private Int64? _Dx;
@@ -27,7 +27,7 @@ public partial class Vector3DType: ModelElement<DXD.Vector3DType>
   [OpenXmlProperty(nameof(DXD.Vector3DType.Dy))]
   public Int64? Dy
   {
-    get => GetProperty(ref _Dy, GetBackstageObject()?.Dy);
+    get => GetProperty(ref _Dy);
     set => SetProperty(ref _Dy, value);
   }
   private Int64? _Dy;
@@ -39,7 +39,7 @@ public partial class Vector3DType: ModelElement<DXD.Vector3DType>
   [OpenXmlProperty(nameof(DXD.Vector3DType.Dz))]
   public Int64? Dz
   {
-    get => GetProperty(ref _Dz, GetBackstageObject()?.Dz);
+    get => GetProperty(ref _Dz);
     set => SetProperty(ref _Dz, value);
   }
   private Int64? _Dz;

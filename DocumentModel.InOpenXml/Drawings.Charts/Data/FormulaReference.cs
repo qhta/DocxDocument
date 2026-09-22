@@ -19,7 +19,7 @@ public partial class FormulaReference: ModelElement<DXO13DC.FormulaReference>
   [OpenXmlProperty(nameof(DXO13DC.FormulaReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => GetProperty(ref _SequenceOfReferences, GetBackstageObject()?.SequenceOfReferences);
+    get => GetProperty(ref _SequenceOfReferences);
     set => SetProperty(ref _SequenceOfReferences, value);
   }
   private string? _SequenceOfReferences;

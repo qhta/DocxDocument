@@ -22,7 +22,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   [OpenXmlElement(typeof(DXDC.Thickness))]
   public Byte? Thickness
   {
-    get => GetElement(ref _Thickness, GetBackstageObject(), typeof(DXDC.Thickness));
+    get => GetProperty(ref _Thickness);
     set => SetProperty(ref _Thickness, value);
   }
   private Byte? _Thickness;
@@ -34,7 +34,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDC.ShapeProperties));
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -46,7 +46,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   [OpenXmlElement(typeof(DXDC.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => GetElement(ref _PictureOptions, GetBackstageObject(), typeof(DXDC.PictureOptions));
+    get => GetProperty(ref _PictureOptions);
     set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
@@ -58,7 +58,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

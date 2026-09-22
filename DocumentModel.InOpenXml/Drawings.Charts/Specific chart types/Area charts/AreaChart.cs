@@ -24,7 +24,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlProperty(nameof(DXDC.AreaChart.Grouping))]
   public Grouping? Grouping
   {
-    get => GetProperty(ref _Grouping, GetBackstageObject()?.Grouping);
+    get => GetProperty(ref _Grouping);
     set => SetProperty(ref _Grouping, value);
   }
   private Grouping? _Grouping;
@@ -36,7 +36,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlProperty(nameof(DXDC.AreaChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
+    get => GetProperty(ref _VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -48,7 +48,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.AreaChartSeries))]
   public AreaChartSeriesList? AreaChartSeries
   {
-    get => GetElement(ref _AreaChartSeries, GetBackstageObject(), typeof(DXDC.AreaChartSeries));
+    get => GetProperty(ref _AreaChartSeries);
     set => SetProperty(ref _AreaChartSeries, value);
   }
   private AreaChartSeriesList? _AreaChartSeries;
@@ -60,7 +60,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
+    get => GetProperty(ref _DataLabels);
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -72,7 +72,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => GetElement(ref _DropLines, GetBackstageObject(), typeof(DXDC.DropLines));
+    get => GetProperty(ref _DropLines);
     set => SetProperty(ref _DropLines, value);
   }
   private DropLines? _DropLines;
@@ -84,7 +84,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement(ref _AxisIds, GetBackstageObject(), typeof(DXDC.AxisId));
+    get => GetProperty(ref _AxisIds);
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -96,7 +96,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.AreaChartExtensionList))]
   public AreaChartExtension? AreaChartExtension
   {
-    get => GetElement(ref _AreaChartExtension, GetBackstageObject(), typeof(DXDC.AreaChartExtensionList));
+    get => GetProperty(ref _AreaChartExtension);
     set => SetProperty(ref _AreaChartExtension, value);
   }
   private AreaChartExtension? _AreaChartExtension;

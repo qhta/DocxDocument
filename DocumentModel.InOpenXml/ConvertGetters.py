@@ -5,8 +5,8 @@ when the property has OpenXmlProperty/OpenXmlElement attribute.
 
 Rules:
 - Only convert getters that are exactly direct field returns.
-- [OpenXmlProperty("Literal")] => get => GetProperty(ref _Field, GetBackstageElement(), "Literal");
-- [OpenXmlProperty(nameof(Type.Member))] => get => GetProperty(ref _Field, GetBackstageElement()?.Member);
+- [OpenXmlProperty("Literal")] => get => GetProperty(ref _Field);
+- [OpenXmlProperty(nameof(Type.Member))] => get => GetProperty(ref _Field);
 - [OpenXmlElement(typeof(OpenXmlType))] => get => GetElement<ModelType, OpenXmlType>(ref _Field, GetBackstageElement());
 """
 

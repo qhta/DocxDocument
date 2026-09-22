@@ -25,7 +25,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.TopBorder))]
   public Border<DXW.TopBorder>? TopBorder
   {
-    get => GetProperty(ref _TopBorder, GetBackstageObject()?.TopBorder);
+    get => GetProperty(ref _TopBorder);
     set => SetProperty(ref _TopBorder, value);
   }
   private Border<DXW.TopBorder>? _TopBorder;
@@ -37,7 +37,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.LeftBorder))]
   public Border<DXW.LeftBorder>? LeftBorder
   {
-    get => GetProperty(ref _LeftBorder, GetBackstageObject()?.LeftBorder);
+    get => GetProperty(ref _LeftBorder);
     set => SetProperty(ref _LeftBorder, value);
   }
   private Border<DXW.LeftBorder>? _LeftBorder;
@@ -49,7 +49,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.StartBorder))]
   public Border<DXW.StartBorder>? StartBorder
   {
-    get => GetProperty(ref _StartBorder, GetBackstageObject()?.StartBorder);
+    get => GetProperty(ref _StartBorder);
     set => SetProperty(ref _StartBorder, value);
   }
   private Border<DXW.StartBorder>? _StartBorder;
@@ -61,7 +61,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.BottomBorder))]
   public Border<DXW.BottomBorder>? BottomBorder
   {
-    get => GetProperty(ref _BottomBorder, GetBackstageObject()?.BottomBorder);
+    get => GetProperty(ref _BottomBorder);
     set => SetProperty(ref _BottomBorder, value);
   }
   private Border<DXW.BottomBorder>? _BottomBorder;
@@ -73,7 +73,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.RightBorder))]
   public Border<DXW.RightBorder>? RightBorder
   {
-    get => GetProperty(ref _RightBorder, GetBackstageObject()?.RightBorder);
+    get => GetProperty(ref _RightBorder);
     set => SetProperty(ref _RightBorder, value);
   }
   private Border<DXW.RightBorder>? _RightBorder;
@@ -85,7 +85,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.EndBorder))]
   public Border<DXW.EndBorder>? EndBorder
   {
-    get => GetProperty(ref _EndBorder, GetBackstageObject()?.EndBorder);
+    get => GetProperty(ref _EndBorder);
     set => SetProperty(ref _EndBorder, value);
   }
   private Border<DXW.EndBorder>? _EndBorder;
@@ -97,7 +97,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.InsideHorizontalBorder))]
   public Border<DXW.InsideHorizontalBorder>? InsideHorizontalBorder
   {
-    get => GetProperty(ref _InsideHorizontalBorder, GetBackstageObject()?.InsideHorizontalBorder);
+    get => GetProperty(ref _InsideHorizontalBorder);
     set => SetProperty(ref _InsideHorizontalBorder, value);
   }
   private Border<DXW.InsideHorizontalBorder>? _InsideHorizontalBorder;
@@ -109,7 +109,7 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
   [OpenXmlProperty(nameof(DXW.TableBorders.InsideVerticalBorder))]
   public Border<DXW.InsideVerticalBorder>? InsideVerticalBorder
   {
-    get => GetProperty(ref _InsideVerticalBorder, GetBackstageObject()?.InsideVerticalBorder);
+    get => GetProperty(ref _InsideVerticalBorder);
     set => SetProperty(ref _InsideVerticalBorder, value);
   }
   private Border<DXW.InsideVerticalBorder>? _InsideVerticalBorder;

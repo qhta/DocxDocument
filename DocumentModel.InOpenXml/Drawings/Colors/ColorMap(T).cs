@@ -18,7 +18,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Background1))]
   public ColorSchemes? Background1
   {
-    get => GetProperty(ref _Background1, GetBackstageObject(), "Background1");
+    get => GetProperty(ref _Background1);
     set => SetProperty(ref _Background1, value);
   }
   private ColorSchemes? _Background1;
@@ -30,7 +30,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Text1))]
   public ColorSchemes? Text1
   {
-    get => GetProperty(ref _Text1, GetBackstageObject(), "Text1");
+    get => GetProperty(ref _Text1);
     set => SetProperty(ref _Text1, value);
   }
   private ColorSchemes? _Text1;
@@ -42,7 +42,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Background2))]
   public ColorSchemes? Background2
   {
-    get => GetProperty(ref _Background2, GetBackstageObject(), "Background2");
+    get => GetProperty(ref _Background2);
     set => SetProperty(ref _Background2, value);
   }
   private ColorSchemes? _Background2;
@@ -54,7 +54,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Text2))]
   public ColorSchemes? Text2
   {
-    get => GetProperty(ref _Text2, GetBackstageObject(), "Text2");
+    get => GetProperty(ref _Text2);
     set => SetProperty(ref _Text2, value);
   }
   private ColorSchemes? _Text2;
@@ -66,7 +66,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Accent1))]
   public ColorSchemes? Accent1
   {
-    get => GetProperty(ref _Accent1, GetBackstageObject(), "Accent1");
+    get => GetProperty(ref _Accent1);
     set => SetProperty(ref _Accent1, value);
   }
   private ColorSchemes? _Accent1;
@@ -78,7 +78,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Accent2))]
   public ColorSchemes? Accent2
   {
-    get => GetProperty(ref _Accent2, GetBackstageObject(), "Accent2");
+    get => GetProperty(ref _Accent2);
     set => SetProperty(ref _Accent2, value);
   }
   private ColorSchemes? _Accent2;
@@ -90,7 +90,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Accent3))]
   public ColorSchemes? Accent3
   {
-    get => GetProperty(ref _Accent3, GetBackstageObject(), "Accent3");
+    get => GetProperty(ref _Accent3);
     set => SetProperty(ref _Accent3, value);
   }
   private ColorSchemes? _Accent3;
@@ -102,7 +102,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Accent4))]
   public ColorSchemes? Accent4
   {
-    get => GetProperty(ref _Accent4, GetBackstageObject(), "Accent4");
+    get => GetProperty(ref _Accent4);
     set => SetProperty(ref _Accent4, value);
   }
   private ColorSchemes? _Accent4;
@@ -114,7 +114,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Accent5))]
   public ColorSchemes? Accent5
   {
-    get => GetProperty(ref _Accent5, GetBackstageObject(), "Accent5");
+    get => GetProperty(ref _Accent5);
     set => SetProperty(ref _Accent5, value);
   }
   private ColorSchemes? _Accent5;
@@ -126,7 +126,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Accent6))]
   public ColorSchemes? Accent6
   {
-    get => GetProperty(ref _Accent6, GetBackstageObject(), "Accent6");
+    get => GetProperty(ref _Accent6);
     set => SetProperty(ref _Accent6, value);
   }
   private ColorSchemes? _Accent6;
@@ -138,7 +138,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.Hyperlink))]
   public ColorSchemes? Hyperlink
   {
-    get => GetProperty(ref _Hyperlink, GetBackstageObject(), "Hyperlink");
+    get => GetProperty(ref _Hyperlink);
     set => SetProperty(ref _Hyperlink, value);
   }
   private ColorSchemes? _Hyperlink;
@@ -150,7 +150,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
   [OpenXmlProperty(nameof(DXD.ColorMap.FollowedHyperlink))]
   public ColorSchemes? FollowedHyperlink
   {
-    get => GetProperty(ref _FollowedHyperlink, GetBackstageObject(), "FollowedHyperlink");
+    get => GetProperty(ref _FollowedHyperlink);
     set => SetProperty(ref _FollowedHyperlink, value);
   }
   private ColorSchemes? _FollowedHyperlink;

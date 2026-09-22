@@ -20,7 +20,7 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
   [OpenXmlProperty(nameof(DXW.FootnoteEndnoteReferenceType.Id))]
   public int? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;
@@ -32,7 +32,7 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
   [OpenXmlProperty(nameof(DXW.FootnoteEndnoteReferenceType.CustomMarkFollows))]
   public bool? CustomMarkFollows
   {
-    get => GetProperty(ref _CustomMarkFollows, GetBackstageObject(), "CustomMarkFollows");
+    get => GetProperty(ref _CustomMarkFollows);
     set => SetProperty(ref _CustomMarkFollows, value);
   }
   private bool? _CustomMarkFollows;

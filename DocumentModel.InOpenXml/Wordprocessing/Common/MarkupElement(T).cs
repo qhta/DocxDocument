@@ -14,7 +14,7 @@ public abstract partial class MarkupElement<T1> : ModelElement<T1>, IMarkupEleme
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;

@@ -11,7 +11,7 @@ public partial class AxisExtension<T> : Extension<T> where T : DX.OpenXmlComposi
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
   public NumberingFormat3? NumberingFormat
   {
-    get => GetElement(ref _NumberingFormat, GetBackstageObject(), typeof(DXDC.NumberingFormat));
+    get => GetProperty(ref _NumberingFormat);
     set => SetProperty(ref _NumberingFormat, value);
   }
   private NumberingFormat3? _NumberingFormat;

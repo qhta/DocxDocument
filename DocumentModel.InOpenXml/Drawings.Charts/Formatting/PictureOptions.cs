@@ -28,7 +28,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToFront))]
   public bool? ApplyToFront
   {
-    get => GetProperty(ref _ApplyToFront, GetBackstageObject()?.ApplyToFront);
+    get => GetProperty(ref _ApplyToFront);
     set => SetProperty(ref _ApplyToFront, value);
   }
   private bool? _ApplyToFront;
@@ -40,7 +40,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToSides))]
   public bool? ApplyToSides
   {
-    get => GetProperty(ref _ApplyToSides, GetBackstageObject()?.ApplyToSides);
+    get => GetProperty(ref _ApplyToSides);
     set => SetProperty(ref _ApplyToSides, value);
   }
   private bool? _ApplyToSides;
@@ -52,7 +52,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToEnd))]
   public bool? ApplyToEnd
   {
-    get => GetProperty(ref _ApplyToEnd, GetBackstageObject()?.ApplyToEnd);
+    get => GetProperty(ref _ApplyToEnd);
     set => SetProperty(ref _ApplyToEnd, value);
   }
   private bool? _ApplyToEnd;
@@ -64,7 +64,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureFormat))]
   public PictureFormat? PictureFormat
   {
-    get => GetProperty(ref _PictureFormat, GetBackstageObject()?.PictureFormat);
+    get => GetProperty(ref _PictureFormat);
     set => SetProperty(ref _PictureFormat, value);
   }
   private PictureFormat? _PictureFormat;
@@ -76,7 +76,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureStackUnit))]
   public Double? PictureStackUnit
   {
-    get => GetProperty(ref _PictureStackUnit, GetBackstageObject()?.PictureStackUnit);
+    get => GetProperty(ref _PictureStackUnit);
     set => SetProperty(ref _PictureStackUnit, value);
   }
   private Double? _PictureStackUnit;

@@ -19,7 +19,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.LogBase))]
   public Double? LogBase
   {
-    get => GetElement(ref _LogBase, GetBackstageObject(), typeof(DXDC.LogBase));
+    get => GetProperty(ref _LogBase);
     set => SetProperty(ref _LogBase, value);
   }
   private Double? _LogBase;
@@ -31,7 +31,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.Orientation))]
   public Orientation? Orientation
   {
-    get => GetElement(ref _Orientation, GetBackstageObject(), typeof(DXDC.Orientation));
+    get => GetProperty(ref _Orientation);
     set => SetProperty(ref _Orientation, value);
   }
   private Orientation? _Orientation;
@@ -43,7 +43,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.MaxAxisValue))]
   public Double? MaxAxisValue
   {
-    get => GetElement(ref _MaxAxisValue, GetBackstageObject(), typeof(DXDC.MaxAxisValue));
+    get => GetProperty(ref _MaxAxisValue);
     set => SetProperty(ref _MaxAxisValue, value);
   }
   private Double? _MaxAxisValue;
@@ -55,7 +55,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.MinAxisValue))]
   public Double? MinAxisValue
   {
-    get => GetElement(ref _MinAxisValue, GetBackstageObject(), typeof(DXDC.MinAxisValue));
+    get => GetProperty(ref _MinAxisValue);
     set => SetProperty(ref _MinAxisValue, value);
   }
   private Double? _MinAxisValue;
@@ -67,7 +67,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

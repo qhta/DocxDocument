@@ -27,7 +27,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
+    get => GetProperty(ref _Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -39,7 +39,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.FillColorList))]
   public FillColor? FillColorList
   {
-    get => GetProperty(ref _FillColorList, GetBackstageObject()?.FillColorList);
+    get => GetProperty(ref _FillColorList);
     set => SetProperty(ref _FillColorList, value);
   }
   private FillColor? _FillColorList;
@@ -51,7 +51,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.LineColorList))]
   public LineColorList? LineColorList
   {
-    get => GetProperty(ref _LineColorList, GetBackstageObject()?.LineColorList);
+    get => GetProperty(ref _LineColorList);
     set => SetProperty(ref _LineColorList, value);
   }
   private LineColorList? _LineColorList;
@@ -63,7 +63,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.EffectColorList))]
   public EffectColorList? EffectColorList
   {
-    get => GetProperty(ref _EffectColorList, GetBackstageObject()?.EffectColorList);
+    get => GetProperty(ref _EffectColorList);
     set => SetProperty(ref _EffectColorList, value);
   }
   private EffectColorList? _EffectColorList;
@@ -75,7 +75,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextLineColorList))]
   public TextLineColorList? TextLineColorList
   {
-    get => GetProperty(ref _TextLineColorList, GetBackstageObject()?.TextLineColorList);
+    get => GetProperty(ref _TextLineColorList);
     set => SetProperty(ref _TextLineColorList, value);
   }
   private TextLineColorList? _TextLineColorList;
@@ -87,7 +87,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextFillColorList))]
   public TextFillColorList? TextFillColorList
   {
-    get => GetProperty(ref _TextFillColorList, GetBackstageObject()?.TextFillColorList);
+    get => GetProperty(ref _TextFillColorList);
     set => SetProperty(ref _TextFillColorList, value);
   }
   private TextFillColorList? _TextFillColorList;
@@ -99,7 +99,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextEffectColorList))]
   public TextEffectColorList? TextEffectColorList
   {
-    get => GetProperty(ref _TextEffectColorList, GetBackstageObject()?.TextEffectColorList);
+    get => GetProperty(ref _TextEffectColorList);
     set => SetProperty(ref _TextEffectColorList, value);
   }
   private TextEffectColorList? _TextEffectColorList;
@@ -111,7 +111,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

@@ -19,7 +19,7 @@ public partial class FilteredLineSeriesExtension : Extension<DXO13DC.FilteredLin
   [OpenXmlProperty(nameof(DXO13DC.FilteredLineSeriesExtension.LineChartSeries))]
   public LineChartSeries? LineChartSeries
   {
-    get => GetProperty(ref _LineChartSeries, GetBackstageObject()?.LineChartSeries);
+    get => GetProperty(ref _LineChartSeries);
     set => SetProperty(ref _LineChartSeries, value);
   }
   private LineChartSeries? _LineChartSeries;

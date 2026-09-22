@@ -26,7 +26,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Pos))]
   public SidePos? Pos
   {
-    get => GetProperty(ref _Pos, GetBackstageObject()?.Pos);
+    get => GetProperty(ref _Pos);
     set => SetProperty(ref _Pos, value);
   }
   private SidePos? _Pos;
@@ -38,7 +38,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Align))]
   public PosAlign? Align
   {
-    get => GetProperty(ref _Align, GetBackstageObject()?.Align);
+    get => GetProperty(ref _Align);
     set => SetProperty(ref _Align, value);
   }
   private PosAlign? _Align;
@@ -50,7 +50,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Overlay))]
   public bool? Overlay
   {
-    get => GetProperty(ref _Overlay, GetBackstageObject()?.Overlay);
+    get => GetProperty(ref _Overlay);
     set => SetProperty(ref _Overlay, value);
   }
   private bool? _Overlay;
@@ -62,7 +62,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Text))]
   public Text? Text
   {
-    get => GetProperty(ref _Text, GetBackstageObject()?.Text);
+    get => GetProperty(ref _Text);
     set => SetProperty(ref _Text, value);
   }
   private Text? _Text;
@@ -74,7 +74,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -86,7 +86,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetProperty(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
+    get => GetProperty(ref _TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
@@ -98,7 +98,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

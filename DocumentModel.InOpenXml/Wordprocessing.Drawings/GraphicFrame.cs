@@ -27,7 +27,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlElement(typeof(DXD.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetElement(ref _NonVisualDrawingProperties, GetBackstageObject(), typeof(DXD.NonVisualDrawingProperties));
+    get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -39,7 +39,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlProperty(nameof(DXD.GraphicFrame.NonVisualGraphicFrameProperties))]
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
-    get => GetProperty(ref _NonVisualGraphicFrameProperties, GetBackstageObject()?.NonVisualGraphicFrameProperties);
+    get => GetProperty(ref _NonVisualGraphicFrameProperties);
     set => SetProperty(ref _NonVisualGraphicFrameProperties, value);
   }
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
@@ -51,7 +51,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlProperty(nameof(DXD.GraphicFrame.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => GetProperty(ref _Transform2D, GetBackstageObject()?.Transform2D);
+    get => GetProperty(ref _Transform2D);
     set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
@@ -63,7 +63,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlProperty(nameof(DXD.GraphicFrame.Graphic))]
   public Graphic? Graphic
   {
-    get => GetProperty(ref _Graphic, GetBackstageObject()?.Graphic);
+    get => GetProperty(ref _Graphic);
     set => SetProperty(ref _Graphic, value);
   }
   private Graphic? _Graphic;
@@ -75,7 +75,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
+    get => GetProperty(ref _OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

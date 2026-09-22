@@ -16,7 +16,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.ConnectorLines))]
   public bool? ConnectorLines
   {
-    get => GetProperty(ref _ConnectorLines, GetBackstageObject()?.ConnectorLines);
+    get => GetProperty(ref _ConnectorLines);
     set => SetProperty(ref _ConnectorLines, value);
   }
   private bool? _ConnectorLines;
@@ -28,7 +28,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanLine))]
   public bool? MeanLine
   {
-    get => GetProperty(ref _MeanLine, GetBackstageObject()?.MeanLine);
+    get => GetProperty(ref _MeanLine);
     set => SetProperty(ref _MeanLine, value);
   }
   private bool? _MeanLine;
@@ -40,7 +40,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanMarker))]
   public bool? MeanMarker
   {
-    get => GetProperty(ref _MeanMarker, GetBackstageObject()?.MeanMarker);
+    get => GetProperty(ref _MeanMarker);
     set => SetProperty(ref _MeanMarker, value);
   }
   private bool? _MeanMarker;
@@ -52,7 +52,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Nonoutliers))]
   public bool? Nonoutliers
   {
-    get => GetProperty(ref _Nonoutliers, GetBackstageObject()?.Nonoutliers);
+    get => GetProperty(ref _Nonoutliers);
     set => SetProperty(ref _Nonoutliers, value);
   }
   private bool? _Nonoutliers;
@@ -64,7 +64,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Outliers))]
   public bool? Outliers
   {
-    get => GetProperty(ref _Outliers, GetBackstageObject()?.Outliers);
+    get => GetProperty(ref _Outliers);
     set => SetProperty(ref _Outliers, value);
   }
   private bool? _Outliers;

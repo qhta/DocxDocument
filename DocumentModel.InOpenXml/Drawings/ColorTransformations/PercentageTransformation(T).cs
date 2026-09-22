@@ -13,7 +13,7 @@ public abstract partial class PercentageTransformation<T> : ColorTransformation<
   [OpenXmlProperty("Val")]
   public Percentage? Value
   {
-    get => GetProperty(ref _Val, GetBackstageObject("Value"), "Val" );
+    get => GetProperty(ref _Val);
     set => SetProperty(ref _Val, value);
   }
   private Percentage? _Val;

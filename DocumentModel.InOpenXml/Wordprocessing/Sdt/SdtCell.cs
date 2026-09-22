@@ -44,7 +44,7 @@ public partial class SdtCell: ModelElement<DXW.SdtCell>, IChildItem<TableRow>, I
   [OpenXmlProperty(nameof(DXW.SdtCell.SdtProperties))]
   public SdtProperties? SdtProperties
   {
-    get => GetProperty(ref _SdtProperties, GetBackstageObject()?.SdtProperties);
+    get => GetProperty(ref _SdtProperties);
     set => SetProperty(ref _SdtProperties, value);
   }
   private SdtProperties? _SdtProperties;
@@ -56,7 +56,7 @@ public partial class SdtCell: ModelElement<DXW.SdtCell>, IChildItem<TableRow>, I
   [OpenXmlProperty(nameof(DXW.SdtCell.SdtEndCharProperties))]
   public SdtEndCharProperties? SdtEndCharProperties
   {
-    get => GetProperty(ref _SdtEndCharProperties, GetBackstageObject()?.SdtEndCharProperties);
+    get => GetProperty(ref _SdtEndCharProperties);
     set => SetProperty(ref _SdtEndCharProperties, value);
   }
   private SdtEndCharProperties? _SdtEndCharProperties;

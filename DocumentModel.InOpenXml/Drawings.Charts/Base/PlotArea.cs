@@ -42,7 +42,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => GetElement(ref _Layout, GetBackstageObject(), typeof(DXDC.Layout));
+    get => GetProperty(ref _Layout);
     set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
@@ -54,7 +54,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.BarChart))]
   public Charts? Charts
   {
-    get => GetElement(ref _Charts, GetBackstageObject(), typeof(DXDC.BarChart));
+    get => GetProperty(ref _Charts);
     set => SetProperty(ref _Charts, value);
   }
   private Charts? _Charts;
@@ -66,7 +66,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.DateAxis))]
   public AxisList? Axes
   {
-    get => GetElement(ref _Axes, GetBackstageObject(), typeof(DXDC.DateAxis));
+    get => GetProperty(ref _Axes);
     set => SetProperty(ref _Axes, value);
   }
   private AxisList? _Axes;
@@ -78,7 +78,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.DataTable))]
   public DataTable? DataTable
   {
-    get => GetElement(ref _DataTable, GetBackstageObject(), typeof(DXDC.DataTable));
+    get => GetProperty(ref _DataTable);
     set => SetProperty(ref _DataTable, value);
   }
   private DataTable? _DataTable;
@@ -90,7 +90,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDC.ShapeProperties));
+    get => GetProperty(ref _ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -102,7 +102,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
+    get => GetProperty(ref _ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

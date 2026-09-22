@@ -15,7 +15,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlElement(typeof(DXW.RunStyle))]
   public string? RunStyle
   {
-    get => GetElement(ref _RunStyle, GetBackstageObject(), typeof(DXW.RunStyle));
+    get => GetProperty(ref _RunStyle);
     set => SetProperty(ref _RunStyle, value);
   }
   private string? _RunStyle;
@@ -27,7 +27,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.ComplexScript))]
   public bool? ComplexScript
   {
-    get => GetProperty(ref _ComplexScript, GetBackstageObject(), "ComplexScript");
+    get => GetProperty(ref _ComplexScript);
     set => SetProperty(ref _ComplexScript, value);
   }
   private bool? _ComplexScript;
@@ -39,7 +39,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.RightToLeftText))]
   public bool? RightToLeftText
   {
-    get => GetProperty(ref _RightToLeftText, GetBackstageObject(), "RightToLeftText");
+    get => GetProperty(ref _RightToLeftText);
     set => SetProperty(ref _RightToLeftText, value);
   }
   private bool? _RightToLeftText;
@@ -51,7 +51,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Highlight))]
   public HighlightColors? Highlight
   {
-    get => GetProperty(ref _Highlight, GetBackstageObject(), "Highlight");
+    get => GetProperty(ref _Highlight);
     set => SetProperty(ref _Highlight, value);
   }
   private HighlightColors? _Highlight;
@@ -63,7 +63,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Glow))]
   public DMWD.Glow? Glow
   {
-    get => GetProperty(ref _Glow, GetBackstageObject(), "Glow");
+    get => GetProperty(ref _Glow);
     set => SetProperty(ref _Glow, value);
   }
   private DMWD.Glow? _Glow;
@@ -75,7 +75,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Shadow14))]
   public DMWD.Shadow? Shadow14
   {
-    get => GetProperty(ref _Shadow14, GetBackstageObject(), "Shadow14");
+    get => GetProperty(ref _Shadow14);
     set => SetProperty(ref _Shadow14, value);
   }
   private DMWD.Shadow? _Shadow14;
@@ -87,7 +87,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Reflection))]
   public DMWD.Reflection? Reflection
   {
-    get => GetProperty(ref _Reflection, GetBackstageObject(), "Reflection");
+    get => GetProperty(ref _Reflection);
     set => SetProperty(ref _Reflection, value);
   }
   private DMWD.Reflection? _Reflection;
@@ -99,7 +99,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.TextOutlineEffect))]
   public DMWD.TextOutlineEffect? TextOutlineEffect
   {
-    get => GetProperty(ref _TextOutlineEffect, GetBackstageObject(), "TextOutlineEffect");
+    get => GetProperty(ref _TextOutlineEffect);
     set => SetProperty(ref _TextOutlineEffect, value);
   }
   private DMWD.TextOutlineEffect? _TextOutlineEffect;
@@ -111,7 +111,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.FillTextEffect))]
   public DMWD.FillTextEffect? FillTextEffect
   {
-    get => GetProperty(ref _FillTextEffect, GetBackstageObject(), "FillTextEffect");
+    get => GetProperty(ref _FillTextEffect);
     set => SetProperty(ref _FillTextEffect, value);
   }
   private DMWD.FillTextEffect? _FillTextEffect;
@@ -123,7 +123,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Scene3D))]
   public DMWD.Scene3D? Scene3D
   {
-    get => GetProperty(ref _Scene3D, GetBackstageObject(), "Scene3D");
+    get => GetProperty(ref _Scene3D);
     set => SetProperty(ref _Scene3D, value);
   }
   private DMWD.Scene3D? _Scene3D;
@@ -135,7 +135,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Properties3D))]
   public DMWD.Properties3D? Properties3D
   {
-    get => GetProperty(ref _Properties3D, GetBackstageObject(), "Properties3D");
+    get => GetProperty(ref _Properties3D);
     set => SetProperty(ref _Properties3D, value);
   }
   private DMWD.Properties3D? _Properties3D;
@@ -147,7 +147,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.ContextualAlternatives))]
   public Boolean? ContextualAlternatives
   {
-    get => GetProperty(ref _ContextualAlternatives, GetBackstageObject(), "ContextualAlternatives");
+    get => GetProperty(ref _ContextualAlternatives);
     set => SetProperty(ref _ContextualAlternatives, value);
   }
   private Boolean? _ContextualAlternatives;
@@ -159,7 +159,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.Ligatures))]
   public Ligatures? Ligatures
   {
-    get => GetProperty(ref _Ligatures, GetBackstageObject(), "Ligatures");
+    get => GetProperty(ref _Ligatures);
     set => SetProperty(ref _Ligatures, value);
   }
   private Ligatures? _Ligatures;
@@ -171,7 +171,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.NumberingFormat))]
   public NumberForm? NumberingFormat
   {
-    get => GetProperty(ref _NumberingFormat, GetBackstageObject(), "NumberingFormat");
+    get => GetProperty(ref _NumberingFormat);
     set => SetProperty(ref _NumberingFormat, value);
   }
   private NumberForm? _NumberingFormat;
@@ -183,7 +183,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.NumberSpacing))]
   public NumberSpacing? NumberSpacing
   {
-    get => GetProperty(ref _NumberSpacing, GetBackstageObject(), "NumberSpacing");
+    get => GetProperty(ref _NumberSpacing);
     set => SetProperty(ref _NumberSpacing, value);
   }
   private NumberSpacing? _NumberSpacing;
@@ -195,7 +195,7 @@ public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   [OpenXmlProperty(nameof(DXW.RunProperties.StylisticSets))]
   public StylisticSets? StylisticSets
   {
-    get => GetProperty(ref _StylisticSets, GetBackstageObject(), "StylisticSets");
+    get => GetProperty(ref _StylisticSets);
     set => SetProperty(ref _StylisticSets, value);
   }
   private StylisticSets? _StylisticSets;

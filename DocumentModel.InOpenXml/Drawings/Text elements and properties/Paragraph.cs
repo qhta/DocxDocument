@@ -33,7 +33,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
   [OpenXmlProperty(nameof(DXD.Paragraph.ParagraphProperties))]
  public ParagraphProperties? ParagraphProperties
  {
-   get => GetProperty(ref _ParagraphProperties, GetBackstageObject()?.ParagraphProperties);
+   get => GetProperty(ref _ParagraphProperties);
    set => SetProperty(ref _ParagraphProperties, value);
  }
  private ParagraphProperties? _ParagraphProperties;
@@ -45,7 +45,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.Run))]
  public Run? Run
  {
-   get => GetElement(ref _Run, GetBackstageObject(), typeof(DXD.Run));
+   get => GetProperty(ref _Run);
    set => SetProperty(ref _Run, value);
  }
  private Run? _Run;
@@ -57,7 +57,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.Break))]
  public Break? Break
  {
-   get => GetElement(ref _Break, GetBackstageObject(), typeof(DXD.Break));
+   get => GetProperty(ref _Break);
    set => SetProperty(ref _Break, value);
  }
  private Break? _Break;
@@ -69,7 +69,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.Field))]
  public Field? Field
  {
-   get => GetElement(ref _Field, GetBackstageObject(), typeof(DXD.Field));
+   get => GetProperty(ref _Field);
    set => SetProperty(ref _Field, value);
  }
  private Field? _Field;
@@ -81,7 +81,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXO10D.TextMath))]
  public bool? TextMath
  {
-   get => GetElement(ref _TextMath, GetBackstageObject(), typeof(DXO10D.TextMath));
+   get => GetProperty(ref _TextMath);
    set => SetProperty(ref _TextMath, value);
  }
  private bool? _TextMath;
@@ -93,7 +93,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.EndParagraphRunProperties))]
  public EndParagraphRunProperties? EndParagraphRunProperties
  {
-   get => GetElement(ref _EndParagraphRunProperties, GetBackstageObject(), typeof(DXD.EndParagraphRunProperties));
+   get => GetProperty(ref _EndParagraphRunProperties);
    set => SetProperty(ref _EndParagraphRunProperties, value);
  }
  private EndParagraphRunProperties? _EndParagraphRunProperties;

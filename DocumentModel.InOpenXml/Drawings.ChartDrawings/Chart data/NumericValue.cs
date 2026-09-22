@@ -16,7 +16,7 @@ public partial class NumericValue: ModelElement<DXO16DCD.NumericValue>
   [OpenXmlProperty(nameof(DXO16DCD.NumericValue.Idx))]
   public UInt32? Idx
   {
-    get => GetProperty(ref _Idx, GetBackstageObject()?.Idx);
+    get => GetProperty(ref _Idx);
     set => SetProperty(ref _Idx, value);
   }
   private UInt32? _Idx;

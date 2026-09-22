@@ -23,7 +23,7 @@ public partial class NumRefExtension : Extension<DXDC.NumRefExtension>
   [OpenXmlElement(typeof(DXO13DC.FullReference))]
   public FullReference? FullReference
   {
-    get => GetElement(ref _FullReference, GetBackstageObject(), typeof(DXO13DC.FullReference));
+    get => GetProperty(ref _FullReference);
     set => SetProperty(ref _FullReference, value);
   }
   private FullReference? _FullReference;
@@ -35,7 +35,7 @@ public partial class NumRefExtension : Extension<DXDC.NumRefExtension>
   [OpenXmlElement(typeof(DXO13DC.LevelReference))]
   public LevelReference? LevelReference
   {
-    get => GetElement(ref _LevelReference, GetBackstageObject(), typeof(DXO13DC.LevelReference));
+    get => GetProperty(ref _LevelReference);
     set => SetProperty(ref _LevelReference, value);
   }
   private LevelReference? _LevelReference;
@@ -47,7 +47,7 @@ public partial class NumRefExtension : Extension<DXDC.NumRefExtension>
   [OpenXmlElement(typeof(DXO13DC.FormulaReference))]
   public FormulaReference? FormulaReference
   {
-    get => GetElement(ref _FormulaReference, GetBackstageObject(), typeof(DXO13DC.FormulaReference));
+    get => GetProperty(ref _FormulaReference);
     set => SetProperty(ref _FormulaReference, value);
   }
   private FormulaReference? _FormulaReference;

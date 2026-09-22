@@ -15,7 +15,7 @@ public abstract partial class NoteReferenceMark<T> : ModelElement<T>, IChildItem
   [OpenXmlProperty("Type")]
   public ReferenceType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageObject(), "Type");
+    get => GetProperty(ref _Type);
     set => SetProperty(ref _Type, value);
   }
   private ReferenceType? _Type;

@@ -32,7 +32,7 @@ public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolb
   [OpenXmlProperty(nameof(DXO10CUI.QuickAccessToolbar.SharedControlsQatItems))]
   public SharedControlsQatItems? SharedControlsQatItems
   {
-    get => GetProperty(ref _SharedControlsQatItems, GetBackstageObject()?.SharedControlsQatItems);
+    get => GetProperty(ref _SharedControlsQatItems);
     set => SetProperty(ref _SharedControlsQatItems, value);
   }
   private SharedControlsQatItems? _SharedControlsQatItems;
@@ -44,7 +44,7 @@ public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolb
   [OpenXmlProperty(nameof(DXO10CUI.QuickAccessToolbar.DocumentControlsQatItems))]
   public DocumentControlsQatItems? DocumentControlsQatItems
   {
-    get => GetProperty(ref _DocumentControlsQatItems, GetBackstageObject()?.DocumentControlsQatItems);
+    get => GetProperty(ref _DocumentControlsQatItems);
     set => SetProperty(ref _DocumentControlsQatItems, value);
   }
   private DocumentControlsQatItems? _DocumentControlsQatItems;

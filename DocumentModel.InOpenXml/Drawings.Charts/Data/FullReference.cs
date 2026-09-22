@@ -19,7 +19,7 @@ public partial class FullReference: ModelElement<DXO13DC.FullReference>
   [OpenXmlProperty(nameof(DXO13DC.FullReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => GetProperty(ref _SequenceOfReferences, GetBackstageObject()?.SequenceOfReferences);
+    get => GetProperty(ref _SequenceOfReferences);
     set => SetProperty(ref _SequenceOfReferences, value);
   }
   private string? _SequenceOfReferences;

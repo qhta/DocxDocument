@@ -22,7 +22,7 @@ public partial class PreSubSuperProperties : ModelElement<DXM.PreSubSuperPropert
   [OpenXmlProperty(nameof(DXM.PreSubSuperProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;

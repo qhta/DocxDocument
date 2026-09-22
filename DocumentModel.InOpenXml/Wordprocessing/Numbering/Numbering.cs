@@ -65,7 +65,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   [OpenXmlElement(typeof(DXW.NumberingIdMacAtCleanup))]
   public int? LastRevAbstractNumbering
   {
-    get => GetElement(ref _lastRevAbstractNumbering, GetBackstageObject(), typeof(DXW.NumberingIdMacAtCleanup));
+    get => GetProperty(ref _lastRevAbstractNumbering);
     set => SetProperty(ref _lastRevAbstractNumbering, value);
   }
   private int? _lastRevAbstractNumbering;

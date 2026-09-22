@@ -27,7 +27,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -39,7 +39,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -51,7 +51,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.On))]
   public bool? On
   {
-    get => GetProperty(ref _On, GetBackstageObject()?.On);
+    get => GetProperty(ref _On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -63,7 +63,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Offset))]
   public string? Offset
   {
-    get => GetProperty(ref _Offset, GetBackstageObject()?.Offset);
+    get => GetProperty(ref _Offset);
     set => SetProperty(ref _Offset, value);
   }
   private string? _Offset;
@@ -75,7 +75,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Origin))]
   public string? Origin
   {
-    get => GetProperty(ref _Origin, GetBackstageObject()?.Origin);
+    get => GetProperty(ref _Origin);
     set => SetProperty(ref _Origin, value);
   }
   private string? _Origin;
@@ -87,7 +87,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Matrix))]
   public string? Matrix
   {
-    get => GetProperty(ref _Matrix, GetBackstageObject()?.Matrix);
+    get => GetProperty(ref _Matrix);
     set => SetProperty(ref _Matrix, value);
   }
   private string? _Matrix;

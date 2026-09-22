@@ -61,7 +61,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   [OpenXmlElement(typeof(DXW.SectionPropertiesChange))]
   public SectionPropertiesChange? SectionPropertiesChange
   {
-    get => GetElement(ref _SectionPropertiesChange, GetBackstageObject(), typeof(DXW.SectionPropertiesChange));
+    get => GetProperty(ref _SectionPropertiesChange);
     set => SetProperty(ref _SectionPropertiesChange, value);
   }
   private SectionPropertiesChange? _SectionPropertiesChange;

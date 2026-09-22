@@ -26,7 +26,7 @@ public partial class AlphaModulationEffect : ModelElement<DXD.AlphaModulationEff
   [OpenXmlProperty(nameof(DXD.AlphaModulationEffect.EffectContainer))]
   public EffectContainer? EffectContainer
   {
-    get => GetProperty(ref _EffectContainer, GetBackstageObject()?.EffectContainer);
+    get => GetProperty(ref _EffectContainer);
     set => SetProperty(ref _EffectContainer, value);
   }
   private EffectContainer? _EffectContainer;
