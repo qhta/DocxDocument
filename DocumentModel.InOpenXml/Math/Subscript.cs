@@ -14,7 +14,7 @@
 [OpenXmlType(typeof(DXM.Subscript))]
 [DataContract]
 [XmlRoot("Subscript", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
@@ -55,7 +55,7 @@ public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Subscript.Base))]
-  public Base? Base
+  public Argument? Base
   {
     get
     {
@@ -64,7 +64,7 @@ public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
     }
     set => SetProperty(ref _Base, value);
   }
-  private Base? _Base;
+  private Argument? _Base;
 
   /// <summary>
   ///   Subscript (Subscript function).

@@ -15,7 +15,7 @@
 [OpenXmlType(typeof(DXM.LimitLower))]
 [DataContract]
 [XmlRoot("LimitLower", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
@@ -52,12 +52,12 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.LimitLower.Base))]
-  public Base? Base
+  public Argument? Base
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);
   }
-  private Base? _Base;
+  private Argument? _Base;
 
   /// <summary>
   ///   Limit (lower.

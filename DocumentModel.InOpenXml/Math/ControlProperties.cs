@@ -24,7 +24,7 @@
 [XmlRoot("ControlProperties", Namespace = "DocumentModel.Math")]
 [ChildOf(typeof(AccentProperties))]
 [ChildOf(typeof(BarProperties))]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(BorderBoxProperties))]
 [ChildOf(typeof(BoxProperties))]
 [ChildOf(typeof(Degree))]

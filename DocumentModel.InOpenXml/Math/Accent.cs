@@ -14,7 +14,7 @@
 [OpenXmlType(typeof(DXM.Accent))]
 [DataContract]
 [XmlRoot("Accent", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
@@ -51,11 +51,11 @@ public partial class Accent : ModelElement<DXM.Accent>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Accent.Base))]
-  public Base? Base
+  public Argument? Base
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);
   }
-  private Base? _Base;
+  private Argument? _Base;
 }
 

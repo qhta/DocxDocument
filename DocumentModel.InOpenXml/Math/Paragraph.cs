@@ -41,7 +41,7 @@
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Math")]
 [DataContract]
 [ChildOf(typeof(DMD.GraphicData))]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]

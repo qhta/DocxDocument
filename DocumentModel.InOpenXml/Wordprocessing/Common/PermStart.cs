@@ -6,7 +6,7 @@
 [OpenXmlType(typeof(DXW.PermStart))]
 [DataContract]
 [XmlRoot("PermStart", Namespace = "DocumentModel.Wordprocessing")]
-[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Argument))]
 [ChildOf(typeof(DMM.Degree))]
 [ChildOf(typeof(DMM.Denominator))]
 [ChildOf(typeof(DMM.FunctionName))]

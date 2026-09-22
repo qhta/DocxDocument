@@ -22,7 +22,7 @@
 [OpenXmlType(typeof(DXM.EquationArray))]
 [DataContract]
 [XmlRoot("EquationArray", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
@@ -40,7 +40,7 @@
 [ChildOf(typeof(DMW.RunTrackChangeType))]
 [ChildOf(typeof(DMW.SimpleField))]
 [ChildOf(typeof(DMW.SimpleFieldRuby))]
-public partial class EquationArray: ModelElement<DXM.EquationArray>, IArgumentCollection, ICommonMathContent
+public partial class EquationArray: ModelElementWithItems<DXM.EquationArray>, IArgumentCollection, ICommonMathContent
 {
   /// <summary>
   ///   Specifies Equation Array properties.
@@ -53,5 +53,17 @@ public partial class EquationArray: ModelElement<DXM.EquationArray>, IArgumentCo
     set => SetProperty(ref _EquationArrayProperties, value);
   }
   private EquationArrayProperties? _EquationArrayProperties;
+
+  ///// <summary>
+  /////   Specifies the base of the equation array.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXM.Base))]
+  //public Base? Base
+  //{
+  //  get => GetProperty(ref _Base);
+  //  set => SetProperty(ref _Base, value);
+  //}
+  //private Base? _Base;
 }
 

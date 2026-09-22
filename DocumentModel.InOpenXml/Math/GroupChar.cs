@@ -14,7 +14,7 @@
 [OpenXmlType(typeof(DXM.GroupChar))]
 [DataContract]
 [XmlRoot("GroupChar", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
@@ -51,11 +51,11 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupChar.Base))]
-  public Base? Base
+  public Argument? Base
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);
   }
-  private Base? _Base;
+  private Argument? _Base;
 }
 

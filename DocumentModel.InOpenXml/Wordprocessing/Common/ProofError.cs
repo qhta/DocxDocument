@@ -7,7 +7,7 @@
 [OpenXmlType(typeof(DXW.ProofError))]
 [DataContract]
 [XmlRoot("ProofError", Namespace = "DocumentModel.Wordprocessing")]
-[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Argument))]
 [ChildOf(typeof(DMM.Degree))]
 [ChildOf(typeof(DMM.Denominator))]
 [ChildOf(typeof(DMM.FunctionName))]

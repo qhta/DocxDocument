@@ -15,7 +15,7 @@
 [OpenXmlType(typeof(DXM.SubSuperscript))]
 [DataContract]
 [XmlRoot("SubSuperscript", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
@@ -52,12 +52,12 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscript.Base))]
-  public Base? Base
+  public Argument? Base
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);
   }
-  private Base? _Base;
+  private Argument? _Base;
 
   /// <summary>
   ///   Subscript (Sub-Superscript).

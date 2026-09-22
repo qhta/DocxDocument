@@ -49,7 +49,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.Run))]
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]

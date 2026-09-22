@@ -63,7 +63,6 @@
     <Compile Remove="Drawings\Colors\SystemColor.XmlSerialization.cs" />
     <Compile Remove="Drawings\Text elements and properties\FontCollectionType.cs" />
     <Compile Remove="Drawings\Text elements and properties\FontCollectionType.ShouldSerialize.cs" />
-    <Compile Remove="Math\Argument.cs" />
     <Compile Remove="Math\Argument.ShouldSerialize.cs" />
     <Compile Remove="Math\OpenMathItemsCollection.cs" />
     <Compile Remove="Math\ParagraphItemsCollection.cs" />

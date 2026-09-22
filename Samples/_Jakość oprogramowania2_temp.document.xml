@@ -26640,7 +26640,15 @@
       <w:r w:rsidR="00174623">
         <w:t xml:space="preserve">ang. </w:t>
       </w:r>
-      <w:hyperlink w:tooltip="Data corruption" w:history="1" r:id="rId49" />
+      <w:hyperlink w:tooltip="Data corruption" w:history="1" r:id="rId49">
+        <w:r w:rsidRPr="001F40F5">
+          <w:rPr>
+            <w:rStyle w:val="angielskawstawka" />
+            <w:lang w:val="en-GB" />
+          </w:rPr>
+          <w:t>integrity</w:t>
+        </w:r>
+      </w:hyperlink>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">) </w:t>
       </w:r>
@@ -26728,7 +26736,15 @@
       <w:r w:rsidR="00174623">
         <w:t xml:space="preserve">ang. </w:t>
       </w:r>
-      <w:hyperlink w:tooltip="Interchangeable parts" w:history="1" r:id="rId50" />
+      <w:hyperlink w:tooltip="Interchangeable parts" w:history="1" r:id="rId50">
+        <w:r w:rsidRPr="001F40F5">
+          <w:rPr>
+            <w:rStyle w:val="angielskawstawka" />
+            <w:lang w:val="en-GB" />
+          </w:rPr>
+          <w:t>interchangeability</w:t>
+        </w:r>
+      </w:hyperlink>
       <w:r w:rsidRPr="00001019">
         <w:t>) – w odniesieniu do komponentów możliwość zastąpienia jednego komponentu innym, który jest wykonany zgodnie z tą samą specyfikacją</w:t>
       </w:r>
@@ -28577,6 +28593,7 @@
             <m:num>
               <m:nary>
                 <m:naryPr>
+                  <m:chr m:val="∑" />
                   <m:limLoc m:val="subSup" />
                   <m:ctrlPr>
                     <w:rPr>
@@ -28603,6 +28620,42 @@
                         </w:rPr>
                       </m:ctrlPr>
                     </m:eqArrPr>
+                    <m:e>
+                      <m:sSub>
+                        <m:sSubPr>
+                          <m:ctrlPr>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                              <w:i />
+                            </w:rPr>
+                          </m:ctrlPr>
+                        </m:sSubPr>
+                        <m:e>
+                          <m:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                            </w:rPr>
+                            <m:t>N</m:t>
+                          </m:r>
+                        </m:e>
+                        <m:sub>
+                          <m:r>
+                            <w:rPr>
+                              <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                            </w:rPr>
+                            <m:t>k+1</m:t>
+                          </m:r>
+                        </m:sub>
+                      </m:sSub>
+                    </m:e>
+                    <m:e>
+                      <m:r>
+                        <w:rPr>
+                          <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                        </w:rPr>
+                        <m:t xml:space="preserve"> </m:t>
+                      </m:r>
+                    </m:e>
                   </m:eqArr>
                 </m:sup>
                 <m:e>
@@ -28704,6 +28757,7 @@
             <m:den>
               <m:nary>
                 <m:naryPr>
+                  <m:chr m:val="∑" />
                   <m:limLoc m:val="subSup" />
                   <m:ctrlPr>
                     <w:rPr>
@@ -28845,6 +28899,12 @@
             </m:ctrlPr>
           </m:sSubPr>
           <m:e>
+            <m:ctrlPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                <w:i />
+              </w:rPr>
+            </m:ctrlPr>
             <m:r>
               <w:rPr>
                 <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -28886,6 +28946,12 @@
             </m:ctrlPr>
           </m:sSubPr>
           <m:e>
+            <m:ctrlPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                <w:i />
+              </w:rPr>
+            </m:ctrlPr>
             <m:r>
               <w:rPr>
                 <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -106455,6 +106521,7 @@
         </m:r>
         <m:nary>
           <m:naryPr>
+            <m:chr m:val="∑" />
             <m:limLoc m:val="subSup" />
             <m:ctrlPr>
               <w:rPr>
@@ -113384,6 +113451,7 @@
           </m:r>
           <m:nary>
             <m:naryPr>
+              <m:chr m:val="∑" />
               <m:limLoc m:val="undOvr" />
               <m:ctrlPr>
                 <w:rPr>
@@ -113517,6 +113585,7 @@
           </m:r>
           <m:nary>
             <m:naryPr>
+              <m:chr m:val="∑" />
               <m:limLoc m:val="undOvr" />
               <m:ctrlPr>
                 <w:rPr>
@@ -116821,6 +116890,7 @@
           </m:r>
           <m:nary>
             <m:naryPr>
+              <m:chr m:val="∑" />
               <m:limLoc m:val="subSup" />
               <m:ctrlPr>
                 <w:rPr>
@@ -197187,6 +197257,14 @@
             </m:ctrlPr>
           </m:sSubPr>
           <m:e>
+            <m:ctrlPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
+                <w:i />
+                <w:iCs w:val="false" />
+                <w:lang w:eastAsia="pl-PL" />
+              </w:rPr>
+            </m:ctrlPr>
             <m:r>
               <w:rPr>
                 <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -198055,6 +198133,7 @@
           </m:r>
           <m:nary>
             <m:naryPr>
+              <m:chr m:val="∑" />
               <m:limLoc m:val="undOvr" />
               <m:ctrlPr>
                 <w:rPr>
@@ -200231,6 +200310,7 @@
           </m:r>
           <m:nary>
             <m:naryPr>
+              <m:chr m:val="∑" />
               <m:subHide m:val="1" />
               <m:supHide m:val="1" />
               <m:ctrlPr>
@@ -200282,6 +200362,7 @@
               </m:r>
               <m:nary>
                 <m:naryPr>
+                  <m:chr m:val="∑" />
                   <m:limLoc m:val="undOvr" />
                   <m:subHide m:val="1" />
                   <m:supHide m:val="1" />
@@ -214503,7 +214584,11 @@
         <w:lastRenderedPageBreak />
         <w:t>modelling in Color with UML</w:t>
       </w:r>
-      <w:hyperlink w:history="1" w:anchor="endnote_Coad" r:id="rId424" />
+      <w:hyperlink w:history="1" w:anchor="endnote_Coad" r:id="rId424">
+        <w:r w:rsidRPr="00001019">
+          <w:t>”</w:t>
+        </w:r>
+      </w:hyperlink>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve"> </w:t>
       </w:r>

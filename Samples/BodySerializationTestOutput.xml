@@ -21285,7 +21285,12 @@
   <w:Run rsidAdd="00174623">
     <w:Text text="ang. " />
   </w:Run>
-  <w:Hyperlink tooltip="Data corruption" history="true" id="rId49" />
+  <w:Hyperlink tooltip="Data corruption" history="true" id="rId49">
+    <w:Run rsidProps="001F40F5">
+      <runProperties runStyle="angielskawstawka" language="en-GB" />
+      <w:Text text="integrity" />
+    </w:Run>
+  </w:Hyperlink>
   <w:Run rsidProps="00001019">
     <w:Text text=") " />
   </w:Run>
@@ -21348,7 +21353,12 @@
   <w:Run rsidAdd="00174623">
     <w:Text text="ang. " />
   </w:Run>
-  <w:Hyperlink tooltip="Interchangeable parts" history="true" id="rId50" />
+  <w:Hyperlink tooltip="Interchangeable parts" history="true" id="rId50">
+    <w:Run rsidProps="001F40F5">
+      <runProperties runStyle="angielskawstawka" language="en-GB" />
+      <w:Text text="interchangeability" />
+    </w:Run>
+  </w:Hyperlink>
   <w:Run rsidProps="00001019">
     <w:Text text=") – w odniesieniu do komponentów możliwość zastąpienia jednego komponentu innym, który jest wykonany zgodnie z tą samą specyfikacją" />
   </w:Run>
@@ -22726,7 +22736,7 @@
         </fractionProperties>
         <numerator>
           <m:Nary>
-            <naryProperties limitLocation="SubscriptSuperscript">
+            <naryProperties accentChar="∑" limitLocation="SubscriptSuperscript">
               <controlProperties>
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
               </controlProperties>
@@ -22744,6 +22754,33 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   </controlProperties>
                 </equationArrayProperties>
+                <m:Base>
+                  <m:Subscript>
+                    <subscriptProperties>
+                      <m:ControlProperties>
+                        <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+                      </m:ControlProperties>
+                    </subscriptProperties>
+                    <base>
+                      <m:Run>
+                        <runProperties font="Cambria Math" fontA="Cambria Math" />
+                        <m:Text text="N" />
+                      </m:Run>
+                    </base>
+                    <subArgument>
+                      <m:Run>
+                        <runProperties font="Cambria Math" fontA="Cambria Math" />
+                        <m:Text text="k+1" />
+                      </m:Run>
+                    </subArgument>
+                  </m:Subscript>
+                </m:Base>
+                <m:Base>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text=" " />
+                  </m:Run>
+                </m:Base>
               </m:EquationArray>
             </superArgument>
             <base>
@@ -22820,7 +22857,7 @@
         </numerator>
         <denominator>
           <m:Nary>
-            <naryProperties limitLocation="SubscriptSuperscript">
+            <naryProperties accentChar="∑" limitLocation="SubscriptSuperscript">
               <controlProperties>
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
               </controlProperties>
@@ -22925,6 +22962,9 @@
         </m:ControlProperties>
       </subscriptProperties>
       <base>
+        <controlProperties>
+          <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+        </controlProperties>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="Q" />
@@ -22956,6 +22996,9 @@
         </m:ControlProperties>
       </subscriptProperties>
       <base>
+        <controlProperties>
+          <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+        </controlProperties>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="Q" />
@@ -93595,7 +93638,7 @@
       <m:Text text="×(0,65+0,01×" />
     </m:Run>
     <m:Nary>
-      <naryProperties limitLocation="SubscriptSuperscript">
+      <naryProperties accentChar="∑" limitLocation="SubscriptSuperscript">
         <controlProperties>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </controlProperties>
@@ -99927,7 +99970,7 @@
         <m:Text text="=" />
       </m:Run>
       <m:Nary>
-        <naryProperties limitLocation="UnderOver">
+        <naryProperties accentChar="∑" limitLocation="UnderOver">
           <controlProperties>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </controlProperties>
@@ -100025,7 +100068,7 @@
         <m:Text text="≤" />
       </m:Run>
       <m:Nary>
-        <naryProperties limitLocation="UnderOver">
+        <naryProperties accentChar="∑" limitLocation="UnderOver">
           <controlProperties>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </controlProperties>
@@ -102811,7 +102854,7 @@
         <m:Text text="WMC=" />
       </m:Run>
       <m:Nary>
-        <naryProperties limitLocation="SubscriptSuperscript">
+        <naryProperties accentChar="∑" limitLocation="SubscriptSuperscript">
           <controlProperties>
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
@@ -169255,6 +169298,9 @@
         </m:ControlProperties>
       </subscriptProperties>
       <base>
+        <controlProperties>
+          <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" italicCS="false" languageEA="pl-PL" />
+        </controlProperties>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="n" />
@@ -169854,7 +169900,7 @@
         <m:Text text="EV=" />
       </m:Run>
       <m:Nary>
-        <naryProperties limitLocation="UnderOver">
+        <naryProperties accentChar="∑" limitLocation="UnderOver">
           <controlProperties>
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
@@ -171595,7 +171641,7 @@
         <m:Text text="IEAC=" />
       </m:Run>
       <m:Nary>
-        <naryProperties hideSubArgument="true" hideSuperArgument="true">
+        <naryProperties accentChar="∑" hideSubArgument="true" hideSuperArgument="true">
           <controlProperties>
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" italic="true" italicCS="false" languageEA="pl-PL" />
           </controlProperties>
@@ -171625,7 +171671,7 @@
             <m:Text text="BAC-" />
           </m:Run>
           <m:Nary>
-            <naryProperties limitLocation="UnderOver" hideSubArgument="true" hideSuperArgument="true">
+            <naryProperties accentChar="∑" limitLocation="UnderOver" hideSubArgument="true" hideSuperArgument="true">
               <controlProperties>
                 <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" italic="true" italicCS="false" languageEA="pl-PL" />
               </controlProperties>
@@ -185487,7 +185533,11 @@
     <w:LastRenderedPageBreak />
     <w:Text text="modelling in Color with UML" />
   </w:Run>
-  <w:Hyperlink history="true" anchor="endnote_Coad" id="rId424" />
+  <w:Hyperlink history="true" anchor="endnote_Coad" id="rId424">
+    <w:Run rsidProps="00001019">
+      <w:Text text="”" />
+    </w:Run>
+  </w:Hyperlink>
   <w:Run rsidProps="00001019">
     <w:Text text=" " />
   </w:Run>

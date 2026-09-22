@@ -62,7 +62,7 @@ namespace DocumentModel.Wordprocessing;
 /// <item><description>DocumentModel.Wordprocessing.SubDocumentReference</description></item>
 /// </list>
 /// </remarks>
-[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Argument))]
 [ChildOf(typeof(DMM.Degree))]
 [ChildOf(typeof(DMM.Denominator))]
 [ChildOf(typeof(DMM.FunctionName))]
@@ -76,7 +76,8 @@ namespace DocumentModel.Wordprocessing;
 [ChildOf(typeof(Hyperlink))]
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(SimpleField))]
-public abstract partial class Hyperlink<T> : ModelElement<T>, IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent, DMM.IMathArgumentContent where T : DX.OpenXmlElement
+public abstract partial class Hyperlink<T> : ModelElementWithItems<T>, IChildItem<Paragraph>, ISdtRunContent, 
+  IBidirectionalContent, DMM.IMathArgumentContent where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
   /// Target frame for the hyperlink, specifying where the linked content should open.

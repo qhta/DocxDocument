@@ -19,6 +19,18 @@
 public partial class NaryProperties : ModelElement<DXM.NaryProperties>
 {
   /// <summary>
+  ///  Specifies the n-ary operator character.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXM.NaryProperties.AccentChar))]
+  public string? AccentChar
+  {
+    get => GetProperty(ref _AccentChar);
+    set => SetProperty(ref _AccentChar, value);
+  }
+  private string? _AccentChar;
+
+  /// <summary>
   ///   Specifies the location of limits in n-ary operators. 
   ///   Limits can be either centered above and below the n-ary operator
   ///   or positioned just to the right of the operator.

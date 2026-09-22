@@ -15,7 +15,7 @@
 [OpenXmlType(typeof(DXM.Delimiter))]
 [DataContract]
 [XmlRoot("Delimiter", Namespace = "DocumentModel.Math")]
-[ChildOf(typeof(Base))]
+[ChildOf(typeof(Argument))]
 [ChildOf(typeof(Degree))]
 [ChildOf(typeof(Denominator))]
 [ChildOf(typeof(FunctionName))]
