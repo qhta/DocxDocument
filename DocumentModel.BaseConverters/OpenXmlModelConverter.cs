@@ -442,10 +442,9 @@ public static partial class OpenXmlModelConverter
       {
         if (modelValue is IUpdatableElement updatableValue)
           openXmlValue = updatableValue.GetBackstageObject();
-        else
-        {
+        if (openXmlValue == null)
           openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType);
-        }
+        
       }
       var currentOpenXmlValue = openXmlProperty.GetValue(openXmlObject);
       if (openXmlValue != currentOpenXmlValue && (openXmlValue as DX.OpenXmlElement)?.Parent == null)

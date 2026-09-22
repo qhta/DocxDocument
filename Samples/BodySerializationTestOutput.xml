@@ -1837,6 +1837,15 @@
     <w:CommentReference id="12" />
   </w:Run>
 </w:Paragraph>
+<w:SdtBlock>
+  <sdtProperties sdtId="4EC6460C">
+    <runProperties font="Times New Roman" fontA="Times New Roman" bold="false" fontSize="24" fontSizeCS="24" languageEA="en-US" />
+    <sdtContentDocPartObject docPartGallery="Table of Contents" docPartUnique="true" />
+  </sdtProperties>
+  <sdtEndCharProperties>
+    <runProperties boldCS="true" />
+  </sdtEndCharProperties>
+</w:SdtBlock>
 <w:Paragraph paragraphId="094B1A74" textId="77777777" rsidParagraphAddition="00C140C5" rsidParagraphProperties="00C140C5" rsidRunAdditionDefault="00C140C5">
   <paragraphProperties paragraphStyleId="BodyText">
     <sectionProperties rsidR="00C140C5" rsidSect="000B1092" sectionType="OddPage">
@@ -1920,6 +1929,7 @@
   </w:Run>
   <w:BookmarkEnd id="21" />
 </w:Paragraph>
+<w:BookmarkEnd id="20" />
 <w:Paragraph paragraphId="06AA2E19" textId="79EFB7DA" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00FE00ED" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -1970,6 +1980,7 @@
     <w:Text text="Co to jest system informatyczny" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="24" />
 <w:Paragraph paragraphId="49B72868" textId="605F5235" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -2325,6 +2336,7 @@
     <w:Text text="całości" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="27" />
 <w:Paragraph paragraphId="4E473C8B" textId="7E6C658C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -3093,6 +3105,7 @@
     <w:Text text=". Ciąg przyczynowo-skutkowy od pomyłki człowieka (programisty, projektanta) do wypadku i katastrofy" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="29" />
 <w:Paragraph paragraphId="1F82903E" textId="4330FAFD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -3470,6 +3483,7 @@
   <w:BookmarkEnd id="36" />
   <w:BookmarkEnd id="38" />
 </w:Paragraph>
+<w:BookmarkEnd id="37" />
 <w:Paragraph paragraphId="7A342678" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -3509,6 +3523,7 @@
   <w:BookmarkEnd id="44" />
   <w:BookmarkEnd id="45" />
 </w:Paragraph>
+<w:BookmarkEnd id="46" />
 <w:Paragraph paragraphId="39D2944D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -3528,6 +3543,7 @@
     <w:Text text="Systemy bankowe i e-commerce" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="47" />
 <w:Paragraph paragraphId="48BD7D77" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -4098,6 +4114,15 @@
     <w:Text text=")." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableJustification="Center" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="262.25 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="61857406" textId="506441AA" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref13832406" id="49" />
@@ -4487,6 +4512,7 @@
     <w:Text text="Systemy medyczne" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="50" />
 <w:Paragraph paragraphId="3703A882" textId="15D020CD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -4725,6 +4751,7 @@
     <w:Text text="Overbooking w ruchu lotniczym" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="51" />
 <w:Paragraph paragraphId="1C8D0BA4" textId="09863AEE" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -5008,6 +5035,7 @@
     <w:Text text="Koszty diagnostyki komputerowej" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="52" />
 <w:Paragraph paragraphId="5967CBEB" textId="6A4AE096" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -5388,6 +5416,7 @@
     <w:Text text="Sprzęt AGD" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="53" />
 <w:Paragraph paragraphId="42F5C720" textId="02725D35" rsidParagraphAddition="003B2C66" rsidParagraphProperties="003B2C66" rsidRunAdditionDefault="003B2C66">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -5624,6 +5653,7 @@
   <w:BookmarkEnd id="59" />
   <w:BookmarkEnd id="60" />
 </w:Paragraph>
+<w:BookmarkEnd id="61" />
 <w:Paragraph paragraphId="26BFE31E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -5639,6 +5669,7 @@
   </w:Run>
   <w:BookmarkEnd id="62" />
 </w:Paragraph>
+<w:BookmarkEnd id="63" />
 <w:Paragraph paragraphId="2617D25E" textId="3AC1A8A8" rsidParagraphAddition="003B2C66" rsidParagraphProperties="003B2C66" rsidRunAdditionDefault="003B2C66">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -5750,6 +5781,7 @@
     <w:Text text="ekundy do zagłady świata" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="64" />
 <w:Paragraph paragraphId="60F41AC0" textId="5A526AB1" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -5862,6 +5894,7 @@
     <w:Text text="Wypadki w USA i Kanadzie" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="65" />
 <w:Paragraph paragraphId="177398EC" textId="1D4D1C05" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -5995,6 +6028,7 @@
     <w:Text text="Wirusy atakują" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="66" />
 <w:Paragraph paragraphId="3CC9FEC6" textId="2D3382E6" rsidParagraphAddition="00496ECC" rsidParagraphProperties="00496ECC" rsidRunAdditionDefault="00496ECC">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -6245,6 +6279,7 @@
     <w:Text text="Bomby logiczne celują w instalacje przemysłowe" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="67" />
 <w:Paragraph paragraphId="15F57EBC" textId="7A16068A" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -6344,6 +6379,7 @@
     <w:Text text="Renoma nie zabezpiecza przed usterkami" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="68" />
 <w:Paragraph paragraphId="21473566" textId="4E121455" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -6386,6 +6422,15 @@
 <w:Paragraph paragraphId="43D8537C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableJustification="Center">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="56.25 pt" />
+    <w:GridColumn width="311.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1A9B1C09" textId="506D5541" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref14212821" id="69" />
@@ -6410,6 +6455,7 @@
     <w:Text text="Katastrofa sondy marsjańskiej" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="70" />
 <w:Paragraph paragraphId="50A62760" textId="4408AD40" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -6545,6 +6591,7 @@
     <w:Text text="Problem roku 2000" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="71" />
 <w:Paragraph paragraphId="25A16B6E" textId="427B80F8" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -6911,6 +6958,16 @@
 <w:Paragraph paragraphId="396D018C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableJustification="Center">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="191.15 pt" />
+    <w:GridColumn width="184.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2A2ECD6C" textId="47BA8FBE" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:Run>
@@ -7390,6 +7447,16 @@
     </sdtContent>
   </w:SdtRun>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableDescription="Microsoft Windows NT SLOC Sizes" tableWidth="nil" tableJustification="Center" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.05 pt" />
+    <w:GridColumn width="120.55 pt" />
+    <w:GridColumn width="99.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0C71DCD2" textId="2D10FAE2" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpisnadtabel" />
   <w:BookmarkStart name="_Ref32589531" id="81" />
@@ -7411,6 +7478,16 @@
     <w:FootnoteReference id="59" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableDescription="Operating Systems SLOC Sizes" tableWidth="nil" tableJustification="Center" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.15 pt" />
+    <w:GridColumn width="106.6 pt" />
+    <w:GridColumn width="98.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="3760BC22" textId="75E1D858" rsidParagraphAddition="000F407E" rsidParagraphProperties="000A6875" rsidRunAdditionDefault="00621BBE">
   <paragraphProperties paragraphStyleId="Heading4" />
   <w:BookmarkStart name="_Hlk30620296" id="82" />
@@ -7580,6 +7657,8 @@
   </w:Run>
   <w:BookmarkEnd id="89" />
 </w:Paragraph>
+<w:BookmarkEnd id="87" />
+<w:BookmarkEnd id="88" />
 <w:Paragraph paragraphId="262B45BF" textId="5660F26B" rsidParagraphAddition="00FE3444" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -7612,6 +7691,7 @@
     <w:Text text="wypadek awarii." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="90" />
 <w:Paragraph paragraphId="6CFD0A8C" textId="5A423449" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -8200,6 +8280,7 @@
   </w:Run>
   <w:BookmarkEnd id="100" />
 </w:Paragraph>
+<w:BookmarkEnd id="101" />
 <w:Paragraph paragraphId="76E004D4" textId="179B532C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -8334,6 +8415,7 @@
   <w:BookmarkEnd id="103" />
   <w:BookmarkEnd id="104" />
 </w:Paragraph>
+<w:BookmarkEnd id="105" />
 <w:Paragraph paragraphId="0EEAC9CF" textId="5EDF2571" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -8353,6 +8435,7 @@
     <w:Text text="Czerwiec 1985 — Marietta (Georgia, USA)" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="106" />
 <w:Paragraph paragraphId="7D31CF34" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -8447,6 +8530,7 @@
     <w:Text text="Lipiec 1985 — Hamilton (Ontario, Kanada)" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="107" />
 <w:Paragraph paragraphId="4A49D696" textId="42EC8060" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -8695,6 +8779,7 @@
     <w:Text text="Marzec 1986 — Tyler (Texas, USA)" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="109" />
 <w:Paragraph paragraphId="0BB7D55B" textId="75AC3CAE" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -8887,6 +8972,7 @@
     <w:Text text="Kwiecień 1986 — Tyler (Texas, USA)" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="110" />
 <w:Paragraph paragraphId="58668622" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -9037,6 +9123,7 @@
     <w:Text text="Styczeń 1987 — Yakima (Washington, USA)" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="111" />
 <w:Paragraph paragraphId="778D1F20" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -9207,6 +9294,7 @@
   <w:BookmarkEnd id="117" />
   <w:BookmarkEnd id="118" />
 </w:Paragraph>
+<w:BookmarkEnd id="119" />
 <w:Paragraph paragraphId="6248A66B" textId="67064D7C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -9238,6 +9326,7 @@
     <w:Text text="Błędy projektowe" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="120" />
 <w:Paragraph paragraphId="182547DE" textId="702B9969" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -9285,6 +9374,7 @@
     <w:Text text="Czynniki ryzyka" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="121" />
 <w:Paragraph paragraphId="3AE398D1" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -9492,6 +9582,7 @@
   <w:BookmarkEnd id="129" />
   <w:BookmarkEnd id="130" />
 </w:Paragraph>
+<w:BookmarkEnd id="131" />
 <w:Paragraph paragraphId="41823580" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -10401,6 +10492,7 @@
   </w:Run>
   <w:BookmarkEnd id="154" />
 </w:Paragraph>
+<w:BookmarkEnd id="155" />
 <w:Paragraph paragraphId="7F43F919" textId="68FD44A4" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -19758,6 +19850,9 @@
   </w:Run>
   <w:BookmarkEnd id="190" />
 </w:Paragraph>
+<w:BookmarkEnd id="191" />
+<w:BookmarkEnd id="192" />
+<w:BookmarkEnd id="193" />
 <w:Paragraph paragraphId="42AD23CF" textId="18C620D1" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -21804,6 +21899,11 @@
   <w:BookmarkEnd id="201" />
   <w:BookmarkEnd id="202" />
 </w:Paragraph>
+<w:BookmarkEnd id="194" />
+<w:BookmarkEnd id="195" />
+<w:BookmarkEnd id="196" />
+<w:BookmarkEnd id="197" />
+<w:BookmarkEnd id="198" />
 <w:Paragraph paragraphId="5B44E909" textId="49760941" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -22197,6 +22297,15 @@
     <w:Text text="gdzie:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.2 pt" />
+    <w:GridColumn width="361.2 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="5DBE1142" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" spacingBefore="0" spacingAfter="0" spacingInterline="exact 3 pt" />
 </w:Paragraph>
@@ -22310,6 +22419,17 @@
     <w:Text text=" składowych jakości" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="134.4 pt" />
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="85.05 pt" />
+    <w:GridColumn width="98.95 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="576F8C6B" textId="63FB5741" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -22425,6 +22545,15 @@
     <w:Text text=" zrealizowanych funkcji przez liczbę wymaganych funkcji:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="375.4 pt" />
+    <w:GridColumn width="42.25 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="70D7EC21" textId="5E4EEEBE" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -22842,6 +22971,15 @@
     <w:Text text="dla kompletności funkcjonalnej liczonej wg wzoru (1). Jeśli poprawność będziemy mierzyli przez testowanie i będziemy dzielili liczbę błędnie uzyskanych wyników testów przez liczbę wszystkich testów, to dla zachowania skali 0 – całkowity brak poprawności, 1 – stuprocentowa poprawność, musimy wynik dzielenia odjąć od 1:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="375.4 pt" />
+    <w:GridColumn width="42.25 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="28929A21" textId="062B0E21" rsidParagraphAddition="003F6653" rsidParagraphProperties="003F6653" rsidRunAdditionDefault="003F6653">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -23020,6 +23158,15 @@
     <w:Text text=" funkcji korekcji gamma jest równa:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="375.4 pt" />
+    <w:GridColumn width="42.25 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="10549E47" textId="5220D967" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -25330,6 +25477,18 @@
     <w:Text text=". Skala wartościowania prawdopodobieństwa zagrożeń" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="42.3 pt" />
+    <w:GridColumn width="127.55 pt" />
+    <w:GridColumn width="134.65 pt" />
+    <w:GridColumn width="106.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="53C33D10" textId="13CACF7D" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -26821,6 +26980,18 @@
     <w:Text text=". Skala wartościowania szkody" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="42.3 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="77.95 pt" />
+    <w:GridColumn width="63.8 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7263A56B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <paragraphMarkRunProperties italicCS="false" />
@@ -26859,6 +27030,15 @@
     <w:Text text=") jako funkcję prawdopodobieństwa zagrożenia i dotkliwości można zapisać:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="375.4 pt" />
+    <w:GridColumn width="42.25 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1E11FA98" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -26953,6 +27133,20 @@
     <w:Text text=". Przykładowa macierz ryzyka" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="106.05 pt" />
+    <w:GridColumn width="27.9 pt" />
+    <w:GridColumn width="27.9 pt" />
+    <w:GridColumn width="27.9 pt" />
+    <w:GridColumn width="27.95 pt" />
+    <w:GridColumn width="27.95 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7E5AED64" textId="29A62DAC" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -27016,6 +27210,18 @@
     <w:Text text=". Skala wartościowania ryzyka wg różnych źródeł" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="42.3 pt" />
+    <w:GridColumn width="77.95 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="70.85 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1C434764" textId="779114B5" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc17100190" id="257" />
@@ -29554,6 +29760,14 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="418.15 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="27468027" textId="040298AA" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:Run>
@@ -29629,6 +29843,27 @@
     <w:Text text=". Porównanie kosztów usuwania defektów w obu procesach" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+    <tableBorders>
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0" />
+      <insideHorizontalBorder type="Single" color="auto" width="0.2 pt" space="0" />
+      <insideVerticalBorder type="Single" color="auto" width="0.2 pt" space="0" />
+    </tableBorders>
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="96 pt" />
+    <w:GridColumn width="47.55 pt" />
+    <w:GridColumn width="47.6 pt" />
+    <w:GridColumn width="64 pt" />
+    <w:GridColumn width="60.1 pt" />
+    <w:GridColumn width="60.15 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2FCFA465" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run rsidProps="00001019">
@@ -58202,6 +58437,16 @@
     <w:FieldChar fieldCharType="End" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="57.95 pt" />
+    <w:GridColumn width="126.1 pt" />
+    <w:GridColumn width="120.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="35C9531F" textId="5B1F8A37" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -58322,6 +58567,16 @@
     <w:FieldChar fieldCharType="End" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="57.95 pt" />
+    <w:GridColumn width="126.1 pt" />
+    <w:GridColumn width="120.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="77EDCF90" textId="6230DF99" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -58413,6 +58668,17 @@
     <w:Text text="testy systemowe" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="147.7 pt" />
+    <w:GridColumn width="85.05 pt" />
+    <w:GridColumn width="185.4 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="732C22D8" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -59418,6 +59684,16 @@
     <w:Text text=". Zestawienie jakości i efektywności klasycznych modeli wytwarzania oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="127.35 pt" />
+    <w:GridColumn width="150.9 pt" />
+    <w:GridColumn width="139.4 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="24C83BDD" textId="77777777" rsidParagraphAddition="00850734" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00850734" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <paragraphMarkRunProperties languageEA="pl-PL" />
@@ -59942,6 +60218,7 @@
     <w:Text text="Czy będę mógł to przetestować?" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkEnd id="372" />
 <w:Paragraph paragraphId="424F925A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <numberingProperties numberingLevelReference="Level1" numberingId="33" />
@@ -61717,6 +61994,15 @@
     <w:Text text=". Najważniejsze czynniki jakości w analizie McCalla" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="165.9 pt" />
+    <w:GridColumn width="226.8 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="36FEC730" textId="467B5013" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -61745,6 +62031,8 @@
     <w:Text text="). Z zestawienia wynika, że pomiarów trzeba dokonać w czasie wytwarzania, ale skutki są widoczne w czasie testów systemowych oraz w czasie eksploatacji, pielęgnacji i przygotowania do nowego cyklu." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1636479361" id="375" />
+<w:BookmarkEnd id="375" />
 <w:Paragraph paragraphId="672C474A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
@@ -61898,6 +62186,8 @@
     <w:Text text="Łatwość współdziałania a integralność – powiązane systemy zapewniają szerszy dostęp i bardziej zróżnicowane grono użytkowników, co zwiększa prawdopodobieństwo nieuprawnionego dostępu." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1636479654" id="377" />
+<w:BookmarkEnd id="377" />
 <w:Paragraph paragraphId="640DFD48" textId="0CEA9C3F" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00405C25" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
@@ -62150,6 +62440,15 @@
     <w:Text text=")" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="141.5 pt" />
+    <w:GridColumn width="276.15 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="798C5AD2" textId="78612FFC" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -62306,6 +62605,8 @@
     </sdtContent>
   </w:SdtRun>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1636479916" id="381" />
+<w:BookmarkEnd id="381" />
 <w:Paragraph paragraphId="46408697" textId="09AC2B57" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00405C25" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
@@ -62614,6 +62915,8 @@
     <w:Text text=")" />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1636481695" id="383" />
+<w:BookmarkEnd id="383" />
 <w:Paragraph paragraphId="7D810CCE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" justification="Center" />
   <w:Run rsidProps="00001019">
@@ -62671,6 +62974,8 @@
     <w:Text text=" " />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1636481856" id="384" />
+<w:BookmarkEnd id="384" />
 <w:Paragraph paragraphId="77F661D7" textId="7AB6208C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00CF02BA">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -78741,6 +79046,16 @@
     <w:Text text="Powyższa lista defektów może służyć jako lista kontrolna przy inspekcji kodu." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableOverlap="Never" tableWidth="nil" tableIndentation="nil">
+    <tablePositionProperties leftFromText="142" rightFromText="142" horizontalAnchor="Margin" tablePositionXAlignment="Right" tablePositionYAlignment="Top" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="408.3 pt" />
+  </tableGrid>
+</w:Table>
+<w:BookmarkEnd id="407" />
 <w:Paragraph paragraphId="53472F86" textId="6F318F0B" rsidParagraphAddition="00F1657A" rsidParagraphProperties="00F1657A" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -82504,6 +82819,16 @@
     <w:Text text=". Zestawienie metryk funkcjonalności zewnętrznej i wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="148.9 pt" />
+    <w:GridColumn width="134.75 pt" />
+    <w:GridColumn width="146.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4B8CDB9B" textId="77777777" rsidParagraphAddition="00B35487" rsidParagraphProperties="00B35487" rsidRunAdditionDefault="00B35487">
   <paragraphProperties paragraphStyleId="BodyText" />
 </w:Paragraph>
@@ -82559,6 +82884,16 @@
     <w:Text text=". Zestawienie metryk wiarygodności zewnętrznej i wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="148.8 pt" />
+    <w:GridColumn width="140.65 pt" />
+    <w:GridColumn width="140.8 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7B907E33" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -82611,6 +82946,18 @@
     <w:Text text=". Zestawienie metryk użyteczności zewnętrznej i wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="148.85 pt" />
+    <w:GridColumn width="137.8 pt" />
+    <w:GridColumn width="1.55 pt" />
+    <w:GridColumn width="141.8 pt" />
+    <w:GridColumn width="2.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0E226576" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -82673,6 +83020,16 @@
     <w:Text text=". Zestawienie metryk wydajności zewnętrznej i wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="141.75 pt" />
+    <w:GridColumn width="146.45 pt" />
+    <w:GridColumn width="144.15 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="71E76D2C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -82743,6 +83100,16 @@
     <w:Text text=". Zestawienie metryk łatwości pielęgnacji zewnętrznej i wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="141.75 pt" />
+    <w:GridColumn width="141.75 pt" />
+    <w:GridColumn width="141.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0599D86E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -82801,6 +83168,16 @@
     <w:Text text=". Zestawienie metryk przenośności zewnętrznej i wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="139.35 pt" />
+    <w:GridColumn width="139.4 pt" />
+    <w:GridColumn width="139.4 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="59D706D4" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019" />
 <w:Paragraph paragraphId="292DE941" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003E6E0B" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="003E1C5F">
   <paragraphProperties paragraphStyleId="Heading4" />
@@ -82941,6 +83318,15 @@
     <w:Text text=". Zestawienie metryk jakości użytkowej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="130.6 pt" />
+    <w:GridColumn width="287.55 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="186426B7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003E6E0B" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading4" />
   <w:BookmarkStart name="_Ref20559438" id="433" />
@@ -86657,12 +87043,33 @@
     <w:Text text=". Współczynniki modelu COCOMO" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="105.95 pt" />
+    <w:GridColumn width="16.7 pt" />
+    <w:GridColumn width="22.3 pt" />
+    <w:GridColumn width="16.7 pt" />
+    <w:GridColumn width="22.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="064CDDFF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
     <w:Text text="Współczynniki te podstawiane są do równań dla obliczenia:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="241 pt" />
+    <w:GridColumn width="188.85 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="6C7F83B6" textId="5C14B723" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -87954,6 +88361,20 @@
     <w:Text text=". Tabela do liczenia punktów funkcyjnych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="0600" firstRow="false" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="148.35 pt" />
+    <w:GridColumn width="64.3 pt" />
+    <w:GridColumn width="42 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="49.65 pt" />
+    <w:GridColumn width="63.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1E19EB74" textId="1448ACD6" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00AD0ED1" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run>
@@ -88447,6 +88868,18 @@
     <w:Text text=". Tabela do liczenia punktów funkcjonalnych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="0600" firstRow="false" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="148.35 pt" />
+    <w:GridColumn width="64.3 pt" />
+    <w:GridColumn width="148.35 pt" />
+    <w:GridColumn width="63.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0D560D7C" textId="21A56297" rsidParagraphAddition="005A71A1" rsidParagraphProperties="005A71A1" rsidRunAdditionDefault="005A71A1">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run>
@@ -88806,6 +89239,15 @@
     <w:Text text=". Zestawienie liczby linii kodu na jeden punkt funkcyjny dla różnych języków" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="155.7 pt" />
+    <w:GridColumn width="70.85 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="02873B0A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc19863934" id="472" />
@@ -89058,6 +89500,8 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1640530942" id="477" />
+<w:BookmarkEnd id="477" />
 <w:Paragraph paragraphId="4DEAE02E" textId="595E47A1" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00C223C9" rsidRunAdditionDefault="00C223C9" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
@@ -89117,6 +89561,15 @@
     <w:Text text="Te cztery metryki bezpośrednie można wykorzystać do wyznaczenia metryk pośrednich, które zdefiniował Halstead:" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="226.55 pt" />
+    <w:GridColumn width="170.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="24DDEFEA" textId="5F098BB7" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -89201,6 +89654,15 @@
     <w:Text text=")" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="131.15 pt" />
+    <w:GridColumn width="106.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="44E7BBB0" textId="019126F7" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003E6E0B" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="Heading4" />
   <w:Run rsidProps="00001019">
@@ -89391,6 +89853,16 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="84.05 pt" />
+    <w:GridColumn width="247.2 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0B360794" textId="526E5359" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref19029305" id="480" />
@@ -96300,6 +96772,18 @@
     <w:Text text=")." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="84.75 pt" />
+    <w:GridColumn width="85.05 pt" />
+    <w:GridColumn width="82.8 pt" />
+    <w:GridColumn width="82.8 pt" />
+    <w:GridColumn width="82.8 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="347DE557" textId="1AA12777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:Run>
@@ -96726,6 +97210,15 @@
     <w:Text text=") to jest wierzchołek grafu, którego usunięcie (wraz z podłączonymi do niego krawędziami) spowoduje zwiększenie liczby składowych spójności." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="204 pt" />
+    <w:GridColumn width="213.9 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="18B6FB05" textId="11D6C908" rsidParagraphAddition="00B503D5" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:Run>
@@ -98262,6 +98755,22 @@
     <w:Text text=". Sposoby wyznaczania metryk funkcjonalności zewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.7 pt" />
+    <w:GridColumn width="64.35 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="112.15 pt" />
+    <w:GridColumn width="19.1 pt" />
+    <w:GridColumn width="88.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4ACC35BA" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98313,6 +98822,22 @@
     <w:Text text=". Sposoby wyznaczania metryk wiarygodności zewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.7 pt" />
+    <w:GridColumn width="64.35 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="113.4 pt" />
+    <w:GridColumn width="17.85 pt" />
+    <w:GridColumn width="88.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="60DA2C67" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98416,6 +98941,22 @@
     <w:Text text=". Sposoby wyznaczania metryk użyteczności zewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.7 pt" />
+    <w:GridColumn width="64.35 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="112.15 pt" />
+    <w:GridColumn width="19.1 pt" />
+    <w:GridColumn width="88.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="689C0769" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98467,6 +99008,22 @@
     <w:Text text=". Sposoby wyznaczania metryk wydajności zewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.7 pt" />
+    <w:GridColumn width="64.35 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="112.15 pt" />
+    <w:GridColumn width="19.1 pt" />
+    <w:GridColumn width="88.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="39A945B7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98530,6 +99087,22 @@
     <w:Text text=". Sposoby wyznaczania metryk łatwości pielęgnacji zewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.7 pt" />
+    <w:GridColumn width="64.35 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="112.15 pt" />
+    <w:GridColumn width="19.1 pt" />
+    <w:GridColumn width="88.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0111346E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98588,6 +99161,22 @@
     <w:Text text=". Sposoby wyznaczania metryk przenośności zewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.7 pt" />
+    <w:GridColumn width="64.35 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="112.15 pt" />
+    <w:GridColumn width="19.1 pt" />
+    <w:GridColumn width="88.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1737BF66" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc21675145" id="507" />
@@ -98665,6 +99254,22 @@
     <w:Text text=". Sposoby wyznaczania metryk funkcjonalności wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="22.4 pt" />
+    <w:GridColumn width="112.8 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="84.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="72D51C44" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98716,6 +99321,22 @@
     <w:Text text=". Sposoby wyznaczania metryk wiarygodności wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="22.4 pt" />
+    <w:GridColumn width="112.8 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="84.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0CB4D753" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98767,6 +99388,22 @@
     <w:Text text=". Sposoby wyznaczania metryk użyteczności wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="22.4 pt" />
+    <w:GridColumn width="112.8 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="84.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="590FAEE9" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98818,6 +99455,22 @@
     <w:Text text=". Sposoby wyznaczania metryk wydajności wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="22.4 pt" />
+    <w:GridColumn width="112.8 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="84.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="645D04CF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98873,6 +99526,22 @@
     <w:Text text=". Sposoby wyznaczania metryk łatwości pielęgnacji wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="22.4 pt" />
+    <w:GridColumn width="112.8 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="84.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="03D9FF6D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -98924,6 +99593,22 @@
     <w:Text text=". Sposoby wyznaczania metryk przenośności wewnętrznej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.25 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="22.4 pt" />
+    <w:GridColumn width="112.8 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="84.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7987BD7B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc21675146" id="517" />
@@ -99026,6 +99711,25 @@
     <w:Text text=". Sposoby wyznaczania metryk jakości użytkowej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="2.1 pt" />
+    <w:GridColumn width="61.4 pt" />
+    <w:GridColumn width="2.1 pt" />
+    <w:GridColumn width="54.3 pt" />
+    <w:GridColumn width="2.1 pt" />
+    <w:GridColumn width="34.05 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="105.75 pt" />
+    <w:GridColumn width="21.15 pt" />
+    <w:GridColumn width="92.9 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="34E8DA38" textId="26D3C70B" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" />
 <w:Paragraph paragraphId="2587B7F5" textId="644F2AFF" rsidParagraphAddition="00DF2003" rsidParagraphProperties="00DF2003" rsidRunAdditionDefault="00DF2003" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
@@ -102223,6 +102927,15 @@
     <w:Text text="Przykład definiowania celu procesu GQM" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0680" firstRow="false" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="134.65 pt" />
+    <w:GridColumn width="184.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7A14B0EA" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:BookmarkStart name="_Toc19863941" id="535" />
@@ -102572,6 +103285,20 @@
     <w:Text text=". Przykładowe metryki dla pytań w metodzie GQM" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="20.45 pt" />
+    <w:GridColumn width="20.3 pt" />
+    <w:GridColumn width="75.1 pt" />
+    <w:GridColumn width="47.15 pt" />
+    <w:GridColumn width="21.3 pt" />
+    <w:GridColumn width="233.85 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="38579EB3" textId="3DC5A1C8" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -102648,6 +103375,23 @@
     <w:Text text=". Wpływ wniosków z odpowiedzi na poszczególne hipotezy i zalecane działania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="0480" firstRow="false" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="183.9 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+    <w:GridColumn width="24.85 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4C2AEF3F" textId="77777777" rsidParagraphAddition="00561307" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00561307">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -103191,6 +103935,21 @@
     <w:Text text=". Tabela oceny cech programów wg metody AHP" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="06A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="63.75 pt" />
+    <w:GridColumn width="49.6 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="63.85 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="63.8 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2C02AD86" textId="41A821E3" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -103261,6 +104020,15 @@
     <w:Text text=". Skala ocen porównawczych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="163 pt" />
+    <w:GridColumn width="98.15 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="6E54D798" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -103481,6 +104249,16 @@
     <w:Text text=". Tabela do przeliczenia wag cech w AHP (cechy 1. stopnia)" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="68.8 pt" />
+    <w:GridColumn width="65.85 pt" />
+    <w:GridColumn width="68.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0CBB0FF5" textId="021D7B2D" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -103526,6 +104304,16 @@
     <w:Text text=". Sumowanie wag w kolumnach" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="0660" firstRow="true" lastRow="true" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="68.8 pt" />
+    <w:GridColumn width="65.85 pt" />
+    <w:GridColumn width="68.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="19504EDD" textId="22759D01" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -103581,6 +104369,17 @@
     <w:Text text=". Wyliczenie wektora ważności (cechy 1. stopnia)" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="68.7 pt" />
+    <w:GridColumn width="115.55 pt" />
+    <w:GridColumn width="68.7 pt" />
+    <w:GridColumn width="48.55 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="264F8F6C" textId="6BFC886D" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -103648,6 +104447,21 @@
     <w:Text text=". Wyliczenie wag cech 2.stopnia dla wydajności" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="56.75 pt" />
+    <w:GridColumn width="0.35 pt" />
+    <w:GridColumn width="45.85 pt" />
+    <w:GridColumn width="0.5 pt" />
+    <w:GridColumn width="47.3 pt" />
+    <w:GridColumn width="0.75 pt" />
+    <w:GridColumn width="50.75 pt" />
+    <w:GridColumn width="50.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="21B34CD8" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" leftIndent="0" />
 </w:Paragraph>
@@ -103669,6 +104483,18 @@
     <w:Text text=". Wyliczenie wag cech 2.stopnia dla wiarygodności" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="73.85 pt" />
+    <w:GridColumn width="72 pt" />
+    <w:GridColumn width="64.15 pt" />
+    <w:GridColumn width="0.45 pt" />
+    <w:GridColumn width="49.55 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="48197FFF" textId="59B126E4" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -103719,6 +104545,18 @@
     <w:Text text=". Wyliczenie wektora ocen dla wydajności operacji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="74 pt" />
+    <w:GridColumn width="62 pt" />
+    <w:GridColumn width="67 pt" />
+    <w:GridColumn width="59.25 pt" />
+    <w:GridColumn width="48 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="55F7C483" textId="2FB97149" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpisnadtabel" />
   <w:Run>
@@ -103734,6 +104572,18 @@
     <w:Text text=". Wyliczenie wektora ocen dla wydajności interakcji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="74 pt" />
+    <w:GridColumn width="62 pt" />
+    <w:GridColumn width="67 pt" />
+    <w:GridColumn width="59.25 pt" />
+    <w:GridColumn width="48 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="74A40C11" textId="5F178B32" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpisnadtabel" />
   <w:Run>
@@ -103750,6 +104600,18 @@
     <w:Text text=". Wyliczenie wektora ocen dla wydajności logowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="74 pt" />
+    <w:GridColumn width="62 pt" />
+    <w:GridColumn width="67 pt" />
+    <w:GridColumn width="59.25 pt" />
+    <w:GridColumn width="48 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="74B1A01F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -103768,6 +104630,18 @@
     <w:Text text=". Wyliczenie wektora ocen dla wiarygodności bezpieczeństwa" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="74 pt" />
+    <w:GridColumn width="62 pt" />
+    <w:GridColumn width="67 pt" />
+    <w:GridColumn width="59.25 pt" />
+    <w:GridColumn width="48 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="378DDF3B" textId="6F776476" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpisnadtabel" />
   <w:Run>
@@ -103783,6 +104657,18 @@
     <w:Text text=". Wyliczenie wektora ocen dla wiarygodności ochrony" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="74 pt" />
+    <w:GridColumn width="62 pt" />
+    <w:GridColumn width="67 pt" />
+    <w:GridColumn width="59.25 pt" />
+    <w:GridColumn width="48 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="66BBB2CF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -103892,6 +104778,20 @@
     <w:Text text=". Wyliczenie ocen ważonych dla porównywanych produktów" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="71.4 pt" />
+    <w:GridColumn width="49.05 pt" />
+    <w:GridColumn width="63.8 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="72 pt" />
+    <w:GridColumn width="55.6 pt" />
+    <w:GridColumn width="49.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="54638326" textId="20288047" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -104148,6 +105048,18 @@
     <w:Text text=". Porównanie wydajności operacji przy podawaniu wartości obiektywnych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="74 pt" />
+    <w:GridColumn width="62 pt" />
+    <w:GridColumn width="67 pt" />
+    <w:GridColumn width="60 pt" />
+    <w:GridColumn width="55.9 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="54197B2A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -105046,6 +105958,16 @@
     <w:Text text=". Artefakty wejściowe i wyjściowe w procesie wytwarzania oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="113.15 pt" />
+    <w:GridColumn width="163 pt" />
+    <w:GridColumn width="141.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0064A220" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc21675154" id="573" />
@@ -105282,6 +106204,15 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="211.2 pt" />
+    <w:GridColumn width="206.95 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="6B4BE8A9" textId="4985DA90" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref17971872" id="577" />
@@ -105522,6 +106453,8 @@
     <w:Text text=")." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1643192069" id="579" />
+<w:BookmarkEnd id="579" />
 <w:Paragraph paragraphId="12901290" textId="6FDD7F1E" rsidParagraphAddition="00C408B0" rsidParagraphProperties="00C408B0" rsidRunAdditionDefault="00946047" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
@@ -105651,6 +106584,18 @@
     <w:Text text="wtedy, gdy nazwy aktorów w modelu przypadków użycia nie zgadzają się z nazwami ról użytkowników w specyfikacji wymagań, a jeszcze do tego z nazwami klas w modelu klas." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="15.15 pt" />
+    <w:GridColumn width="155.2 pt" />
+    <w:GridColumn width="20.75 pt" />
+    <w:GridColumn width="247.1 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2FF2F4DC" textId="7DCFF410" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref17990421" id="582" />
@@ -105875,6 +106820,8 @@
     <w:Text text=")." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1643191924" id="583" />
+<w:BookmarkEnd id="583" />
 <w:Paragraph paragraphId="7287AD01" textId="7A46AF50" rsidParagraphAddition="00C408B0" rsidParagraphProperties="00C408B0" rsidRunAdditionDefault="00C408B0" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
@@ -106761,6 +107708,8 @@
     <w:Text text=". Zawiera ona informacje o tym kto i kiedy dokonał zmian oraz co zostało zmienione. W razie problemów ze zrozumieniem zmiany osoba odpowiedzialna może zwrócić się do autora zmiany z prośbą o wyjaśnienie, a nawet może wycofać zmiany." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1643184047" id="590" />
+<w:BookmarkEnd id="590" />
 <w:Paragraph paragraphId="4CAD77D4" textId="77777777" rsidParagraphAddition="002D6009" rsidParagraphProperties="002D6009" rsidRunAdditionDefault="002D6009">
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run>
@@ -109810,6 +110759,16 @@
     <w:Text text="SW-CMM" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="0620" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="true" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="113.4 pt" />
+    <w:GridColumn width="304.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="38461889" textId="3ADD751F" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -111515,6 +112474,16 @@
     <w:Text text=". Reprezentacja stopniowana poziomów dojrzałości w CMMI" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="63.55 pt" />
+    <w:GridColumn width="134.65 pt" />
+    <w:GridColumn width="219.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="6686DFD9" textId="3E5D3C44" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -111642,6 +112611,16 @@
     <w:Text text=". Reprezentacja ciągła poziomów możliwości w CMMI" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="63.55 pt" />
+    <w:GridColumn width="134.65 pt" />
+    <w:GridColumn width="219.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="5D647EFB" textId="07C66204" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003E6E0B" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading4" />
   <w:BookmarkStart name="_Toc22666511" id="635" />
@@ -111895,6 +112874,17 @@
     <w:Text text=". Przypisanie obszarów procesowych do poziomów dojrzałości" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.35 pt" />
+    <w:GridColumn width="31.3 pt" />
+    <w:GridColumn width="162.3 pt" />
+    <w:GridColumn width="170.1 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="6028581F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="004B38F1" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" spacingBefore="0" spacingAfter="0" />
 </w:Paragraph>
@@ -112622,6 +113612,17 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zarządzania wymaganiami" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="170.1 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="15724771" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666516" id="645" />
@@ -112716,6 +113717,17 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla planowania projektu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="191.35 pt" />
+    <w:GridColumn width="191.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7E7C3E92" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666517" id="648" />
@@ -112787,6 +113799,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla monitorowania i kontroli projektu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="191.35 pt" />
+    <w:GridColumn width="191.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0F186EC1" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666518" id="650" />
@@ -112855,6 +113877,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zarządzania umowami z dostawcami" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="191.35 pt" />
+    <w:GridColumn width="191.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="5F35B3E9" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666519" id="651" />
@@ -112924,6 +113956,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla pomiarów i analizy" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="184.25 pt" />
+    <w:GridColumn width="184.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="3C4AEA65" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666520" id="652" />
@@ -112992,6 +114034,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zapewniania jakości procesu i produktu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="34.95 pt" />
+    <w:GridColumn width="184.55 pt" />
+    <w:GridColumn width="184.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="41F8380D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666521" id="653" />
@@ -113085,6 +114137,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zarządzania konfiguracją" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="35.45 pt" />
+    <w:GridColumn width="184.25 pt" />
+    <w:GridColumn width="184.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="39FFEFD6" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
 </w:Paragraph>
@@ -113172,6 +114234,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla opracowywania wymagań" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="174.15 pt" />
+    <w:GridColumn width="184.25 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="26D31531" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666524" id="655" />
@@ -113260,6 +114332,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla rozwiązania technicznego" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="198.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="01F4C7B2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666525" id="656" />
@@ -113347,6 +114429,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla integracji produktu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="198.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="512C4F2D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666526" id="657" />
@@ -113434,6 +114526,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla weryfikacji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="198.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="77E1C1FB" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666527" id="658" />
@@ -113503,6 +114605,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla walidacji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="198.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="5263F016" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666528" id="659" />
@@ -113571,6 +114683,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla skupienia na procesie organizacyjnym" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="198.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1132AB60" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666529" id="660" />
@@ -113622,6 +114744,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla definicji procesu organizacyjnego" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="198.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="712D4B63" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666530" id="661" />
@@ -113690,6 +114822,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla szkoleń organizacyjnych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="6D0FA460" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666531" id="662" />
@@ -113798,6 +114940,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zintegrowanego zarządzania projektem" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="62336ADF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666532" id="663" />
@@ -113885,6 +115037,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zarządzania ryzykiem" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0062A750" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666533" id="664" />
@@ -113961,6 +115123,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla integracji zespołu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0368CF3C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666534" id="665" />
@@ -114030,6 +115202,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla zintegrowanego zarządzania dostawcami" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="54212429" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666535" id="666" />
@@ -114080,6 +115262,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla analizowania i podejmowanie decyzji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="3D3FAA02" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666536" id="667" />
@@ -114148,6 +115340,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla organizacyjnego środowiska integracji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="25CFCDA9" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666538" id="668" />
@@ -114198,6 +115400,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla wydajności procesu organizacyjnego" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0A97B44F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666539" id="669" />
@@ -114266,6 +115478,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla ilościowego zarządzania projektem" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="281AE35C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
 </w:Paragraph>
@@ -114334,6 +115556,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla innowacji i wdrożeń organizacyjnych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4340C836" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
   <w:BookmarkStart name="_Toc22666542" id="671" />
@@ -114402,6 +115634,16 @@
     <w:Text text=". Praktyki, działania i produkty robocze dla analizy i rozwiązań przyczynowych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="38.5 pt" />
+    <w:GridColumn width="167.05 pt" />
+    <w:GridColumn width="212.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7FAEF165" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Separator" />
 </w:Paragraph>
@@ -115548,6 +116790,16 @@
     <w:Text text=". Rodzaje dokumentów w ISO" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="42.55 pt" />
+    <w:GridColumn width="163 pt" />
+    <w:GridColumn width="212.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="00FCB8E8" textId="062D6785" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc25853189" id="678" />
@@ -115630,6 +116882,17 @@
     <w:Text text=". Standardy ISO dotyczące cyklu życia oprogramowania i systemu informatycznego" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="255.15 pt" />
+    <w:GridColumn width="63.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="407484D2" textId="514DEC05" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="002538C5" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -115692,6 +116955,17 @@
     <w:Text text=". Standardy ISO dotyczące zarządzania cyklem życia oprogramowania i systemu informatycznego" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="106.3 pt" />
+    <w:GridColumn width="248.1 pt" />
+    <w:GridColumn width="63.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="33886549" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -115732,6 +117006,16 @@
     <w:Text text=". Standardy ISO dotyczące systemów składających się z systemów" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="255.15 pt" />
+    <w:GridColumn width="63.75 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4270783F" textId="0FF0606F" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="002538C5" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -115768,6 +117052,17 @@
     <w:Text text=". Standardy ISO dotyczące architektury systemów" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="262.2 pt" />
+    <w:GridColumn width="56.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="05B55D10" textId="1DC05A59" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="002538C5" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -115842,6 +117137,17 @@
     <w:Text text=". Standardy ISO dotyczące narzędzi CASE" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="262.2 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="47C631E0" textId="5026FA4B" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00A06B42" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -115887,6 +117193,17 @@
     <w:Text text=". Standardy ISO dotyczące zarządzania linią produktów" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="262.2 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="48F7F8B9" textId="4B4AB12C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00A06B42" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -115923,6 +117240,17 @@
     <w:Text text=". Standardy ISO dotyczące oceny produktu oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="255.15 pt" />
+    <w:GridColumn width="63.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="088BCE7F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116051,6 +117379,17 @@
     <w:Text text=". Standardy ISO z rodziny SQuaRE" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="85.05 pt" />
+    <w:GridColumn width="276.4 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="52E4D83B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116108,6 +117447,17 @@
     <w:Text text=". Standardy ISO dotyczące metodyki SPICE" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="98.8 pt" />
+    <w:GridColumn width="261 pt" />
+    <w:GridColumn width="58.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="79794D48" textId="6A3B0ACF" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="006457AF" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -116151,6 +117501,17 @@
     <w:Text text=". Standardy ISO dotyczące oceny procesu oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="05F11C69" textId="3BED9F49" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="006457AF" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -116305,6 +117666,17 @@
     <w:Text text=". Standardy ISO dotyczące zabezpieczenia systemów i oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="354B35BE" textId="16F93F02" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="006457AF" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -116367,6 +117739,17 @@
     <w:Text text=". Standardy ISO dotyczące certyfikacji specjalistów ds. oprogramowania i systemów" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0187AC38" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116394,6 +117777,17 @@
     <w:Text text=". Standardy ISO dotyczące testowania oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1F0C13FC" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116427,6 +117821,17 @@
     <w:Text text=". Standardy ISO dotyczące pomiarów i procesu pomiarowego" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2A4F25DD" textId="0C523B14" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00835064" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -116500,6 +117905,17 @@
     <w:Text text=". Standardy ISO dotyczące zarządzania aktywami IT" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="18F57E3D" textId="3413ABA6" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00835064" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -116537,6 +117953,15 @@
     <w:Text text=". Standardy ISO dotyczące użytkowania i pielęgnacji aplikacji" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="318.9 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="5455D1EE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116564,6 +117989,17 @@
     <w:Text text=". Standardy ISO dotyczące dokumentacji użytkowej" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="92.15 pt" />
+    <w:GridColumn width="269.3 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4DF5D7C0" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116604,6 +118040,17 @@
     <w:Text text=". Standardy ISO dotyczące cyklu życia oprogramowania dla bardzo małych przedsiębiorstw" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="262.2 pt" />
+    <w:GridColumn width="56.45 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="77183522" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run rsidProps="00001019">
@@ -116637,6 +118084,16 @@
     <w:Text text=". Inne standardy ISO dotyczące systemów i inżynierii oprogramowania" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLayout type="Fixed" />
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="99.25 pt" />
+    <w:GridColumn width="318.9 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="60420CAE" textId="791EACE7" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003E6E0B" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading4" />
   <w:BookmarkStart name="_Toc25853190" id="681" />
@@ -116846,6 +118303,16 @@
     <w:Text text=". Standardy z grupy ISO 9000 i ISO 10000" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="70.9 pt" />
+    <w:GridColumn width="262.2 pt" />
+    <w:GridColumn width="85.3 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="41E301A5" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Heading3" />
   <w:BookmarkStart name="_Toc25853191" id="687" />
@@ -138668,6 +140135,14 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="375.65 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="07D3B9B1" textId="670CC9A2" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref31124732" id="713" />
@@ -145654,6 +147129,17 @@
     <w:Text text=")" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="false" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="30.5 pt" />
+    <w:GridColumn width="132.5 pt" />
+    <w:GridColumn width="177.2 pt" />
+    <w:GridColumn width="70.7 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="1A58C355" textId="77777777" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00992309" rsidRunAdditionDefault="00B6111E" rsidParagraphMarkRevision="00E26930">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -145751,6 +147237,15 @@
     <w:Text text=". Koszty utrzymania jakości i zaniedbania jakości" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="208.05 pt" />
+    <w:GridColumn width="209.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2E88B023" textId="77777777" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00992309" rsidRunAdditionDefault="00B6111E">
   <paragraphProperties paragraphStyleId="Intitle" />
   <w:Run>
@@ -146094,6 +147589,18 @@
     <w:Text text=". Przykładowa macierz odpowiedzialności RACI" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="134.4 pt" />
+    <w:GridColumn width="70.8 pt" />
+    <w:GridColumn width="70.8 pt" />
+    <w:GridColumn width="70.8 pt" />
+    <w:GridColumn width="70.85 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="40D4EF70" textId="77777777" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00992309" rsidRunAdditionDefault="00B6111E">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -149329,6 +150836,16 @@
     <w:Text text="PMBOK" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="0420" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="148.85 pt" />
+    <w:GridColumn width="134.65 pt" />
+    <w:GridColumn width="127.6 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="5E68AD9D" textId="4B1D0C7A" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00992309" rsidRunAdditionDefault="00B6111E">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00984047">
@@ -149962,6 +151479,16 @@
     <w:Text text=". Poziomy jakości procesu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableJustification="Center" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="84.8 pt" />
+    <w:GridColumn width="70.9 pt" />
+    <w:GridColumn width="191.35 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="741D313C" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run>
@@ -150307,6 +151834,16 @@
     <w:Text text=". Porównanie cyklów DMAIC i DMADV" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="84.8 pt" />
+    <w:GridColumn width="155.9 pt" />
+    <w:GridColumn width="170.1 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="7E44C85B" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70" rsidParagraphMarkRevision="00CB1F7A">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -151258,6 +152795,8 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1643312056" id="729" />
+<w:BookmarkEnd id="729" />
 <w:Paragraph paragraphId="255156C7" textId="5FEEAA66" rsidParagraphAddition="007A1A24" rsidParagraphProperties="007A1A24" rsidRunAdditionDefault="007A1A24" rsidParagraphMarkRevision="006F1924">
   <paragraphProperties paragraphStyleId="Figure">
     <paragraphMarkRunProperties language="en-US" />
@@ -151434,6 +152973,8 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1644777339" id="732" />
+<w:BookmarkEnd id="732" />
 <w:Paragraph paragraphId="2DEA29E7" textId="5A998B1D" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="00C032A1">
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run>
@@ -151659,6 +153200,8 @@
     <w:Text text="." />
   </w:Run>
 </w:Paragraph>
+<w:BookmarkStart name="_MON_1643311861" id="734" />
+<w:BookmarkEnd id="734" />
 <w:Paragraph paragraphId="7EB358FC" textId="4D7017C1" rsidParagraphAddition="00FD3908" rsidParagraphProperties="00FD3908" rsidRunAdditionDefault="0049682B">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
@@ -151741,6 +153284,18 @@
     <w:Text text=". Klasyfikacja odpowiedzi z analizy Kano" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="84.85 pt" />
+    <w:GridColumn width="13.5 pt" />
+    <w:GridColumn width="84.85 pt" />
+    <w:GridColumn width="13.5 pt" />
+    <w:GridColumn width="80.1 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="65B42CD4" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="000F7F70" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Heading4" leftIndent="56.7 pt" hangingIndent="32.4 pt">
     <paragraphMarkRunProperties runStyle="tlid-translation" />
@@ -156847,6 +158402,15 @@
     <w:Text text=". Wskaźniki zdolności procesu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="169.85 pt" />
+    <w:GridColumn width="247.8 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="73F119B3" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -177547,6 +179111,16 @@
     <w:Text text=". Silne i słabe strony metodyk zwinnych" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="47.95 pt" />
+    <w:GridColumn width="171.5 pt" />
+    <w:GridColumn width="205.55 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="4B4B2126" textId="35EDD0E5" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -177621,6 +179195,15 @@
     <w:Text text=")" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="208.85 pt" />
+    <w:GridColumn width="173.9 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="248034C5" textId="61100AEF" rsidParagraphAddition="00E4665E" rsidParagraphProperties="00E4665E" rsidRunAdditionDefault="00E4665E">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
@@ -178485,6 +180068,14 @@
     <w:Text text="Iteracji w metodach zwinnych jest z reguły dużo więcej niż w klasycznych, ale każdy projekt nieuchronnie kiedyś się kończy. Zakończenie utrzymywania projektu oznacza wejście na krzywą dalszego spadku, podobną jak przy klasycznym cyklu życia." />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid0" tableWidth="nil" tableIndentation="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="417.65 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="18251247" textId="49DDCEDB" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem" />
   <w:BookmarkStart name="_Ref28709164" id="791" />
@@ -179154,6 +180745,19 @@
     <w:Text text=". Wpływ praktyk XP dla jakość procesu i produktu" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="134.65 pt" />
+    <w:GridColumn width="49.6 pt" />
+    <w:GridColumn width="42.55 pt" />
+    <w:GridColumn width="49.6 pt" />
+    <w:GridColumn width="56.7 pt" />
+    <w:GridColumn width="64.65 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="372482B7" textId="6F1D1C33" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00C969D4" rsidRunAdditionDefault="00C969D4" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -179980,6 +181584,15 @@
     <w:Text text=". Różnice między klasycznymi wymaganiami na oprogramowanie, a opowieściami użytkownika" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="0420" firstRow="true" lastRow="false" firstColumn="false" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="205.45 pt" />
+    <w:GridColumn width="212.2 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="2F5D0BF2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -180370,6 +181983,15 @@
     <w:Text text="specyfikacji wymagań" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="141.5 pt" />
+    <w:GridColumn width="276.15 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="0361C240" textId="41F8EBE6" rsidParagraphAddition="00986A27" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00FC1D9E" rsidParagraphMarkRevision="00FC1D9E">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run>
@@ -183299,6 +184921,15 @@
     <w:Text text=". Liczba zespołów stosujących poszczególne praktyki wg ankiet Amblera" />
   </w:Run>
 </w:Paragraph>
+<w:Table>
+  <tableProperties tableStyle="TableGrid" tableWidth="nil">
+    <tableLook val="04A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="true" />
+  </tableProperties>
+  <tableGrid>
+    <w:GridColumn width="354.15 pt" />
+    <w:GridColumn width="63.5 pt" />
+  </tableGrid>
+</w:Table>
 <w:Paragraph paragraphId="528AF0BD" textId="64572383" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
@@ -186924,6 +188555,7 @@
   <w:BookmarkEnd id="816" />
   <w:BookmarkEnd id="817" />
 </w:Paragraph>
+<w:BookmarkEnd id="815" />
 <w:Paragraph paragraphId="7C198F4E" textId="63F54F3A" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <paragraphMarkRunProperties languageEA="en-IN" />
@@ -193786,6 +195418,13 @@
     </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
+<w:SdtBlock>
+  <sdtProperties sdtId="F9ACA6F2">
+    <runProperties bold="false" italic="false" />
+    <sdtContentDocPartObject docPartGallery="Bibliographies" docPartUnique="true" />
+  </sdtProperties>
+  <sdtEndCharProperties />
+</w:SdtBlock>
 <w:Paragraph paragraphId="1A6284FC" textId="13621646" rsidParagraphAddition="008666FE" rsidParagraphProperties="008A6CA4" rsidRunAdditionDefault="008666FE" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>

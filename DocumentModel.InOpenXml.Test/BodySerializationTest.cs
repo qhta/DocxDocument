@@ -76,7 +76,7 @@ public class BodySerializationTest : _AbstractTestClass
       else
         if (itemIndex % 100 == 0)
           Console.Write(".");
-      if (item is DMW.Paragraph || item is DMW.SectionProperties)
+      //if (item is DMW.Paragraph || item is DMW.SectionProperties)
       {
         var t2 = DateTime.Now;
         string itemString = SerializeObjectToXml(item, omitXmlDeclaration: true);
@@ -258,10 +258,12 @@ public class BodySerializationTest : _AbstractTestClass
       {
         Console.WriteLine("\nGenerating diff File");
         EmitDiffFile(differences, diffFileName, verbose, 100);
+
+        Console.WriteLine($"  Deserialized body differs from source.");
+        Console.WriteLine($"  {differences.Count()} differs found.");
+        Console.WriteLine($"  Differences written to {diffFileName}\n");
+        Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
       }
-      Console.WriteLine($"  Deserialized body differs from source.");
-      Console.WriteLine($"  Differences written to {diffFileName}\n");
-      Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
       return false;
     }
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
