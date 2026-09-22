@@ -11,8 +11,6 @@
 public partial class
   NonVisualGraphicFrameDrawingProperties: ModelElement<DXDW.NonVisualGraphicFrameDrawingProperties>
 {
-  public NonVisualGraphicFrameDrawingProperties() { }
-
   /// <summary>
   /// Specifies locking options for the graphic frame to control editing and manipulation.
   /// </summary>

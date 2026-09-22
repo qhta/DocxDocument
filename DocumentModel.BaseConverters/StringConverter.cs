@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.OpenXml;
+﻿using System.Diagnostics.Tracing;
+
+namespace DocumentModel.OpenXml;
 
 /// <summary>
 /// Provides helper methods for converting string values to and from OpenXml.
@@ -178,11 +180,19 @@ public static class StringConverter
   {
     if (element == null) return null;
 
-    var valProperty = element.GetType().GetProperty("Val");
-    if (valProperty == null)
-      throw new InvalidOperationException($"Property 'Val' not found on {element.GetType().Name}");
+    var sourceType = element.GetType();
 
-    var value = valProperty.GetValue(element);
+    var valProp = element.GetType().GetProperty("Val");
+    if (valProp == null)
+    {
+      var allProps = sourceType.GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
+      if (allProps.Length == 1)
+        valProp = allProps[0];
+      else
+        throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
+    }
+
+    var value = valProp.GetValue(element);
     return value?.ToString();
   }
 
@@ -194,14 +204,17 @@ public static class StringConverter
   /// <returns>A new instance of the specified OpenXml element type with the value set.</returns>
   public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(string? value, Type targetType)
   {
-    if (value == null) return null;
-
     var element = (DX.OpenXmlLeafElement)Activator.CreateInstance(targetType)!;
-    var valProperty = element.GetType().GetProperty("Val");
-    if (valProperty == null)
-      throw new InvalidOperationException($"Property 'Val' not found on {element.GetType().Name}");
-
-    valProperty.SetValue(element, new DX.StringValue(value));
+    var valProp = element.GetType().GetProperty("Val");
+    if (valProp == null)
+    {
+      var allProps = targetType.GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
+      if (allProps.Length == 1)
+        valProp = allProps[0];
+      else
+        throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
+    }
+    valProp.SetValue(element, new DX.StringValue(value));
     return element;
   }
 

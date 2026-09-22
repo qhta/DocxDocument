@@ -2296,7 +2296,7 @@
             <summary>
             Converts an OpenXml OpenXmlLeafElement to Guid.
             </summary>
-            <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+            <param name="element">The OpenXmlLeafElement to convert.</param>
             <returns>The Guid value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.GuidConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.Guid},System.Type)">

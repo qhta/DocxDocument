@@ -15,7 +15,6 @@
 [ChildOf(typeof(GraphicFrame))]
 public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisualGraphicFrameProperties>
 {
-  public NonVisualGraphicFrameProperties() { }
 
   /// <summary>
   /// General non-visual properties for the graphic frame, such as identifier, name, and metadata.

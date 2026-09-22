@@ -134,14 +134,14 @@ public static class GuidConverter
   /// <summary>
   /// Converts an OpenXml OpenXmlLeafElement to Guid.
   /// </summary>
-  /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+  /// <param name="element">The OpenXmlLeafElement to convert.</param>
   /// <returns>The Guid value, or null if the element has no content.</returns>
-  public static Guid? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
+  public static Guid? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element)
   {
-    if (OpenXmlLeafElement == null) return null;
+    if (element == null) return null;
 
-    var sourceType = OpenXmlLeafElement.GetType();
-    var valProp = OpenXmlLeafElement.GetType().GetProperty("Val");
+    var sourceType = element.GetType();
+    var valProp = element.GetType().GetProperty("Val");
     if (valProp == null)
     {
       var allProps = sourceType.GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
@@ -150,7 +150,7 @@ public static class GuidConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
-    var value = valProp.GetValue(OpenXmlLeafElement);
+    var value = valProp.GetValue(element);
     var convertedValue = ConvertFrom(value);
     return (Guid)convertedValue!;
   }

@@ -16,6 +16,9 @@
 [ChildOf(typeof(PreviousParagraphProperties))]
 public sealed class Tabs : ModelElementCollection<TabStop, DXW.Tabs, DXW.TabStop>
 {
+  /// <summary>
+  /// Default constructor needed for serialization and deserialization.
+  /// </summary>
   public Tabs() : base() { }
 
   /// <summary>

@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Defines the ScriptLink Class.
@@ -16,7 +16,7 @@ public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXOY21SL.ScriptLink.Val))]
-  public string? Val
+  public string? Value
   {
     get => GetProperty(ref _Val);
     set => SetProperty(ref _Val, value);

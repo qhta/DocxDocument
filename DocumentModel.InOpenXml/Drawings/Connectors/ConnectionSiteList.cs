@@ -8,7 +8,7 @@
 /// <item><description>DocumentModel.Drawings.Position</description></item>
 /// </list>
 /// </remarks>
-[OpenXmlType(typeof(DXD.ConnectionSite))]
+[OpenXmlType(typeof(DXD.ConnectionSiteList))]
 [DataContract]
 [XmlRoot("ConnectionSiteList", Namespace = "DocumentModel.Drawings")]
 public class ConnectionSiteList : ModelElementCollection<ConnectionSite, DXD.ConnectionSiteList, DXD.ConnectionSite>
