@@ -497,10 +497,10 @@ public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectCo
   /// </summary>
   [DataMember]
   [OpenXmlAttribute("w14:anchorId")]
-  public HexBinary? AnchorId
+  public HexInt? AnchorId
   {
     get => GetProperty(ref _AnchorId);
     set => SetProperty(ref _AnchorId, value);
   }
-  private HexBinary? _AnchorId;
+  private HexInt? _AnchorId;
 }

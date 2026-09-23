@@ -397,19 +397,17 @@ public static partial class OpenXmlModelConverter
     var openXmlAttributeName = modelProperty.OpenXmlAttributeName;
     if (openXmlAttributeName is not null)
     {
-      string? openXmlAttributeValue = null;
-
       if (modelValue != null)
       {
-        openXmlAttributeValue = (string?)ConvertTo(modelValue, typeof(string));
-      }
-      if (openXmlObject is DX.OpenXmlElement openXmlElement)
-      {
-        var ss = openXmlAttributeName.Split(':');
-        var ns = OpenXmlNamespaces.Namespaces[ss[0]];
-        var openXmlAttribute = new DX.OpenXmlAttribute(ss[1], ns, openXmlAttributeValue);
-        openXmlElement.SetAttribute(openXmlAttribute);
-        return true;
+        var openXmlAttributeValue = (string?)ConvertTo(modelValue, typeof(string));
+        if (openXmlObject is DX.OpenXmlElement openXmlElement)
+        {
+          var ss = openXmlAttributeName.Split(':');
+          var ns = OpenXmlNamespaces.Namespaces[ss[0]];
+          var openXmlAttribute = new DX.OpenXmlAttribute(ss[1], ns, openXmlAttributeValue);
+          openXmlElement.SetAttribute(openXmlAttribute);
+          return true;
+        }
       }
     }
     return false;

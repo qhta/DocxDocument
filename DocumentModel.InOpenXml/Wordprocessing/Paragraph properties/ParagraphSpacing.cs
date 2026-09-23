@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("ParagraphSpacing", Namespace = "DocumentModel.Wordprocessing")]
 [SimpleType]
-public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter>
+public partial class ParagraphSpacing : ModelElement//<DXW.SpacingBeforeOrAfter>
 {
   /// <summary>
   /// Prevents serialization of the ParagraphSpacing element if all properties are null, indicating that no spacing settings are defined.
@@ -87,14 +87,16 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// <returns>"auto", "{Chars} lines", "{Distance}", or null if no settings are defined.</returns>
   public override string? ToString()
   {
+    List<string> ss = new List<string>();
     if (AutoSpacing == true)
-      return "auto";
+      ss.Add("auto");
     if (Lines != null)
-      return $"{Lines} lines";
+      ss.Add($"{Lines} lines");
+    else
     if (Distance != null)
-      return $"{Distance.ToString(MeasureUnit.Points)}";
+      ss.Add($"{Distance.ToString(MeasureUnit.Points)}");
 
-    return null;
+    return String.Join(" ", ss);
   }
 
   /// <summary>
@@ -113,37 +115,36 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// <summary>
   /// Attempts to parse a string representation of paragraph spacing settings and returns a corresponding ParagraphSpacing instance if successful.
   /// </summary>
-  /// <param name="value">The string representation of the paragraph spacing settings.</param>
+  /// <param name="str">The string representation of the paragraph spacing settings.</param>
   /// <param name="result">When this method returns, contains the ParagraphSpacing instance equivalent to the value, if the conversion succeeded, or null if the conversion failed.</param>
   /// <returns>true if the value was converted successfully; otherwise, false.</returns>
-  public static bool TryParse(string value, out ParagraphSpacing? result)
+  public static bool TryParse(string str, out ParagraphSpacing? result)
   {
     result = null;
-    if (string.IsNullOrWhiteSpace(value))
+    if (string.IsNullOrWhiteSpace(str))
       return false;
     var spacing = new ParagraphSpacing();
-    if (value.Equals("auto", StringComparison.OrdinalIgnoreCase))
+    if (str.StartsWith("auto", StringComparison.OrdinalIgnoreCase))
     {
       spacing.AutoSpacing = true;
       result = spacing;
-      return true;
+      str = str.Substring(4).Trim();
     }
-    if (value.EndsWith("lines", StringComparison.OrdinalIgnoreCase))
+    if (str.EndsWith("lines", StringComparison.OrdinalIgnoreCase))
     {
-      var linesPart = value.Substring(0, value.Length - 5).Trim();
+      var linesPart = str.Substring(0, str.Length - 5).Trim();
       if (int.TryParse(linesPart, out int lines))
       {
         spacing.Lines = lines;
         result = spacing;
-        return true;
       }
     }
-    if (Twips.TryParse(value, out Twips? twips))
+    else
+    if (Twips.TryParse(str, out Twips? twips))
     {
       spacing.Distance = twips;
       result = spacing;
-      return true;
     }
-    return false;
+    return result!=null;
   }
 }

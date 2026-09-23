@@ -36,7 +36,6 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   ///   RGB Color Model - Percentage Variant.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.GradientStop.RgbColorModelPercentage))]
   [OpenXmlElement(typeof(DXD.HslColor))]
   [OpenXmlElement(typeof(DXD.PresetColor))]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]

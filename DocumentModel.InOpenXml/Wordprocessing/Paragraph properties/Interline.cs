@@ -38,16 +38,17 @@ public partial class Interline : ModelElement
   /// <returns>"auto" if the rule is auto, exact {distance}, at least {distance}, or just {distance} if no rule is specified.</returns>
   public override string? ToString()
   {
+    List<string> ss = new List<string>();
     if (Rule == LineSpacingRule.Auto)
-      return "auto";
-    var distanceStr = Distance!=null ? Distance.ToString(MeasureUnit.Points) : string.Empty;
+      ss.Add("auto");
+    var distanceStr = Distance != null ? Distance.ToString(MeasureUnit.Points) : string.Empty;
     if (Rule == LineSpacingRule.Exact)
-      return $"exact {distanceStr}";
+      ss.Add($"exact");
     if (Rule == LineSpacingRule.AtLeast)
-      return $"at least {distanceStr}";
+      ss.Add($"atLeast");
     if (Distance != null)
-      return $"{distanceStr}";
-    return null;
+      ss.Add($"{distanceStr}");
+    return ss.Count > 0 ? string.Join(" ", ss) : null;
   }
 
   /// <summary>
@@ -66,54 +67,54 @@ public partial class Interline : ModelElement
   /// <summary>
   /// Attempts to parse a string representation of line spacing into an Interline object.
   /// </summary>
-  /// <param name="value">The string representation of line spacing to parse.</param>
+  /// <param name="str">The string representation of line spacing to parse.</param>
   /// <param name="result">When this method returns, contains the parsed Interline object if the parsing succeeded, or null if the parsing failed.</param>
   /// <returns>true if the parsing succeeded; otherwise, false.</returns>
-  public static bool TryParse(string? value, out Interline? result)
+  public static bool TryParse(string? str, out Interline? result)
   {
     result = null;
-    if (string.IsNullOrWhiteSpace(value))
+    if (string.IsNullOrWhiteSpace(str))
       return false;
     var interline = new Interline();
-    if (value.Equals("auto", StringComparison.OrdinalIgnoreCase))
+    if (str.StartsWith("auto", StringComparison.OrdinalIgnoreCase))
     {
       interline.Rule = LineSpacingRule.Auto;
       result = interline;
-      return true;
+      str = str.Substring(4).Trim();
     }
-    if (value.StartsWith("exact", StringComparison.OrdinalIgnoreCase))
+    else
+    if (str.StartsWith("exact", StringComparison.OrdinalIgnoreCase))
     {
-      var valueStr = value.Substring(5).Trim();
+      var valueStr = str.Substring(5).Trim();
       if (Twips.TryParse(valueStr, out var valExact))
       {
         interline.Distance = valExact;
         interline.Rule = LineSpacingRule.Exact;
         result = interline;
-        return true;
+        str = str.Substring(5).Trim();
       }
     }
     else
-    if (value.StartsWith("atLeast", StringComparison.OrdinalIgnoreCase))
+    if (str.StartsWith("atLeast", StringComparison.OrdinalIgnoreCase))
     {
-      var valueStr = value.Substring(7).Trim();
+      var valueStr = str.Substring(7).Trim();
       if (Twips.TryParse(valueStr, out var valAtLeast))
       {
         interline.Distance = valAtLeast;
         interline.Rule = LineSpacingRule.AtLeast;
         result = interline;
-        return true;
+        str = str.Substring(7).Trim();
+
       }
     }
-    else
+    if (str!="")
     {
-      if (Twips.TryParse(value, out var distance))
+      if (Twips.TryParse(str, out var distance))
       {
         interline.Distance = distance;
         result = interline;
-        return true;
       }
     }
-    return false;
-
+    return result!=null;
   }
 }
