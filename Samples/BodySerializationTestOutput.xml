@@ -204385,6 +204385,13 @@
                         <childOffset x="2171700" y="2219325" />
                         <childExtents cx="2236527" cy="904875" />
                       </transformGroup>
+                      <fill>
+                        <d:SolidFill>
+                          <color>
+                            <d:SchemeColor index="Background1" />
+                          </color>
+                        </d:SolidFill>
+                      </fill>
                     </groupShapeProperties>
                     <wd:Shape>
                       <shapeStyle>

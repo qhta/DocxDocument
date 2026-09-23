@@ -23,12 +23,10 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXOD.GroupShapeProperties))]
-[DataContract]
-[XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
 [ChildOf(typeof(DMDO.GroupShape))]
 [ChildOf(typeof(DMDO.GroupShapeType))]
 [ChildOf(typeof(DMDO.ShapeTree))]
-public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapeProperties>
+public abstract partial class GroupShapeProperties<T>: ModelElement<T> where T: DX.OpenXmlElement
 {
   /// <summary>
   /// The black and white rendering mode for the group shape, specifying how it appears when displayed or printed in monochrome.
@@ -120,3 +118,16 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   private ExtensionList? _ExtensionList;
 }
 
+/// <summary>
+/// Specific DXOD.GroupShapeProperties mapping type for Wordprocessing documents, providing concrete implementation of group shape properties with serialization and deserialization support.
+/// </summary>
+[OpenXmlType(typeof(DXOD.GroupShapeProperties))]
+[DataContract]
+[XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMDO.GroupShape))]
+[ChildOf(typeof(DMDO.GroupShapeType))]
+[ChildOf(typeof(DMDO.ShapeTree))]
+public partial class GroupShapeProperties: GroupShapeProperties<DXOD.GroupShapeProperties>
+{
+
+}

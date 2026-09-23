@@ -37305,6 +37305,16 @@
                       </wpc:bg>
                       <wpc:whole />
                       <wpg:wgp>
+                        <wpg:cNvPr id="14912" name="Group 40" />
+                        <wpg:cNvGrpSpPr>
+                          <a:grpSpLocks />
+                        </wpg:cNvGrpSpPr>
+                        <wpg:grpSpPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="5000" y="89170" />
+                            <a:ext cx="3608150" cy="1064907" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:txbx>
                             <w:txbxContent>
@@ -54325,6 +54335,14 @@
                       </wpc:bg>
                       <wpc:whole />
                       <wpg:wgp>
+                        <wpg:cNvPr id="14369" name="Grupa 14369" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="89787" y="101320" />
+                            <a:ext cx="3828137" cy="2811698" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -58185,6 +58203,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="134" name="Grupa 134" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="3224142" y="1248749" />
+                            <a:ext cx="1575787" cy="1635808" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -60931,6 +60957,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="133" name="Grupa 133" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="3394087" y="1769722" />
+                            <a:ext cx="1575787" cy="1635808" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -62019,6 +62053,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="151" name="Grupa 151" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="104131" y="1100093" />
+                            <a:ext cx="730278" cy="399435" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -62142,6 +62184,14 @@
                         </wps:wsp>
                       </wpg:wgp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="155" name="Grupa 155" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="250435" y="1740173" />
+                            <a:ext cx="730278" cy="399435" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -62265,6 +62315,14 @@
                         </wps:wsp>
                       </wpg:wgp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="159" name="Grupa 159" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="847076" y="2665172" />
+                            <a:ext cx="730278" cy="399435" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -62388,6 +62446,14 @@
                         </wps:wsp>
                       </wpg:wgp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="163" name="Grupa 163" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="834409" y="3244404" />
+                            <a:ext cx="730278" cy="399435" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -62511,6 +62577,14 @@
                         </wps:wsp>
                       </wpg:wgp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="167" name="Grupa 167" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="2077871" y="4226817" />
+                            <a:ext cx="730278" cy="399435" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -62634,6 +62708,14 @@
                         </wps:wsp>
                       </wpg:wgp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="171" name="Grupa 171" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="2057912" y="5158544" />
+                            <a:ext cx="730278" cy="399435" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -71495,6 +71577,14 @@
                       </wpc:bg>
                       <wpc:whole />
                       <wpg:wgp>
+                        <wpg:cNvPr id="14336" name="Grupa 14336" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="2569840" y="353262" />
+                            <a:ext cx="940026" cy="1733683" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="1">
@@ -71630,6 +71720,14 @@
                         </wps:wsp>
                       </wpg:wgp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="14851" name="Grupa 14851" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="915905" y="114206" />
+                            <a:ext cx="909364" cy="1972739" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="1">
@@ -85380,6 +85478,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="632" name="Grupa 632" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="4414914" y="1673606" />
+                            <a:ext cx="47716" cy="3673" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -85597,6 +85703,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="638" name="Grupa 638" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="4414914" y="2042868" />
+                            <a:ext cx="47716" cy="3673" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -85814,6 +85928,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="324" name="Grupa 324" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="4399570" y="4516664" />
+                            <a:ext cx="47716" cy="3673" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -86031,6 +86153,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="330" name="Grupa 330" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="4399570" y="4884063" />
+                            <a:ext cx="47716" cy="3673" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -86248,6 +86378,14 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="336" name="Grupa 336" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="4399570" y="5253326" />
+                            <a:ext cx="47716" cy="3673" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -112054,6 +112192,14 @@
                       </wpc:bg>
                       <wpc:whole />
                       <wpg:wgp>
+                        <wpg:cNvPr id="306" name="Grupa 306" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="100898" y="36014" />
+                            <a:ext cx="1763656" cy="2038567" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -132205,6 +132351,14 @@
                       </wpc:bg>
                       <wpc:whole />
                       <wpg:wgp>
+                        <wpg:cNvPr id="391" name="Grupa 391" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="22384" y="55940" />
+                            <a:ext cx="2737345" cy="1159499" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:txbx>
                             <w:txbxContent>
@@ -186054,6 +186208,13 @@
                 <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
                   <a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup">
                     <wpg:wgp>
+                      <wpg:cNvGrpSpPr />
+                      <wpg:grpSpPr>
+                        <a:xfrm>
+                          <a:off x="0" y="0" />
+                          <a:ext cx="2952749" cy="2025248" />
+                        </a:xfrm>
+                      </wpg:grpSpPr>
                       <wps:wsp>
                         <wps:style>
                           <a:lnRef idx="0">
@@ -238443,6 +238604,17 @@
                         <wps:cNvSpPr />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="15226" name="Grupa 15226" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="889028" y="1544514" />
+                            <a:ext cx="2427160" cy="701584" />
+                          </a:xfrm>
+                          <a:solidFill>
+                            <a:schemeClr val="bg1" />
+                          </a:solidFill>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="2">
@@ -238894,6 +239066,14 @@
                         <wps:cNvSpPr txBox="1" />
                       </wps:wsp>
                       <wpg:wgp>
+                        <wpg:cNvPr id="484" name="Grupa 484" />
+                        <wpg:cNvGrpSpPr />
+                        <wpg:grpSpPr>
+                          <a:xfrm>
+                            <a:off x="889028" y="1294633" />
+                            <a:ext cx="2432451" cy="111107" />
+                          </a:xfrm>
+                        </wpg:grpSpPr>
                         <wps:wsp>
                           <wps:style>
                             <a:lnRef idx="1">

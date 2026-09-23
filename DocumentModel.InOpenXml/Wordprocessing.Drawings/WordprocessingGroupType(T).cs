@@ -6,17 +6,18 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDG.WordprocessingGroupType))]
 public abstract partial class WordprocessingGroupType<T> : ModelElementWithItems<T> where T : DXO10WDG.WordprocessingGroupType
 {
+
   /// <summary>
   /// Non-visual properties for the group type, including identifiers, names, and descriptive information.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualDrawingProperties))]
-  public NonVisualDrawingProperties? NonVisualDrawingProperties
+  public NonVisualDrawingGroupProperties? NonVisualDrawingProperties
   {
     get => GetProperty(ref _NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
-  private NonVisualDrawingProperties? _NonVisualDrawingProperties;
+  private NonVisualDrawingGroupProperties? _NonVisualDrawingProperties;
 
   /// <summary>
   /// Non-visual properties specific to group drawing shapes, such as locking and extension settings.
@@ -35,10 +36,10 @@ public abstract partial class WordprocessingGroupType<T> : ModelElementWithItems
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.GroupShapeProperties))]
-  public GroupShapeProperties? GroupShapeProperties
+  public WordprocessingGroupShapeProperties? GroupShapeProperties
   {
     get => GetProperty(ref _GroupShapeProperties);
     set => SetProperty(ref _GroupShapeProperties, value);
   }
-  private GroupShapeProperties? _GroupShapeProperties;
+  private WordprocessingGroupShapeProperties? _GroupShapeProperties;
 }

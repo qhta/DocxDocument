@@ -1,6 +1,6 @@
 ﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
-/// Specific DXO10W.NonVisualDrawingProperties mapping type.
+/// Specific DXO10WDS.NonVisualDrawingProperties mapping type.
 /// </summary>
 /// <remarks>
 /// Possible child DocumentModel classes:

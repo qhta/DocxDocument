@@ -3,7 +3,7 @@ namespace DocumentModel.Drawings;
 ///   Defines the NonVisualGroupDrawingShapeProperties Class.
 /// </summary>
 [OpenXmlType(typeof(DXOD.NonVisualGroupDrawingShapeProperties))]
-public abstract partial class NonVisualGroupDrawingShapeProperties<T> : ModelElement<DXOD.NonVisualGroupDrawingShapeProperties>
+public abstract partial class NonVisualGroupDrawingShapeProperties<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>
   ///   GroupShapeLocks.
