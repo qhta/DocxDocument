@@ -2228,6 +2228,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -2509,6 +2510,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -2882,6 +2884,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -3347,6 +3350,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -3628,6 +3632,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -4369,6 +4374,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -4926,6 +4932,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -5299,6 +5306,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -5856,6 +5864,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -6606,6 +6615,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -7347,6 +7357,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -7904,6 +7915,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -8277,6 +8289,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -8670,6 +8683,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -9135,6 +9149,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -9416,6 +9431,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -9881,6 +9897,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -10438,6 +10455,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -10811,6 +10829,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -11276,6 +11295,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -11834,6 +11854,7 @@
                 <w:lang w:val="en-GB" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>
@@ -12400,6 +12421,7 @@
                 <w:rStyle w:val="Hyperlink" />
                 <w:noProof />
                 <w14:scene3d>
+                  <w14:camera w14:prst="orthographicFront" />
                   <w14:lightRig w14:rig="threePt" w14:dir="t">
                     <w14:rot w14:lat="0" w14:lon="0" w14:rev="0" />
                   </w14:lightRig>

@@ -21,6 +21,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Include="..\NamespaceMappings\OpenXmlUsings.cs" Link="OpenXmlUsings.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Include="..\..\..\Scripts\ListEnumTypesUsage.py" Link="Scripts\ListEnumTypesUsage.py" />
   </ItemGroup>
 

@@ -1923,7 +1923,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -2080,7 +2080,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -2287,7 +2287,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -2544,7 +2544,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -2701,7 +2701,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -3108,7 +3108,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -3415,7 +3415,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -3622,7 +3622,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -3929,7 +3929,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -4340,7 +4340,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -4747,7 +4747,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -5054,7 +5054,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -5261,7 +5261,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -5476,7 +5476,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -5733,7 +5733,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -5890,7 +5890,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -6147,7 +6147,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -6454,7 +6454,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -6661,7 +6661,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -6918,7 +6918,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -7225,7 +7225,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" language="en-GB" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>
@@ -7536,7 +7536,7 @@
         <w:Run rsidProps="00B63C03">
           <runProperties runStyle="Hyperlink" noProof="true">
             <scene3D>
-              <camera />
+              <camera preset="OrthographicFront" />
               <lightRig lightRigType="ThreePoints" lightDirectionType="Top">
                 <sphereCoordinates latitude="0" longitude="0" revolution="0" />
               </lightRig>

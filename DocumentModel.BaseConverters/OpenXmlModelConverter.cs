@@ -506,7 +506,7 @@ public static partial class OpenXmlModelConverter
           var modelValueType = modelValue.GetType();
           var modelValueTypeInfo = modelValueType.GetModelTypeInfo();
           Debug.Assert(modelValueTypeInfo != null, $"Model value type info not found for property {modelValueType}");
-          openXmlChildType = modelValueTypeInfo.OpenXmlType;
+          openXmlChildType = modelValueTypeInfo!.OpenXmlType;
         }
       }
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType, openXmlChildType, modelValue);

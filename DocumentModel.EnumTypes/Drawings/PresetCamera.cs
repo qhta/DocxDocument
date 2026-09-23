@@ -4,6 +4,8 @@
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
 [OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Drawing.PresetCameraValues))]
+[OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Office2010.Word.PresetCameraTypeValues))]
+
 public enum PresetCamera
 {
   /// <summary>
