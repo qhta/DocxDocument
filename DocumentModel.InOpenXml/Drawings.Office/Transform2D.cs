@@ -8,4 +8,5 @@
 [ChildOf(typeof(Shape))]
 public partial class Transform2D : DMD.Transform2D<DXOD.Transform2D>
 {
+
 }

@@ -68,4 +68,28 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
     set => SetProperty(ref _Extents, value);
   }
   private Extents? _Extents;
+
+  /// <summary>
+  ///   Offset point for child elements within the group.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.TransformGroup.ChildOffset))]
+  public Offset? ChildOffset
+  {
+    get => GetProperty(ref _ChildOffset);
+    set => SetProperty(ref _ChildOffset, value);
+  }
+  private Offset? _ChildOffset;
+
+  /// <summary>
+  ///   Extents (width and height) for child elements within the group.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.TransformGroup.ChildExtents))]
+  public ChildExtents? ChildExtents
+  {
+    get => GetProperty(ref _ChildExtents);
+    set => SetProperty(ref _ChildExtents, value);
+  }
+  private ChildExtents? _ChildExtents;
 }

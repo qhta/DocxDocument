@@ -37313,6 +37313,8 @@
                           <a:xfrm>
                             <a:off x="5000" y="89170" />
                             <a:ext cx="3608150" cy="1064907" />
+                            <a:chOff x="278" y="324" />
+                            <a:chExt cx="4330" cy="1580" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -54341,6 +54343,8 @@
                           <a:xfrm>
                             <a:off x="89787" y="101320" />
                             <a:ext cx="3828137" cy="2811698" />
+                            <a:chOff x="89795" y="36010" />
+                            <a:chExt cx="5065058" cy="3720353" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -58209,6 +58213,8 @@
                           <a:xfrm>
                             <a:off x="3224142" y="1248749" />
                             <a:ext cx="1575787" cy="1635808" />
+                            <a:chOff x="2973130" y="1051525" />
+                            <a:chExt cx="1575787" cy="1635808" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -60963,6 +60969,8 @@
                           <a:xfrm>
                             <a:off x="3394087" y="1769722" />
                             <a:ext cx="1575787" cy="1635808" />
+                            <a:chOff x="2973130" y="1051525" />
+                            <a:chExt cx="1575787" cy="1635808" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -62059,6 +62067,8 @@
                           <a:xfrm>
                             <a:off x="104131" y="1100093" />
                             <a:ext cx="730278" cy="399435" />
+                            <a:chOff x="323088" y="1164336" />
+                            <a:chExt cx="603504" cy="399435" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -62190,6 +62200,8 @@
                           <a:xfrm>
                             <a:off x="250435" y="1740173" />
                             <a:ext cx="730278" cy="399435" />
+                            <a:chOff x="202410" y="1639824" />
+                            <a:chExt cx="730278" cy="399435" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -62321,6 +62333,8 @@
                           <a:xfrm>
                             <a:off x="847076" y="2665172" />
                             <a:ext cx="730278" cy="399435" />
+                            <a:chOff x="525498" y="2263925" />
+                            <a:chExt cx="730278" cy="399435" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -62452,6 +62466,8 @@
                           <a:xfrm>
                             <a:off x="834409" y="3244404" />
                             <a:ext cx="730278" cy="399435" />
+                            <a:chOff x="1031466" y="2770107" />
+                            <a:chExt cx="730278" cy="399435" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -62583,6 +62599,8 @@
                           <a:xfrm>
                             <a:off x="2077871" y="4226817" />
                             <a:ext cx="730278" cy="399435" />
+                            <a:chOff x="825987" y="4325564" />
+                            <a:chExt cx="730278" cy="399435" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -62714,6 +62732,8 @@
                           <a:xfrm>
                             <a:off x="2057912" y="5158544" />
                             <a:ext cx="730278" cy="399435" />
+                            <a:chOff x="1734291" y="4415836" />
+                            <a:chExt cx="730278" cy="399435" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -71583,6 +71603,8 @@
                           <a:xfrm>
                             <a:off x="2569840" y="353262" />
                             <a:ext cx="940026" cy="1733683" />
+                            <a:chOff x="2213580" y="382950" />
+                            <a:chExt cx="940026" cy="1733683" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -71726,6 +71748,8 @@
                           <a:xfrm>
                             <a:off x="915905" y="114206" />
                             <a:ext cx="909364" cy="1972739" />
+                            <a:chOff x="1313728" y="143894" />
+                            <a:chExt cx="909364" cy="1972739" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -85484,6 +85508,8 @@
                           <a:xfrm>
                             <a:off x="4414914" y="1673606" />
                             <a:ext cx="47716" cy="3673" />
+                            <a:chOff x="4680341" y="2184159" />
+                            <a:chExt cx="52556" cy="4045" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -85709,6 +85735,8 @@
                           <a:xfrm>
                             <a:off x="4414914" y="2042868" />
                             <a:ext cx="47716" cy="3673" />
+                            <a:chOff x="4680341" y="2184159" />
+                            <a:chExt cx="52556" cy="4045" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -85934,6 +85962,8 @@
                           <a:xfrm>
                             <a:off x="4399570" y="4516664" />
                             <a:ext cx="47716" cy="3673" />
+                            <a:chOff x="4680341" y="2184159" />
+                            <a:chExt cx="52556" cy="4045" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -86159,6 +86189,8 @@
                           <a:xfrm>
                             <a:off x="4399570" y="4884063" />
                             <a:ext cx="47716" cy="3673" />
+                            <a:chOff x="4680341" y="2184159" />
+                            <a:chExt cx="52556" cy="4045" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -86384,6 +86416,8 @@
                           <a:xfrm>
                             <a:off x="4399570" y="5253326" />
                             <a:ext cx="47716" cy="3673" />
+                            <a:chOff x="4680341" y="2184159" />
+                            <a:chExt cx="52556" cy="4045" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -112198,6 +112232,8 @@
                           <a:xfrm>
                             <a:off x="100898" y="36014" />
                             <a:ext cx="1763656" cy="2038567" />
+                            <a:chOff x="154999" y="88711" />
+                            <a:chExt cx="1526157" cy="2038567" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -132357,6 +132393,8 @@
                           <a:xfrm>
                             <a:off x="22384" y="55940" />
                             <a:ext cx="2737345" cy="1159499" />
+                            <a:chOff x="31794" y="79482" />
+                            <a:chExt cx="3888198" cy="1820866" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>
@@ -186213,6 +186251,8 @@
                         <a:xfrm>
                           <a:off x="0" y="0" />
                           <a:ext cx="2952749" cy="2025248" />
+                          <a:chOff x="489579" y="260604" />
+                          <a:chExt cx="3496560" cy="2812913" />
                         </a:xfrm>
                       </wpg:grpSpPr>
                       <wps:wsp>
@@ -238610,6 +238650,8 @@
                           <a:xfrm>
                             <a:off x="889028" y="1544514" />
                             <a:ext cx="2427160" cy="701584" />
+                            <a:chOff x="2171700" y="2219325" />
+                            <a:chExt cx="2236527" cy="904875" />
                           </a:xfrm>
                           <a:solidFill>
                             <a:schemeClr val="bg1" />
@@ -239072,6 +239114,8 @@
                           <a:xfrm>
                             <a:off x="889028" y="1294633" />
                             <a:ext cx="2432451" cy="111107" />
+                            <a:chOff x="2164876" y="1794680" />
+                            <a:chExt cx="3137280" cy="143302" />
                           </a:xfrm>
                         </wpg:grpSpPr>
                         <wps:wsp>

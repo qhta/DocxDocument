@@ -76,12 +76,12 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildOffset))]
-  public Offset? ChildOffset
+  public ChildOffset? ChildOffset
   {
     get => GetProperty(ref _ChildOffset);
     set => SetProperty(ref _ChildOffset, value);
   }
-  private Offset? _ChildOffset;
+  private ChildOffset? _ChildOffset;
 
   /// <summary>
   ///   Extents (width and height) for child elements within the group.
