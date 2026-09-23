@@ -51,7 +51,7 @@ public partial class BorderBox: ModelElement<DXM.BorderBox>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBox.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);

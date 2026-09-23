@@ -19,4 +19,9 @@ public class OpenXmlElementAttribute(Type openXmlType) : Attribute
   /// The Open XML element type name associated with the decorated member.
   /// </summary>
   public Type OpenXmlType { [DebuggerStepThrough] get; } = openXmlType;
+
+  /// <summary>
+  /// The default value of the decorated property.
+  /// </summary>
+  public string DefaultValue { get; set; }
 }

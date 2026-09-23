@@ -52,7 +52,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Phantom.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);

@@ -51,7 +51,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupChar.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);

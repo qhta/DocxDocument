@@ -52,7 +52,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.LimitLower.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);

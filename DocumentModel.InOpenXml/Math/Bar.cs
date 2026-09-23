@@ -50,7 +50,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Bar.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);

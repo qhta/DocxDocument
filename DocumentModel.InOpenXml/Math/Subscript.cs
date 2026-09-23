@@ -55,7 +55,7 @@ public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Subscript.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get
     {

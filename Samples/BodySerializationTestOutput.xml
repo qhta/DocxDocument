@@ -5701,21 +5701,21 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Accent>
           <accentProperties accentChar="̅">
             <m:ControlProperties>
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
             </m:ControlProperties>
           </accentProperties>
-          <base>
+          <argument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" />
               <m:Text text="R" />
             </m:Run>
-          </base>
+          </argument>
         </m:Accent>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22711,12 +22711,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="Q" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22761,12 +22761,12 @@
                         <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                       </m:ControlProperties>
                     </subscriptProperties>
-                    <base>
+                    <argument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
                         <m:Text text="N" />
                       </m:Run>
-                    </base>
+                    </argument>
                     <subArgument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22783,26 +22783,26 @@
                 </m:Base>
               </m:EquationArray>
             </superArgument>
-            <base>
+            <argument>
               <m:Subscript>
                 <subscriptProperties>
                   <m:ControlProperties>
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Subscript>
                     <subscriptProperties>
                       <m:ControlProperties>
                         <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                       </m:ControlProperties>
                     </subscriptProperties>
-                    <base>
+                    <argument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
                         <m:Text text="W" />
                       </m:Run>
-                    </base>
+                    </argument>
                     <subArgument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22810,7 +22810,7 @@
                       </m:Run>
                     </subArgument>
                   </m:Subscript>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22824,19 +22824,19 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Subscript>
                     <subscriptProperties>
                       <m:ControlProperties>
                         <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                       </m:ControlProperties>
                     </subscriptProperties>
-                    <base>
+                    <argument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
                         <m:Text text="Q" />
                       </m:Run>
-                    </base>
+                    </argument>
                     <subArgument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22844,7 +22844,7 @@
                       </m:Run>
                     </subArgument>
                   </m:Subscript>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22852,7 +22852,7 @@
                   </m:Run>
                 </subArgument>
               </m:Subscript>
-            </base>
+            </argument>
           </m:Nary>
         </numerator>
         <denominator>
@@ -22875,12 +22875,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" />
                     <m:Text text="N" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22889,26 +22889,26 @@
                 </subArgument>
               </m:Subscript>
             </superArgument>
-            <base>
+            <argument>
               <m:Subscript>
                 <subscriptProperties>
                   <m:ControlProperties>
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Subscript>
                     <subscriptProperties>
                       <m:ControlProperties>
                         <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                       </m:ControlProperties>
                     </subscriptProperties>
-                    <base>
+                    <argument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
                         <m:Text text="W" />
                       </m:Run>
-                    </base>
+                    </argument>
                     <subArgument>
                       <m:Run>
                         <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22916,7 +22916,7 @@
                       </m:Run>
                     </subArgument>
                   </m:Subscript>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -22924,7 +22924,7 @@
                   </m:Run>
                 </subArgument>
               </m:Subscript>
-            </base>
+            </argument>
           </m:Nary>
         </denominator>
       </m:Fraction>
@@ -22961,7 +22961,7 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeCS="MinorComplexScript" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <controlProperties>
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
@@ -22969,7 +22969,7 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="Q" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -22995,7 +22995,7 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeCS="MinorComplexScript" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <controlProperties>
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
@@ -23003,7 +23003,7 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="Q" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -24277,12 +24277,12 @@
               <runProperties font="Cambria Math" fontA="Cambria Math" />
             </controlProperties>
           </superscriptProperties>
-          <base>
+          <argument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" />
               <m:Text text="T" />
             </m:Run>
-          </base>
+          </argument>
           <superArgument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -69907,6 +69907,73 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Subscript>
+            <subscriptProperties>
+              <m:ControlProperties>
+                <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+              </m:ControlProperties>
+            </subscriptProperties>
+            <argument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="m" />
+              </m:Run>
+            </argument>
+            <subArgument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="1" />
+              </m:Run>
+            </subArgument>
+          </m:Subscript>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="," />
+          </m:Run>
+          <m:Subscript>
+            <subscriptProperties>
+              <m:ControlProperties>
+                <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+              </m:ControlProperties>
+            </subscriptProperties>
+            <argument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="m" />
+              </m:Run>
+            </argument>
+            <subArgument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="2" />
+              </m:Run>
+            </subArgument>
+          </m:Subscript>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text=",…, " />
+          </m:Run>
+          <m:Subscript>
+            <subscriptProperties>
+              <m:ControlProperties>
+                <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+              </m:ControlProperties>
+            </subscriptProperties>
+            <argument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="m" />
+              </m:Run>
+            </argument>
+            <subArgument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="k" />
+              </m:Run>
+            </subArgument>
+          </m:Subscript>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -69918,12 +69985,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="r" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -69946,12 +70013,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="m" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -69969,12 +70036,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="m" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -69992,12 +70059,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="m" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -70022,12 +70089,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="r" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -70059,12 +70126,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="r" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -91031,14 +91098,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba zaimplementowanych funkcji" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba wymaganych funkcji" />
           </m:Run>
@@ -91090,14 +91157,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba błędnie zaimplementowanych funkcji" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba wszystkich zaimplementowanych funkcji" />
           </m:Run>
@@ -91296,14 +91363,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba wykrytych błędów" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="rozmiar produktu" />
           </m:Run>
@@ -91377,14 +91444,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="całkowity czas użytkowania" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba awarii" />
           </m:Run>
@@ -91414,14 +91481,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="sumaryczny czas między awariami" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba awarii" />
           </m:Run>
@@ -91504,14 +91571,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="liczba niedokładnych obliczeń, które otrzymują użytkownicy" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties />
             <runProperties italic="true" />
             <m:Text text="czas stosowania oprogramowania" />
           </m:Run>
@@ -91549,7 +91616,7 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Run>
-        <mathRunProperties normalText="true" />
+        <mathRunProperties />
         <runProperties italic="true" />
         <m:Text text="liczba buforów we/wy" />
       </m:Run>
@@ -95485,13 +95552,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="pracochłonność" />
         </m:Run>
       </denominator>
@@ -95526,13 +95593,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="koszt" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -95567,13 +95634,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="liczba defektów" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -95603,13 +95670,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="wielkość dokumentacji" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -96167,19 +96234,19 @@
           <m:Text text="14" />
         </m:Run>
       </superArgument>
-      <base>
+      <argument>
         <m:Subscript>
           <subscriptProperties>
             <m:ControlProperties>
               <runProperties font="Cambria Math" fontA="Cambria Math" />
             </m:ControlProperties>
           </subscriptProperties>
-          <base>
+          <argument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" />
               <m:Text text="F" />
             </m:Run>
-          </base>
+          </argument>
           <subArgument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -96187,7 +96254,7 @@
             </m:Run>
           </subArgument>
         </m:Subscript>
-      </base>
+      </argument>
     </m:Nary>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -96415,13 +96482,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="FP" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="pracochłonność" />
         </m:Run>
       </denominator>
@@ -96456,13 +96523,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="koszt" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -96497,13 +96564,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="liczba defektów" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -96533,13 +96600,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="wielkość dokumentacji" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -96807,6 +96874,97 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <mathRunProperties style="Plain" />
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="0, " />
+          </m:Run>
+          <m:Fraction>
+            <fractionProperties>
+              <controlProperties>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+              </controlProperties>
+            </fractionProperties>
+            <numerator>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="171-5,2×" />
+              </m:Run>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="ln" />
+              </m:Run>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text=" " />
+              </m:Run>
+              <m:Delimiter>
+                <delimiterProperties>
+                  <controlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                  </controlProperties>
+                </delimiterProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="HV" />
+                  </m:Run>
+                </argument>
+              </m:Delimiter>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="-0,23×" />
+              </m:Run>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="CC" />
+              </m:Run>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="-16,2×" />
+              </m:Run>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="ln" />
+              </m:Run>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text=" " />
+              </m:Run>
+              <m:Delimiter>
+                <delimiterProperties>
+                  <controlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                  </controlProperties>
+                </delimiterProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="LOC" />
+                  </m:Run>
+                </argument>
+              </m:Delimiter>
+            </numerator>
+            <denominator>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="171" />
+              </m:Run>
+            </denominator>
+          </m:Fraction>
+          <m:Run>
+            <mathRunProperties style="Plain" />
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="×100%" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
     </m:OfficeMath>
   </m:Paragraph>
@@ -97408,6 +97566,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <mathRunProperties style="Plain" />
@@ -100246,6 +100410,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text="G" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -102457,12 +102627,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="S" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102498,7 +102668,7 @@
             <m:Text text="n" />
           </m:Run>
         </superArgument>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="iv" />
@@ -102509,8 +102679,29 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Subscript>
+                <subscriptProperties>
+                  <m:ControlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                  </m:ControlProperties>
+                </subscriptProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="G" />
+                  </m:Run>
+                </argument>
+                <subArgument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="i" />
+                  </m:Run>
+                </subArgument>
+              </m:Subscript>
+            </argument>
           </m:Delimiter>
-        </base>
+        </argument>
       </m:Nary>
     </m:OfficeMath>
   </m:Paragraph>
@@ -102555,12 +102746,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="S" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102596,7 +102787,7 @@
             <m:Text text="n" />
           </m:Run>
         </superArgument>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="v" />
@@ -102607,8 +102798,29 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Subscript>
+                <subscriptProperties>
+                  <m:ControlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                  </m:ControlProperties>
+                </subscriptProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="G" />
+                  </m:Run>
+                </argument>
+                <subArgument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="i" />
+                  </m:Run>
+                </subArgument>
+              </m:Subscript>
+            </argument>
           </m:Delimiter>
-        </base>
+        </argument>
       </m:Nary>
     </m:OfficeMath>
   </m:Paragraph>
@@ -102753,12 +102965,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="v" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102776,12 +102988,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="v" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102799,12 +103011,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="v" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102853,12 +103065,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="e" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102876,12 +103088,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="e" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -102899,12 +103111,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="e" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -104405,6 +104617,17 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <mathRunProperties style="Plain" />
+          <runProperties font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text="V" />
+        </m:Run>
+        <m:Run>
+          <runProperties font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text=",E" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -104455,6 +104678,25 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Delimiter>
+          <delimiterProperties>
+            <controlProperties>
+              <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+            </controlProperties>
+          </delimiterProperties>
+          <argument>
+            <m:Run>
+              <runProperties font="Cambria Math" fontA="Cambria Math" />
+              <m:Text text="u,v" />
+            </m:Run>
+          </argument>
+        </m:Delimiter>
+        <m:Run>
+          <runProperties font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text=",u∈V,v∈V,u≠v" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -104511,6 +104753,12 @@
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
             </controlProperties>
           </delimiterProperties>
+          <argument>
+            <m:Run>
+              <runProperties font="Cambria Math" fontA="Cambria Math" />
+              <m:Text text="n-1" />
+            </m:Run>
+          </argument>
         </m:Delimiter>
       </numerator>
       <denominator>
@@ -104573,6 +104821,17 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="n" />
+              </m:Run>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="-1" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
         </numerator>
         <denominator>
@@ -104611,12 +104870,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </m:ControlProperties>
         </accentProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="c" />
           </m:Run>
-        </base>
+        </argument>
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -104624,6 +104883,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <mathRunProperties style="Plain" />
@@ -104658,6 +104923,17 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="n" />
+              </m:Run>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="-1" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
         </denominator>
       </m:Fraction>
@@ -104701,12 +104977,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </m:ControlProperties>
         </accentProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="c" />
           </m:Run>
-        </base>
+        </argument>
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -104714,6 +104990,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <mathRunProperties style="Plain" />
@@ -104835,6 +105117,12 @@
           <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text="G" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
     <m:Run>
       <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
@@ -104856,6 +105144,12 @@
           <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text="G" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -104875,12 +105169,12 @@
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </accentProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="λ" />
           </m:Run>
-        </base>
+        </argument>
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -104888,6 +105182,12 @@
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
@@ -104910,6 +105210,13 @@
                 <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Run>
+                <mathRunProperties style="Plain" />
+                <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="G" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
         </numerator>
         <denominator>
@@ -104943,12 +105250,12 @@
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </accentProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="κ" />
           </m:Run>
-        </base>
+        </argument>
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -104956,6 +105263,12 @@
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
@@ -104978,6 +105291,12 @@
                 <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Run>
+                <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="G" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
         </numerator>
         <denominator>
@@ -105006,6 +105325,12 @@
           <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text="G" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -105023,6 +105348,12 @@
           <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+          <m:Text text="G" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -105058,6 +105389,12 @@
                 <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Run>
+                <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="d+1" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
         </numerator>
         <denominator>
@@ -105077,6 +105414,12 @@
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
@@ -105088,6 +105431,12 @@
             <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="G" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <runProperties runStyle="texhtml" font="Cambria Math" fontA="Cambria Math" />
@@ -105412,19 +105761,19 @@
             <m:Text text="n" />
           </m:Run>
         </superArgument>
-        <base>
+        <argument>
           <m:Subscript>
             <subscriptProperties>
               <m:ControlProperties>
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
               </m:ControlProperties>
             </subscriptProperties>
-            <base>
+            <argument>
               <m:Run>
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
                 <m:Text text="c" />
               </m:Run>
-            </base>
+            </argument>
             <subArgument>
               <m:Run>
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -105432,7 +105781,7 @@
               </m:Run>
             </subArgument>
           </m:Subscript>
-        </base>
+        </argument>
       </m:Nary>
     </m:OfficeMath>
   </m:Paragraph>
@@ -112887,6 +113236,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="0,6070*0,2828+0,3033*0,2316+0,0897*0,2424" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <mathRunProperties style="Plain" />
@@ -150946,12 +151301,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="t" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -150979,12 +151334,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="t" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151006,12 +151361,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="t" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151050,12 +151405,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151073,12 +151428,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151096,12 +151451,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151119,12 +151474,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151160,12 +151515,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151183,12 +151538,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151206,12 +151561,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -151229,12 +151584,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="t" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156763,12 +157118,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156787,12 +157142,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156811,12 +157166,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156835,12 +157190,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156870,12 +157225,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156894,12 +157249,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156918,12 +157273,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -156942,12 +157297,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="c" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -161805,12 +162160,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </controlProperties>
       </superscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="10" />
         </m:Run>
-      </base>
+      </argument>
       <superArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -161955,12 +162310,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="f" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <mathRunProperties style="Plain" />
@@ -161979,6 +162334,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Run>
+            <runProperties font="Cambria Math" fontA="Cambria Math" />
+            <m:Text text="x" />
+          </m:Run>
+        </argument>
       </m:Delimiter>
       <m:Run>
         <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -162008,12 +162369,12 @@
               </controlProperties>
             </radicalProperties>
             <degree />
-            <base>
+            <argument>
               <m:Run>
                 <runProperties font="Cambria Math" fontA="Cambria Math" />
                 <m:Text text="2π" />
               </m:Run>
-            </base>
+            </argument>
           </m:Radical>
         </denominator>
       </m:Fraction>
@@ -162028,6 +162389,74 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </controlProperties>
         </delimiterProperties>
+        <argument>
+          <m:Fraction>
+            <fractionProperties>
+              <controlProperties>
+                <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+              </controlProperties>
+            </fractionProperties>
+            <numerator>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="-" />
+              </m:Run>
+              <m:Superscript>
+                <superscriptProperties>
+                  <controlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+                  </controlProperties>
+                </superscriptProperties>
+                <argument>
+                  <m:Delimiter>
+                    <delimiterProperties>
+                      <controlProperties>
+                        <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+                      </controlProperties>
+                    </delimiterProperties>
+                    <argument>
+                      <m:Run>
+                        <runProperties font="Cambria Math" fontA="Cambria Math" />
+                        <m:Text text="x-μ" />
+                      </m:Run>
+                    </argument>
+                  </m:Delimiter>
+                </argument>
+                <superArgument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="2" />
+                  </m:Run>
+                </superArgument>
+              </m:Superscript>
+            </numerator>
+            <denominator>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="2" />
+              </m:Run>
+              <m:Superscript>
+                <superscriptProperties>
+                  <controlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
+                  </controlProperties>
+                </superscriptProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="σ" />
+                  </m:Run>
+                </argument>
+                <superArgument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" />
+                    <m:Text text="2" />
+                  </m:Run>
+                </superArgument>
+              </m:Superscript>
+            </denominator>
+          </m:Fraction>
+        </argument>
       </m:Delimiter>
     </m:OfficeMath>
   </m:Paragraph>
@@ -172006,6 +172435,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" />
+          <m:Text text="0, 1" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run>
@@ -172023,6 +172458,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" italic="true" />
         </controlProperties>
       </delimiterProperties>
+      <argument>
+        <m:Run>
+          <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" />
+          <m:Text text="-1, 0" />
+        </m:Run>
+      </argument>
     </m:Delimiter>
   </m:OfficeMath>
   <w:Run>
@@ -172347,12 +172788,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="β" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172370,12 +172811,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="β" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172389,12 +172830,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="x" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172412,12 +172853,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="β" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172431,12 +172872,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="x" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172454,12 +172895,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="β" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172473,12 +172914,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="x" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172512,12 +172953,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="β" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -172689,12 +173130,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="X" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -172712,12 +173153,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="X" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -172735,12 +173176,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="X" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -172789,12 +173230,12 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
               </m:ControlProperties>
             </accentProperties>
-            <base>
+            <argument>
               <m:Run>
                 <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                 <m:Text text="X" />
               </m:Run>
-            </base>
+            </argument>
           </m:Accent>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -172815,12 +173256,12 @@
           </controlProperties>
         </radicalProperties>
         <degree />
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
             <m:Text text="n" />
           </m:Run>
-        </base>
+        </argument>
       </m:Radical>
     </m:OfficeMath>
   </m:Paragraph>
@@ -172840,12 +173281,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </accentProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="X" />
         </m:Run>
-      </base>
+      </argument>
     </m:Accent>
   </m:OfficeMath>
   <w:Run>
@@ -172928,12 +173369,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="X" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -172953,12 +173394,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="X" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173022,19 +173463,19 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
               </m:ControlProperties>
             </accentProperties>
-            <base>
+            <argument>
               <m:Subscript>
                 <subscriptProperties>
                   <m:ControlProperties>
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="X" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173042,7 +173483,7 @@
                   </m:Run>
                 </subArgument>
               </m:Subscript>
-            </base>
+            </argument>
           </m:Accent>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173054,19 +173495,19 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
               </m:ControlProperties>
             </accentProperties>
-            <base>
+            <argument>
               <m:Subscript>
                 <subscriptProperties>
                   <m:ControlProperties>
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="X" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173074,7 +173515,7 @@
                   </m:Run>
                 </subArgument>
               </m:Subscript>
-            </base>
+            </argument>
           </m:Accent>
         </numerator>
         <denominator>
@@ -173085,19 +173526,19 @@
               </controlProperties>
             </radicalProperties>
             <degree />
-            <base>
+            <argument>
               <m:Subscript>
                 <subscriptProperties>
                   <m:ControlProperties>
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="n" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173111,12 +173552,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </controlProperties>
                 </subSuperscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="s" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173140,12 +173581,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="n" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173159,12 +173600,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </controlProperties>
                 </subSuperscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="s" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173178,7 +173619,7 @@
                   </m:Run>
                 </superArgument>
               </m:SubSuperscript>
-            </base>
+            </argument>
           </m:Radical>
         </denominator>
       </m:Fraction>
@@ -173189,7 +173630,7 @@
           </controlProperties>
         </radicalProperties>
         <degree />
-        <base>
+        <argument>
           <m:Fraction>
             <fractionProperties>
               <controlProperties>
@@ -173203,12 +173644,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="n" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173222,12 +173663,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="n" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173243,12 +173684,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="n" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173266,12 +173707,12 @@
                     <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
                   </m:ControlProperties>
                 </subscriptProperties>
-                <base>
+                <argument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
                     <m:Text text="n" />
                   </m:Run>
-                </base>
+                </argument>
                 <subArgument>
                   <m:Run>
                     <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173287,8 +173728,56 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Subscript>
+                <subscriptProperties>
+                  <m:ControlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
+                  </m:ControlProperties>
+                </subscriptProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
+                    <m:Text text="n" />
+                  </m:Run>
+                </argument>
+                <subArgument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
+                    <m:Text text="1" />
+                  </m:Run>
+                </subArgument>
+              </m:Subscript>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
+                <m:Text text="+" />
+              </m:Run>
+              <m:Subscript>
+                <subscriptProperties>
+                  <m:ControlProperties>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
+                  </m:ControlProperties>
+                </subscriptProperties>
+                <argument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
+                    <m:Text text="n" />
+                  </m:Run>
+                </argument>
+                <subArgument>
+                  <m:Run>
+                    <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
+                    <m:Text text="2" />
+                  </m:Run>
+                </subArgument>
+              </m:Subscript>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
+                <m:Text text="-2" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
-        </base>
+        </argument>
       </m:Radical>
     </m:OfficeMath>
   </m:Paragraph>
@@ -173309,19 +173798,19 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </accentProperties>
-      <base>
+      <argument>
         <m:Subscript>
           <subscriptProperties>
             <m:ControlProperties>
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
             </m:ControlProperties>
           </subscriptProperties>
-          <base>
+          <argument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
               <m:Text text="X" />
             </m:Run>
-          </base>
+          </argument>
           <subArgument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173329,7 +173818,7 @@
             </m:Run>
           </subArgument>
         </m:Subscript>
-      </base>
+      </argument>
     </m:Accent>
   </m:OfficeMath>
   <w:Run>
@@ -173348,19 +173837,19 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </accentProperties>
-      <base>
+      <argument>
         <m:Subscript>
           <subscriptProperties>
             <m:ControlProperties>
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
             </m:ControlProperties>
           </subscriptProperties>
-          <base>
+          <argument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
               <m:Text text="X" />
             </m:Run>
-          </base>
+          </argument>
           <subArgument>
             <m:Run>
               <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173368,7 +173857,7 @@
             </m:Run>
           </subArgument>
         </m:Subscript>
-      </base>
+      </argument>
     </m:Accent>
   </m:OfficeMath>
   <w:Run>
@@ -173382,7 +173871,7 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" italic="true" italicCS="false" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <controlProperties>
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" italicCS="false" languageEA="pl-PL" />
         </controlProperties>
@@ -173390,7 +173879,7 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="n" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" languageEA="pl-PL" />
@@ -173410,12 +173899,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="n" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173435,12 +173924,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="s" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173460,12 +173949,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" languageEA="pl-PL" />
           <m:Text text="s" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" fontThemeEA="MinorEastAsia" languageEA="pl-PL" />
@@ -173504,12 +173993,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="n" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -173527,12 +174016,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" languageEA="pl-PL" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
           <m:Text text="n" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" languageEA="pl-PL" />
@@ -174002,7 +174491,7 @@
             <m:Text text="teraz" />
           </m:Run>
         </superArgument>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="PV" />
@@ -174013,12 +174502,18 @@
                 <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
               </controlProperties>
             </delimiterProperties>
+            <argument>
+              <m:Run>
+                <runProperties font="Cambria Math" fontA="Cambria Math" />
+                <m:Text text="t" />
+              </m:Run>
+            </argument>
           </m:Delimiter>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="∙%realizacji" />
           </m:Run>
-        </base>
+        </argument>
       </m:Nary>
     </m:OfficeMath>
   </m:Paragraph>
@@ -175335,12 +175830,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" italic="true" italicCS="false" languageEA="pl-PL" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
             <m:Text text="I" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
@@ -175398,12 +175893,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" italic="true" italicCS="false" languageEA="pl-PL" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
             <m:Text text="I" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
@@ -175733,12 +176228,12 @@
         </naryProperties>
         <subArgument />
         <superArgument />
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
             <m:Text text="AC" />
           </m:Run>
-        </base>
+        </argument>
       </m:Nary>
       <m:Run>
         <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
@@ -175763,12 +176258,12 @@
             </naryProperties>
             <subArgument />
             <superArgument />
-            <base>
+            <argument>
               <m:Run>
                 <runProperties font="Cambria Math" fontA="Cambria Math" fontEA="Times New Roman" languageEA="pl-PL" />
                 <m:Text text="EV" />
               </m:Run>
-            </base>
+            </argument>
           </m:Nary>
         </numerator>
         <denominator>
@@ -181314,12 +181809,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </superscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="k" />
         </m:Run>
-      </base>
+      </argument>
       <superArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -181363,12 +181858,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </controlProperties>
       </superscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="k" />
         </m:Run>
-      </base>
+      </argument>
       <superArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -194731,12 +195226,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="s" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -194755,12 +195250,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="t" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -194779,12 +195274,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="t" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -194807,12 +195302,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="s" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -194837,12 +195332,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="s" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" verticalTextAlignment="Subscript" />
@@ -201874,12 +202369,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="F" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -201897,12 +202392,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -201933,12 +202428,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="F" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -201957,12 +202452,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202019,12 +202514,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="R" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202042,12 +202537,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="C" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202065,12 +202560,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="D" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202101,12 +202596,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="R" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202124,12 +202619,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="C" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202147,12 +202642,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202179,12 +202674,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="C" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202203,12 +202698,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="D" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202227,12 +202722,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202289,12 +202784,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202312,12 +202807,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="D" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202348,12 +202843,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202371,12 +202866,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="D" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202404,12 +202899,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202428,12 +202923,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="T" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202452,12 +202947,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="D" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202534,12 +203029,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="B" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202557,12 +203052,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="NF" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202594,12 +203089,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="B" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202622,12 +203117,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="F" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202709,12 +203204,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="C" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202733,12 +203228,12 @@
             <runProperties font="Cambria Math" fontA="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base>
+        <argument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
             <m:Text text="C" />
           </m:Run>
-        </base>
+        </argument>
         <subArgument>
           <m:Run>
             <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202767,12 +203262,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="C" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
@@ -202791,12 +203286,12 @@
           <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base>
+      <argument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />
           <m:Text text="C" />
         </m:Run>
-      </base>
+      </argument>
       <subArgument>
         <m:Run>
           <runProperties font="Cambria Math" fontA="Cambria Math" />

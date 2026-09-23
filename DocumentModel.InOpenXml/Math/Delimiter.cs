@@ -46,5 +46,17 @@ public partial class Delimiter: ModelElement<DXM.Delimiter> //, IElementCollecti
     set => SetProperty(ref _DelimiterProperties, value);
   }
   private DelimiterProperties? _DelimiterProperties;
+
+  /// <summary>
+  ///  Specifies the argument object contained within the delimiter.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.Base))]
+  public Argument? Argument
+  {
+    get => GetProperty(ref _Argument);
+    set => SetProperty(ref _Argument, value);
+  }
+  private Argument? _Argument;
 }
 

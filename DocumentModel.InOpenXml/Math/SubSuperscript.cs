@@ -52,7 +52,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscript.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);

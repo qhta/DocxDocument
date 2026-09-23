@@ -300,7 +300,11 @@ public static class BooleanConverter
       return (DXM.OnOffType)Activator.CreateInstance(targetType, value)!;
 
     var element = (DXM.OnOffType)Activator.CreateInstance(targetType)!;
-    element.Val = (bool)value ? DXM.BooleanValues.One : DXM.BooleanValues.Zero;
+    if (value == false)
+      element.Val = DXM.BooleanValues.Zero;
+    else
+    if (value == true)
+        element.Val = DXM.BooleanValues.One;
     return element;
   }
 

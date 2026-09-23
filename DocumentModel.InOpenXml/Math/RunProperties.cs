@@ -36,13 +36,13 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   ///   In a normal text run, no characters will trigger reformatting of a linear expression into a two-dimensional expression.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXM.NormalText))]
-  public bool? NormalText
+  [OpenXmlElement(typeof(DXM.NormalText), DefaultValue = "true")]
+  public Boolean? NormalText
   {
     get => GetProperty(ref _NormalText);
     set => SetProperty(ref _NormalText, value);
   }
-  private bool? _NormalText;
+  private Boolean? _NormalText;
 
   /// <summary>
   ///  Describes the script applied to the characters in the run.

@@ -64,7 +64,7 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.MathFunction.Base))]
-  public Argument? Base
+  public Argument? Argument
   {
     get => GetProperty(ref _Base);
     set => SetProperty(ref _Base, value);
