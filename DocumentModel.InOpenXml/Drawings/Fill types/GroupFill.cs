@@ -25,7 +25,7 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public class GroupFill : Fill<DXD.Fill>
+public class GroupFill : Fill<DXD.GroupFill>
 {
 
 }

@@ -38,7 +38,7 @@
 [ChildOf(typeof(AbstractBody<>))]
 [ChildOf(typeof(Comment))]
 [ChildOf(typeof(CustomXmlBlock))]
-public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, IStoryContent, IChildItem<TableCell>,
+public partial class SdtBlock: ModelElementWithItems<DXW.SdtBlock>, IHexIdentObject, IStoryContent, IChildItem<TableCell>,
   ISdtBlockContent, ICustomXmlBlockContent, ICommentContent
 {
   /// <summary>
@@ -48,19 +48,19 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   /// when you want to create a new SdtBlock in a document without copying from an existing one.</remarks>
   public SdtBlock(): base() { }
 
-  /// <summary>
-  /// Initializes a new instance of the SdtBlock class with the specified parent object.
-  /// </summary>
-  /// <param name = "parent">The parent object that will contain this SdtBlock instance. This parameter establishes the hierarchical relationship
-  /// within the object model and cannot be null.</param>
-  /// <param name = "openXmlElement">The OpenXmlCompositeElement that provides the XML data for the SdtBlock instance. Cannot be null.</param>
-  public SdtBlock(ModelElement parent, DXW.SdtBlock? openXmlElement): base(parent, openXmlElement) { }
+  ///// <summary>
+  ///// Initializes a new instance of the SdtBlock class with the specified parent object.
+  ///// </summary>
+  ///// <param name = "parent">The parent object that will contain this SdtBlock instance. This parameter establishes the hierarchical relationship
+  ///// within the object model and cannot be null.</param>
+  ///// <param name = "openXmlElement">The OpenXmlCompositeElement that provides the XML data for the SdtBlock instance. Cannot be null.</param>
+  //public SdtBlock(ModelElement parent, DXW.SdtBlock? openXmlElement): base(parent, openXmlElement) { }
 
-  /// <summary>
-  /// Initializes a new instance of the SdtBlock class using the specified OpenXmlCompositeElement.  
-  /// </summary>
-  /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the SdtBlock.</param>
-  public SdtBlock(DXW.SdtBlock openXmlElement): base(openXmlElement) { }
+  ///// <summary>
+  ///// Initializes a new instance of the SdtBlock class using the specified OpenXmlCompositeElement.  
+  ///// </summary>
+  ///// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the SdtBlock.</param>
+  //public SdtBlock(DXW.SdtBlock openXmlElement): base(openXmlElement) { }
 
   private DXW.SdtBlock? _openXmlBlock => GetBackstageObject();
 

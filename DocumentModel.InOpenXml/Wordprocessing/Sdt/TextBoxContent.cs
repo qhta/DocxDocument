@@ -4,6 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// This class is used to encapsulate rich text content within a text box, enabling advanced formatting and layout options for embedded text regions.
 /// </summary>
 [DataContract]
+[OpenXmlType(typeof(DXW.TextBoxContent))]
 [XmlRoot("TextBoxContent", Namespace = "DocumentModel.Wordprocessing")]
 public class TextBoxContent : ModelElementWithItems<DXW.TextBoxContent>
 {
