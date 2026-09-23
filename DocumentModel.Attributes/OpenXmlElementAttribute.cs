@@ -20,8 +20,4 @@ public class OpenXmlElementAttribute(Type openXmlType) : Attribute
   /// </summary>
   public Type OpenXmlType { [DebuggerStepThrough] get; } = openXmlType;
 
-  /// <summary>
-  /// The default value of the decorated property.
-  /// </summary>
-  public string DefaultValue { get; set; }
 }

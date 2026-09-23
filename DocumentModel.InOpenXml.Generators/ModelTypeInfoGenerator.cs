@@ -107,6 +107,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
           source.AppendLine($"        OpenXmlAttributeDirectAccess = {ToLowerInvariant(propertyInfo.OpenXmlAttributeDirectAccess)},");
         if (propertyInfo.OpenXmlAttributeTypeName != null)
           source.AppendLine($"        OpenXmlAttributeTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlAttributeTypeName)},");
+        if (propertyInfo.DefaultValueLiteral != null)
+          source.AppendLine($"        DefaultValue = {propertyInfo.DefaultValueLiteral},");
         if (propertyInfo.OpenXmlElementTypeNames.Length > 0)
           source.AppendLine($"        OpenXmlElementTypeNames = {ToStringArrayLiteral(propertyInfo.OpenXmlElementTypeNames)},");
         if (propertyInfo.OpenXmlElementCollectionTypeName != null)
@@ -161,6 +163,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("          var openXmlAttributeTypeName = features.OpenXmlAttributeTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlAttributeTypeName.Substring(8) : features.OpenXmlAttributeTypeName;");
     source.AppendLine("          modelPropertyInfo.OpenXmlAttributeType = ResolveType(openXmlAttributeTypeName, modelType);");
     source.AppendLine("        }");
+    source.AppendLine("        modelPropertyInfo.DefaultValue = features.DefaultValue;");
     source.AppendLine("        if (features.OpenXmlElementTypeNames.Length > 0)");
     source.AppendLine("        {");
     source.AppendLine("          var resolvedElementTypes = new global::System.Collections.Generic.List<global::System.Type>(features.OpenXmlElementTypeNames.Length);");
@@ -249,6 +252,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    public string? OpenXmlAttributeName { get; init; }");
     source.AppendLine("    public bool OpenXmlAttributeDirectAccess { get; init; }");
     source.AppendLine("    public string? OpenXmlAttributeTypeName { get; init; }");
+    source.AppendLine("    public object? DefaultValue { get; init; }");
     source.AppendLine("    public string[] OpenXmlElementTypeNames { get; init; } = global::System.Array.Empty<string>();");
     source.AppendLine("    public string? OpenXmlElementCollectionTypeName { get; init; }");
     source.AppendLine("    public string? OpenXmlItemTypeName { get; init; }");
@@ -364,6 +368,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       generated.OpenXmlAttributeName = openXmlAttributeName;
       generated.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
       generated.OpenXmlAttributeTypeName = openXmlAttributeTypeName;
+      generated.DefaultValueLiteral = GetDefaultValueLiteral(property);
       generated.OpenXmlElementTypeNames = GetOpenXmlElementTypeNames(property);
       generated.OpenXmlElementCollectionTypeName = GetOpenXmlElementCollectionTypeName(property);
       generated.OpenXmlItemTypeName = GetOpenXmlItemTypeName(property);
@@ -944,6 +949,71 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
   }
 
   /// <summary>
+  /// Gets the default value literal configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>A C# literal expression text for the default value, or <see langword="null"/> when not configured.</returns>
+  private static string? GetDefaultValueLiteral(IPropertySymbol property)
+  {
+    if (!TryFindPropertyAttribute(property, "System.ComponentModel.DefaultValueAttribute", out var attribute) ||
+        attribute is null || attribute.ConstructorArguments.Length == 0)
+      return null;
+
+    return ToTypedConstantLiteral(attribute.ConstructorArguments[0]);
+  }
+
+  /// <summary>
+  /// Converts a Roslyn typed constant into a C# literal expression.
+  /// </summary>
+  /// <param name="value">The typed constant to convert.</param>
+  /// <returns>A C# literal expression text.</returns>
+  private static string ToTypedConstantLiteral(TypedConstant value)
+  {
+    if (value.IsNull)
+      return "null";
+
+    if (value.Kind == TypedConstantKind.Type && value.Value is ITypeSymbol typeSymbol)
+      return ToTypeOfLiteral(typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat));
+
+    var type = value.Type;
+    var raw = value.Value;
+
+    if (raw is null)
+      return "null";
+
+    if (type?.TypeKind == TypeKind.Enum)
+    {
+      var enumTypeName = type.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+      var enumValue = System.Convert.ToInt64(raw, System.Globalization.CultureInfo.InvariantCulture);
+      return $"({enumTypeName}){enumValue}";
+    }
+
+    return raw switch
+    {
+      string s => ToNullableStringLiteral(s),
+      char c => c switch
+      {
+        '\\' => "'\\\\'",
+        '\'' => "'\\\''",
+        _ => $"'{c}'"
+      },
+      bool b => b ? "true" : "false",
+      float f => $"{f.ToString(System.Globalization.CultureInfo.InvariantCulture)}F",
+      double d => d.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+      decimal m => $"{m.ToString(System.Globalization.CultureInfo.InvariantCulture)}M",
+      sbyte sb => sb.ToString(System.Globalization.CultureInfo.InvariantCulture),
+      byte bt => bt.ToString(System.Globalization.CultureInfo.InvariantCulture),
+      short sh => sh.ToString(System.Globalization.CultureInfo.InvariantCulture),
+      ushort ush => ush.ToString(System.Globalization.CultureInfo.InvariantCulture),
+      int i => i.ToString(System.Globalization.CultureInfo.InvariantCulture),
+      uint ui => $"{ui.ToString(System.Globalization.CultureInfo.InvariantCulture)}U",
+      long l => $"{l.ToString(System.Globalization.CultureInfo.InvariantCulture)}L",
+      ulong ul => $"{ul.ToString(System.Globalization.CultureInfo.InvariantCulture)}UL",
+      _ => ToNullableStringLiteral(raw.ToString() ?? string.Empty)
+    };
+  }
+
+  /// <summary>
   /// Gets Open XML item attribute summary information for a type.
   /// </summary>
   /// <param name="typeSymbol">The type symbol to inspect.</param>
@@ -1181,6 +1251,10 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     /// Gets or sets the mapped Open XML attribute owner type name.
     /// </summary>
     public string? OpenXmlAttributeTypeName { get; set; }
+    /// <summary>
+    /// Gets or sets the C# literal expression for the default value.
+    /// </summary>
+    public string? DefaultValueLiteral { get; set; }
     /// <summary>
     /// Gets or sets the Open XML element type names.
     /// </summary>

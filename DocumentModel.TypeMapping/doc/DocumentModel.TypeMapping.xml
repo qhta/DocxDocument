@@ -187,6 +187,11 @@
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlItemAttribute"/> associated with the model property, if any.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.DefaultValue">
+            <summary>
+            Gets or sets the value from <see cref="!:DefaultValueAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
         <member name="M:DocumentModel.ModelPropertyInfo.GetValue(System.Object)">
             <summary>
             Gets the value of the model property from the given model instance.

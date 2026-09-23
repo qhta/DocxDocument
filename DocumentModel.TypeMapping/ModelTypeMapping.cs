@@ -290,6 +290,7 @@ public static class ModelTypeMapping
           modelPropertyInfo.OpenXmlAttributeName = openXmlAttributeName;
           modelPropertyInfo.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
           modelPropertyInfo.OpenXmlAttributeType = openXmlAttributeType;
+          modelPropertyInfo.DefaultValue = property.GetCustomAttributeDiag<System.ComponentModel.DefaultValueAttribute>()?.Value;
 
           var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
           if (!string.IsNullOrEmpty(loadMethodName))

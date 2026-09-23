@@ -136,6 +136,11 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// </summary>
   public Type? OpenXmlItemType { [DebuggerStepThrough] get; set; }
 
+  /// <summary>
+  /// Gets or sets the value from <see cref="DefaultValueAttribute"/> associated with the model property, if any.
+  /// </summary>
+  public object? DefaultValue { [DebuggerStepThrough] get; set; }
+
   ///// <summary>
   ///// Gets or sets the <see cref="OpenXmlPropertyInfo"/> associated with the model property, if any.
   ///// </summary>
