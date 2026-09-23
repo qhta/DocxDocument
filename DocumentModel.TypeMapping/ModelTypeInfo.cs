@@ -46,6 +46,11 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public Type? OpenXmlItemType { get; set; }
 
   /// <summary>
+  /// Gets or sets the mapped OpenXml type from <see cref="OpenXmlTypeAttribute"/>, if any.
+  /// </summary>
+  public Type? OpenXmlType { get; set; }
+
+  /// <summary>
   /// Gets or sets a value indicating whether OpenXml item metadata has been initialized.
   /// </summary>
   public bool OpenXmlItemInfoInitialized { get; set; }

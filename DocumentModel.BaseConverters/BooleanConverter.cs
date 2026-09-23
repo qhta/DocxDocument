@@ -303,7 +303,7 @@ public static class BooleanConverter
     if (value == false)
       element.Val = DXM.BooleanValues.Zero;
     else
-    if (value == true)
+      if (value == true)
         element.Val = DXM.BooleanValues.One;
     return element;
   }

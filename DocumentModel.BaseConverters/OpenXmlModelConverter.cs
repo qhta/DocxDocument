@@ -498,8 +498,18 @@ public static partial class OpenXmlModelConverter
   {
     if (modelProperty?.OpenXmlElementTypes != null)
     {
-      UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,
-        modelProperty.OpenXmlElementTypes.First(), modelValue);
+      var openXmlChildType = modelProperty.OpenXmlElementTypes.First();
+      if (modelProperty.OpenXmlElementTypes.Count() > 1)
+      {
+        if (modelValue != null)
+        {
+          var modelValueType = modelValue.GetType();
+          var modelValueTypeInfo = modelValueType.GetModelTypeInfo();
+          Debug.Assert(modelValueTypeInfo != null, $"Model value type info not found for property {modelValueType}");
+          openXmlChildType = modelValueTypeInfo.OpenXmlType;
+        }
+      }
+      UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType, openXmlChildType, modelValue);
       return true;
     }
     return false;
@@ -621,7 +631,7 @@ public static partial class OpenXmlModelConverter
 
     if (modelValue is IUpdatableElement updatableValue)
       openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject()!;
-    if (openXmlChildElement == null)
+    if (openXmlChildElement == null || openXmlChildElement.GetType() != openXmlChildType)
       openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;
     //if (openXmlChildElement is not DX.OpenXmlElement o)
     //  throw new InvalidOperationException($"Converted Open XML child element " +

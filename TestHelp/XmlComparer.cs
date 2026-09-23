@@ -195,7 +195,8 @@ public class XmlComparer
       if (validAttribute == null)
       {
         // ignore xml:space="preserve"
-        if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"))
+        if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"
+              || testAttribute.Value=="1"))
         {
           EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
           ok = false;

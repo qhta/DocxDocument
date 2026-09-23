@@ -85,7 +85,12 @@ public abstract partial class ShapeProperties<T>: ModelElement<T> where T: DX.Op
   public Fill? Fill
   {
     get => GetProperty(ref _Fill);
-    set => SetProperty(ref _Fill, value);
+    set
+    {
+      if (value is GroupFill)
+        Debug.Assert(true);
+      SetProperty(ref _Fill, value);
+    }
   }
   private Fill? _Fill;
 

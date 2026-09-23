@@ -61,6 +61,7 @@ public class ConversionFromMap : Dictionary<(Type ISource, Type Target), Func<ob
 /// </summary>
 public static class ConverterBase
 {
+  public static string? DefaultValue { get; set; }
 
   /// <summary>
   /// Retrieves the public instance property named "Val" from the specified type, or returns the single declared public

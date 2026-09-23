@@ -91098,14 +91098,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba zaimplementowanych funkcji" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba wymaganych funkcji" />
           </m:Run>
@@ -91157,14 +91157,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba błędnie zaimplementowanych funkcji" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba wszystkich zaimplementowanych funkcji" />
           </m:Run>
@@ -91363,14 +91363,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba wykrytych błędów" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="rozmiar produktu" />
           </m:Run>
@@ -91444,14 +91444,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="całkowity czas użytkowania" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba awarii" />
           </m:Run>
@@ -91481,14 +91481,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="sumaryczny czas między awariami" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba awarii" />
           </m:Run>
@@ -91571,14 +91571,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="liczba niedokładnych obliczeń, które otrzymują użytkownicy" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties />
+            <mathRunProperties normalText="true" />
             <runProperties italic="true" />
             <m:Text text="czas stosowania oprogramowania" />
           </m:Run>
@@ -91616,7 +91616,7 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Run>
-        <mathRunProperties />
+        <mathRunProperties normalText="true" />
         <runProperties italic="true" />
         <m:Text text="liczba buforów we/wy" />
       </m:Run>
@@ -95552,13 +95552,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="pracochłonność" />
         </m:Run>
       </denominator>
@@ -95593,13 +95593,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="koszt" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -95634,13 +95634,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="liczba defektów" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -95670,13 +95670,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="wielkość dokumentacji" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -96482,13 +96482,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="FP" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="pracochłonność" />
         </m:Run>
       </denominator>
@@ -96523,13 +96523,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="koszt" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -96564,13 +96564,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="liczba defektów" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -96600,13 +96600,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="wielkość dokumentacji" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties />
+          <mathRunProperties normalText="true" />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -201123,7 +201123,7 @@
                         <color>
                           <d:SchemeColor index="Dark1">
                             <Alpha value="0%" />
-                            <HueOffset />
+                            <HueOffset value="0°" />
                             <SaturationOffset value="0%" />
                             <LuminanceOffset value="0%" />
                             <AlphaOffset value="0%" />
@@ -201134,7 +201134,7 @@
                         <color>
                           <d:SchemeColor index="Light1">
                             <Alpha value="0%" />
-                            <HueOffset />
+                            <HueOffset value="0°" />
                             <SaturationOffset value="0%" />
                             <LuminanceOffset value="0%" />
                             <AlphaOffset value="0%" />
@@ -201145,7 +201145,7 @@
                         <color>
                           <d:SchemeColor index="Light1">
                             <Alpha value="0%" />
-                            <HueOffset />
+                            <HueOffset value="0°" />
                             <SaturationOffset value="0%" />
                             <LuminanceOffset value="0%" />
                             <AlphaOffset value="0%" />
@@ -201155,7 +201155,7 @@
                       <fontReference index="Minor">
                         <color>
                           <d:SchemeColor index="Text1">
-                            <HueOffset />
+                            <HueOffset value="0°" />
                             <SaturationOffset value="0%" />
                             <LuminanceOffset value="0%" />
                             <AlphaOffset value="0%" />

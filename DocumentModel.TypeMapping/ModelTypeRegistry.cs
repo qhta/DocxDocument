@@ -19,7 +19,8 @@ public class PrecomputedModelTypeInfo
     bool hasDirectAccess,
     bool isLazyLoad,
     int openXmlItemAttributeCount,
-    Type? openXmlItemType)
+    Type? openXmlItemType,
+    Type? openXmlType)
   {
     ModelProperties = modelProperties;
     XmlRootName = xmlRootName;
@@ -30,6 +31,7 @@ public class PrecomputedModelTypeInfo
     IsLazyLoad = isLazyLoad;
     OpenXmlItemAttributeCount = openXmlItemAttributeCount;
     OpenXmlItemType = openXmlItemType;
+    OpenXmlType = openXmlType;
   }
 
   /// <summary>
@@ -76,6 +78,11 @@ public class PrecomputedModelTypeInfo
   /// Gets the mapped OpenXml item type from <see cref="OpenXmlItemAttribute"/>, if any.
   /// </summary>
   public Type? OpenXmlItemType { get; }
+
+  /// <summary>
+  /// Gets the mapped OpenXml type from <see cref="OpenXmlTypeAttribute"/>, if any.
+  /// </summary>
+  public Type? OpenXmlType { get; }
 }
 
 /// <summary>
@@ -98,12 +105,13 @@ public static class ModelTypeRegistry
     bool hasDirectAccess,
     bool isLazyLoad,
     int openXmlItemAttributeCount,
-    Type? openXmlItemType)
+    Type? openXmlItemType,
+    Type? openXmlType)
   {
     PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
       loadMethodName, updateMethodName,
       hasDirectAccess, isLazyLoad,
-      openXmlItemAttributeCount, openXmlItemType);
+      openXmlItemAttributeCount, openXmlItemType, openXmlType);
   }
 
   /// <summary>

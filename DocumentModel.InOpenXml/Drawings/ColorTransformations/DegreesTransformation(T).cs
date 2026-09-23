@@ -10,6 +10,8 @@ public abstract partial class DegreesTransformation<T> : ColorTransformation<T>,
   /// <summary>
   /// Gets or sets the degrees parameter for the color transformation.
   /// </summary>
+  [OpenXmlProperty("Val")]
+  [DataMember]
   public Degrees? Value
   {
     get => GetProperty(ref _Val);

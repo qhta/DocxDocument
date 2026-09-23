@@ -73,9 +73,10 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var hasDirectAccess = GetTypeAttributeEnabled(typeSymbol, "DocumentModel.DirectAccessAttribute");
       var isLazyLoad = GetTypeAttributeEnabled(typeSymbol, "DocumentModel.LazyLoadAttribute");
       var (openXmlItemAttributeCount, openXmlItemTypeName) = GetTypeOpenXmlItemInfo(typeSymbol);
+      var openXmlTypeName = GetTypeOpenXmlTypeName(typeSymbol);
 
       var fullyQualifiedTypeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
-      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, new Dictionary<string, GeneratedPropertyFeatures>(System.StringComparer.Ordinal)");
+      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, {ToTypeOfLiteral(openXmlTypeName)}, new Dictionary<string, GeneratedPropertyFeatures>(System.StringComparer.Ordinal)");
       source.AppendLine("    {");
 
       foreach (var propertyInfo in propertyInfos)
@@ -131,7 +132,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
     source.AppendLine("  }");
     source.AppendLine();
-    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, Dictionary<string, GeneratedPropertyFeatures> featuresByName)");
+    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, global::System.Type? openXmlType, Dictionary<string, GeneratedPropertyFeatures> featuresByName)");
     source.AppendLine("  {");
     source.AppendLine("    var reflectionProperties = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance);");
     source.AppendLine("    var modelProperties = new List<global::DocumentModel.ModelPropertyInfo>(reflectionProperties.Length);");
@@ -204,7 +205,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("      }");
     source.AppendLine("    }");
     source.AppendLine();
-    source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, openXmlItemAttributeCount, openXmlItemType);");
+    source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, openXmlItemAttributeCount, openXmlItemType, openXmlType);");
     source.AppendLine("  }");
     source.AppendLine();
     source.AppendLine("  private static global::System.Type? ResolveType(string typeName, global::System.Type modelType)");
@@ -1032,6 +1033,32 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       typeName = itemType.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
 
     return (attrs.Length, typeName);
+  }
+
+  /// <summary>
+  /// Gets the Open XML type name configured on a model type.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>The fully qualified Open XML type name, or <see langword="null"/> when not configured.</returns>
+  private static string? GetTypeOpenXmlTypeName(INamedTypeSymbol typeSymbol)
+  {
+    var current = typeSymbol;
+    while (current is not null)
+    {
+      var attr = current.GetAttributes()
+        .FirstOrDefault(item => IsAttributeMatch(item, "DocumentModel.OpenXmlTypeAttribute"));
+
+      if (attr is not null)
+      {
+        if (attr.ConstructorArguments.Length > 0 && attr.ConstructorArguments[0].Value is ITypeSymbol openXmlType)
+          return openXmlType.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+        return null;
+      }
+
+      current = current.BaseType;
+    }
+
+    return null;
   }
 
   /// <summary>

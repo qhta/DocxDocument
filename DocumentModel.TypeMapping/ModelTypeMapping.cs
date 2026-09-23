@@ -37,6 +37,7 @@ public static class ModelTypeMapping
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
 
   private const string OpenXmlItemAttributeTypeName = "DocumentModel.OpenXmlItemAttribute";
+  private const string OpenXmlTypeAttributeTypeName = "DocumentModel.OpenXmlTypeAttribute";
   private const string OpenXmlPropertyAttributeTypeName = "DocumentModel.OpenXmlPropertyAttribute";
   private const string OpenXmlAttributeAttributeTypeName = "DocumentModel.OpenXmlAttributeAttribute";
   private const string OpenXmlElementCollectionAttributeTypeName = "DocumentModel.OpenXmlElementCollectionAttribute";
@@ -419,6 +420,7 @@ public static class ModelTypeMapping
         modelTypeInfo.UpdateMethod = !string.IsNullOrEmpty(precomputed.UpdateMethodName)
           ? modelType.GetMethod(precomputed.UpdateMethodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
           : null;
+        modelTypeInfo.OpenXmlType = precomputed.OpenXmlType;
         modelTypeInfo.ModelPropertiesInfo = new ModelPropertiesInfo { Properties = precomputed.ModelProperties };
       }
       else
@@ -440,6 +442,7 @@ public static class ModelTypeMapping
           modelTypeInfo.UpdateMethod = modelType.GetMethod(methodName,
             BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
         }
+        modelTypeInfo.OpenXmlType = GetTypeOpenXmlType(modelType);
         modelTypeInfo.ModelPropertiesInfo = InternalGetModelPropertiesInfo(modelType);
 
       }
@@ -605,6 +608,23 @@ public static class ModelTypeMapping
             && !string.IsNullOrEmpty(namedName))
           return namedName;
       }
+    }
+
+    return null;
+  }
+
+  private static Type? GetTypeOpenXmlType(Type modelType)
+  {
+    for (var current = modelType; current != null; current = current.BaseType)
+    {
+      var attr = current.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == OpenXmlTypeAttributeTypeName);
+      if (attr is null)
+        continue;
+
+      if (attr.ConstructorArguments.Count > 0 &&
+          attr.ConstructorArguments[0].ArgumentType == typeof(Type) &&
+          attr.ConstructorArguments[0].Value is Type openXmlType)
+        return openXmlType;
     }
 
     return null;

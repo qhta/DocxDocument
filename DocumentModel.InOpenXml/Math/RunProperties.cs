@@ -37,13 +37,12 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.NormalText))]
-  [DefaultValue(true)]
-  public Boolean? NormalText
+  public bool? NormalText
   {
     get => GetProperty(ref _NormalText);
     set => SetProperty(ref _NormalText, value);
   }
-  private Boolean? _NormalText;
+  private bool? _NormalText;
 
   /// <summary>
   ///  Describes the script applied to the characters in the run.
