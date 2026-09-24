@@ -16,8 +16,13 @@ public static class TableMeasureOpenXmlConverter
   /// conversions involving TableWidth in Open XML documents.</remarks>
   public static void RegisterOpenXmlConversion()
   {
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DMW.TableMeasure)] = ConvertFromOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DMW.TableMeasure)] = ConvertToOpenXmlTableWidth;
     OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXW.TableWidth)] = ConvertFromOpenXmlTableWidth;
     OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXW.TableWidth)] = ConvertToOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXW.TableCellSpacing)] = ConvertFromOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXW.TableCellSpacing)] = ConvertToOpenXmlTableWidth;
+
   }
 
   /// <summary>
@@ -29,8 +34,48 @@ public static class TableMeasureOpenXmlConverter
   /// <returns>A TableMeasure object if the conversion is successful; otherwise, null.</returns>
   private static TableMeasure? ConvertFromOpenXmlTableWidth(object? openXmlElement, Type modelType)
   {
-    if (openXmlElement is DXW.TableWidth tableWidth)
-      return TableMeasure.FromOpenXml(tableWidth.Width, tableWidth.Type);
+    if (openXmlElement == null)
+      return null;
+
+    var openXmlElementType = openXmlElement.GetType();
+    var widthProperty = openXmlElementType.GetProperty("Width");
+    var typeProperty = openXmlElementType.GetProperty("Type");
+    if (widthProperty != null && typeProperty != null)
+    {
+      var widthPropertyValue = widthProperty.GetValue(openXmlElement);
+      long? width = null;
+      if (widthPropertyValue is DX.StringValue stringValue && stringValue.Value != null)
+      {
+        if (long.TryParse(stringValue.Value, out long parsedWidth))
+          width = parsedWidth;
+      }
+      else if (widthPropertyValue is DX.Int32Value intValue)
+        width = intValue.Value;
+      else if (widthPropertyValue is DX.Int16Value shortValue)
+        width = shortValue.Value;
+      else
+        throw new InvalidOperationException($"Unexpected type for Width property: {widthPropertyValue?.GetType().FullName}");
+
+      var typePropertyValue = typeProperty.GetValue(openXmlElement);
+      TableMeasureType? type = null;
+      if (typePropertyValue is DX.EnumValue<DXW.TableWidthUnitValues> enumValue)
+      {
+        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(enumValue.Value, typeof(TableMeasureType));
+        if (type == null)
+          throw new InvalidOperationException($"Unexpected value for TableWidthUnitValues: {enumValue.Value}");
+      }
+      else
+      if (typePropertyValue is DX.EnumValue<DXW.TableWidthValues> widthValue)
+      {
+        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(widthValue.Value, typeof(TableMeasureType));
+        if (type == null)
+          throw new InvalidOperationException($"Unexpected value for TableWidthValues: {widthValue.Value}");
+      }
+      else
+        throw new InvalidOperationException($"Unexpected type for TableMeasureType: {typePropertyValue?.GetType().FullName}");
+      
+      return new TableMeasure(width ?? 0, type.Value);
+    }
     return null;
   }
 
@@ -44,14 +89,45 @@ public static class TableMeasureOpenXmlConverter
   /// null.</returns>
   private static object? ConvertToOpenXmlTableWidth(object? modelObject, Type openXmlType)
   {
-    if (openXmlType == typeof(DXW.TableWidth) && modelObject is TableMeasure tableMeasure)
+    if (modelObject is TableMeasure tableMeasure)
     {
-      var (width, widthType) = tableMeasure.ToOpenXml();
-      return new DXW.TableWidth
+      var result = Activator.CreateInstance(openXmlType);
+      var widthProperty = openXmlType.GetProperty("Width");
+      var typeProperty = openXmlType.GetProperty("Type");
+      if (result != null)
       {
-        Width = width,
-        Type = widthType
-      };
+        if (widthProperty != null)
+        {
+          if (widthProperty.PropertyType == typeof(DX.StringValue))
+            widthProperty.SetValue(result, new DX.StringValue(tableMeasure.Value.ToString()));
+          else if (widthProperty.PropertyType == typeof(DX.Int32Value))
+            widthProperty.SetValue(result, new DX.Int32Value((int)tableMeasure.Value!));
+          else if (widthProperty.PropertyType == typeof(DX.Int16Value))
+            widthProperty.SetValue(result, new DX.Int16Value((short)tableMeasure.Value!));
+          else
+            widthProperty.SetValue(result, tableMeasure.Value);
+        }
+        if (typeProperty != null)
+        {
+          if (tableMeasure.Type == TableMeasureType.Absolute)
+            Debug.Assert(true);
+          if (typeProperty.PropertyType == typeof(DX.EnumValue<DXW.TableWidthUnitValues>))
+          {
+            var enumValue = EnumTypeConverter.ConvertTo(tableMeasure.Type, typeof(DXW.TableWidthUnitValues));
+            if (enumValue is DXW.TableWidthUnitValues unitValue)
+              typeProperty.SetValue(result, new DX.EnumValue<DXW.TableWidthUnitValues>(unitValue));
+          }
+          else if (typeProperty.PropertyType == typeof(DX.EnumValue<DXW.TableWidthValues>))
+          {
+            var enumValue = EnumTypeConverter.ConvertTo(tableMeasure.Type, typeof(DXW.TableWidthValues));
+            if (enumValue is DXW.TableWidthValues widthValue)
+              typeProperty.SetValue(result, new DX.EnumValue<DXW.TableWidthValues>(widthValue));
+          }
+          else
+            typeProperty.SetValue(result, tableMeasure.Type);
+        }
+      }
+      return result;
     }
 
     return null;

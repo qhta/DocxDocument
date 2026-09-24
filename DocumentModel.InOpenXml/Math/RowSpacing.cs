@@ -7,11 +7,12 @@ public struct RowSpacing
   /// <summary>
   /// Specifies the interpretation of Distance property.
   /// </summary>
-  public RowSpacingRule Rule { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public RowSpacingRule Rule { get; set; }
   /// <summary>
   /// Specifies numeric value for Exactly and Multiply rules.
   /// </summary>
-  public UInt16? Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public UInt16? Value { get; set; }
+
   /// <summary>
   /// Default constructor - Rule set to Single.
   /// </summary>

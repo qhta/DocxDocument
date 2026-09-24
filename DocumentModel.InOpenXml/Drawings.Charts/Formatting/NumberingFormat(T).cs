@@ -17,7 +17,12 @@ public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlEl
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberingFormat.FormatCode))]
-  public string? FormatCode { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FormatCode
+  {
+    get => GetProperty(ref _FormatCode);
+    set => SetProperty(ref _FormatCode, value);
+  }
+  private string? _FormatCode;
 
   /// <summary>
   ///   Indicates whether the number format is linked to the source data.
@@ -25,7 +30,12 @@ public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlEl
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberingFormat.SourceLinked))]
-  public bool? SourceLinked { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public bool? SourceLinked
+  {
+    get => GetProperty(ref _SourceLinked);
+    set => SetProperty(ref _SourceLinked, value);
+  }
+  private bool? _SourceLinked;
 }
 
 /// <summary>

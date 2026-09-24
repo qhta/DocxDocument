@@ -19,5 +19,10 @@ public sealed partial class TableGrid : BaseTableGrid<DXW.TableGrid>
   /// <summary>
   /// Change interface for the previous table grid, enabling tracking and management of grid revisions.
   /// </summary>
-  public TableGridChange? TableGridChange { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public TableGridChange? TableGridChange
+  {
+    get => GetProperty(ref _TableGridChange);
+    set => SetProperty(ref _TableGridChange, value);
+  }
+  private TableGridChange? _TableGridChange;
 }

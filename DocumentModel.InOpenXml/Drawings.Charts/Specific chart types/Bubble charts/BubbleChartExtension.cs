@@ -9,5 +9,10 @@ public partial class BubbleChartExtension : Extension
   /// <summary>
   ///   Filtered bubble series for the chart extension.
   /// </summary>
-  public FilteredBubbleSeries? FilteredBubbleSeries { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public FilteredBubbleSeries? FilteredBubbleSeries
+  {
+    get => GetProperty(ref _FilteredBubbleSeries);
+    set => SetProperty(ref _FilteredBubbleSeries, value);
+  }
+  private FilteredBubbleSeries? _FilteredBubbleSeries;
 }

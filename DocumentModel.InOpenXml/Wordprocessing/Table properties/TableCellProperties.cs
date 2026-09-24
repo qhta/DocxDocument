@@ -20,8 +20,15 @@
 [XmlRoot("TableCellProperties", Namespace = "DocumentModel.Wordprocessing")]
 public partial class TableCellProperties : CurrentTableCellProperties<DXW.TableCellProperties>
 {
- /// <summary>
- /// Details about a single revision to a set of table cell properties in a WordprocessingML document.
- /// </summary>
- public TableCellPropertiesChange? TableCellPropertiesChange { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  /// <summary>
+  /// Details about a single revision to a set of table cell properties in a WordprocessingML document.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXW.TableCellPropertiesChange))]
+  public TableCellPropertiesChange? TableCellPropertiesChange
+  {
+    get => GetProperty(ref _TableCellPropertiesChange);
+    set => SetProperty(ref _TableCellPropertiesChange, value);
+  }
+  private TableCellPropertiesChange? _TableCellPropertiesChange;
 }

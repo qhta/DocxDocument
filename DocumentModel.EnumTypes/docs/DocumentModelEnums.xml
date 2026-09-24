@@ -19605,31 +19605,6 @@
             Vertical banding conditional formatting shall not be applied to the table.
             </summary>
         </member>
-        <member name="T:DocumentModel.Wordprocessing.TableMeasureType">
-            <summary>
-              Defines the TableWidthUnitValues enumeration.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.TableMeasureType.Nil">
-            <summary>
-              No Width.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.TableMeasureType.Auto">
-            <summary>
-              Automatically Determined Width.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.TableMeasureType.Relative">
-            <summary>
-              Width in Fiftieths of a Percent.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.TableMeasureType.Absolute">
-            <summary>
-              Width in Twentieths of a Point.
-            </summary>
-        </member>
         <member name="T:DocumentModel.Wordprocessing.TableOverlap">
             <summary>
               Defines the TableOverlapValues enumeration.
@@ -40855,6 +40830,31 @@
             <summary>
             Represents the East Asian font face. East Asian Languages include Simplified Chinese, Traditional Chinese,
             Japanese, and Korean.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.TableMeasureType">
+            <summary>
+              Defines the TableWidthUnitValues enumeration.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TableMeasureType.Nil">
+            <summary>
+              No Width.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TableMeasureType.Absolute">
+            <summary>
+             Determined Width in Twips.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TableMeasureType.Relative">
+            <summary>
+              Width in Fiftieths of a Percent.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TableMeasureType.Auto">
+            <summary>
+              Automatically Determined Width.
             </summary>
         </member>
         <member name="T:DocumentModel.VariantTypes.VectorBaseType">

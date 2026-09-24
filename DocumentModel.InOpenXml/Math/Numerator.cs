@@ -67,9 +67,19 @@ public partial class Numerator : OfficeMathArgumentType<DXM.Numerator>
   /// <summary>
   ///   Specifies properties of argument object.
   /// </summary>
-  public ArgumentProperties? ArgumentProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public ArgumentProperties? ArgumentProperties
+  {
+    get => GetProperty(ref _ArgumentProperties);
+    set => SetProperty(ref _ArgumentProperties, value);
+  }
+  private ArgumentProperties? _ArgumentProperties;
   /// <summary>
   ///   Specifies formatting of argument object.
   /// </summary>
-  public ControlProperties? ControlProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

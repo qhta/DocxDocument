@@ -37,18 +37,33 @@ public class EmbeddedObject: ModelElementWithItems<DXW.EmbeddedObject>
   /// </summary>
   [DataMember]
   [OpenXmlProperty("DxaOriginal")]
-  public String? DxaOriginal { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public String? DxaOriginal
+  {
+    get => GetProperty(ref _DxaOriginal);
+    set => SetProperty(ref _DxaOriginal, value);
+  }
+  private String? _DxaOriginal;
   /// <summary>
   /// <para>dyaOrig</para>
   /// </summary>
   [DataMember]
   [OpenXmlProperty("DyaOriginal")]
-  public String? DyaOriginal { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public String? DyaOriginal
+  {
+    get => GetProperty(ref _DyaOriginal);
+    set => SetProperty(ref _DyaOriginal, value);
+  }
+  private String? _DyaOriginal;
   /// <summary>
   /// <para>anchorId, this property is only available in Office 2010 and later.</para>
   /// </summary>
   [DataMember]
   [OpenXmlProperty("AnchorId")]
-  public HexBinary? AnchorId { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HexBinary? AnchorId
+  {
+    get => GetProperty(ref _AnchorId);
+    set => SetProperty(ref _AnchorId, value);
+  }
+  private HexBinary? _AnchorId;
 
 }

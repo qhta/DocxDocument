@@ -10,9 +10,19 @@ public partial class Bookmark : ModelElement
   /// <summary>
   /// Start element of the bookmark, specifying the location where the bookmark begins.
   /// </summary>
-  public BookmarkStart? Start { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public BookmarkStart? Start
+  {
+    get => GetProperty(ref _Start);
+    set => SetProperty(ref _Start, value);
+  }
+  private BookmarkStart? _Start;
   /// <summary>
   /// End element of the bookmark, specifying the location where the bookmark ends.
   /// </summary>
-  public BookmarkEnd? End { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public BookmarkEnd? End
+  {
+    get => GetProperty(ref _End);
+    set => SetProperty(ref _End, value);
+  }
+  private BookmarkEnd? _End;
 }

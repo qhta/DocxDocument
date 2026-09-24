@@ -10,5 +10,10 @@ public partial class SdtContentComboBox : SdtListItems
   /// <summary>
   /// Combo box last saved value, specifying the most recently selected or entered option.
   /// </summary>
-  public string? LastValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? LastValue
+  {
+    get => GetProperty(ref _LastValue);
+    set => SetProperty(ref _LastValue, value);
+  }
+  private string? _LastValue;
 }

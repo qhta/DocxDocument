@@ -14,20 +14,21 @@
     /// <summary>
     /// Typeface name for the font to be used in the run.
     /// </summary>
-    public string? Typeface { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
-    
+    public string? Typeface { get; set; }
+
     /// <summary>
     /// Theme font to be used for this font, allowing theme-based font selection.
     /// </summary>
-    public ThemeFont? Theme { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
-    
+    public ThemeFont? Theme { get; set; }
+
     /// <summary>
     /// Indicates whether to select a bold version of the font.
     /// </summary>
-    public bool? Bold { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+    public bool? Bold { get; set; }
     
     /// <summary>
     /// Indicates whether to select an italic version of the font.
     /// </summary>
-    public bool? Italic { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+    public bool? Italic { get; set; }
+
   }

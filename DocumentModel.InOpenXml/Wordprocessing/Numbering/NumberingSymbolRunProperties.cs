@@ -24,9 +24,19 @@ public partial class NumberingSymbolRunProperties : BaseRunProperties<DXW.Number
   /// <summary>
   /// Indicates whether the contents of this run are treated as complex script text regardless of their Unicode character values when determining formatting.
   /// </summary>
-  public bool? ComplexScript { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public bool? ComplexScript
+  {
+    get => GetProperty(ref _ComplexScript);
+    set => SetProperty(ref _ComplexScript, value);
+  }
+  private bool? _ComplexScript;
   /// <summary>
   /// Indicates whether the contents of this run have right-to-left characteristics.
   /// </summary>
-  public bool? RightToLeftText { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public bool? RightToLeftText
+  {
+    get => GetProperty(ref _RightToLeftText);
+    set => SetProperty(ref _RightToLeftText, value);
+  }
+  private bool? _RightToLeftText;
 }

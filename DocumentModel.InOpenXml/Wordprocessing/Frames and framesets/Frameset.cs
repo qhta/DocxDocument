@@ -21,17 +21,37 @@ public partial class Frameset : ModelElementCollection<ModelElement, DXW.Framese
   /// <summary>
   /// Advisory information about the frameset, typically used as a title or description.
   /// </summary>
-  public String? Title { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public String? Title
+  {
+    get => GetProperty(ref _Title);
+    set => SetProperty(ref _Title, value);
+  }
+  private String? _Title;
   /// <summary>
   /// Size of the nested frameset, specified as a width or height value depending on the frameset orientation.
   /// </summary>
-  public UInt32? FrameSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public UInt32? FrameSize
+  {
+    get => GetProperty(ref _FrameSize);
+    set => SetProperty(ref _FrameSize, value);
+  }
+  private UInt32? _FrameSize;
   /// <summary>
   /// Properties for the frameset splitter, enabling customization of the splitter appearance and behavior.
   /// </summary>
-  public FramesetSplitbar? FramesetSplitbar { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public FramesetSplitbar? FramesetSplitbar
+  {
+    get => GetProperty(ref _FramesetSplitbar);
+    set => SetProperty(ref _FramesetSplitbar, value);
+  }
+  private FramesetSplitbar? _FramesetSplitbar;
   /// <summary>
   /// Layout of the frameset, specifying how frames are arranged within the frameset.
   /// </summary>
-  public FrameLayout? FrameLayout { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public FrameLayout? FrameLayout
+  {
+    get => GetProperty(ref _FrameLayout);
+    set => SetProperty(ref _FrameLayout, value);
+  }
+  private FrameLayout? _FrameLayout;
 }

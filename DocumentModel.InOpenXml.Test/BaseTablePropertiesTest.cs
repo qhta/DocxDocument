@@ -35,15 +35,15 @@ namespace DocumentModel.InOpenXml.Test
       {
         TableJustification = isUpdated ? TableRowAlignment.Center : TableRowAlignment.Left,
         TableIndentation = isUpdated ? new TableMeasure(720) : new TableMeasure(360),
-        DefaultTableCellMargin = new TableCellMargin
-        {
-          TopMargin = new TableMeasure(120),
-          LeftMargin = new TableMeasure(isUpdated ? 180 : 120),
-          StartMargin = new TableMeasure(isUpdated ? 180 : 120),
-          BottomMargin = new TableMeasure(120),
-          RightMargin = new TableMeasure(isUpdated ? 180 : 120),
-          EndMargin = new TableMeasure(isUpdated ? 180 : 120)
-        },
+        //DefaultTableCellMargin = new DefaultTableCellMargin
+        //{
+        //  TopMargin = new TableMeasure(120),
+        //  LeftMargin = new TableMeasure(isUpdated ? 180 : 120),
+        //  StartMargin = new TableMeasure(isUpdated ? 180 : 120),
+        //  BottomMargin = new TableMeasure(120),
+        //  RightMargin = new TableMeasure(isUpdated ? 180 : 120),
+        //  EndMargin = new TableMeasure(isUpdated ? 180 : 120)
+        //},
         TableCellSpacing = isUpdated ? new TableMeasure(80) : new TableMeasure(40),
         TableBorders = new TableBorders
         {

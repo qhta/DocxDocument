@@ -16,16 +16,12 @@
 [ChildOf(typeof(TableCellProperties))]
 public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
 {
-  static TableCellMargin()
-  {
-    TableMeasureOpenXmlConverter.RegisterOpenXmlConversion();
-  }
 
   /// <summary>
   ///   Table cell top margin, specifying the padding at the top edge of the cell.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellMargin.TopMargin))]
+  [OpenXmlElement(typeof(DXW.TopMargin))]
   public TableMeasure? TopMargin
   {
     get => GetProperty(ref _TopMargin);
@@ -37,7 +33,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   Table cell left margin, specifying the padding at the left edge of the cell.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellMargin.LeftMargin))]
+  [OpenXmlElement(typeof(DXW.LeftMargin))]
   public TableMeasure? LeftMargin
   {
     get => GetProperty(ref _LeftMargin);
@@ -50,7 +46,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   (contextual to document direction).
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellMargin.StartMargin))]
+  [OpenXmlElement(typeof(DXW.StartMargin))]
   public TableMeasure? StartMargin
   {
     get => GetProperty(ref _StartMargin);
@@ -62,7 +58,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   Table cell bottom margin, specifying the padding at the bottom edge of the cell.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellMargin.BottomMargin))]
+  [OpenXmlElement(typeof(DXW.BottomMargin))]
   public TableMeasure? BottomMargin
   {
     get => GetProperty(ref _BottomMargin);
@@ -74,7 +70,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   Table cell right margin, specifying the padding at the right edge of the cell.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellMargin.RightMargin))]
+  [OpenXmlElement(typeof(DXW.RightMargin))]
   public TableMeasure? RightMargin
   {
     get => GetProperty(ref _RightMargin);
@@ -87,7 +83,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   (contextual to document direction).
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellMargin.EndMargin))]
+  [OpenXmlElement(typeof(DXW.EndMargin))]
   public TableMeasure? EndMargin
   {
     get => GetProperty(ref _EndMargin);

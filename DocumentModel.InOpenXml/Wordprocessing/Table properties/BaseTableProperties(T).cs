@@ -10,7 +10,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// Table alignment, specifying horizontal justification of the table within the document.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableProperties.TableJustification))]
+  [OpenXmlElement(typeof(DXW.TableJustification))]
   public TableRowAlignment? TableJustification
   {
     get => GetProperty(ref _TableJustification);
@@ -22,7 +22,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// Table indent from leading margin, specifying the distance from the document margin to the table.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableProperties.TableIndentation))]
+  [OpenXmlElement(typeof(DXW.TableIndentation))]
   public TableMeasure? TableIndentation
   {
     get => GetProperty(ref _TableIndentation);
@@ -31,22 +31,22 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   private TableMeasure? _TableIndentation;
 
   /// <summary>
-  /// Default cell margin for the table, specifying padding for all table cells.
+  ///Default Margins for the table cell, specifying padding on each side.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TableCellSpacing))]
-  public TableCellMargin? DefaultTableCellMargin
+  [OpenXmlElement(typeof(DXW.TableCellMarginDefault))]
+  public DefaultTableCellMargin? DefaultTableCellMargin
   {
     get => GetProperty(ref _DefaultTableCellMargin);
     set => SetProperty(ref _DefaultTableCellMargin, value);
   }
-  private TableCellMargin? _DefaultTableCellMargin;
+  private DefaultTableCellMargin? _DefaultTableCellMargin;
 
   /// <summary>
   /// Cell spacing for the table, specifying the space between adjacent cells.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableProperties.TableCellSpacing))]
+  [OpenXmlElement(typeof(DXW.TableCellSpacing))]
   public TableMeasure? TableCellSpacing
   {
     get => GetProperty(ref _TableCellSpacing);
@@ -54,11 +54,12 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   }
   private TableMeasure? _TableCellSpacing;
 
+
   /// <summary>
   /// Borders for the table, specifying line style, color, and width for table edges.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableProperties.TableBorders))]
+  [OpenXmlElement(typeof(DXW.TableBorders))]
   public TableBorders? TableBorders
   {
     get => GetProperty(ref _TableBorders);
@@ -70,7 +71,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// Shading applied to the table, specifying background and pattern formatting.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableProperties.Shading))]
+  [OpenXmlElement(typeof(DXW.Shading))]
   public Shading? Shading
   {
     get => GetProperty(ref _Shading);

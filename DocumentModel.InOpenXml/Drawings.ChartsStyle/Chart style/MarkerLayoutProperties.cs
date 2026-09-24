@@ -6,14 +6,24 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("MarkerLayoutProperties", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public partial class MarkerLayoutProperties
+public partial class MarkerLayoutProperties: ModelElement<DXO13DCS.MarkerLayoutProperties>
 {
   /// <summary>
   /// Marker symbol type used for data points in the chart.
   /// </summary>
-  public MarkerStyle? Symbol { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public MarkerStyle? Symbol
+  {
+    get => GetProperty(ref _Symbol);
+    set => SetProperty(ref _Symbol, value);
+  }
+  private MarkerStyle? _Symbol;
   /// <summary>
   /// Size value for the marker symbols.
   /// </summary>
-  public Byte? Size { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Byte? Size
+  {
+    get => GetProperty(ref _Size);
+    set => SetProperty(ref _Size, value);
+  }
+  private Byte? _Size;
 }

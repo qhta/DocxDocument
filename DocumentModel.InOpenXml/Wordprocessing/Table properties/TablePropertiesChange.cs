@@ -20,9 +20,19 @@ public partial class TablePropertiesChange : IdentifiedChange<DXW.TablePropertie
   /// <summary>
   ///   Annotation identifier for the change, used to uniquely identify the revision.
   /// </summary>
-  public string? AnnotationId { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? AnnotationId
+  {
+    get => GetProperty(ref _AnnotationId);
+    set => SetProperty(ref _AnnotationId, value);
+  }
+  private string? _AnnotationId;
   /// <summary>
   ///   Previous table properties before the change, enabling comparison and tracking of revisions.
   /// </summary>
-  public PreviousTableProperties? PreviousTableProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public PreviousTableProperties? PreviousTableProperties
+  {
+    get => GetProperty(ref _PreviousTableProperties);
+    set => SetProperty(ref _PreviousTableProperties, value);
+  }
+  private PreviousTableProperties? _PreviousTableProperties;
 }

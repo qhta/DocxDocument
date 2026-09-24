@@ -12,5 +12,10 @@ public partial class ParagraphPropertiesChange : TrackChangeType<DXW.ParagraphPr
   /// <summary>
   /// Previous paragraph properties before the change, enabling comparison and tracking of revisions.
   /// </summary>
-  public PreviousParagraphProperties? PreviousParagraphProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public PreviousParagraphProperties? PreviousParagraphProperties
+  {
+    get => GetProperty(ref _PreviousParagraphProperties);
+    set => SetProperty(ref _PreviousParagraphProperties, value);
+  }
+  private PreviousParagraphProperties? _PreviousParagraphProperties;
 }

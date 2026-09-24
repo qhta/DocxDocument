@@ -195,5 +195,10 @@ public partial class ClassificationLabelList : ModelElementCollection<Classifica
   /// compliance tracking, and information protection capabilities.
   /// </para>
   /// </remarks>
-  public ClassificationExtensionList? ClassificationExtensionList { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public ClassificationExtensionList? ClassificationExtensionList
+  {
+    get => GetProperty(ref _ClassificationExtensionList);
+    set => SetProperty(ref _ClassificationExtensionList, value);
+  }
+  private ClassificationExtensionList? _ClassificationExtensionList;
 }

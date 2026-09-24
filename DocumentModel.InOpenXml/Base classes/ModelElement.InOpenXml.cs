@@ -216,6 +216,8 @@ public abstract partial class ModelElement
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
       {
+
+
         field = GetValue(ref field, valValue);
         return field;
       }

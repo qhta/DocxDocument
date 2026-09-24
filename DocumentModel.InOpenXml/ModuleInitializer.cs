@@ -9,6 +9,8 @@ internal static class ModuleInitializer
   internal static void Initialize()
   {
     ModelTypeMapping.Initialize(typeof(ModuleInitializer).Assembly);
+    DMW.TableMeasureOpenXmlConverter.RegisterOpenXmlConversion();
+
     //DocumentModel2OpenXmlMapping.WriteCsv("DocumentModel2OpenXmlMapping.csv");
   }
 }

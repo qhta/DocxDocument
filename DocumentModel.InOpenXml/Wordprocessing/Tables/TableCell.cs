@@ -10,5 +10,10 @@ public partial class TableCell : ModelElement<DXW.TableCell>, IChildItem<TableRo
   /// <summary>
   /// Table cell properties, including formatting, borders, and layout options for the cell.
   /// </summary>
-  public TableCellProperties? TableCellProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public TableCellProperties? TableCellProperties
+  {
+    get => GetProperty(ref _TableCellProperties);
+    set => SetProperty(ref _TableCellProperties, value);
+  }
+  private TableCellProperties? _TableCellProperties;
 }

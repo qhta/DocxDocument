@@ -78,7 +78,12 @@ public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.Open
   [JsonIgnore]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateColorInOpenXml))]
-  public ColorType? Color { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public ColorType? Color
+  {
+    get => GetProperty(ref _Color);
+    set => SetProperty(ref _Color, value);
+  }
+  private ColorType? _Color;
 
   /// <summary>
   /// Loads the color information from the specified Open XML element.

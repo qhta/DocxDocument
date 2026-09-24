@@ -21,8 +21,14 @@
 [ChildOf(typeof(Table))]
 public partial class TableProperties : ExtBaseTableProperties<DXW.TableProperties>
 {
+
   /// <summary>
   ///   Revision information for table properties, enabling tracking and management of property changes and historical settings.
   /// </summary>
-  public TablePropertiesChange? TablePropertiesChange { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public TablePropertiesChange? TablePropertiesChange
+  {
+    get => GetProperty(ref _TablePropertiesChange);
+    set => SetProperty(ref _TablePropertiesChange, value);
+  }
+  private TablePropertiesChange? _TablePropertiesChange;
 }

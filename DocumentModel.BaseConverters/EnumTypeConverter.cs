@@ -273,23 +273,44 @@ public static partial class EnumTypeConverter
   {
     if (value == null) return null;
 
-    if (!openXmlType.Name.StartsWith("EnumValue`"))
-      throw new InvalidOperationException($"Invalid EnumValue type {openXmlType.Name}.");
+    Type openXmlEnumValuesType;
+    if (openXmlType.Implements(typeof(DX.IEnumValue)))
+    {
+      openXmlEnumValuesType = openXmlType;
+      var modelEnumType = value.GetType()!;
+      var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlEnumValuesType);
+      var openXmlEnumValuesObject = enumValuesMap.GetValue2(value);
+      return openXmlEnumValuesObject;
 
-    var openXmlEnumValuesType = openXmlType.GenericTypeArguments.FirstOrDefault();
-    if (openXmlEnumValuesType == null)
-      throw new InvalidOperationException($"EnumValue type {openXmlType.Name} does not have a generic argument.");
+    }
+    else
+    {
+      var openXmlEnumValueType = openXmlType;
+      while (openXmlEnumValueType.Name.StartsWith("EnumValue`"))
+      {
+        if (openXmlEnumValueType.BaseType == null || openXmlEnumValueType.BaseType == typeof(object))
+          throw new InvalidOperationException($"Invalid EnumValue type {openXmlEnumValueType.Name}.");
 
-    var modelEnumType = value.GetType()!;
-    var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlEnumValuesType);
-    var openXmlEnumValuesObject = enumValuesMap.GetValue2(value);
-    var result = (DX.OpenXmlSimpleType)Activator.CreateInstance(openXmlType)!;
-    var valProp = openXmlType.GetProperty("Value");
-    if (valProp == null)
-      throw new InvalidOperationException($"EnumValue of type {openXmlType} does not have a Value property");
+        openXmlEnumValueType = openXmlEnumValueType.BaseType;
+      }
 
-    valProp.SetValue(result, openXmlEnumValuesObject);
-    return result;
+      openXmlEnumValuesType = openXmlEnumValueType.GenericTypeArguments.FirstOrDefault();
+      if (openXmlEnumValuesType == null)
+        throw new InvalidOperationException(
+          $"EnumValue type {openXmlEnumValueType.Name} does not have a generic argument.");
+      var modelEnumType = value.GetType()!;
+      var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlEnumValuesType);
+      var openXmlEnumValuesObject = enumValuesMap.GetValue2(value);
+      var result = (DX.OpenXmlSimpleType)Activator.CreateInstance(openXmlType)!;
+      var valProp = openXmlType.GetProperty("Value");
+      if (valProp == null)
+        throw new InvalidOperationException($"EnumValue of type {openXmlType} does not have a Value property");
+
+      valProp.SetValue(result, openXmlEnumValuesObject);
+      return result;
+    }
+
+
   }
 
   #endregion

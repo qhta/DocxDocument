@@ -22,14 +22,24 @@ public partial class BuiltInProperty : DocumentProperty
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public object? BaseObject { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public object? BaseObject
+  {
+    get => GetProperty(ref _BaseObject);
+    set => SetProperty(ref _BaseObject, value);
+  }
+  private object? _BaseObject;
   /// <summary>
   /// Gets or sets the property model associated with this instance.
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public PropertyInfo? PropertyInfo { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public PropertyInfo? PropertyInfo
+  {
+    get => GetProperty(ref _PropertyInfo);
+    set => SetProperty(ref _PropertyInfo, value);
+  }
+  private PropertyInfo? _PropertyInfo;
 
   /// <summary>
   /// Gets or sets the link target for the property. This property is ignored during XML and JSON serialization, and is not mapped to any database column. It serves as a reference to the target of the property, which can be used for internal linking or referencing within the document model.

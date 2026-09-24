@@ -1,4 +1,5 @@
 ﻿namespace DocumentModel;
+
 /// <summary>
 /// Defines a contract for objects that provide a name identifier.  
 /// </summary>
@@ -10,5 +11,5 @@ public interface INamedObject
   /// A name.
   /// </summary>
   /// <returns></returns>
-  public string? Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? Name { get; set; }
 }

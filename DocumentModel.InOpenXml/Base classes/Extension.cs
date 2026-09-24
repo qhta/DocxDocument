@@ -9,7 +9,12 @@ public partial class Extension<T> : ModelElement<T>, IExtension where T : DX.Ope
   ///   Uri string that identifies the extension resource or schema.
   /// </summary>
   [XmlAttribute]
-  public UriString? Uri { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public UriString? Uri
+  {
+    get => GetProperty(ref _Uri);
+    set => SetProperty(ref _Uri, value);
+  }
+  private UriString? _Uri;
 }
 
 /// <summary>

@@ -9,7 +9,12 @@ public partial class LatentStyle
   /// <summary>
   /// Primary style name associated with the latent style exception.
   /// </summary>
-  public string? StyleName { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? StyleName
+  {
+    get => GetProperty(ref _StyleName);
+    set => SetProperty(ref _StyleName, value);
+  }
+  private string? _StyleName;
   /// <summary>
   /// Alternate style names associated with the latent style exception.
   /// </summary>

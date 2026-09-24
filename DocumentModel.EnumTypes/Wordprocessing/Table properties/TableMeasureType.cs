@@ -1,36 +1,39 @@
-namespace DocumentModel.Wordprocessing;
+namespace DocumentModel;
 
 /// <summary>
 ///   Defines the TableWidthUnitValues enumeration.
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
-[OpenXmlType(typeof(DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues))]
+[OpenXmlEnumType(typeof(DXW.TableWidthUnitValues))]
+[OpenXmlEnumType(typeof(DXW.TableWidthValues))]
 public enum TableMeasureType
 {
 
   /// <summary>
   ///   No Width.
   /// </summary>
-  [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues.Nil))]
+  [OpenXmlEnumValue(typeof(DXW.TableWidthUnitValues), nameof(DXW.TableWidthUnitValues.Nil))]
+  [OpenXmlEnumValue(typeof(DXW.TableWidthValues), nameof(DXW.TableWidthValues.Nil))]
   Nil,
 
+
   /// <summary>
-  ///   Automatically Determined Width.
+  ///  Determined Width in Twips.
   /// </summary>
-  [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues.Auto))]
-  Auto,
+  [OpenXmlEnumValue(typeof(DXW.TableWidthUnitValues), nameof(DXW.TableWidthUnitValues.Dxa))]
+  [OpenXmlEnumValue(typeof(DXW.TableWidthValues), nameof(DXW.TableWidthValues.Dxa))]
+  Absolute,
+
 
   /// <summary>
   ///   Width in Fiftieths of a Percent.
   /// </summary>
-  [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues.Pct))]
+  [OpenXmlEnumValue(typeof(DXW.TableWidthUnitValues), nameof(DXW.TableWidthUnitValues.Pct))]
   Relative,
 
   /// <summary>
-  ///   Width in Twentieths of a Point.
+  ///   Automatically Determined Width.
   /// </summary>
-  [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues.Dxa))]
-  Absolute,
-
-
+  [OpenXmlEnumValue(typeof(DXW.TableWidthUnitValues), nameof(DXW.TableWidthUnitValues.Auto))]
+  Auto,
 }

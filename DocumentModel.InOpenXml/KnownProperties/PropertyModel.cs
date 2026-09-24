@@ -22,7 +22,7 @@ public partial class PropertyModel : PropertyDescriptor
   /// <summary>
   /// Component to which this property is assigned.
   /// </summary>
-  public object? Component { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public object? Component { get; set; }
 
   /// <summary>
   /// Determines whether the value of this property can be reset to its default value for the specified component.

@@ -9,27 +9,57 @@ public class WebExtensionTaskPane : ModelElement
   /// <summary>
   ///   dockstate
   /// </summary>
-  public string? DockState { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? DockState
+  {
+    get => GetProperty(ref _DockState);
+    set => SetProperty(ref _DockState, value);
+  }
+  private string? _DockState;
   /// <summary>
   ///   visibility
   /// </summary>
-  public bool? Visibility { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public bool? Visibility
+  {
+    get => GetProperty(ref _Visibility);
+    set => SetProperty(ref _Visibility, value);
+  }
+  private bool? _Visibility;
   /// <summary>
   ///   width
   /// </summary>
-  public Double? Width { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Double? Width
+  {
+    get => GetProperty(ref _Width);
+    set => SetProperty(ref _Width, value);
+  }
+  private Double? _Width;
   /// <summary>
   ///   row
   /// </summary>
-  public UInt32? Row { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public UInt32? Row
+  {
+    get => GetProperty(ref _Row);
+    set => SetProperty(ref _Row, value);
+  }
+  private UInt32? _Row;
   /// <summary>
   ///   locked
   /// </summary>
-  public bool? Locked { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public bool? Locked
+  {
+    get => GetProperty(ref _Locked);
+    set => SetProperty(ref _Locked, value);
+  }
+  private bool? _Locked;
   /// <summary>
   ///   WebExtensionPartReference.
   /// </summary>
-  public WebExtensionPartReference? WebExtensionPartReference { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public WebExtensionPartReference? WebExtensionPartReference
+  {
+    get => GetProperty(ref _WebExtensionPartReference);
+    set => SetProperty(ref _WebExtensionPartReference, value);
+  }
+  private WebExtensionPartReference? _WebExtensionPartReference;
   /// <summary>
   ///   OfficeArtExtensionList.
   /// </summary>

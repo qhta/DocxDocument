@@ -8,13 +8,28 @@ public abstract partial class MoveBookmarkType<T1, T2> : MarkupStartRangeElement
   /// <summary>
   /// Name of the move bookmark, used to link move source and destination content.
   /// </summary>
-  public string? Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? Name
+  {
+    get => GetProperty(ref _Name);
+    set => SetProperty(ref _Name, value);
+  }
+  private string? _Name;
   /// <summary>
   /// First column index for the move, used to specify the column range affected by the move in tables.
   /// </summary>
-  public Int32? ColumnFirst { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Int32? ColumnFirst
+  {
+    get => GetProperty(ref _ColumnFirst);
+    set => SetProperty(ref _ColumnFirst, value);
+  }
+  private Int32? _ColumnFirst;
   /// <summary>
   /// Last column index for the move, used to specify the column range affected by the move in tables.
   /// </summary>
-  public Int32? ColumnLast { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Int32? ColumnLast
+  {
+    get => GetProperty(ref _ColumnLast);
+    set => SetProperty(ref _ColumnLast, value);
+  }
+  private Int32? _ColumnLast;
 }

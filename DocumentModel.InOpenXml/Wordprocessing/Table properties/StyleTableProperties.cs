@@ -20,9 +20,19 @@ public partial class StyleTableProperties : BaseTableProperties<DXW.StyleTablePr
   /// <summary>
   /// Table style row band size, specifying the number of rows in each band for table styling.
   /// </summary>
-  public Int32? TableStyleRowBandSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Int32? TableStyleRowBandSize
+  {
+    get => GetProperty(ref _TableStyleRowBandSize);
+    set => SetProperty(ref _TableStyleRowBandSize, value);
+  }
+  private Int32? _TableStyleRowBandSize;
   /// <summary>
   /// Table style column band size, specifying the number of columns in each band for table styling.
   /// </summary>
-  public Int32? TableStyleColumnBandSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Int32? TableStyleColumnBandSize
+  {
+    get => GetProperty(ref _TableStyleColumnBandSize);
+    set => SetProperty(ref _TableStyleColumnBandSize, value);
+  }
+  private Int32? _TableStyleColumnBandSize;
 }

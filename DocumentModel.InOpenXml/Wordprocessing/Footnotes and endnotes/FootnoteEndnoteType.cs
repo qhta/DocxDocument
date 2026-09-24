@@ -10,9 +10,19 @@ public partial class FootnoteEndnoteType : Story<DXW.FootnoteEndnoteType>
   /// <summary>
   /// Type of the note, specifying whether it is a footnote or endnote.
   /// </summary>
-  public FootnoteEndnote? Type { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public FootnoteEndnote? Type
+  {
+    get => GetProperty(ref _Type);
+    set => SetProperty(ref _Type, value);
+  }
+  private FootnoteEndnote? _Type;
   /// <summary>
   /// Unique identifier for the footnote or endnote.
   /// </summary>
-  public Int64? Id { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Int64? Id
+  {
+    get => GetProperty(ref _Id);
+    set => SetProperty(ref _Id, value);
+  }
+  private Int64? _Id;
 }
