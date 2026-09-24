@@ -629,8 +629,6 @@ public static partial class OpenXmlModelConverter
 
     if (modelValue is IUpdatableElement updatableValue)
       openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject()!;
-    if (openXmlChildType.Name == "TableCellMargin")
-      Debug.WriteLine("Debug: TableCellMargin");
     if (openXmlChildElement == null || openXmlChildElement.GetType() != openXmlChildType)
       openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;
     if (openXmlChildElement == null)
@@ -902,11 +900,7 @@ public static partial class OpenXmlModelConverter
     //    return true;
     //  }
     //}
-    if (modelProperty.Name== "TableCellMargin")
-    {
-      Debug.WriteLine($"Loading property {modelProperty.Name} of type {modelProperty.PropertyType} " +
-                      $"from Open XML type {openXmlObject.GetType()} into model type {modelObject.GetType()}");
-    }
+
     if (TryLoadUsingPropertyLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingTypeLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingElementAttribute(modelObject, modelProperty, openXmlObject)) return true;
@@ -938,11 +932,7 @@ public static partial class OpenXmlModelConverter
       if (openXmlValue != null)
       {
         var modelPropertyType = modelProperty.PropertyType.GetNotNullableType();
-        if (modelProperty.Name=="TableCellSpacing")
-        {
-          Debug.WriteLine($"Loading property {modelProperty.Name} of type {modelProperty.PropertyType} " +
-                          $"from Open XML type {openXmlType} into model type {modelObject.GetType()}");
-        }
+
         if (modelPropertyType.IsSimpleValueType())
         {
           var modelValue = ConvertFrom(openXmlValue, modelPropertyType);
@@ -1088,10 +1078,6 @@ public static partial class OpenXmlModelConverter
   public static void LoadChildElement(object modelObject, ModelPropertyInfo modelProperty, DX.OpenXmlCompositeElement openXmlElement,
     Type? openXmlChildType)
   {
-    if (modelProperty.Name.Contains("LeftMargin"))
-    {
-      Debug.WriteLine($"LoadChildElement: \"{modelProperty.Name}\"");
-    }
     var modelPropertyType = modelProperty.PropertyType;
     var openXmlType = openXmlElement.GetType();
     if (openXmlChildType == null)
@@ -1102,23 +1088,7 @@ public static partial class OpenXmlModelConverter
         throw new InvalidOperationException($"No Open XML type mapping found " +
                                             $"for model property {modelProperty.Name} of type {modelPropertyType}");
     }
-    var found = false;
 
-    if (openXmlChildType.Name.Contains("LeftMargin"))
-    {
-      Debug.WriteLine($"LoadChildElement: {openXmlChildType}");
-      foreach (var item in openXmlElement.ChildElements)
-      {
-        Debug.WriteLine($"  Child element: {item.GetType()}");
-        if (item.GetType() == openXmlChildType)
-        {
-          found = true;
-          break;
-        }
-      }
-    }
-    if (found)
-      Debug.Assert(true);
     var children = openXmlElement.ElementsOfType(openXmlChildType)
       .Select(child => ResolveTypedChildElement(child, openXmlChildType)).Where(child => child != null)
       .Cast<DX.OpenXmlElement>().ToArray();
