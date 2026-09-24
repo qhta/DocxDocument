@@ -43,7 +43,7 @@
 [ChildOf(typeof(AbstractBody<>))]
 [ChildOf(typeof(Comment))]
 [ChildOf(typeof(CustomXmlBlock))]
-public partial class Table: ModelElement<DXW.Table>, IStoryContent, IChildItem<TableCell>, ISdtBlockContent,
+public partial class Table: ModelElementWithItems<DXW.Table>, IStoryContent, IChildItem<TableCell>, ISdtBlockContent,
   ICommentContent, ICustomXmlBlockContent
 {
   /// <summary>

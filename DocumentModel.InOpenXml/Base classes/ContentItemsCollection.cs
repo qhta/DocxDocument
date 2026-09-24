@@ -48,6 +48,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
         return false;
       if (item.GetType().Name.EndsWith("ExtensionList"))
         return false;
+      if (item.GetType().Name.EndsWith("TableGrid"))
+        return false;
       var modelItemType = OpenXmlElementMapper.GetModelElementType(item.GetType(), false);
       var accepted = true;
       if (!accepted)
