@@ -21,6 +21,8 @@ public partial class TablePropertyExceptions : CurrentTableProperties<DXW.TableP
   /// <summary>
   /// Revision information for table-level property exceptions, enabling tracking and management of property changes and historical settings.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXW.TablePropertyExceptions.TablePropertyExceptionsChange))]
   public TablePropertyExceptionsChange? TablePropertyExceptionsChange
   {
     get => GetProperty(ref _TablePropertyExceptionsChange);

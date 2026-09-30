@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [OpenXmlType(typeof(DXW.TableRow))]
 [XmlRoot("TableRow", Namespace = "DocumentModel.Wordprocessing")]
-public partial class TableRow : ModelElement<DXW.TableRow>, IChildItem<Table>, ISdtRowContent
+public partial class TableRow : ModelElementWithItems<DXW.TableRow>, IChildItem<Table>, ISdtRowContent
 {
   /// <summary>
   /// Revision identifier for table row glyph formatting.
@@ -98,4 +98,5 @@ public partial class TableRow : ModelElement<DXW.TableRow>, IChildItem<Table>, I
     set => SetProperty(ref _TableRowProperties, value);
   }
   private TableRowProperties? _TableRowProperties;
+
 }

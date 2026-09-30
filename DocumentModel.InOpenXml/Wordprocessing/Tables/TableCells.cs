@@ -6,6 +6,15 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.TableCell))]
 [DataContract]
 [XmlRoot("TableCells", Namespace = "DocumentModel.Wordprocessing")]
-public class TableCells : ModelElementCollection<TableCell>
+public class TableCells : ModelElementCollection<TableCell, DXW.TableRow, DXW.TableCell>
 {
+
+  /// <summary>
+  /// Constructor that initializes a new instance of the <see cref="TableCells"/> class with a specified parent <see cref="TableRow"/>.
+  /// </summary>
+  /// <param name="parent"></param>
+  public TableCells(TableRow parent) : base(parent, parent.GetBackstageObject())
+  {
+
+  }
 }

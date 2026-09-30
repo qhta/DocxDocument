@@ -15,18 +15,23 @@
 [ChildOf(typeof(TablePropertyExceptions))]
 public partial class TablePropertyExceptionsChange : IdentifiedChange<DXW.TablePropertyExceptionsChange>
 {
-  /// <summary>
-  /// Annotation identifier for the change, used to uniquely identify the revision.
-  /// </summary>
-  public string? AnnotationId
-  {
-    get => GetProperty(ref _AnnotationId);
-    set => SetProperty(ref _AnnotationId, value);
-  }
-  private string? _AnnotationId;
+  ///// <summary>
+  ///// Annotation identifier for the change, used to uniquely identify the revision.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlProperty(nameof(DXW.TablePropertyExceptionsChange.Id))]
+  //public string? AnnotationId
+  //{
+  //  get => GetProperty(ref _AnnotationId);
+  //  set => SetProperty(ref _AnnotationId, value);
+  //}
+  //private string? _AnnotationId;
+
   /// <summary>
   /// Previous table-level property exceptions before the change, enabling comparison and tracking of revisions.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXW.TablePropertyExceptionsChange.PreviousTablePropertyExceptions))]
   public PreviousTablePropertyExceptions? PreviousTablePropertyExceptions
   {
     get => GetProperty(ref _PreviousTablePropertyExceptions);
