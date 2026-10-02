@@ -925,6 +925,8 @@ public static partial class OpenXmlModelConverter
     if (modelProperty.OpenXmlPropertyDirectAccess == true)
       return false;
     var openXmlType = openXmlObject.GetType();
+    if (modelProperty.Name == "FormatFlags")
+      Debug.Assert(true);
     var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(modelObject.GetType(), openXmlType);
     if (openXmlProperty is not null)
     {

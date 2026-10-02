@@ -99,6 +99,44 @@ public static partial class EnumTypeConverter
   }
   #endregion
 
+  #region BinaryString conversion
+  /// <summary>
+  /// Converts a binary string (consisting of "1" and "0" characters) to a model enum type.
+  /// </summary>
+  /// <typeparam name="ModelEnumType">The target model enum type.</typeparam>
+  /// <param name="value">The value to convert.</param>
+  /// <returns>The converted enum value, or null if the input is null.</returns>
+  public static ModelEnumType? ConvertFromBinaryString<ModelEnumType>(String? value)
+    where ModelEnumType : struct, Enum
+  {
+    if (value == null)
+      return null;
+
+    if (ConverterBase.TryConvertBinaryStringToUInt64(value, out var binaryResult))
+    {
+      return (ModelEnumType)Enum.ToObject(typeof(ModelEnumType), binaryResult);
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Converts a model enum value to a binary string representation (consisting of "1" and "0" characters).
+  /// </summary>
+  /// <typeparam name="ModelEnumType">The model enum type.</typeparam>
+  /// <param name="value">The model enum value to convert.</param>
+  /// <param name="length">The length of the binary string representation.</param>
+  /// <returns>The binary string representation of the enum value.</returns>
+  public static string? ConvertToBinaryString<ModelEnumType>(ModelEnumType? value, int length)
+    where ModelEnumType : struct, Enum
+  {
+    if (value == null)
+      return null;
+    
+    UInt64 binaryResult = (UInt64)Convert.ChangeType(value, typeof(UInt64));
+    return ConverterBase.ConvertUInt64ToBinaryString(binaryResult, length);
+  }
+  #endregion
+
   #region EnumType get/set methods
 
   /// <summary>

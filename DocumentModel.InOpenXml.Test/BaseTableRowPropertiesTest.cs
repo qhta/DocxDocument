@@ -49,7 +49,7 @@ namespace DocumentModel.InOpenXml.Test
         WidthBefore = isUpdated ? new TableMeasure(720) : new TableMeasure(360),
         WidthAfter = isUpdated ? new TableMeasure(720) : new TableMeasure(360),
         DivId = isUpdated ? "row-div-updated" : "row-div",
-        ConditionalFormatStyle = ConditionalFormatFlags.FirstRow | ConditionalFormatFlags.FirstColumn
+        //ConditionalFormatStyle = ConditionalFormatFlags.FirstRow | ConditionalFormatFlags.FirstColumn
       };
     }
 

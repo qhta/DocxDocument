@@ -430,6 +430,24 @@ public static class ConverterBase
         result = Enum.ToObject(targetType, source);
         return true;
       }
+      if (sourceType == typeof(DX.StringValue))
+        source = ((DX.StringValue)source).Value;
+      if (source is string str)
+      {
+        if (TryConvertBinaryStringToUInt64(str, out var binaryResult))
+        {
+          result = Enum.ToObject(targetType, binaryResult);
+          return true;
+        }
+        try
+        {
+          result = Enum.Parse(targetType, str, true);
+          return true;
+        }
+        catch (ArgumentException)
+        {
+        }
+      }
       return false;
     }
     var methods = sourceType.GetMethods(BindingFlags.Public | BindingFlags.Static)
@@ -446,6 +464,45 @@ public static class ConverterBase
       return true;
     }
     return false;
+  }
+
+  /// <summary>
+  /// Converts a binary string representation (composed of '0's and '1's) to its corresponding UInt64 value.
+  /// </summary>
+  /// <param name="source">The binary string to convert.</param>
+  /// <param name="result">The resulting UInt64 value if the conversion is successful.</param>
+  /// <returns>True if the conversion is successful; otherwise, false.</returns>
+  public static bool TryConvertBinaryStringToUInt64(string source, out UInt64 result)
+  {
+    result = 0;
+    foreach (var ch in source)
+    {
+      result = result << 1;
+      if (ch == '1')
+        result += 1;
+      else if (ch != '0')
+      {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  /// <summary>
+  /// Converts a UInt64 value to its binary string representation, padded to the specified length with leading zeros.
+  /// </summary>
+  /// <param name="source">The UInt64 value to convert.</param>
+  /// <param name="length">The length to which the binary string should be padded with leading zeros.</param>
+  /// <returns>The binary string representation of the UInt64 value.</returns>
+  public static string ConvertUInt64ToBinaryString(UInt64 source, int length)
+  {
+    char[] chars = new char[length];
+    for (int i = length - 1; i >= 0; i--) 
+    {
+      chars[i] = (source & 1) == 1 ? '1' : '0';
+      source >>= 1;
+    }
+    return new string(chars);
   }
 
   /// <summary>

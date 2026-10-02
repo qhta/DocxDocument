@@ -181,7 +181,7 @@ public class XmlComparer
       else if (testAttribute.Value.Replace("\x0A", "") != validAttribute.Value.Replace("\x0A", ""))
       {
         if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "f" || validAttribute.Value == "")
-           || testAttribute.Value == "true" && (validAttribute.Value == "1" || validAttribute.Value == "t")))
+           || (testAttribute.Value == "true" && (validAttribute.Value == "1" || validAttribute.Value == "t" || validAttribute.Value == "on"))))
         {
           EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.FirstItem);
           ok = false;
@@ -196,7 +196,7 @@ public class XmlComparer
       {
         // ignore xml:space="preserve"
         if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"
-              || testAttribute.Value=="1"))
+              || testAttribute.Value == "1"  || testAttribute.Value == "on"))
         {
           EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
           ok = false;

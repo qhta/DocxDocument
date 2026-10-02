@@ -49,6 +49,18 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   private bool? _IsHeader;
 
   /// <summary>
+  /// Specifies the alignment of the parent table with respect to the text margins in the current section, determining how the table is positioned horizontally on the page.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXW.TableJustification))]
+  public TableRowAlignment? TableJustification
+  {
+    get => GetProperty(ref _TableJustification);
+    set => SetProperty(ref _TableJustification, value);
+  }
+  private TableRowAlignment? _TableJustification;
+
+  /// <summary>
   /// Specifies the alignment of a single row in the parent table with respect to the text margins in the current section.
   /// </summary>
   [DataMember]
@@ -145,16 +157,41 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   private string? _DivId;
 
   /// <summary>
-  /// Specifies the set of conditional table style formatting properties applied to this table row, used for style hierarchy and optimization.
+  /// Specifies the set of conditional table style formatting properties applied to this table row.
   /// </summary>
   [DataMember]
+  public ConditionalFormatFlags? ConditionalFormatFlags
+  {
+    get => ConditionalFormatStyle?.FormatFlags;
+    set
+    {
+      if (value.HasValue)
+      {
+        if (ConditionalFormatStyle == null)
+        {
+          ConditionalFormatStyle = new ConditionalFormatStyle();
+        }
+        ConditionalFormatStyle.FormatFlags = value.Value;
+      }
+      else
+      {
+        ConditionalFormatStyle = null;
+      }
+    }
+  }
+
+  /// <summary>
+  /// Specifies the set of conditional table style formatting properties applied to this table row.
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
   [OpenXmlElement(typeof(DXW.ConditionalFormatStyle))]
-  public ConditionalFormatFlags? ConditionalFormatStyle
+  public ConditionalFormatStyle? ConditionalFormatStyle
   {
     get => GetProperty(ref _ConditionalFormatStyle);
     set => SetProperty(ref _ConditionalFormatStyle, value);
   }
-  private ConditionalFormatFlags? _ConditionalFormatStyle;
+  private ConditionalFormatStyle? _ConditionalFormatStyle;
 }
 
 /// <summary>

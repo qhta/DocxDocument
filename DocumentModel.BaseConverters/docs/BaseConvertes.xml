@@ -1032,6 +1032,22 @@
             <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
             <returns>True if an implicit conversion was performed; otherwise, false.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.ConverterBase.TryConvertBinaryStringToUInt64(System.String,System.UInt64@)">
+            <summary>
+            Converts a binary string representation (composed of '0's and '1's) to its corresponding UInt64 value.
+            </summary>
+            <param name="source">The binary string to convert.</param>
+            <param name="result">The resulting UInt64 value if the conversion is successful.</param>
+            <returns>True if the conversion is successful; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.ConverterBase.ConvertUInt64ToBinaryString(System.UInt64,System.Int32)">
+            <summary>
+            Converts a UInt64 value to its binary string representation, padded to the specified length with leading zeros.
+            </summary>
+            <param name="source">The UInt64 value to convert.</param>
+            <param name="length">The length to which the binary string should be padded with leading zeros.</param>
+            <returns>The binary string representation of the UInt64 value.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.ConverterBase.TryUseIConvertibleInterface(System.Object,System.Type,System.Object@)">
             <summary>
             Attempts to use IConvertible to convert the source object to the target type.
@@ -1784,6 +1800,23 @@
             <typeparam name="ModelEnumType">The model enum type.</typeparam>
             <param name="value">The model enum value.</param>
             <returns>The converted OpenXml enum value.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromBinaryString``1(System.String)">
+            <summary>
+            Converts a binary string (consisting of "1" and "0" characters) to a model enum type.
+            </summary>
+            <typeparam name="ModelEnumType">The target model enum type.</typeparam>
+            <param name="value">The value to convert.</param>
+            <returns>The converted enum value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToBinaryString``1(System.Nullable{``0},System.Int32)">
+            <summary>
+            Converts a model enum value to a binary string representation (consisting of "1" and "0" characters).
+            </summary>
+            <typeparam name="ModelEnumType">The model enum type.</typeparam>
+            <param name="value">The model enum value to convert.</param>
+            <param name="length">The length of the binary string representation.</param>
+            <returns>The binary string representation of the enum value.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetEnumVal``2(DocumentFormat.OpenXml.OpenXmlCompositeElement)">
             <summary>
