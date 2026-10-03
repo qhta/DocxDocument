@@ -147,10 +147,18 @@ public partial class WordColor : WordColorBase<DXW.Color>
         Value = hexColor;
       else if (Enum.TryParse<DMD.SchemeColors>(s, true, out var themeColor))
         ThemeColor = themeColor;
-      if (s.StartsWith("ThemeTint:", StringComparison.OrdinalIgnoreCase) && byte.TryParse(s.Substring("ThemeTint:".Length).Trim(), out var themeTint))
-        Tint = themeTint;
-      if (s.StartsWith("ThemeShade:", StringComparison.OrdinalIgnoreCase) && byte.TryParse(s.Substring("ThemeShade:".Length).Trim(), out var themeShade))
-        Shade = themeShade;
+      if (s.StartsWith("Tint:", StringComparison.OrdinalIgnoreCase))
+      {
+        s = s.Substring("Tint:".Length).Trim();
+        if (Percentage.TryParse(s, out var themeTint))
+          Tint = themeTint;
+      }
+      if (s.StartsWith("Shade:", StringComparison.OrdinalIgnoreCase))
+      {
+        s = s.Substring("Shade:".Length).Trim();
+        if (Percentage.TryParse(s, out var themeShade))
+          Shade = themeShade;
+      }
     }
   }
 
@@ -164,11 +172,11 @@ public partial class WordColor : WordColorBase<DXW.Color>
     if (Value is not null)
       strings.Add(Value.ToString()!);
     if (ThemeColor is not null)
-      strings.Add(ThemeColor.ToString()!);
+      strings.Add($"{ThemeColor.ToString()!}");
     if (Tint is not null)
-      strings.Add($"ThemeTint:{Tint}");
+      strings.Add($"Tint:{Tint}");
     if (Shade is not null)
-      strings.Add($"ThemeShade:{Shade}");
+      strings.Add($"Shade:{Shade}");
     return String.Join(" ", strings);
   }
 
