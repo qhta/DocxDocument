@@ -94,6 +94,8 @@ public abstract partial class ModelElement
       var openXmlElement = openXmlParentElement.ChildElements.FirstOrDefault(item => item.GetType() == openXmlType);
       if (openXmlElement != null)
       {
+        if (openXmlType.Name=="TableRowHeight")
+          Debug.Assert(true);
         var currentModelType = modelType;
         if (modelType.IsAbstract)
           currentModelType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
@@ -180,7 +182,7 @@ public abstract partial class ModelElement
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="callerName">The name of the calling member. Absolutely needed to get ModelPropertyInfo.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(ref ModelType? field, [CallerMemberName] string callerName = "") 
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field, [CallerMemberName] string callerName = "")
   {
     if (field != null)
       return field;
@@ -189,10 +191,11 @@ public abstract partial class ModelElement
     var openXmlElement = GetBackstageObject() as DX.OpenXmlElement;
     if (openXmlElement == null)
       return (ModelType?)result;
-    
+
     var thisType = this.GetType();
     var modelPropertyInfo = thisType.GetModelPropertyInfo(callerName);
-    Debug.Assert(modelPropertyInfo != null, $"Model property info for '{callerName}' not found in type '{thisType.FullName}'.");
+    if (modelPropertyInfo == null)
+      throw new InvalidOperationException($"Model property info for '{callerName}' not found in type '{thisType.FullName}'.");
     var openXmlPropertyName = modelPropertyInfo.OpenXmlPropertyName;
     if (openXmlPropertyName == null)
     {
@@ -226,7 +229,7 @@ public abstract partial class ModelElement
     return (ModelType?)result;
   }
 
- 
+
   /// <summary>
   /// Gets a property value of the specified name from the specified Xml attribute and converts it to ModelType.
   /// If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
@@ -240,21 +243,18 @@ public abstract partial class ModelElement
   {
     if (field != null)
       return field;
-
     var ss = openXmlAttributeName.Split(':');
     var ns = OpenXmlNamespaces.Namespaces[ss[0]];
-    try
+    var attributes = openXmlElement.GetAttributes();
+
+    var openXmlAttribute = attributes.FirstOrDefault(attr => attr.LocalName == ss[1] && attr.NamespaceUri == ns);
+    var openXmlAttributeValue = openXmlAttribute.Value;
+    if (!string.IsNullOrEmpty(openXmlAttributeValue))
     {
-      var openXmlAttribute = openXmlElement.GetAttribute(ss[1], ns);
-      var openXmlAttributeValue = openXmlAttribute.Value;
-      if (!string.IsNullOrEmpty(openXmlAttributeValue))
-      {
-        var modelValue = SimpleValueConverter.ConvertFrom(openXmlAttributeValue, typeof(ModelType));
-        field = (ModelType?)modelValue;
-        return (ModelType?)modelValue;
-      }
+      var modelValue = SimpleValueConverter.ConvertFrom(openXmlAttributeValue, typeof(ModelType));
+      field = (ModelType?)modelValue;
+      return (ModelType?)modelValue;
     }
-    catch (KeyNotFoundException) { }
     object? result = null;
     return (ModelType?)result;
   }

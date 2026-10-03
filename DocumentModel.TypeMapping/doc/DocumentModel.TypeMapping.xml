@@ -189,7 +189,7 @@
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.DefaultValue">
             <summary>
-            Gets or sets the value from <see cref="!:DefaultValueAttribute"/> associated with the model property, if any.
+            Gets or sets the value from <see cref="T:System.ComponentModel.DefaultValueAttribute"/> associated with the model property, if any.
             </summary>
         </member>
         <member name="M:DocumentModel.ModelPropertyInfo.GetValue(System.Object)">

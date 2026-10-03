@@ -138,10 +138,11 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   public bool TryInit(string str)
   {
     str = str.Replace(",", ".").Trim();
+    Decimal decimalValue;
     if (str.EndsWith("mm"))
     {
       str = str.Substring(0, str.Length - 2).Trim();
-      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
         this.value = value * UnitsPerMM;
         unit = MeasureUnit.Millimeters;
@@ -152,9 +153,9 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
     if (str.EndsWith("cm"))
     {
       str = str.Substring(0, str.Length - 2).Trim();
-      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
-        this.value = value * UnitsInCM;
+        this.value = decimalValue * UnitsInCM;
         unit = MeasureUnit.Centimeters;
         return true;
       }
@@ -163,9 +164,9 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
     if (str.EndsWith("in"))
     {
       str = str.Substring(0, str.Length - 2).Trim();
-      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
-        this.value = value * UnitsPerInch;
+        this.value = decimalValue * UnitsPerInch;
         unit = MeasureUnit.Inches;
         return true;
       }
@@ -174,9 +175,9 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
     if (str.EndsWith("pt"))
     {
       str = str.Substring(0, str.Length - 2).Trim();
-      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
-        this.value = value * UnitsPerPoint;
+        this.value = decimalValue * UnitsPerPoint;
         unit = MeasureUnit.Points;
         return true;
       }
@@ -185,9 +186,9 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
     if (str.EndsWith("tw"))
     {
       str = str.Substring(0, str.Length - 2).Trim();
-      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
-        this.value = value * UnitsPerTwips;
+        this.value = decimalValue * UnitsPerTwips;
         unit = MeasureUnit.Twips;
         return true;
       }
@@ -196,7 +197,7 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
     if (str.EndsWith("twips"))
     {
       str = str.Substring(0, str.Length - 5).Trim();
-      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+      if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
         this.value = value * UnitsPerTwips;
         unit = MeasureUnit.Twips;
@@ -214,14 +215,14 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
       value = uint64Value;
       return true;
     }
-    if (Decimal.TryParse(str, NumberStyles.Integer, CultureInfo.InvariantCulture, out var DecimalValue))
+    if (Decimal.TryParse(str, NumberStyles.Integer, CultureInfo.InvariantCulture, out decimalValue))
     {
-      value = DecimalValue;
+      value = decimalValue;
       return true;
     }
-    if (Double.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var dblValue))
+    if (Double.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var doubleValue))
     {
-      value = (Decimal)dblValue;
+      value = (Decimal)doubleValue;
       return true;
     }
     return false;
@@ -248,10 +249,10 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// <summary>
   /// Initializes a new instance of the <see cref="UniversalMeasure"/> from a Decimal value.
   /// </summary>
-  /// <param name="DecimalValue">The value in UniversalMeasure.</param>
-  protected void Init(Decimal DecimalValue)
+  /// <param name="decimalValue">The value in UniversalMeasure.</param>
+  protected void Init(Decimal decimalValue)
   {
-    this.value = DecimalValue;
+    this.value = decimalValue;
   }
   /// <summary>
   /// Initializes a new instance of the <see cref="UniversalMeasure"/> from a Double value.
@@ -570,12 +571,12 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// </summary>
   /// <param name="units">The unit to use for the string representation.</param>
   /// <returns>A string representation of the current length measure, formatted according to the specified unit.</returns>
-  public string ToString(MeasureUnit units)
+  public virtual string ToString(MeasureUnit units)
   {
     var val = ConvertTo(units);
-      if (val== 0)
-        return $"0";
-      return $"{val.ToString(CultureInfo.InvariantCulture)} {UnitSuffixed[(int)units]}";
+    if (val == 0)
+      return $"0";
+    return $"{val.ToString(CultureInfo.InvariantCulture)}{UnitSuffixed[(int)units]}";
   }
 
   /// <summary>
@@ -585,8 +586,8 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// <param name="formatProvider">An object that supplies culture-specific formatting information. If null, invariant culture's formatting conventions are used.</param>
   /// <param name="units">The unit to use for the string representation.</param>
   /// <returns>A string representation of the current length measure, formatted according to the specified unit and format provider.</returns>
-  public string ToString(IFormatProvider? formatProvider, MeasureUnit units)
-  => $"{ConvertTo(units).ToString(formatProvider ?? CultureInfo.InvariantCulture)} {UnitSuffixed[(int)units]}";
+  public virtual string ToString(IFormatProvider? formatProvider, MeasureUnit units)
+  => $"{ConvertTo(units).ToString(formatProvider ?? CultureInfo.InvariantCulture)}{UnitSuffixed[(int)units]}";
 
   /// <summary>
   /// Converts the current length value to its string representation using the specified unit, format, and format
@@ -601,8 +602,8 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// <param name="units">The unit of length to use when formatting the value.</param>
   /// <returns>A string representation of the current length value, formatted according to the specified unit, format, and format
   /// provider.</returns>
-  public string ToString(string? format, IFormatProvider? formatProvider, MeasureUnit units)
-      => $"{ConvertTo(units).ToString(format, formatProvider ?? CultureInfo.InvariantCulture)} {UnitSuffixed[(int)units]}";
+  public virtual string ToString(string? format, IFormatProvider? formatProvider, MeasureUnit units)
+      => $"{ConvertTo(units).ToString(format, formatProvider ?? CultureInfo.InvariantCulture)}{UnitSuffixed[(int)units]}";
 
   /// <summary>
   /// Converts the current length value to its string representation using the specified unit and format string.
@@ -611,8 +612,8 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// <param name="format">A standard or custom numeric format string that defines how the value is formatted. If null, the default format is used.</param>
   /// <param name="units">The unit of length to use when formatting the value.</param>
   /// <returns>A string representation of the current length value, formatted according to the specified unit and format string.</returns>
-  public string ToString(string? format, MeasureUnit units)
-        => $"{ConvertTo(units).ToString(format, CultureInfo.InvariantCulture)} {UnitSuffixed[(int)units]}";
+  public virtual string ToString(string? format, MeasureUnit units)
+        => $"{ConvertTo(units).ToString(format, CultureInfo.InvariantCulture)}{UnitSuffixed[(int)units]}";
 
   /// <summary>
   /// Suffixes for length UniversalMeasure that can be used in string representations of length measures.

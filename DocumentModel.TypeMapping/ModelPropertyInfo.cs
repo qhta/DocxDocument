@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.ComponentModel;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Property information for a model type, including the associated update method for OpenXml types.

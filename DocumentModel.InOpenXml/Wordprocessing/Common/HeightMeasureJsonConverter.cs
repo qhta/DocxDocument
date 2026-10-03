@@ -57,22 +57,22 @@ public class HeightMeasureJsonConverter : JsonConverter<DMW.HeightMeasure>
       {
         if (reader.TryGetInt64(out long longValue))
         {
-          return new HeightMeasure(longValue);
+          return new DMW.HeightMeasure(longValue, DMW.HeightMeasureType.Exact);
         }
 
         if (reader.TryGetUInt64(out ulong ulongValue))
         {
-          return new HeightMeasure(ulongValue);
+          return new DMW.HeightMeasure(ulongValue, DMW.HeightMeasureType.Exact);
         }
 
         if (reader.TryGetDecimal(out decimal decimalValue))
         {
-          return new HeightMeasure(decimalValue);
+          return new DMW.HeightMeasure(decimalValue, DMW.HeightMeasureType.Exact);
         }
 
         if (reader.TryGetDouble(out double doubleValue))
         {
-          return new HeightMeasure(doubleValue);
+          return new DMW.HeightMeasure(doubleValue, DMW.HeightMeasureType.Exact);
         }
 
         throw new JsonException($"Invalid numeric value for HeightMeasure");

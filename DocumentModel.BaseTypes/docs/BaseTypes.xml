@@ -10678,7 +10678,7 @@
             <summary>
             Initializes a new instance of the <see cref="T:DocumentModel.UniversalMeasure"/> from a Decimal value.
             </summary>
-            <param name="DecimalValue">The value in UniversalMeasure.</param>
+            <param name="decimalValue">The value in UniversalMeasure.</param>
         </member>
         <member name="M:DocumentModel.UniversalMeasure.Init(System.Double)">
             <summary>

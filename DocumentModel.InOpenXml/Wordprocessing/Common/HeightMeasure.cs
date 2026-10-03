@@ -42,12 +42,12 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public HeightMeasureType Type
+  public HeightMeasureType? Type
   {
     get => _type;
     set => _type = value;
   }
-  private HeightMeasureType _type;
+  private HeightMeasureType? _type;
 
   #region Constructors
   /// <summary>
@@ -87,50 +87,55 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   /// </summary>
   /// <param name = "value">The value in HeightMeasure.</param>
   /// <param name = "type">The type of the HeightMeasure value.</param>
-  public HeightMeasure(Int64 value, HeightMeasureType type)
+  public HeightMeasure(Int64? value, HeightMeasureType? type)
   {
-    Init(value);
+    if (!value.HasValue && !type.HasValue)
+      throw new ArgumentException("Value or type must be specified in HeightMeasure constructor.", nameof(type));
+    if (value.HasValue)
+      Init(value.Value);
     _type = type;
-  }
-
-  /// <summary>
-  /// Initializes a new instance of the <see cref = "HeightMeasure"/> from an Int64 value.
-  /// </summary>
-  /// <param name = "value">The value in HeightMeasure.</param>
-  public HeightMeasure(Int64 value)
-  {
-    Init(value);
-    _type = HeightMeasureType.Exact;
   }
 
   /// <summary>
   /// Initializes a new instance of the <see cref = "HeightMeasure"/> from a UInt64 value.
   /// </summary>
   /// <param name = "value">The value in HeightMeasure.</param>
-  public HeightMeasure(UInt64 value)
+  /// <param name = "type">The type of the HeightMeasure value.</param>
+  public HeightMeasure(UInt64? value, HeightMeasureType? type)
   {
-    Init(value);
-    _type = HeightMeasureType.Exact;
+    if (!value.HasValue && !type.HasValue)
+      throw new ArgumentException("Value or type must be specified in HeightMeasure constructor.", nameof(type));
+    if (value.HasValue)
+      Init(value.Value);
+    _type = type;
   }
 
   /// <summary>
   /// Initializes a new instance of the <see cref = "HeightMeasure"/> from a Decimal value.
   /// </summary>
   /// <param name = "value">The value in HeightMeasure.</param>
-  public HeightMeasure(Decimal value)
+  /// <param name = "type">The type of the HeightMeasure value.</param>
+  public HeightMeasure(Decimal? value, HeightMeasureType? type)
   {
-    Init(value);
-    _type = HeightMeasureType.Exact;
+    if (!value.HasValue && !type.HasValue)
+      throw new ArgumentException("Value or type must be specified in HeightMeasure constructor.", nameof(type));
+    if (value.HasValue)
+      Init(value.Value);
+    _type = type;
   }
 
   /// <summary>
   /// Initializes a new instance of the <see cref = "HeightMeasure"/> from a Double value.
   /// </summary>
   /// <param name = "value">The value in HeightMeasure.</param>
-  public HeightMeasure(Double value)
+  /// <param name = "type">The type of the HeightMeasure value.</param>
+  public HeightMeasure(Double? value, HeightMeasureType? type)
   {
-    Init(value);
-    _type = HeightMeasureType.Exact;
+    if (!value.HasValue && !type.HasValue)
+      throw new ArgumentException("Value or type must be specified in HeightMeasure constructor.", nameof(type));
+    if (value.HasValue)
+      Init(value.Value);
+    _type = type;
   }
 
   #endregion
@@ -163,95 +168,113 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
     else
     {
       base.Init(str); // Parse as Exactly value
-      _type = HeightMeasureType.Exact;
     }
   }
+  #endregion
+
+  #region ToString conversions
 
   /// <summary>
-  /// Returns a string that represents the current table width unit in a human-readable format.
+  /// Converts the current length measure to its string representation in InvariantCulture.
+  /// Trailing zeros after the decimal point are removed, and if the result ends with a decimal point, it is also removed.
   /// </summary>
-  /// <remarks>Use this method to obtain a textual representation of the table width unit for display,
-  /// debugging, or serialization purposes. The output format depends on the value of the Type property.</remarks>
-  /// <returns>A string that indicates the table width unit: "auto" for automatic width, "nil" for no width, or a percentage
-  /// value based on the DecimalValue property for percentage widths. If the type does not match a predefined value, the
-  /// base implementation is used.</returns>
   public override string ToString()
-  {
-    if (Type == HeightMeasureType.Auto)
-      return "auto";
-    var result = base.ToString() + "tw";
-    if (Type == HeightMeasureType.AtLeast)
-      return "atLeast " + result;
-    if (Type == HeightMeasureType.Exact)
-      return "exact " + result;
-    return result;
-  }
+    => AddTypeStr(base.ToString(MeasureUnit.Points));
 
   /// <summary>
-  /// Converts the current length measure to its string representation using the specified format provider.
-  /// This allows for culture-specific formatting of the output string, such as using different decimal separators
+  /// Converts the current length measure to its string representation.
+  /// This allows for culture-specific formatting of the output string, such as using different Decimal separators
   /// based on the culture settings provided by the formatProvider.
   /// If the formatProvider is null, the method should use invariant culture's formatting conventions.
   /// </summary>
-  /// <param name = "formatProvider">An object that supplies culture-specific formatting information. If null, invariant culture's formatting conventions are used.</param>
+  /// <param name="formatProvider">An object that supplies culture-specific formatting information. If null, invariant culture's formatting conventions are used.</param>
   /// <returns>A string representation of the current length measure, formatted according to the specified format provider.</returns>
   public override string ToString(IFormatProvider? formatProvider)
-  {
-    if (Type == HeightMeasureType.Auto)
-      return "auto";
-    var result = base.ToString(formatProvider) + "tw";
-    if (Type == HeightMeasureType.AtLeast)
-      return "atLeast " + result;
-    if (Type == HeightMeasureType.Exact)
-      return "exact " + result;
-    return result;
-  }
+    => AddTypeStr(base.ToString(formatProvider));
 
   /// <summary>
   /// Converts the current length measure to its string representation using the specified format string and format provider.
-  /// The format string can specify how the numeric value should be formatted (e.g., number of decimal places, unit symbols)
+  /// The format string can specify how the numeric value should be formatted (e.g., number of Decimal places, unit symbols)
   /// while the format provider allows for culture-specific formatting.
   /// If the format string is null or empty, a default numeric format should be used.
   /// If the format provider is null, invariant culture's formatting conventions should be applied.
   /// </summary>
-  /// <param name = "format">A standard or custom numeric format string. If null or empty, a default numeric format is used.</param>
-  /// <param name = "formatProvider">An object that supplies culture-specific formatting information.
+  /// <param name="format">A standard or custom numeric format string. If null or empty, a default numeric format is used.</param>
+  /// <param name="formatProvider">An object that supplies culture-specific formatting information.
   /// If null, invariant culture's formatting conventions are used.</param>
   /// <returns>A string representation of the current length measure,
   /// formatted according to the specified format string and format provider.</returns>
   public override string ToString(string? format, IFormatProvider? formatProvider)
-  {
-    if (Type == HeightMeasureType.Auto)
-      return "auto";
-    var result = base.ToString(format, formatProvider) + "tw";
-    if (Type == HeightMeasureType.AtLeast)
-      return "atLeast " + result;
-    if (Type == HeightMeasureType.Exact)
-      return "exact " + result;
-    return result;
-  }
+    => AddTypeStr(base.ToString(format, formatProvider));
 
   /// <summary>
   /// Converts the current instance to its string representation using the specified format string.
   /// </summary>
   /// <remarks>If the format string is not recognized or is invalid, a FormatException may be thrown. Supported
   /// format strings may include both standard and custom formats, depending on the implementation.</remarks>
-  /// <param name = "format">A format string that defines how the value should be represented.
+  /// <param name="format">A format string that defines how the value should be represented.
   /// If null, a default format is used.</param>
   /// <returns>A string representation of the current instance, formatted according to the specified format string.</returns>
   public override string ToString(string? format)
-  {
-    if (Type == HeightMeasureType.Auto)
-      return "auto";
-    var result = base.ToString(format) + "tw";
-    if (Type == HeightMeasureType.AtLeast)
-      return "atLeast " + result;
-    if (Type == HeightMeasureType.Exact)
-      return "exact " + result;
-    return result;
-  }
+    => AddTypeStr(base.ToString(format));
 
+  /// <summary>
+  /// Converts the current length measure to its string representation using the specified unit.
+  ///   The output string should include the numeric value followed by the appropriate unit symbol (e.g., "10 mm", "2.5 in").
+  /// </summary>
+  /// <param name="units">The unit to use for the string representation.</param>
+  /// <returns>A string representation of the current length measure, formatted according to the specified unit.</returns>
+  public override string ToString(MeasureUnit units)
+    => AddTypeStr(base.ToString(units));
+
+  /// <summary>
+  /// Converts the current length measure to its string representation using the specified unit and format provider.
+  ///   The output string should include the numeric value followed by the appropriate unit symbol (e.g., "10 mm", "2.5 in").
+  /// </summary>
+  /// <param name="formatProvider">An object that supplies culture-specific formatting information. If null, invariant culture's formatting conventions are used.</param>
+  /// <param name="units">The unit to use for the string representation.</param>
+  /// <returns>A string representation of the current length measure, formatted according to the specified unit and format provider.</returns>
+  public override string ToString(IFormatProvider? formatProvider, MeasureUnit units)
+    => AddTypeStr(base.ToString(formatProvider, units));
+
+  /// <summary>
+  /// Converts the current length value to its string representation using the specified unit, format, and format
+  /// provider. 
+  /// The output should include the numeric value followed by the appropriate unit symbol (e.g., "10 mm", "2.5 in").
+  /// Format string should not include unit symbols, as they will be added based on the specified unit parameter.
+  /// If the format string is null or empty, a default numeric format should be used.
+  /// </summary>
+  /// <param name="format">A standard or custom numeric format string that defines how the value is formatted. If null, the default format is
+  ///   used.</param>
+  /// <param name="formatProvider">An object that supplies culture-specific formatting information. If null, the current culture is used.</param>
+  /// <param name="units">The unit of length to use when formatting the value.</param>
+  /// <returns>A string representation of the current length value, formatted according to the specified unit, format, and format
+  /// provider.</returns>
+  public override string ToString(string? format, IFormatProvider? formatProvider, MeasureUnit units)
+    => AddTypeStr(base.ToString(format, formatProvider, units));
+
+  /// <summary>
+  /// Converts the current length value to its string representation using the specified unit and format string.
+  /// The output should include the numeric value followed by the appropriate unit symbol (e.g., "10 mm", "2.5 in").
+  /// </summary>
+  /// <param name="format">A standard or custom numeric format string that defines how the value is formatted. If null, the default format is used.</param>
+  /// <param name="units">The unit of length to use when formatting the value.</param>
+  /// <returns>A string representation of the current length value, formatted according to the specified unit and format string.</returns>
+  public override string ToString(string? format, MeasureUnit units)
+    => AddTypeStr(base.ToString(format, units));
+
+  private string AddTypeStr(string str)
+  {
+    if (_type == HeightMeasureType.Auto)
+      return "auto";
+    if (Type == HeightMeasureType.AtLeast)
+      return "atLeast " + str;
+    if (Type == HeightMeasureType.Exact)
+      return "exact " + str;
+    return str;
+  }
   #endregion
+
   #region Static Factory Methods
   /// <summary>
   /// Creates an instance of an <see cref = "HeightMeasure"/> that represents the specified value in Twips.
@@ -354,7 +377,7 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   /// <returns>A <see cref = "HeightMeasure"/> value representing the integer.</returns>
   public static implicit operator HeightMeasure(Int32 value)
   {
-    return new HeightMeasure(value);
+    return new HeightMeasure(value, null);
   }
 
   /// <summary>
@@ -364,7 +387,7 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   /// <returns>A <see cref = "HeightMeasure"/> value representing the integer.</returns>
   public static implicit operator HeightMeasure(Int64 value)
   {
-    return new HeightMeasure(value);
+    return new HeightMeasure(value, null);
   }
 
   /// <summary>
@@ -375,7 +398,7 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   /// <param name = "value">The value to convert, representing a measurement in HeightMeasure.</param>
   public static implicit operator HeightMeasure(Double value)
   {
-    return new HeightMeasure(value);
+    return new HeightMeasure(value, null);
   }
 
   #endregion
@@ -461,11 +484,11 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   /// <returns>A HeightMeasure instance that encapsulates the specified height value and its corresponding height type.</returns>
   public static HeightMeasure FromOpenXml(DX.UInt32Value? val, DX.EnumValue<DXW.HeightRuleValues>? heightType)
   {
-    HeightMeasureType? type = HeightMeasureType.Auto;
+    HeightMeasureType? type = null;
     if (heightType != null)
       type = OpenXml.EnumTypeConverter.ConvertFrom<HeightMeasureType, DXW.HeightRuleValues>(heightType!);
-    UInt32 nonNullVal = val?.Value ?? 0;
-    return new HeightMeasure(nonNullVal, type!.Value);
+    UInt32? nonNullVal = val?.Value ?? 0;
+    return new HeightMeasure(nonNullVal, type);
   }
 
   /// <summary>
@@ -479,8 +502,14 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   public (DX.UInt32Value val, DX.EnumValue<DXW.HeightRuleValues>? heightType) ToOpenXml()
   {
     var val = (UInt32)UIntValue;
-    DXW.HeightRuleValues heightType = OpenXml.EnumTypeConverter.ConvertTo<DXW.HeightRuleValues, HeightMeasureType>(Type);
-    return (val, heightType);
+    if (Type != null)
+    {
+      DXW.HeightRuleValues heightType =
+        OpenXml.EnumTypeConverter.ConvertTo<DXW.HeightRuleValues, HeightMeasureType>(Type!.Value);
+      return (val, heightType);
+    }
+    else
+      return (val, null);
   }
   #endregion
 }
