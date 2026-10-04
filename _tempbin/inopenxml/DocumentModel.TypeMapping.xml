@@ -187,6 +187,16 @@
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlItemAttribute"/> associated with the model property, if any.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.DefaultValue">
+            <summary>
+            Gets or sets the value from <see cref="T:System.ComponentModel.DefaultValueAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlDefaultValue">
+            <summary>
+            Gets or sets the value from <see cref="T:DocumentModel.Attributes.OpenXmlDefaultValueAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
         <member name="M:DocumentModel.ModelPropertyInfo.GetValue(System.Object)">
             <summary>
             Gets the value of the model property from the given model instance.
@@ -253,6 +263,11 @@
         <member name="P:DocumentModel.ModelTypeInfo.OpenXmlItemType">
             <summary>
             Gets or sets the mapped OpenXml item type from <see cref="T:DocumentModel.OpenXmlItemAttribute"/>, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.OpenXmlType">
+            <summary>
+            Gets or sets the mapped OpenXml type from <see cref="T:DocumentModel.OpenXmlTypeAttribute"/>, if any.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelTypeInfo.OpenXmlItemInfoInitialized">
@@ -487,7 +502,7 @@
             Contains precomputed serializable property names for a model type.
             </summary>
         </member>
-        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
+        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
             <summary>
             Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedModelTypeInfo"/> class.
             </summary>
@@ -537,12 +552,17 @@
             Gets the mapped OpenXml item type from <see cref="T:DocumentModel.OpenXmlItemAttribute"/>, if any.
             </summary>
         </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.OpenXmlType">
+            <summary>
+            Gets the mapped OpenXml type from <see cref="T:DocumentModel.OpenXmlTypeAttribute"/>, if any.
+            </summary>
+        </member>
         <member name="T:DocumentModel.ModelTypeRegistry">
             <summary>
             Registry for precomputed serializable metadata generated at build time.
             </summary>
         </member>
-        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
             <summary>
             Registers precomputed serializable metadata for a model type.
             </summary>

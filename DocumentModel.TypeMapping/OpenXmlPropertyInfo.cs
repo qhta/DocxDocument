@@ -27,6 +27,11 @@ public class OpenXmlPropertyInfo(PropertyInfo propertyInfo)
   public Type PropertyType { get; } = propertyInfo.PropertyType.GetNotNullableType();
 
   /// <summary>
+  /// Gets the default value of the OpenXml property, if specified. This is determined by checking for the <see cref="OpenXmlDefaultValueAttribute"/> on the property.
+  /// </summary>
+  public string? OpenXmlDefaultValue { get; set; }
+
+  /// <summary>
   /// Gets the value of the OpenXml property from the given OpenXml object.
   /// </summary>
   /// <param name="openXmlObject">The instance of the OpenXml object from which to get the property value.</param>

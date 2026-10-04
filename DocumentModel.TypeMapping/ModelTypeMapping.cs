@@ -40,6 +40,8 @@ public static class ModelTypeMapping
   private const string OpenXmlTypeAttributeTypeName = "DocumentModel.OpenXmlTypeAttribute";
   private const string OpenXmlPropertyAttributeTypeName = "DocumentModel.OpenXmlPropertyAttribute";
   private const string OpenXmlAttributeAttributeTypeName = "DocumentModel.OpenXmlAttributeAttribute";
+  private const string OpenXmlDefaultValueAttributeTypeName = "DocumentModel.Attributes.OpenXmlDefaultValueAttribute";
+  private const string OpenXmlDefaultValueAttributeTypeNameLegacy = "DocumentModel.OpenXmlDefaultValueAttribute";
   private const string OpenXmlElementCollectionAttributeTypeName = "DocumentModel.OpenXmlElementCollectionAttribute";
   private const string DirectAccessAttributeTypeName = "DocumentModel.DirectAccessAttribute";
   private const string LazyLoadAttributeTypeName = "DocumentModel.LazyLoadAttribute";
@@ -292,6 +294,7 @@ public static class ModelTypeMapping
           modelPropertyInfo.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
           modelPropertyInfo.OpenXmlAttributeType = openXmlAttributeType;
           modelPropertyInfo.DefaultValue = property.GetCustomAttributeDiag<System.ComponentModel.DefaultValueAttribute>()?.Value;
+          modelPropertyInfo.OpenXmlDefaultValue = GetOpenXmlDefaultValue(property);
 
           var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
           if (!string.IsNullOrEmpty(loadMethodName))
@@ -691,6 +694,22 @@ public static class ModelTypeMapping
     return (attributeName, directAccess, openXmlType);
   }
 
+  private static string? GetOpenXmlDefaultValue(PropertyInfo property)
+  {
+    var attr = property.CustomAttributes.FirstOrDefault(a =>
+      a.AttributeType.FullName == OpenXmlDefaultValueAttributeTypeName ||
+      a.AttributeType.FullName == OpenXmlDefaultValueAttributeTypeNameLegacy);
+    if (attr is null)
+      return null;
+
+    if (attr.ConstructorArguments.Count > 0 &&
+        attr.ConstructorArguments[0].ArgumentType == typeof(string) &&
+        attr.ConstructorArguments[0].Value is string value)
+      return value;
+
+    return null;
+  }
+
   private static string? GetPropertyMethodName(PropertyInfo property, string attributeTypeFullName)
   {
     var attr = property.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
@@ -741,7 +760,7 @@ public static class ModelTypeMapping
     var openXmlProperty = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
     if (openXmlProperty == null) return null;
 
-    var result = new OpenXmlPropertyInfo(openXmlProperty);
+    var result = new OpenXmlPropertyInfo(openXmlProperty) { OpenXmlDefaultValue = modelProperty.OpenXmlDefaultValue };
     return result;  
   }
 }

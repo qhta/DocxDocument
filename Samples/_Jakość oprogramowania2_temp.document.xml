@@ -59172,6 +59172,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2121" w:type="dxa" />
+            <w:vMerge />
             <w:shd w:val="clear" w:color="auto" w:fill="D9D9D9" w:themeFill="background1" w:themeFillShade="D9" />
             <w:vAlign w:val="center" />
           </w:tcPr>
@@ -61161,6 +61162,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1276" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00EA1E3A" w:rsidR="00DC5A5D" w:rsidP="005F0A17" w:rsidRDefault="00DC5A5D" w14:paraId="52FE5F1C" w14:textId="77777777">
             <w:pPr>
@@ -72146,6 +72148,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1920" w:type="dxa" />
+            <w:vMerge />
             <w:noWrap w:val="on" />
             <w:vAlign w:val="bottom" />
           </w:tcPr>
@@ -72221,6 +72224,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1280" w:type="dxa" />
+            <w:vMerge />
             <w:noWrap w:val="on" />
             <w:vAlign w:val="bottom" />
           </w:tcPr>
@@ -111000,6 +111004,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2954" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00272231" w:rsidR="00DC5A5D" w:rsidP="00272231" w:rsidRDefault="00DC5A5D" w14:paraId="6EF6AE48" w14:textId="77777777">
@@ -111833,6 +111838,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2954" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00272231" w:rsidR="00DC5A5D" w:rsidP="00272231" w:rsidRDefault="00DC5A5D" w14:paraId="3D2D7590" w14:textId="77777777">
@@ -138901,6 +138907,7 @@
               <w:tc>
                 <w:tcPr>
                   <w:tcW w:w="2122" w:type="dxa" />
+                  <w:vMerge />
                 </w:tcPr>
                 <w:p w:rsidRPr="00351AE6" w:rsidR="003307D4" w:rsidP="003A151F" w:rsidRDefault="003307D4" w14:paraId="4D806470" w14:textId="77777777">
                   <w:pPr>
@@ -158724,6 +158731,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2978" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00A1424A" w:rsidR="00DC5A5D" w:rsidP="00B35487" w:rsidRDefault="00DC5A5D" w14:paraId="79CDBA93" w14:textId="77777777">
             <w:pPr>
@@ -158887,6 +158895,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2978" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00A1424A" w:rsidR="00DC5A5D" w:rsidP="00B35487" w:rsidRDefault="00DC5A5D" w14:paraId="4EEF403B" w14:textId="77777777">
             <w:pPr>
@@ -185008,6 +185017,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2967" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="000000" w:sz="8" w:space="0" />
               <w:left w:val="single" w:color="000000" w:sz="8" w:space="0" />
@@ -185030,6 +185040,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1286" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="000000" w:sz="8" w:space="0" />
               <w:left w:val="single" w:color="000000" w:sz="8" w:space="0" />
@@ -185163,6 +185174,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1275" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="000000" w:sz="8" w:space="0" />
               <w:left w:val="single" w:color="000000" w:sz="8" w:space="0" />
@@ -210465,6 +210477,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="2B863493" w14:textId="77777777">
@@ -210483,6 +210496,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="569BA95E" w14:textId="77777777">
@@ -210586,6 +210600,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2243" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="76E3530C" w14:textId="77777777">
@@ -211393,6 +211408,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="38086BBC" w14:textId="77777777">
@@ -211411,6 +211427,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="3619D46E" w14:textId="77777777">
@@ -211428,6 +211445,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="17F73E3B" w14:textId="77777777">
@@ -211530,6 +211548,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="382" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="07509947" w14:textId="77777777">
@@ -211547,6 +211566,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1767" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="3A14EEAB" w14:textId="77777777">
@@ -211569,6 +211589,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="4BF93C8D" w14:textId="77777777">
@@ -211587,6 +211608,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="3394C770" w14:textId="77777777">
@@ -211604,6 +211626,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="6DB3E1D6" w14:textId="77777777">
@@ -211768,6 +211791,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="1C5718B2" w14:textId="77777777">
@@ -211786,6 +211810,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="545B34E9" w14:textId="77777777">
@@ -211803,6 +211828,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="4A09BD17" w14:textId="77777777">
@@ -211905,6 +211931,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="382" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="01481A69" w14:textId="77777777">
@@ -211922,6 +211949,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1767" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00EE5DF7" w:rsidRDefault="00DC5A5D" w14:paraId="4629DF13" w14:textId="77777777">
@@ -213015,6 +213043,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="00EF1C8C" w14:textId="77777777">
@@ -213033,6 +213062,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="7026DFA7" w14:textId="77777777">
@@ -213050,6 +213080,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="1E5EFDBC" w14:textId="77777777">
@@ -213067,6 +213098,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="709" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="3D38E240" w14:textId="77777777">
@@ -213140,6 +213172,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="357" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="09B05C69" w14:textId="77777777">
@@ -213157,6 +213190,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1767" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="4DD5EBCE" w14:textId="77777777">
@@ -213413,6 +213447,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="3B4390AD" w14:textId="77777777">
@@ -213431,6 +213466,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="2A1212F1" w14:textId="77777777">
@@ -213448,6 +213484,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="126D7614" w14:textId="77777777">
@@ -213550,6 +213587,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="357" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="106B24A0" w14:textId="77777777">
@@ -213567,6 +213605,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1767" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="7968B7B5" w14:textId="77777777">
@@ -214287,6 +214326,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="0A9B86E1" w14:textId="77777777">
@@ -214305,6 +214345,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="0B921BC4" w14:textId="77777777">
@@ -214322,6 +214363,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="7F3FE040" w14:textId="77777777">
@@ -216214,6 +216256,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="416F3036" w14:textId="77777777">
@@ -216232,6 +216275,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="61996A72" w14:textId="77777777">
@@ -216249,6 +216293,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00436BD4" w:rsidRDefault="00DC5A5D" w14:paraId="559587A8" w14:textId="77777777">
@@ -221424,6 +221469,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="6BC386F7" w14:textId="77777777">
@@ -221442,6 +221488,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="471D9A1B" w14:textId="77777777">
@@ -221459,6 +221506,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="55ADD8B2" w14:textId="77777777">
@@ -221506,6 +221554,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="425" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="1E3C36AE" w14:textId="77777777">
@@ -221523,6 +221572,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2243" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="070A84AF" w14:textId="77777777">
@@ -222061,6 +222111,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="757BFF8F" w14:textId="77777777">
@@ -222079,6 +222130,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="3107F488" w14:textId="77777777">
@@ -223679,6 +223731,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="1B0D6882" w14:textId="77777777">
@@ -223697,6 +223750,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="6C6F10ED" w14:textId="77777777">
@@ -223714,6 +223768,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="7BE93BCC" w14:textId="77777777">
@@ -223760,6 +223815,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="425" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="6DC65428" w14:textId="77777777">
@@ -223777,6 +223833,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="2243" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="000E7252" w:rsidRDefault="00DC5A5D" w14:paraId="6C9776AB" w14:textId="77777777">
@@ -233473,6 +233530,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="414" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008579B5" w:rsidRDefault="00DC5A5D" w14:paraId="2B9BA385" w14:textId="77777777">
@@ -233491,6 +233549,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1287" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008579B5" w:rsidRDefault="00DC5A5D" w14:paraId="0CDD00E2" w14:textId="77777777">
@@ -233508,6 +233567,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1134" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008579B5" w:rsidRDefault="00DC5A5D" w14:paraId="1577903B" w14:textId="77777777">
             <w:pPr>
@@ -233524,6 +233584,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="709" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008579B5" w:rsidRDefault="00DC5A5D" w14:paraId="26E4EEC4" w14:textId="77777777">
@@ -233597,6 +233658,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="382" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008579B5" w:rsidRDefault="00DC5A5D" w14:paraId="27B58FE3" w14:textId="77777777">
@@ -233614,6 +233676,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1767" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008579B5" w:rsidRDefault="00DC5A5D" w14:paraId="7B5DB6B3" w14:textId="77777777">
@@ -265798,6 +265861,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3164BE51" w14:textId="77777777">
             <w:pPr>
@@ -265814,6 +265878,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="00E6037F" w14:textId="77777777">
             <w:pPr>
@@ -266123,6 +266188,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0439E81D" w14:textId="77777777">
             <w:pPr>
@@ -266139,6 +266205,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3C8A62B3" w14:textId="77777777">
             <w:pPr>
@@ -266155,6 +266222,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="23F92F6A" w14:textId="77777777">
             <w:pPr>
@@ -266263,6 +266331,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4A732985" w14:textId="77777777">
             <w:pPr>
@@ -266334,6 +266403,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="23D586B1" w14:textId="77777777">
             <w:pPr>
@@ -266350,6 +266420,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="519D0140" w14:textId="77777777">
             <w:pPr>
@@ -266500,6 +266571,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5DE7886C" w14:textId="77777777">
             <w:pPr>
@@ -266571,6 +266643,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6B123A7B" w14:textId="77777777">
             <w:pPr>
@@ -266587,6 +266660,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="355A768C" w14:textId="77777777">
             <w:pPr>
@@ -266883,6 +266957,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="02A48565" w14:textId="77777777">
             <w:pPr>
@@ -266899,6 +266974,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7C9E2F7B" w14:textId="77777777">
             <w:pPr>
@@ -267258,6 +267334,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3BAAC172" w14:textId="77777777">
             <w:pPr>
@@ -267274,6 +267351,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="20CC04D6" w14:textId="77777777">
             <w:pPr>
@@ -267290,6 +267368,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4DE25816" w14:textId="77777777">
             <w:pPr>
@@ -267389,6 +267468,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="68E80950" w14:textId="77777777">
             <w:pPr>
@@ -267405,6 +267485,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="28BA2532" w14:textId="77777777">
             <w:pPr>
@@ -267421,6 +267502,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0831AE8F" w14:textId="77777777">
             <w:pPr>
@@ -267496,6 +267578,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6DAFD655" w14:textId="77777777">
             <w:pPr>
@@ -267570,6 +267653,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6260D291" w14:textId="77777777">
             <w:pPr>
@@ -267586,6 +267670,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="377B01A8" w14:textId="77777777">
             <w:pPr>
@@ -267791,6 +267876,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5A957854" w14:textId="77777777">
             <w:pPr>
@@ -267807,6 +267893,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="33360BA7" w14:textId="77777777">
             <w:pPr>
@@ -267823,6 +267910,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3B69D70A" w14:textId="77777777">
             <w:pPr>
@@ -267914,6 +268002,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="2EF20523" w14:textId="77777777">
             <w:pPr>
@@ -267985,6 +268074,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="51669607" w14:textId="77777777">
             <w:pPr>
@@ -268001,6 +268091,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6796656E" w14:textId="77777777">
             <w:pPr>
@@ -268327,6 +268418,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4419B335" w14:textId="77777777">
             <w:pPr>
@@ -268344,6 +268436,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="28FCCDE6" w14:textId="77777777">
             <w:pPr>
@@ -268449,6 +268542,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="07A57277" w14:textId="77777777">
             <w:pPr>
@@ -268466,6 +268560,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="71250416" w14:textId="77777777">
             <w:pPr>
@@ -268482,6 +268577,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="341ABD6C" w14:textId="77777777">
             <w:pPr>
@@ -268558,6 +268654,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4E18E0E2" w14:textId="77777777">
             <w:pPr>
@@ -268632,6 +268729,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="387E5D64" w14:textId="77777777">
             <w:pPr>
@@ -268648,6 +268746,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="62D19D98" w14:textId="77777777">
             <w:pPr>
@@ -268931,6 +269030,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="76DCA8BD" w14:textId="77777777">
             <w:pPr>
@@ -268947,6 +269047,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0A425998" w14:textId="77777777">
             <w:pPr>
@@ -269185,6 +269286,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="35319CEF" w14:textId="77777777">
             <w:pPr>
@@ -269201,6 +269303,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4B5E3B04" w14:textId="77777777">
             <w:pPr>
@@ -269218,6 +269321,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="790AD926" w14:textId="77777777">
             <w:pPr>
@@ -269351,6 +269455,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="217C97EA" w14:textId="77777777">
             <w:pPr>
@@ -269422,6 +269527,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="619FDA42" w14:textId="77777777">
             <w:pPr>
@@ -269438,6 +269544,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4C85004A" w14:textId="77777777">
             <w:pPr>
@@ -269780,6 +269887,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3281FCAB" w14:textId="77777777">
             <w:pPr>
@@ -269796,6 +269904,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3FC6F686" w14:textId="77777777">
             <w:pPr>
@@ -270031,6 +270140,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="51E74B05" w14:textId="77777777">
             <w:pPr>
@@ -270047,6 +270157,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3135DD74" w14:textId="77777777">
             <w:pPr>
@@ -270064,6 +270175,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7A7D6E6C" w14:textId="77777777">
             <w:pPr>
@@ -270173,6 +270285,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="69580C70" w14:textId="77777777">
             <w:pPr>
@@ -270244,6 +270357,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="554F9D28" w14:textId="77777777">
             <w:pPr>
@@ -270260,6 +270374,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6A4CF6F3" w14:textId="77777777">
             <w:pPr>
@@ -270546,6 +270661,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7CA7A301" w14:textId="77777777">
             <w:pPr>
@@ -270562,6 +270678,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="46256702" w14:textId="77777777">
             <w:pPr>
@@ -270578,6 +270695,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="23ED8521" w14:textId="77777777">
             <w:pPr>
@@ -270823,6 +270941,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="2CF1BF89" w14:textId="77777777">
             <w:pPr>
@@ -270894,6 +271013,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="699B0A09" w14:textId="77777777">
             <w:pPr>
@@ -270910,6 +271030,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7BDCF1CE" w14:textId="77777777">
             <w:pPr>
@@ -271691,6 +271812,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="108BD7A1" w14:textId="77777777">
             <w:pPr>
@@ -271707,6 +271829,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5FDC043E" w14:textId="77777777">
             <w:pPr>
@@ -271724,6 +271847,7 @@
           <w:tcPr>
             <w:tcW w:w="2445" w:type="dxa" />
             <w:gridSpan w:val="2" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="169BA6AD" w14:textId="77777777">
             <w:pPr>
@@ -271940,6 +272064,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="13C9CD1B" w14:textId="77777777">
             <w:pPr>
@@ -271956,6 +272081,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3FCE3A3C" w14:textId="77777777">
             <w:pPr>
@@ -271973,6 +272099,7 @@
           <w:tcPr>
             <w:tcW w:w="2445" w:type="dxa" />
             <w:gridSpan w:val="2" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="659CD6D4" w14:textId="77777777">
             <w:pPr>
@@ -272384,6 +272511,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5DFE0646" w14:textId="77777777">
             <w:pPr>
@@ -272401,6 +272529,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="754393BA" w14:textId="77777777">
             <w:pPr>
@@ -272643,6 +272772,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3507C31B" w14:textId="77777777">
             <w:pPr>
@@ -272659,6 +272789,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="05D4B10A" w14:textId="77777777">
             <w:pPr>
@@ -272675,6 +272806,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4B987206" w14:textId="77777777">
             <w:pPr>
@@ -272783,6 +272915,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="06C20031" w14:textId="77777777">
             <w:pPr>
@@ -272869,6 +273002,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="31DA8452" w14:textId="77777777">
             <w:pPr>
@@ -272885,6 +273019,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="27131049" w14:textId="77777777">
             <w:pPr>
@@ -273134,6 +273269,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="48AB7439" w14:textId="77777777">
             <w:pPr>
@@ -273150,6 +273286,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="749697D4" w14:textId="77777777">
             <w:pPr>
@@ -273166,6 +273303,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="504B9A26" w14:textId="77777777">
             <w:pPr>
@@ -273410,6 +273548,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5FC9D669" w14:textId="77777777">
             <w:pPr>
@@ -273427,6 +273566,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5D336BA9" w14:textId="77777777">
             <w:pPr>
@@ -273644,6 +273784,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="47105BBD" w14:textId="77777777">
             <w:pPr>
@@ -273753,6 +273894,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="22305CF4" w14:textId="77777777">
             <w:pPr>
@@ -273769,6 +273911,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="346ACF23" w14:textId="77777777">
             <w:pPr>
@@ -273950,6 +274093,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="26F47832" w14:textId="77777777">
             <w:pPr>
@@ -273966,6 +274110,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0BB3D961" w14:textId="77777777">
             <w:pPr>
@@ -273982,6 +274127,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0DA70F18" w14:textId="77777777">
             <w:pPr>
@@ -274272,6 +274418,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="685E43BB" w14:textId="77777777">
             <w:pPr>
@@ -274289,6 +274436,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="03595ECA" w14:textId="77777777">
             <w:pPr>
@@ -274506,6 +274654,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0110A25A" w14:textId="77777777">
             <w:pPr>
@@ -274615,6 +274764,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="1C6CD550" w14:textId="77777777">
             <w:pPr>
@@ -274631,6 +274781,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="1640107E" w14:textId="77777777">
             <w:pPr>
@@ -274812,6 +274963,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="03C1E114" w14:textId="77777777">
             <w:pPr>
@@ -274828,6 +274980,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3FE45C8F" w14:textId="77777777">
             <w:pPr>
@@ -274844,6 +274997,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="36BFBECE" w14:textId="77777777">
             <w:pPr>
@@ -275004,6 +275158,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="10C807DC" w14:textId="77777777">
             <w:pPr>
@@ -275073,6 +275228,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="10DF3ABF" w14:textId="77777777">
             <w:pPr>
@@ -275269,6 +275425,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5AB1D40C" w14:textId="77777777">
             <w:pPr>
@@ -275342,6 +275499,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="63898F2F" w14:textId="77777777">
             <w:pPr>
@@ -275358,6 +275516,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="2F46F570" w14:textId="77777777">
             <w:pPr>
@@ -275659,6 +275818,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0C813D4F" w14:textId="77777777">
             <w:pPr>
@@ -275675,6 +275835,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5519AB15" w14:textId="77777777">
             <w:pPr>
@@ -275691,6 +275852,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="54C524FC" w14:textId="77777777">
             <w:pPr>
@@ -275807,6 +275969,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="302DA7D8" w14:textId="77777777">
             <w:pPr>
@@ -275880,6 +276043,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7DA31DAB" w14:textId="77777777">
             <w:pPr>
@@ -275896,6 +276060,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="75B63589" w14:textId="77777777">
             <w:pPr>
@@ -276197,6 +276362,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="36AD0BF9" w14:textId="77777777">
             <w:pPr>
@@ -276213,6 +276379,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="27B1148B" w14:textId="77777777">
             <w:pPr>
@@ -276229,6 +276396,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="4F6DDE1B" w14:textId="77777777">
             <w:pPr>
@@ -276345,6 +276513,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3DB49B48" w14:textId="77777777">
             <w:pPr>
@@ -276490,6 +276659,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="1E945F19" w14:textId="77777777">
             <w:pPr>
@@ -276635,6 +276805,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="79A297C7" w14:textId="77777777">
             <w:pPr>
@@ -276708,6 +276879,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="737A788D" w14:textId="77777777">
             <w:pPr>
@@ -276724,6 +276896,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3C6FBB13" w14:textId="77777777">
             <w:pPr>
@@ -276957,6 +277130,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="51774260" w14:textId="77777777">
             <w:pPr>
@@ -276973,6 +277147,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="673A39EF" w14:textId="77777777">
             <w:pPr>
@@ -276989,6 +277164,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="3FCD7697" w14:textId="77777777">
             <w:pPr>
@@ -277234,6 +277410,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="67F52F5F" w14:textId="77777777">
             <w:pPr>
@@ -277307,6 +277484,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="272D1A74" w14:textId="77777777">
             <w:pPr>
@@ -277323,6 +277501,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="085C95EE" w14:textId="77777777">
             <w:pPr>
@@ -277556,6 +277735,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5E4D758E" w14:textId="77777777">
             <w:pPr>
@@ -277572,6 +277752,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5CA3C3EB" w14:textId="77777777">
             <w:pPr>
@@ -277588,6 +277769,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="119FE777" w14:textId="77777777">
             <w:pPr>
@@ -277704,6 +277886,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="49C63318" w14:textId="77777777">
             <w:pPr>
@@ -277777,6 +277960,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="40AE6468" w14:textId="77777777">
             <w:pPr>
@@ -277793,6 +277977,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7D4ECA5C" w14:textId="77777777">
             <w:pPr>
@@ -278026,6 +278211,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="7FF558C8" w14:textId="77777777">
             <w:pPr>
@@ -278042,6 +278228,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="025BE0AE" w14:textId="77777777">
             <w:pPr>
@@ -278058,6 +278245,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="19C7159B" w14:textId="77777777">
             <w:pPr>
@@ -278174,6 +278362,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="51ACE0B0" w14:textId="77777777">
             <w:pPr>
@@ -278247,6 +278436,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="57445EA0" w14:textId="77777777">
             <w:pPr>
@@ -278264,6 +278454,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="74EEFBC2" w14:textId="77777777">
             <w:pPr>
@@ -278501,6 +278692,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0B3BA8D6" w14:textId="77777777">
             <w:pPr>
@@ -278517,6 +278709,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0AC8D3D1" w14:textId="77777777">
             <w:pPr>
@@ -278533,6 +278726,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5572A3A2" w14:textId="77777777">
             <w:pPr>
@@ -278649,6 +278843,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="672E119D" w14:textId="77777777">
             <w:pPr>
@@ -278722,6 +278917,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="716DEF28" w14:textId="77777777">
             <w:pPr>
@@ -278738,6 +278934,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="217CCF7D" w14:textId="77777777">
             <w:pPr>
@@ -278971,6 +279168,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5C5D473B" w14:textId="77777777">
             <w:pPr>
@@ -278987,6 +279185,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="01827A2E" w14:textId="77777777">
             <w:pPr>
@@ -279003,6 +279202,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="0595DEBA" w14:textId="77777777">
             <w:pPr>
@@ -279249,6 +279449,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="5BF55BD4" w14:textId="77777777">
             <w:pPr>
@@ -279265,6 +279466,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6ED0BF4F" w14:textId="77777777">
             <w:pPr>
@@ -279514,6 +279716,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="409" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6272F227" w14:textId="77777777">
             <w:pPr>
@@ -279530,6 +279733,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="406" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="6EC0ADFD" w14:textId="77777777">
             <w:pPr>
@@ -279546,6 +279750,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1502" w:type="dxa" />
+            <w:vMerge />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="0039169A" w:rsidP="00E66351" w:rsidRDefault="0039169A" w14:paraId="70DFAB5C" w14:textId="77777777">
             <w:pPr>
@@ -282761,6 +282966,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1275" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00B33DB4" w:rsidRDefault="00DC5A5D" w14:paraId="5AD88842" w14:textId="77777777">
@@ -282911,6 +283117,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1276" w:type="dxa" />
+            <w:vMerge />
             <w:hideMark w:val="on" />
           </w:tcPr>
           <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00B33DB4" w:rsidRDefault="00DC5A5D" w14:paraId="4CE6289A" w14:textId="77777777">
@@ -297216,6 +297423,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1428" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
               <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
@@ -297311,6 +297519,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="992" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
               <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
@@ -297342,6 +297551,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1428" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
               <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
@@ -297540,6 +297750,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="992" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
               <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
@@ -297571,6 +297782,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1428" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
               <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
@@ -297769,6 +297981,7 @@
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="992" w:type="dxa" />
+            <w:vMerge />
             <w:tcBorders>
               <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
               <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />

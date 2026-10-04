@@ -216,11 +216,15 @@ public abstract partial class ModelElement
     var valProperty = openXmlType.GetProperty(openXmlPropertyName);
     if (valProperty != null)
     {
+      if (openXmlPropertyName == "VerticalMerge")
+      {
+        if (openXmlElement.OuterXml.Contains("restart"))
+          Debug.Assert(true);
+      }
+
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
       {
-
-
         field = GetValue(ref field, valValue);
         return field;
       }

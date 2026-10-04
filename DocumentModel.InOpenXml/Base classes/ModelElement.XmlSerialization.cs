@@ -299,6 +299,8 @@ public partial class ModelElement : IXmlSerializableObject
         var value = property.GetValue(this);
         if (value != null)
         {
+          if (property.Name == "VerticalMerge")
+            Debug.Assert(true);
           var valueType = value.GetType();
 
           TypeToStringConverter.RegisterType(valueType);
