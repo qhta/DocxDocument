@@ -178,11 +178,10 @@ public static class SimpleValueConverter
   /// true. If the conversion fails, the result parameter will contain the original value.</remarks>
   /// <param name="value">The value to convert. May be null.</param>
   /// <param name="targetType">The type to which to attempt to convert the value. Cannot be null.</param>
-  /// <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
   /// <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if the
   /// conversion failed.</param>
   /// <returns>true if the value was successfully converted to the target type; otherwise, false.</returns>
-  public static bool TryConvertTo(object? value, Type targetType, string? openXmlDefaultValue, out object? result)
+  public static bool TryConvertTo(object? value, Type targetType, out object? result)
   {
     result = value;
     if (value == null)
@@ -191,7 +190,7 @@ public static class SimpleValueConverter
     var sourceType = value.GetType();
     if (sourceType == targetType)
       return true;
-    if (ConverterBase.TryConvertTo(value, targetType, openXmlDefaultValue, ConversionToMap, out result))
+    if (ConverterBase.TryConvertTo(value, targetType, ConversionToMap, out result))
       return true;
 
     if (BaseTypeMappings.TryGetValue(sourceType, out var newTargetType))
@@ -200,7 +199,7 @@ public static class SimpleValueConverter
       {
         value = newValue;
         targetType = newTargetType;
-        if (ConverterBase.TryConvertTo(value, targetType, openXmlDefaultValue, ConversionToMap, out result))
+        if (ConverterBase.TryConvertTo(value, targetType, ConversionToMap, out result))
           return true;
       }
     }

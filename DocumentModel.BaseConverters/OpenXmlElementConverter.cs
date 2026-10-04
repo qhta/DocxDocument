@@ -11,10 +11,9 @@ public static class OpenXmlElementConverter
   /// </summary>
   /// <param name="modelValue">The model modelValue to convert.</param>
   /// <param name="openXmlType">The target Open XML element type.</param>
-  /// <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
   /// <returns>The converted Open XML element instance.</returns>
   /// <exception cref="NotSupportedException">Thrown if the conversion is not supported for the specified type.</exception>
-  public static object? ConvertTo(object? modelValue, Type openXmlType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(object? modelValue, Type openXmlType)
   {
     if (modelValue == null)
       return null;
@@ -37,7 +36,7 @@ public static class OpenXmlElementConverter
       return null;
     }
 
-    if (SimpleValueConverter.TryConvertTo(modelValue, openXmlType, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelValue, openXmlType, out var result))
     {
       return result;
     }

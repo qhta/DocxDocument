@@ -855,9 +855,8 @@ public static partial class EnumTypeConverter
   /// </summary>
   /// <param name="value">The Enum value to convert.</param>
   /// <param name="openXmlType">The target OpenXmlValues type for the created EnumValue instance. Must be of OpenXml EnumValue type.</param>
-  /// <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
   /// <returns>A new EnumValue, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Enum? value, Type openXmlType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Enum? value, Type openXmlType)
   {
     if (value == null) return null;
 
@@ -880,20 +879,8 @@ public static partial class EnumTypeConverter
       targetValue = EnumTypeConverter.ConvertToString(value)?.ToLowerFirst();
     else
       targetValue = Int32Converter.ConvertTo(Convert.ToInt32(value), valueProp.PropertyType);
-    if (openXmlDefaultValue!=null)
-    {
-      Debug.WriteLine($"OpenXml default value: {openXmlDefaultValue}, target value: {targetValue}");
-      if (!value.ToString().Equals(openXmlDefaultValue))
-      {
-        valueProp.SetValue(targetInstance, targetValue);
-        valProp.SetValue(result, targetInstance);
-      }
-    }
-    else
-    {
-      valueProp.SetValue(targetInstance, targetValue);
-      valProp.SetValue(result, targetInstance);
-    }    
+    valueProp.SetValue(targetInstance, targetValue);
+    valProp.SetValue(result, targetInstance);
     return result;
   }
 
@@ -968,12 +955,11 @@ public static partial class EnumTypeConverter
   /// </summary>
   /// <param name="value">The Enum value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue"></param>
   /// <param name="result">The converted value, or null if the conversion failed.</param>
   /// <returns>True if the conversion was successful; otherwise, false.</returns>
-  public static bool TryConvertTo(object? value, Type targetType, string? openXmlDefaultValue, out object? result)
+  public static bool TryConvertTo(object? value, Type targetType, out object? result)
   {
-    return ConverterBase.TryConvertTo(value, targetType, openXmlDefaultValue, ConversionToMap, out result);
+    return ConverterBase.TryConvertTo(value, targetType, ConversionToMap, out result);
   }
 
   /// <summary>

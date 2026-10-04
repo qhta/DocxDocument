@@ -17,7 +17,7 @@ public record ConversionMethodInfo(Type TargetType, string ConvertFromMethod, st
 /// registered and resolved dynamically, such as in serialization frameworks or custom mapping utilities. The Append
 /// method allows merging conversion mappings from another ConversionToMap instance, facilitating
 /// extensibility.</remarks>
-public class ConversionToMap : Dictionary<(Type ISource, Type Target), Func<object, Type, string?, object?>>
+public class ConversionToMap : Dictionary<(Type ISource, Type Target), Func<object, Type, object?>>
 {
   /// <summary>
   /// Appends map from other source.
@@ -124,13 +124,16 @@ public static class ConverterBase
               {
                 return fromMethod.InvokeDiag(null, [value])!;
               }
-              Debug.Assert(parameters.Length == 2);
-              return fromMethod.InvokeDiag(null, [value, targetType])!;
+              if (parameters.Length == 2)
+              {
+                return fromMethod.InvokeDiag(null, [value, targetType])!;
+              }
+              throw new InvalidOperationException($"Invalid number of parameters for method {fromMethod.Name}");
             };
           }
           if (toMethod != null)
           {
-            conversionToMap[(modelType, item.TargetType)] = (value, targetType, openXmlDefaultValue) =>
+            conversionToMap[(modelType, item.TargetType)] = (value, targetType) =>
             {
               var parameters = toMethod.GetParameters();
               if (parameters.Length == 1)
@@ -140,10 +143,6 @@ public static class ConverterBase
               if (parameters.Length == 2)
               {
                 return toMethod.InvokeDiag(null, [value, targetType])!;
-              }
-              if (parameters.Length == 3)
-              {
-                return toMethod.InvokeDiag(null, [value, targetType, openXmlDefaultValue])!;
               }
               throw new InvalidOperationException($"Invalid number of parameters for method {toMethod.Name}");
             };
@@ -173,7 +172,7 @@ public static class ConverterBase
     if (value == null) return null;
 
     var sourceType = value.GetType();
-    if (TryConvertTo(value, targetType, null, conversionToMap, out var result))
+    if (TryConvertTo(value, targetType, conversionToMap, out var result))
       return result;
 
     throw new NotSupportedException(
@@ -189,12 +188,11 @@ public static class ConverterBase
   /// is undefined.</remarks>
   /// <param name="value">The value to convert. Can be null.</param>
   /// <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-  /// <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
   /// <param name="conversionToMap">A map of source and target type pairs to conversion functions used to perform custom conversions.</param>
   /// <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
   /// was null or no conversion was necessary. This parameter is passed uninitialized.</param>
   /// <returns>true if the value was successfully converted to the target type or was already of the target type; otherwise, false.</returns>
-  public static bool TryConvertTo(object? value, Type targetType, string? openXmlDefaultValue, ConversionToMap conversionToMap, out object? result)
+  public static bool TryConvertTo(object? value, Type targetType, ConversionToMap conversionToMap, out object? result)
   {
     result = value;
     if (value == null) return true;
@@ -218,7 +216,7 @@ public static class ConverterBase
           (sourceSearchType != sourceType) &&
           conversionToMap.TryGetValue((sourceType, targetSubType), out conversionFunc))
       {
-        result = conversionFunc(value, targetType, openXmlDefaultValue);
+        result = conversionFunc(value, targetType);
         return true;
       }
       targetSubType = targetSubType.BaseType;
@@ -237,7 +235,7 @@ public static class ConverterBase
     {
       var valProp = targetType.GetValProperty();
       if (valProp != null)
-        if (TryConvertTo(value, valProp.PropertyType, openXmlDefaultValue, conversionToMap, out object? valValue))
+        if (TryConvertTo(value, valProp.PropertyType, conversionToMap, out object? valValue))
         {
           var targetInstance = Activator.CreateInstance(targetType);
           valProp.SetValue(targetInstance, valValue);

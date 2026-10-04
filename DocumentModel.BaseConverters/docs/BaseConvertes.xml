@@ -974,7 +974,7 @@
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.NotSupportedException">Thrown when the conversion is not supported.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryConvertTo(System.Object,System.Type,System.String,DocumentModel.OpenXml.ConversionToMap,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.ConverterBase.TryConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.Object@)">
             <summary>
             Attempts to convert the specified value to the given target type using the provided conversion map.
             </summary>
@@ -984,7 +984,6 @@
             is undefined.</remarks>
             <param name="value">The value to convert. Can be null.</param>
             <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
             <param name="conversionToMap">A map of source and target type pairs to conversion functions used to perform custom conversions.</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
             was null or no conversion was necessary. This parameter is passed uninitialized.</param>
@@ -2207,13 +2206,12 @@
             <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
             <returns>The Enum value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToOpenXmlLeafElement(System.Enum,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToOpenXmlLeafElement(System.Enum,System.Type)">
             <summary>
             Creates an OpenXmlLeafElement from an Enum value.
             </summary>
             <param name="value">The Enum value to convert.</param>
             <param name="openXmlType">The target OpenXmlValues type for the created EnumValue instance. Must be of OpenXml EnumValue type.</param>
-            <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
             <returns>A new EnumValue, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromOpenXmlEnumValueToString(DocumentFormat.OpenXml.OpenXmlSimpleType)">
@@ -2231,13 +2229,12 @@
             <param name="openXmlType">The target OpenXmlValues type for the created EnumValue instance. Must be of OpenXml EnumValue type.</param>
             <returns>A new EnumValue, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.TryConvertTo(System.Object,System.Type,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.TryConvertTo(System.Object,System.Type,System.Object@)">
             <summary>
             Attempts to convert an Enum value to the specified target type using standard type conversion, returning a boolean to indicate success or failure.
             </summary>
             <param name="value">The Enum value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue"></param>
             <param name="result">The converted value, or null if the conversion failed.</param>
             <returns>True if the conversion was successful; otherwise, false.</returns>
         </member>
@@ -4763,13 +4760,12 @@
             Provides conversion methods between model objects and Open XML element types.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlElementConverter.ConvertTo(System.Object,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlElementConverter.ConvertTo(System.Object,System.Type)">
             <summary>
             Converts a model modelValue to an Open XML element of the specified type.
             </summary>
             <param name="modelValue">The model modelValue to convert.</param>
             <param name="openXmlType">The target Open XML element type.</param>
-            <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
             <returns>The converted Open XML element instance.</returns>
             <exception cref="T:System.NotSupportedException">Thrown if the conversion is not supported for the specified type.</exception>
         </member>
@@ -4802,23 +4798,21 @@
             Represents a collection of delegates to convert a type to OpenXml.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertTo``2(``0,System.String)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertTo``2(``0)">
             <summary>
             Generic version of ConvertTo that converts a model object to an Open XML element of the specified type.
             </summary>
             <typeparam name="ModelElementType"></typeparam>
             <typeparam name="OpenXmlElementType"></typeparam>
             <param name="modelObject"></param>
-            <param name="openXmlDefaultValue">The default value for the Open XML property which is not emitted.</param>
             <returns>The created OpenXml element or value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertTo(System.Object,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertTo(System.Object,System.Type)">
             <summary>
             Converts a model object to an Open XML element of the specified type.
             </summary>
             <param name="modelObject">The model object to convert.</param>
             <param name="openXmlPropertyType">The target Open XML property type.</param>
-            <param name="openXmlDefaultValue">The default value for the Open XML property which is not emitted.</param>
             <remarks>This method creates a new instance of the specified Open XML type and populates it with data from the model object.</remarks>
             <returns>The created Open XML element or value, or null if the input is null.</returns>
         </member>
@@ -6137,7 +6131,7 @@
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion cannot be performed.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.SimpleValueConverter.TryConvertTo(System.Object,System.Type,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.SimpleValueConverter.TryConvertTo(System.Object,System.Type,System.Object@)">
             <summary>
             Attempts to convert the specified value to the given target type and returns a value that indicates whether the
             conversion succeeded.
@@ -6146,7 +6140,6 @@
             true. If the conversion fails, the result parameter will contain the original value.</remarks>
             <param name="value">The value to convert. May be null.</param>
             <param name="targetType">The type to which to attempt to convert the value. Cannot be null.</param>
-            <param name="openXmlDefaultValue">The default value for OpenXml property which is not emitted.</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if the
             conversion failed.</param>
             <returns>true if the value was successfully converted to the target type; otherwise, false.</returns>
