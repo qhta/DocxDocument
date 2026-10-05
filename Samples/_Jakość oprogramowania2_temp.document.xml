@@ -286267,20 +286267,6 @@
           <w:trHeight w:val="20" />
           <w:cantSplit w:val="on" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblCellMar>
-            <w:left w:w="28" w:type="dxa" />
-            <w:right w:w="28" w:type="dxa" />
-          </w:tblCellMar>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="4045" w:type="dxa" />
@@ -286375,20 +286361,6 @@
           <w:trHeight w:val="20" />
           <w:cantSplit w:val="on" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblCellMar>
-            <w:left w:w="28" w:type="dxa" />
-            <w:right w:w="28" w:type="dxa" />
-          </w:tblCellMar>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1142" w:type="dxa" />
@@ -286567,20 +286539,6 @@
           <w:trHeight w:val="20" />
           <w:cantSplit w:val="on" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblCellMar>
-            <w:left w:w="28" w:type="dxa" />
-            <w:right w:w="28" w:type="dxa" />
-          </w:tblCellMar>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1142" w:type="dxa" />
@@ -286745,20 +286703,6 @@
           <w:trHeight w:val="20" />
           <w:cantSplit w:val="on" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblCellMar>
-            <w:left w:w="28" w:type="dxa" />
-            <w:right w:w="28" w:type="dxa" />
-          </w:tblCellMar>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1142" w:type="dxa" />
@@ -286923,20 +286867,6 @@
           <w:trHeight w:val="20" />
           <w:cantSplit w:val="on" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblCellMar>
-            <w:left w:w="28" w:type="dxa" />
-            <w:right w:w="28" w:type="dxa" />
-          </w:tblCellMar>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1142" w:type="dxa" />
@@ -287101,20 +287031,6 @@
           <w:trHeight w:val="20" />
           <w:cantSplit w:val="on" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblCellMar>
-            <w:left w:w="28" w:type="dxa" />
-            <w:right w:w="28" w:type="dxa" />
-          </w:tblCellMar>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1142" w:type="dxa" />
@@ -287781,16 +287697,6 @@
         <w:trPr>
           <w:trHeight w:val="20" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="4209" w:type="dxa" />
@@ -287870,16 +287776,6 @@
         <w:trPr>
           <w:trHeight w:val="20" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1477" w:type="dxa" />
@@ -288036,16 +287932,6 @@
         <w:trPr>
           <w:trHeight w:val="20" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1477" w:type="dxa" />
@@ -288191,16 +288077,6 @@
         <w:trPr>
           <w:trHeight w:val="20" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1477" w:type="dxa" />
@@ -288334,16 +288210,6 @@
         <w:trPr>
           <w:trHeight w:val="20" />
         </w:trPr>
-        <w:tblPrEx>
-          <w:tblBorders>
-            <w:top w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:left w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:right w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideH w:val="single" w:color="auto" w:sz="4" w:space="0" />
-            <w:insideV w:val="single" w:color="auto" w:sz="4" w:space="0" />
-          </w:tblBorders>
-        </w:tblPrEx>
         <w:tc>
           <w:tcPr>
             <w:tcW w:w="1477" w:type="dxa" />

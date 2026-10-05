@@ -200093,17 +200093,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
-    <w:TablePropertyExceptions>
-      <defaultTableCellMargin leftMargin="28" rightMargin="28" />
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="4045" gridSpan="7">
         <tableCellBorders>
@@ -200157,17 +200146,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
-    <w:TablePropertyExceptions>
-      <defaultTableCellMargin leftMargin="28" rightMargin="28" />
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1142" gridSpan="2" hideMark="true">
         <tableCellBorders>
@@ -200267,17 +200245,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
-    <w:TablePropertyExceptions>
-      <defaultTableCellMargin leftMargin="28" rightMargin="28" />
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1142" gridSpan="2" hideMark="true" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="000000" backgroundColor="D9D9D9" />
@@ -200360,17 +200327,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
-    <w:TablePropertyExceptions>
-      <defaultTableCellMargin leftMargin="28" rightMargin="28" />
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1142" gridSpan="2" hideMark="true" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="000000" backgroundColor="D9D9D9" />
@@ -200453,17 +200409,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
-    <w:TablePropertyExceptions>
-      <defaultTableCellMargin leftMargin="28" rightMargin="28" />
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1142" gridSpan="2" hideMark="true" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="000000" backgroundColor="D9D9D9" />
@@ -200546,17 +200491,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
-    <w:TablePropertyExceptions>
-      <defaultTableCellMargin leftMargin="28" rightMargin="28" />
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1142" gridSpan="2" hideMark="true" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="000000" backgroundColor="D9D9D9" />
@@ -200916,16 +200850,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" />
-    <w:TablePropertyExceptions>
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="4209" gridSpan="4">
         <tableCellBorders>
@@ -200973,16 +200897,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" />
-    <w:TablePropertyExceptions>
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1477" hideMark="true">
         <tableCellBorders>
@@ -201076,16 +200990,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" />
-    <w:TablePropertyExceptions>
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1477" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
@@ -201166,16 +201070,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" />
-    <w:TablePropertyExceptions>
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1477" hideMark="true" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="000000" backgroundColor="D9D9D9" />
@@ -201243,16 +201137,6 @@
       </tableBorders>
     </tablePropertyExceptions>
     <tableRowProperties rowHeight="1pt" />
-    <w:TablePropertyExceptions>
-      <tableBorders>
-        <topBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <leftBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <bottomBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <rightBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideHorizontalBorder type="Single" color="auto" width="0.2pt" space="0" />
-        <insideVerticalBorder type="Single" color="auto" width="0.2pt" space="0" />
-      </tableBorders>
-    </w:TablePropertyExceptions>
     <w:TableCell>
       <tableCellProperties tableCellWidth="1477" hideMark="true" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="000000" backgroundColor="D9D9D9" />

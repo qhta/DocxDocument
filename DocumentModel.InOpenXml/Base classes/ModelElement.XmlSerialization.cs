@@ -179,6 +179,9 @@ public partial class ModelElement : IXmlSerializableObject
       if (elementType == null)
         throw new ApplicationException(
           $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
+
+      if (elementType.Name=="TablePropertyExceptions")
+        Debug.Assert(true);
       if (!AcceptsXmlItem(elementType))
       {
         reader.Skip();
