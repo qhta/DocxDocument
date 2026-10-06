@@ -3,7 +3,7 @@ namespace DocumentModel.InOpenXml.Test
   /// <summary>
   /// Comprehensive test for Styles BaseSectionProperties.
   /// </summary>
-  public class BaseSectionPropertiesTest : _AbstractModelTestClass<BaseSectionProperties>
+  public class SectionPropertiesTest : _AbstractModelTestClass<SectionProperties>
   {
     /// <summary>
     /// Paragraphs all Styles BaseSectionProperties tests.
@@ -18,7 +18,7 @@ namespace DocumentModel.InOpenXml.Test
     /// Creates a sample Styles object with BaseSectionProperties.
     /// </summary>
     /// <returns>A populated Styles object.</returns>
-    protected override BaseSectionProperties CreateSampleData()
+    protected override SectionProperties CreateSampleData()
     {
       return CreateBaseSectionProperties(false);
     }
@@ -29,9 +29,9 @@ namespace DocumentModel.InOpenXml.Test
     /// </summary>
     /// <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
     /// <returns>A populated BaseSectionProperties object.</returns>
-    private BaseSectionProperties CreateBaseSectionProperties(bool isUpdated = false)
+    private SectionProperties CreateBaseSectionProperties(bool isUpdated = false)
     {
-      return new BaseSectionProperties
+      return new SectionProperties
       {
         RsidRPr = isUpdated ? new HexInt(0x1001) : new HexInt(0x0001),
         RsidDel = isUpdated ? new HexInt(0x1002) : new HexInt(0x0002),

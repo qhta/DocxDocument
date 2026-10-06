@@ -294,11 +294,11 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   private PrinterSettingsReference? _PrinterSettingsReference;
 }
 
-/// <summary>
-/// Concrete class of <see cref = "BaseSectionProperties{T}"/> representing the section properties for a section in a Wordprocessing document.
-/// </summary>
-[DataContract]
-[XmlRoot("BaseSectionProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseSectionProperties : BaseSectionProperties<DXW.SectionProperties>
-{
-}
+///// <summary>
+///// Concrete class of <see cref = "BaseSectionProperties{T}"/> representing the section properties for a section in a Wordprocessing document.
+///// </summary>
+//[DataContract]
+//[XmlRoot("BaseSectionProperties", Namespace = "DocumentModel.Wordprocessing")]
+//public class BaseSectionProperties : BaseSectionProperties<DXW.SectionProperties>
+//{
+//}

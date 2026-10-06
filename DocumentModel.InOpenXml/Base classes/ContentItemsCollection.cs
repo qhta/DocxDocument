@@ -44,6 +44,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   {
     try
     {
+      if (item.GetType().Name.EndsWith("SectionProperties"))
+        return true;
       if (item.GetType().Name.EndsWith("Properties"))
         return false;
       if (item.GetType().Name.EndsWith("ExtensionList"))

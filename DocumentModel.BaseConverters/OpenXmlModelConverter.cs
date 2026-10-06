@@ -951,20 +951,8 @@ public static partial class OpenXmlModelConverter
     if (openXmlProperty is not null)
     {
       var openXmlValue = openXmlProperty.GetValue(openXmlObject);
-      //if (openXmlValue == null && modelProperty.OpenXmlDefaultValue!=null)
-      //{
-      //  openXmlValue = GetOpenXmlDefaultValue(openXmlProperty, modelProperty.OpenXmlDefaultValue);
-      //}
       if (openXmlValue != null)
       {
-        if (modelProperty.Name == "VerticalMerge")
-        {
-          Debug.WriteLine($"VerticalMerge: {(openXmlValue as DX.OpenXmlElement)?.OuterXml}");
-          if (!(openXmlValue as DX.OpenXmlElement)?.OuterXml.Contains("val") == true)
-          {
-            Debug.Assert(true);
-          }
-        }
         var modelPropertyType = modelProperty.PropertyType.GetNotNullableType();
 
         if (modelPropertyType.IsSimpleValueType())

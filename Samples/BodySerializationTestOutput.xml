@@ -277231,7 +277231,7 @@
 </w:Paragraph>
 <w:Table>
   <tableProperties tableStyle="TableGrid" tableWidth="8218" tableIndentation="704">
-    <tableLook val="A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="false" />
+    <tableLook val="00A0" firstRow="true" lastRow="false" firstColumn="true" lastColumn="false" noHorizontalBand="false" noVerticalBand="false" />
   </tableProperties>
   <tableGrid>
     <w:GridColumn width="30.5pt" />
@@ -318478,7 +318478,7 @@
                         <dp:Picture>
                           <nonVisualPictureProperties>
                             <nonVisualDrawingProperties id="14900" name="Grafika 14900" />
-                            <nonVisualPictureDrawingProperties>
+                            <nonVisualPictureDrawingProperties preferRelativeResize="false">
                               <pictureLocks noChangeAspect="true" />
                             </nonVisualPictureDrawingProperties>
                           </nonVisualPictureProperties>
@@ -318667,7 +318667,7 @@
                         <dp:Picture>
                           <nonVisualPictureProperties>
                             <nonVisualDrawingProperties id="15341" name="Grafika 15341" />
-                            <nonVisualPictureDrawingProperties>
+                            <nonVisualPictureDrawingProperties preferRelativeResize="false">
                               <pictureLocks noChangeAspect="true" />
                             </nonVisualPictureDrawingProperties>
                           </nonVisualPictureProperties>
@@ -343576,4 +343576,12 @@
 <w:Paragraph paragraphId="1A6284FC" textId="13621646" rsidParagraphAddition="008666FE" rsidParagraphProperties="008A6CA4" rsidRunAdditionDefault="008666FE" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
+<w:SectionProperties rsidRPr="00001019" rsidR="008666FE" rsidSect="008B4431">
+  <headerReferences />
+  <footerReferences />
+  <pageSize width="595.3pt" height="841.9pt" />
+  <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
+  <columns space="35.4pt" />
+  <docGrid linePitch="16.3pt" />
+</w:SectionProperties>
 </w:Body>

@@ -123,59 +123,6 @@
             <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
             <returns>A populated BaseRUnProperties object.</returns>
         </member>
-        <member name="T:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest">
-            <summary>
-            Comprehensive test for Styles BaseSectionProperties.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.Run(System.Boolean)">
-            <summary>
-            Paragraphs all Styles BaseSectionProperties tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.CreateSampleData">
-            <summary>
-            Creates a sample Styles object with BaseSectionProperties.
-            </summary>
-            <returns>A populated Styles object.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.CreateBaseSectionProperties(System.Boolean)">
-            <summary>
-            Creates a sample BaseSectionProperties object with test data for all properties,
-            optionally with updated values for update scenarios.
-            </summary>
-            <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
-            <returns>A populated BaseSectionProperties object.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.SerializeToXml(DocumentModel.Wordprocessing.Styles)">
-            <summary>
-            Serializes a Styles object to an XML string.
-            </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized XML string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.DeserializeFromXml(System.String)">
-            <summary>
-            Deserializes a Styles object from an XML string.
-            </summary>
-            <param name="xml">The XML string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.SerializeToJson(DocumentModel.Wordprocessing.Styles)">
-            <summary>
-            Serializes a Styles object to a JSON string.
-            </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized JSON string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.DeserializeFromJson(System.String)">
-            <summary>
-            Deserializes a Styles object from a JSON string.
-            </summary>
-            <param name="json">The JSON string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-        </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseTableCellPropertiesTest">
             <summary>
             Comprehensive test for BaseTableCellProperties.
@@ -1244,6 +1191,59 @@
             <param name="type">Closed generic abstract color type to override.</param>
             <param name="xmlTypeName">Unique XML type name.</param>
             <param name="xmlNamespace">XML namespace for the type.</param>
+        </member>
+        <member name="T:DocumentModel.InOpenXml.Test.SectionPropertiesTest">
+            <summary>
+            Comprehensive test for Styles BaseSectionProperties.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.Run(System.Boolean)">
+            <summary>
+            Paragraphs all Styles BaseSectionProperties tests.
+            </summary>
+            <returns>True if all tests pass; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.CreateSampleData">
+            <summary>
+            Creates a sample Styles object with BaseSectionProperties.
+            </summary>
+            <returns>A populated Styles object.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.CreateBaseSectionProperties(System.Boolean)">
+            <summary>
+            Creates a sample BaseSectionProperties object with test data for all properties,
+            optionally with updated values for update scenarios.
+            </summary>
+            <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
+            <returns>A populated BaseSectionProperties object.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.SerializeToXml(DocumentModel.Wordprocessing.Styles)">
+            <summary>
+            Serializes a Styles object to an XML string.
+            </summary>
+            <param name="props">The Styles object to serialize.</param>
+            <returns>The serialized XML string.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.DeserializeFromXml(System.String)">
+            <summary>
+            Deserializes a Styles object from an XML string.
+            </summary>
+            <param name="xml">The XML string to deserialize.</param>
+            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.SerializeToJson(DocumentModel.Wordprocessing.Styles)">
+            <summary>
+            Serializes a Styles object to a JSON string.
+            </summary>
+            <param name="props">The Styles object to serialize.</param>
+            <returns>The serialized JSON string.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.DeserializeFromJson(System.String)">
+            <summary>
+            Deserializes a Styles object from a JSON string.
+            </summary>
+            <param name="json">The JSON string to deserialize.</param>
+            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.StatisticPropertiesTest">
             <summary>

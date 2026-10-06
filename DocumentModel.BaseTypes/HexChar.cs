@@ -577,9 +577,9 @@ public readonly partial struct HexChar : IConvertible, IEquatable<HexChar>
   /// </remarks>
   public override string ToString()
   {
-    if (value > 255)
+    //if (value > 255)
       return value.ToString("X4");
-    return value.ToString("X2");
+    //return value.ToString("X2");
   }
 
   /// <summary>

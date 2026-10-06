@@ -15,6 +15,17 @@
 [ChildOf(typeof(NonVisualPictureProperties))]
 public partial class NonVisualPictureDrawingProperties : NonVisualDrawingProperties<DXDP.NonVisualPictureDrawingProperties>
 {
+  /// <summary>
+  /// Specifies whether the picture should be resized relative to its original dimensions or not.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXDP.NonVisualPictureDrawingProperties.PreferRelativeResize))]
+  public bool? PreferRelativeResize
+  {
+    get => GetProperty(ref _PreferRelativeResize);
+    set => SetProperty(ref _PreferRelativeResize, value);
+  }
+  private bool? _PreferRelativeResize;
 
   /// <summary>
   ///   PictureLocks.

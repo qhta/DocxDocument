@@ -395713,7 +395713,7 @@
         <w:tblStyle w:val="TableGrid" />
         <w:tblW w:w="8218" w:type="dxa" />
         <w:tblInd w:w="704" w:type="dxa" />
-        <w:tblLook w:val="A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="0" />
+        <w:tblLook w:val="00A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="0" />
       </w:tblPr>
       <w:tblGrid>
         <w:gridCol w:w="610" />
@@ -444744,7 +444744,7 @@
                             <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
                               <pic:nvPicPr>
                                 <pic:cNvPr id="14900" name="Grafika 14900" />
-                                <pic:cNvPicPr>
+                                <pic:cNvPicPr preferRelativeResize="0">
                                   <a:picLocks noChangeAspect="1" />
                                 </pic:cNvPicPr>
                               </pic:nvPicPr>
@@ -444916,7 +444916,7 @@
                             <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
                               <pic:nvPicPr>
                                 <pic:cNvPr id="15341" name="Grafika 15341" />
-                                <pic:cNvPicPr>
+                                <pic:cNvPicPr preferRelativeResize="0">
                                   <a:picLocks noChangeAspect="1" />
                                 </pic:cNvPicPr>
                               </pic:nvPicPr>
@@ -480071,5 +480071,11 @@
         <w:pStyle w:val="NormalIndent" />
       </w:pPr>
     </w:p>
+    <w:sectPr w:rsidRPr="00001019" w:rsidR="008666FE" w:rsidSect="008B4431">
+      <w:pgSz w:w="11906" w:h="16838" />
+      <w:pgMar w:top="1417" w:right="1417" w:bottom="1417" w:left="1417" w:header="708" w:footer="680" w:gutter="0" />
+      <w:cols w:space="708" />
+      <w:docGrid w:linePitch="326" />
+    </w:sectPr>
   </w:body>
 </w:document>
