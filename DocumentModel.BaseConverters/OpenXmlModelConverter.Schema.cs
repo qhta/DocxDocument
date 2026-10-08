@@ -11,22 +11,32 @@ public static partial class OpenXmlModelConverter
   /// <param name="parentElement"></param>
   /// <param name="child"></param>
   /// <returns></returns>
-  public static bool AddChild(this DX.OpenXmlElement parentElement, DX.OpenXmlElement child)
+  public static bool AddMultipleChild(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child)
   {
-    if (parentElement == null)
-      throw new ArgumentNullException(nameof(parentElement));
-    if (child == null)
-      throw new ArgumentNullException(nameof(child));
+    var lastReference = parentElement.ChildElements
+      .LastOrDefault(item => item is DXW.HeaderReference || item is DXW.FooterReference);
 
-
-    if (child.Parent != parentElement)
+    if (lastReference != null)
     {
-      if (child.Parent!=null)
-        child.Remove();
-      parentElement.AppendChild(child);
+      parentElement.InsertAfter(child, lastReference);
+      return true;
     }
-    return true;
-  }
+    //else
+    //{
+      //var firstNonReference = sectionProperties.ChildElements
+      //  .FirstOrDefault(item => item is not DXW.HeaderReference && item is not DXW.FooterReference);
+
+      //if (firstNonReference != null)
+      //  sectionProperties.InsertBefore(child, firstNonReference);
+      //else
+      //  sectionProperties.AppendChild(child);
+      //  }
+
+      //  return true;
+      //}
+
+      return parentElement.AddChild(child);
+    }
 
   /// <summary>
   /// Adds a child element to the specified parent element, inserting it in the order defined by the schema for the parent element.
@@ -39,39 +49,34 @@ public static partial class OpenXmlModelConverter
   /// <param name="child">The child OpenXmlElement to add to the parent. This parameter cannot be null.</param>
   /// <exception cref="ArgumentNullException">Thrown when either the parentElement or child parameter is null.</exception>
   /// <returns>true if the child element was successfully added; otherwise, false.</returns>
-  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlElement parentElement, DX.OpenXmlElement child)
+  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child)
   {
+    //bool ok;
     if (parentElement == null)
       throw new ArgumentNullException(nameof(parentElement));
     if (child == null)
       throw new ArgumentNullException(nameof(child));
+    if (child.LocalName == "tblLook")
+      Debug.Assert(true);
+    if (child.LocalName == "tblCellMar")
+      Debug.Assert(true);
+    //if (parentElement is DXW.SectionProperties sectionProperties &&
+    //    (child is DXW.FooterReference || child is DXW.HeaderReference))
+    //  Debug.Assert(true);
+    //  ok = parentElement.AddMultipleChild(child);
+    //else
+    //  ok = parentElement.AddChild(child);
 
-    var childOrder = WordprocessingSchema.GetChildOrder(parentElement);
-    if (childOrder.Count == 0)
+    var childrenOrder = WordprocessingSchema.GetChildrenOrder(parentElement);
+    if (childrenOrder.Count == 0)
     {
       if (child.Parent != null)
         child.Remove();
       parentElement.AppendChild(child);
       return true;
     }
-    // this code creates a new child element with the normalized namespace if the child element's namespace does not match the normalized namespace defined by the Wordprocessing schema.
-    // This causes the original child element is NOT added to the parent element, but instead a new child is added.
-    //var legacyNamespace = child.NamespaceUri;
-    //var modernNamespace = WordprocessingSchema.NormalizeNamespace(legacyNamespace);
-    //if (!StringComparer.Ordinal.Equals(child.NamespaceUri, modernNamespace))
-    //{
-    //  var updatedOuterXml = child.OuterXml.Replace(
-    //    legacyNamespace,
-    //    modernNamespace);
 
-
-    //  var partContainer = (parentElement.GetRootElement() as DX.OpenXmlPartRootElement)?.OpenXmlPart; // OpenXmlPartContainer
-    //  if (partContainer == null)
-    //    throw new InvalidOperationException("parentElement is not attached to an OpenXmlPart.");
-    //  child = DX.OpenXmlUnknownElementExtensions.CreateUnknownElement(partContainer, updatedOuterXml);
-    //}
-
-    var childIndex = WordprocessingSchema.GetChildOrderIndex(childOrder, child);
+    var childIndex = WordprocessingSchema.GetChildOrderIndex(childrenOrder, child);
     if (childIndex == WordprocessingSchema.UnknownOrder)
     {
       if (child.Parent != null)
@@ -84,7 +89,7 @@ public static partial class OpenXmlModelConverter
     DX.OpenXmlElement? insertAfter = null;
     foreach (DX.OpenXmlElement existing in parentElement.ChildElements)
     {
-      var existingIndex = WordprocessingSchema.GetChildOrderIndex(childOrder, existing);
+      var existingIndex = WordprocessingSchema.GetChildOrderIndex(childrenOrder, existing);
       if (existingIndex == WordprocessingSchema.UnknownOrder)
         continue;
 
@@ -108,6 +113,8 @@ public static partial class OpenXmlModelConverter
     else
       parentElement.AppendChild(child);
     return true;
+
+    //return ok;
   }
 
   /// <summary>
@@ -122,9 +129,9 @@ public static partial class OpenXmlModelConverter
     public static readonly Lazy<SchemaInfo?> Schema = new(LoadSchema);
 
     /// <summary>
-    /// Cache for child-order entries. A key of the entry is prefixed local name of Schema element.
+    /// SchemaElementCache for child-order entries. A key of the entry is prefixed local name of Schema element.
     /// </summary>
-    public static readonly ConcurrentDictionary<string, IReadOnlyList<ChildOrderEntry>> Cache =
+    public static readonly ConcurrentDictionary<string, IReadOnlyList<ChildOrderEntry>> SchemaElementCache =
       new(StringComparer.Ordinal);
 
     /// <summary>
@@ -140,7 +147,7 @@ public static partial class OpenXmlModelConverter
     /// </summary>
     /// <param name="element">The OpenXml element used to resolve its child order.</param>
     /// <returns>The ordered list of child entries for the element, or an empty list when unavailable.</returns>
-    public static IReadOnlyList<ChildOrderEntry> GetChildOrder(DX.OpenXmlElement element)
+    public static IReadOnlyList<ChildOrderEntry> GetChildrenOrder(DX.OpenXmlCompositeElement element)
     {
       var schema = Schema.Value;
       if (schema == null)
@@ -150,7 +157,7 @@ public static partial class OpenXmlModelConverter
       if (key == null || qualifiedName == null)
         return Array.Empty<ChildOrderEntry>();
 
-      return Cache.GetOrAdd(key, _ => schema.BuildChildOrder(qualifiedName));
+      return SchemaElementCache.GetOrAdd(key, _ => schema.BuildChildOrder(qualifiedName));
     }
 
     /// <summary>
@@ -199,34 +206,47 @@ public static partial class OpenXmlModelConverter
         schemaSet.Add(null, path);
         schemaSet.Compile();
         var comparer = new QualifiedNameComparer();
+        var types = new Dictionary<XmlQualifiedName, XmlSchemaComplexType>(comparer);
         var elements = new Dictionary<XmlQualifiedName, XmlSchemaElement>(comparer);
         var groups = new Dictionary<XmlQualifiedName, XmlSchemaGroup>(comparer);
         foreach (XmlSchema schema in schemaSet.Schemas())
         {
-          foreach (DictionaryEntry entry in schema.Elements)
+          foreach (var entry in schema.Items)
           {
-            if (entry.Value is XmlSchemaElement element)
+            if (entry is XmlSchemaElement element)
             {
+              Debug.WriteLine($"$SchemaEntry: {entry} {element.Name}");
               var qName = element.QualifiedName;
               if (qName.IsEmpty && !string.IsNullOrEmpty(element.Name))
                 qName = new XmlQualifiedName(element.Name, schema.TargetNamespace ?? string.Empty);
               qName = NormalizeQualifiedName(qName);
               elements[qName] = element;
             }
-          }
-          foreach (DictionaryEntry entry in schema.Groups)
-          {
-            if (entry.Value is XmlSchemaGroup group)
+            else
+            if (entry is XmlSchemaGroup group)
             {
+              Debug.WriteLine($"$SchemaEntry: {entry} {group.Name}");
               var qName = group.QualifiedName;
               if (qName.IsEmpty && !string.IsNullOrEmpty(group.Name))
                 qName = new XmlQualifiedName(group.Name, schema.TargetNamespace ?? string.Empty);
               qName = NormalizeQualifiedName(qName);
               groups[qName] = group;
             }
+            else
+            if (entry is XmlSchemaComplexType schemaType)
+            {
+              Debug.WriteLine($"$SchemaEntry: {entry} {schemaType.Name}");
+              var qName = schemaType.QualifiedName;
+              if (qName.IsEmpty && !string.IsNullOrEmpty(schemaType.Name))
+                qName = new XmlQualifiedName(schemaType.Name, schema.TargetNamespace ?? string.Empty);
+              qName = NormalizeQualifiedName(qName);
+              types[qName] = schemaType;
+            }
+            else
+              Debug.WriteLine($"$SchemaEntry: {entry}");
           }
         }
-        return new SchemaInfo(schemaSet, elements, groups);
+        return new SchemaInfo(schemaSet, elements, groups, types);
       }
       catch (Exception ex)
       {
@@ -284,16 +304,61 @@ public static partial class OpenXmlModelConverter
       return namespaceUri!;
     }
 
-    /// <summary>
-    /// Normalizes the namespace portion of a qualified name.
-    /// </summary>
-    /// <param name="name">The qualified name to normalize.</param>
-    /// <returns>A normalized qualified name.</returns>
-    public static XmlQualifiedName NormalizeQualifiedName(XmlQualifiedName name)
-    {
-      return new XmlQualifiedName(name.Name, NormalizeNamespace(name.Namespace));
-    }
+    ///// <summary>
+    ///// Normalizes the namespace portion of a qualified name.
+    ///// </summary>
+    ///// <param name="name">The qualified name to normalize.</param>
+    ///// <returns>A normalized qualified name.</returns>
+    //public static XmlQualifiedName NormalizeQualifiedName(XmlQualifiedName name)
+    //{
+    //  return new XmlQualifiedName(name.Name, NormalizeNamespace(name.Namespace));
+    //}
+    //static IReadOnlyList<XmlQualifiedName> GetChildOrder(
+    //  XmlSchemaSet set,
+    //  XmlQualifiedName elementName)
+    //{
+    //  var result = new List<XmlQualifiedName>();
 
+    //  if (!set.GlobalElements.TryGetValue(elementName, out var obj) || obj is not XmlSchemaElement el)
+    //    return result;
+
+    //  var ct = el.ElementSchemaType as XmlSchemaComplexType;
+    //  if (ct?.ContentTypeParticle is null)
+    //    return result;
+
+    //  VisitParticle(ct.ContentTypeParticle, set, result);
+    //  return result;
+    //}
+
+    //static void VisitParticle(XmlSchemaParticle particle, XmlSchemaSet set, List<XmlQualifiedName> acc)
+    //{
+    //  switch (particle)
+    //  {
+    //    case XmlSchemaElement e:
+    //      acc.Add(e.QualifiedName);
+    //      break;
+
+    //    case XmlSchemaSequence seq:
+    //      foreach (XmlSchemaObject item in seq.Items)
+    //        if (item is XmlSchemaParticle p) VisitParticle(p, set, acc);
+    //      break;
+
+    //    case XmlSchemaChoice choice:
+    //      foreach (XmlSchemaObject item in choice.Items)
+    //        if (item is XmlSchemaParticle p) VisitParticle(p, set, acc);
+    //      break;
+
+    //    case XmlSchemaAll all:
+    //      foreach (XmlSchemaObject item in all.Items)
+    //        if (item is XmlSchemaParticle p) VisitParticle(p, set, acc);
+    //      break;
+
+    //    case XmlSchemaGroupRef gref:
+    //      if (set.GlobalGroups[gref.RefName] is XmlSchemaGroup g && g.Particle is not null)
+    //        VisitParticle(g.Particle, set, acc);
+    //      break;
+    //  }
+    //}
     /// <summary>
     /// Provides information about a compiled set of Open XML schemas, including access to element and group definitions
     /// and methods for schema navigation and lookup.
@@ -319,18 +384,24 @@ public static partial class OpenXmlModelConverter
       public readonly Dictionary<XmlQualifiedName, XmlSchemaGroup> groups;
 
       /// <summary>
+      /// Map of qualified names to schema group definitions.
+      /// </summary>
+      public readonly Dictionary<XmlQualifiedName, XmlSchemaComplexType> types;
+
+      /// <summary>
       /// Initializes a new instance with the provided schema set, elements, and groups.
       /// </summary>
       /// <param name="schemaSet">The compiled schema set.</param>
       /// <param name="elements">The element definitions indexed by qualified name.</param>
       /// <param name="groups">The group definitions indexed by qualified name.</param>
-      public SchemaInfo
-      (XmlSchemaSet schemaSet, Dictionary<XmlQualifiedName, XmlSchemaElement> elements,
-        Dictionary<XmlQualifiedName, XmlSchemaGroup> groups)
+      /// <param name="types">The complex type definitions indexed by qualified name.</param>
+      public SchemaInfo(XmlSchemaSet schemaSet, Dictionary<XmlQualifiedName, XmlSchemaElement> elements,
+        Dictionary<XmlQualifiedName, XmlSchemaGroup> groups, Dictionary<XmlQualifiedName, XmlSchemaComplexType> types)
       {
         this.schemaSet = schemaSet;
         this.elements = elements;
         this.groups = groups;
+        this.types = types;
       }
 
       /// <summary>
@@ -340,11 +411,18 @@ public static partial class OpenXmlModelConverter
       /// <returns>The ordered list of child element entries.</returns>
       public IReadOnlyList<ChildOrderEntry> BuildChildOrder(XmlQualifiedName elementName)
       {
-        if (!elements.TryGetValue(elementName, out var element))
-          return Array.Empty<ChildOrderEntry>();
-
-        var complexType = element.ElementSchemaType as XmlSchemaComplexType ??
+        if (elementName.Name == "tblPr")
+          Debug.Assert(true);
+        XmlSchemaComplexType? complexType;
+        if (elements.TryGetValue(elementName, out var element))
+         complexType = element.ElementSchemaType as XmlSchemaComplexType ??
                           LookupComplexType(element.SchemaTypeName);
+        else if (types.TryGetValue(elementName, out var type))
+          complexType = type;
+        else
+        {
+          return Array.Empty<ChildOrderEntry>();
+        }
         if (complexType?.ContentTypeParticle == null)
           return Array.Empty<ChildOrderEntry>();
 

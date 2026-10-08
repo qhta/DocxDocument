@@ -41,7 +41,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   private string? _Formula;
 
   /// <summary>
-  ///   Cache containing the values and metadata for this data label field entry.
+  ///   SchemaElementCache containing the values and metadata for this data label field entry.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.DataLabelFieldTableCache))]

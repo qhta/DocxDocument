@@ -5024,7 +5024,7 @@
             <returns>true if the property was successfully updated; otherwise, false.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the update method has an invalid number of parameters.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateChildElement(System.Object,DocumentModel.ModelPropertyInfo,DocumentFormat.OpenXml.OpenXmlElement,System.Type,System.Type,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateChildElement(System.Object,DocumentModel.ModelPropertyInfo,DocumentFormat.OpenXml.OpenXmlCompositeElement,System.Type,System.Type,System.Object)">
             <summary>
             Updates a child element of an Open XML element based on the value of a model object's property.
             </summary>
@@ -5040,7 +5040,7 @@
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
             <returns>true if the <paramref name="openXmlChildType"/> of the <paramref name="openXmlElement"/> was successfully updated; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateChildElementCollection(System.Object,DocumentModel.ModelPropertyInfo,DocumentFormat.OpenXml.OpenXmlElement,System.Type,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateChildElementCollection(System.Object,DocumentModel.ModelPropertyInfo,DocumentFormat.OpenXml.OpenXmlCompositeElement,System.Type,System.Object)">
             <summary>
             You can use this method to update a collection of child elements in an Open XML element based on the values of a model object's property.
             </summary>
@@ -5052,7 +5052,7 @@
             <returns>true if the child elements were successfully updated; otherwise, false.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateElementCollection(System.Object,DocumentFormat.OpenXml.OpenXmlElement)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateElementCollection(System.Object,DocumentFormat.OpenXml.OpenXmlCompositeElement)">
             <summary>
             This method to updates a collection of child elements in an Open XML element
             based on the model object items. 
@@ -5294,7 +5294,7 @@
             <param name="openXmlObject">The source Open XML element or other object.</param>
             <returns>true if the lazy load was successfully registered; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChild(DocumentFormat.OpenXml.OpenXmlElement,DocumentFormat.OpenXml.OpenXmlElement)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddMultipleChild(DocumentFormat.OpenXml.OpenXmlCompositeElement,DocumentFormat.OpenXml.OpenXmlElement)">
             <summary>
             Adds a child element to the specified parent element.
             </summary>
@@ -5302,7 +5302,7 @@
             <param name="child"></param>
             <returns></returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChildUsingSchemaOrder(DocumentFormat.OpenXml.OpenXmlElement,DocumentFormat.OpenXml.OpenXmlElement)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChildUsingSchemaOrder(DocumentFormat.OpenXml.OpenXmlCompositeElement,DocumentFormat.OpenXml.OpenXmlElement)">
             <summary>
             Adds a child element to the specified parent element, inserting it in the order defined by the schema for the parent element.
             </summary>
@@ -5325,9 +5325,9 @@
             Lazy-loaded schema instance.
             </summary>
         </member>
-        <member name="F:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.Cache">
+        <member name="F:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.SchemaElementCache">
             <summary>
-            Cache for child-order entries. A key of the entry is prefixed local name of Schema element.
+            SchemaElementCache for child-order entries. A key of the entry is prefixed local name of Schema element.
             </summary>
         </member>
         <member name="F:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.UnknownOrder">
@@ -5338,7 +5338,7 @@
             order cannot be determined or is not applicable. It is commonly used to signal an undefined or unspecified
             ordering in order-related operations.</remarks>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.GetChildOrder(DocumentFormat.OpenXml.OpenXmlElement)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.GetChildrenOrder(DocumentFormat.OpenXml.OpenXmlCompositeElement)">
             <summary>
             Retrieves the child order entries for the specified element, using the schema cache when available.
             </summary>
@@ -5420,13 +5420,19 @@
             Map of qualified names to schema group definitions.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.SchemaInfo.#ctor(System.Xml.Schema.XmlSchemaSet,System.Collections.Generic.Dictionary{System.Xml.XmlQualifiedName,System.Xml.Schema.XmlSchemaElement},System.Collections.Generic.Dictionary{System.Xml.XmlQualifiedName,System.Xml.Schema.XmlSchemaGroup})">
+        <member name="F:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.SchemaInfo.types">
+            <summary>
+            Map of qualified names to schema group definitions.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.SchemaInfo.#ctor(System.Xml.Schema.XmlSchemaSet,System.Collections.Generic.Dictionary{System.Xml.XmlQualifiedName,System.Xml.Schema.XmlSchemaElement},System.Collections.Generic.Dictionary{System.Xml.XmlQualifiedName,System.Xml.Schema.XmlSchemaGroup},System.Collections.Generic.Dictionary{System.Xml.XmlQualifiedName,System.Xml.Schema.XmlSchemaComplexType})">
             <summary>
             Initializes a new instance with the provided schema set, elements, and groups.
             </summary>
             <param name="schemaSet">The compiled schema set.</param>
             <param name="elements">The element definitions indexed by qualified name.</param>
             <param name="groups">The group definitions indexed by qualified name.</param>
+            <param name="types">The complex type definitions indexed by qualified name.</param>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.WordprocessingSchema.SchemaInfo.BuildChildOrder(System.Xml.XmlQualifiedName)">
             <summary>

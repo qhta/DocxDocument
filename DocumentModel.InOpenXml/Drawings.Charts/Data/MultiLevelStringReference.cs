@@ -30,7 +30,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   private string? _Formula;
 
   /// <summary>
-  ///   Cache containing the multi-level string values.
+  ///   SchemaElementCache containing the multi-level string values.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringReference.MultiLevelStringCache))]

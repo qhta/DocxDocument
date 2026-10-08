@@ -33,7 +33,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   private string? _Formula;
 
   /// <summary>
-  ///   Cache of string values referenced by the formula.
+  ///   SchemaElementCache of string values referenced by the formula.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringReference.StringCache))]

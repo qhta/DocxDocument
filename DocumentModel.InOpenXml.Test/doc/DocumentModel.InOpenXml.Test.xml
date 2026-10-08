@@ -500,6 +500,13 @@
             <param name="verbose"></param>
             <returns></returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.ValidateOpenXmlDocument(System.Boolean)">
+            <summary>
+            Validates the OpenXml document using the OpenXmlValidator. It checks for any validation errors and outputs them to the console. Returns true if the document is valid, otherwise false.
+            </summary>
+            <param name="verbose"></param>
+            <returns></returns>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.TestBodySectionsSerialization(System.Boolean)">
             <summary>
             Tests serializing the document body Sections collection.

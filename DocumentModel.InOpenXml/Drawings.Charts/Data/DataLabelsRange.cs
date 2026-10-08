@@ -36,7 +36,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   private string? _Formula;
 
   /// <summary>
-  ///   Cache containing the values and metadata for the data labels range.
+  ///   SchemaElementCache containing the values and metadata for the data labels range.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRangeChache))]

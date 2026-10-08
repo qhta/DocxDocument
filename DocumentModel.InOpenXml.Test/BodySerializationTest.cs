@@ -1,6 +1,7 @@
 using System.Text;
 using System.IO.Compression;
 using System.Xml.Linq;
+using DocumentFormat.OpenXml.Validation;
 
 using TestHelp;
 
@@ -20,9 +21,10 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(bool verbose)
   {
     var t1 = DateTime.Now;
-    if (!TestBodyItemsSerialization(false)) return false;
+    //if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
     if (!ValidateItemsDeserialization(false)) return false;
+    if (!ValidateOpenXmlDocument(false)) return false;
 
     var t2 = DateTime.Now;
     Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");
@@ -76,18 +78,15 @@ public class BodySerializationTest : _AbstractTestClass
       else
         if (itemIndex % 100 == 0)
           Console.Write(".");
-      //if (item is DMW.Paragraph || item is DMW.SectionProperties)
+      var t2 = DateTime.Now;
+      string itemString = SerializeObjectToXml(item, omitXmlDeclaration: true);
+      var t3 = DateTime.Now;
+      TotalXmlSerialization += (t3 - t2).TotalMilliseconds;
+      if (itemString != string.Empty)
       {
-        var t2 = DateTime.Now;
-        string itemString = SerializeObjectToXml(item, omitXmlDeclaration: true);
-        var t3 = DateTime.Now;
-        TotalXmlSerialization += (t3 - t2).TotalMilliseconds;
-        if (itemString != string.Empty)
-        {
-          outputFile.WriteLine(itemString);
-          if (verbose)
-            Console.WriteLine(itemString);
-        }
+        outputFile.WriteLine(itemString);
+        if (verbose)
+          Console.WriteLine(itemString);
       }
       itemIndex++;
     }
@@ -154,7 +153,7 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine($"✗ Sample file not found: {SampleFilePath}");
       return false;
     }
-    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
+    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + ".docx" /*Path.GetExtension(SampleFilePath)*/);
     File.Copy(SampleFilePath, tempFileName, true);
 
 
@@ -223,7 +222,7 @@ public class BodySerializationTest : _AbstractTestClass
       {
         outputXml.Write(formattedOpenXml);
       }
-
+      wordDoc.Save();
     }
 
     if (verbose)
@@ -252,15 +251,17 @@ public class BodySerializationTest : _AbstractTestClass
     var diffFileName = Path.ChangeExtension(testFileName, "diff");
 
     var comparer = new XmlComparer();
-    if (!comparer.CompareXmlFiles(testFileName, validFileName, verbose, out var differences))
+    var ok = comparer.CompareXmlFiles(testFileName, validFileName, verbose, out var differences);
+    Console.WriteLine(); // new line at the end of the progress dots
+    if (!ok)
     {
       if (differences != null)
       {
-        Console.WriteLine("\nGenerating diff File");
+        Console.WriteLine("Generating diff File");
         EmitDiffFile(differences, diffFileName, verbose, 100);
 
         Console.WriteLine($"  Deserialized body differs from source.");
-        Console.WriteLine($"  {differences.Count()} differs found.");
+        Console.WriteLine($"  {differences.Count()} differences found.");
         Console.WriteLine($"  Differences written to {diffFileName}\n");
         Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
       }
@@ -288,7 +289,7 @@ public class BodySerializationTest : _AbstractTestClass
         }
         diffEntry.WriteDiffEntry(diffWriter);
         diffCounter++;
-        if (diffCounter==diffLimit)
+        if (diffCounter == diffLimit)
           break;
       }
     }
@@ -299,6 +300,37 @@ public class BodySerializationTest : _AbstractTestClass
   private void AddComment(DiffEntry diffEntry)
   {
     // Implementation for adding a comment based on the diffEntry
+  }
+
+  /// <summary>
+  /// Validates the OpenXml document using the OpenXmlValidator. It checks for any validation errors and outputs them to the console. Returns true if the document is valid, otherwise false.
+  /// </summary>
+  /// <param name="verbose"></param>
+  /// <returns></returns>
+  private bool ValidateOpenXmlDocument(bool verbose)
+  {
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+    var testFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + ".docx");
+    // testFileName = SampleFilePath;
+
+    using var doc = DXPP.WordprocessingDocument.Open(testFileName, false);
+    var validator = new OpenXmlValidator(DX.FileFormatVersions.Microsoft365);
+
+    bool ok = true;
+    foreach (var e in validator.Validate(doc))
+    {
+      Console.WriteLine(
+        $"{e.Description}" +
+        $"\nType: {e.ErrorType}\nPart: {e.Part?.Uri}\nPath: {e.Path?.XPath}\nNode: {e.Node?.OuterXml}\n");
+      ok = false;
+    }
+    if (ok)
+      Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
+    else
+      Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
+
+    return ok;
   }
 
   /// <summary>

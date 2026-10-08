@@ -87,13 +87,14 @@ public class XmlComparer
   /// Gets the name of the valid XML file being compared.
   /// </summary>  
   public string ValidFileName { get; private set; } = null!;
-  private StreamWriter diffWriter { get; set; } = null!;
+
   private XElement? TestRoot;
   private XElement? ValidRoot;
   private readonly string[] IdAttributes = ["ID", "key"];
   private readonly Differences diffEntries = new();
   private bool _verbose;
   private int elementsChecked = 0;
+
 
   /// <summary>
   /// Compares two XML files and reports differences.
@@ -147,7 +148,10 @@ public class XmlComparer
     if (headElement == null)
       if (testElement.Name.LocalName == "p")
         headElement = testElement;
-    var ok = CompareAttributes(headElement, groupElement, testElement, validElement);
+    // ReSharper disable once ReplaceWithSingleAssignment.True
+    var ok = true;
+    if (!CompareAttributes(headElement, groupElement, testElement, validElement))
+      ok = false;
     if (!CompareChildElements(headElement, groupElement, testElement, validElement))
       ok = false;
     return ok;
@@ -174,8 +178,11 @@ public class XmlComparer
         if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
           if (validAttribute.Value!="")
-            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.FirstItem);
-          ok = false;
+          {
+            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}",
+              WhereToAdd.FirstItem);
+            ok = false;
+          }
         }
       }
       else if (testAttribute.Value.Replace("\x0A", "") != validAttribute.Value.Replace("\x0A", ""))
