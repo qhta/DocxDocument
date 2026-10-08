@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Diagrams;
-
+namespace DocumentModel.Drawings.Diagrams;
 /// <summary>
 ///   Choose Element.
 /// </summary>
@@ -17,41 +16,30 @@
 [ChildOf(typeof(DiagramChooseIf))]
 [ChildOf(typeof(ForEach))]
 [ChildOf(typeof(LayoutNode))]
-public partial class Choose: ModelElement<DXDD.Choose>
+public partial class Choose : ModelElement<DXDD.Choose>
 {
   /// <summary>
   ///   Name
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.Choose.Name))]
-  public string? Name
-  {
-    get => GetProperty(ref _Name);
-    set => SetProperty(ref _Name, value);
-  }
-  private string? _Name;
+  public string? Name { get => GetProperty(ref _Name); set => SetProperty(ref _Name, value); }
 
+  private string? _Name;
   /// <summary>
   /// Diagram Choose If.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.DiagramChooseIf))]
-  public DiagramChooseIf? DiagramChooseIf
-  {
-    get => GetProperty(ref _DiagramChooseIf);
-    set => SetProperty(ref _DiagramChooseIf, value);
-  }
-  private DiagramChooseIf? _DiagramChooseIf;
+  [OpenXmlElement(typeof(DXDD.DiagramChooseIf), Order = 0)]
+  public DiagramChooseIf? DiagramChooseIf { get => GetProperty(ref _DiagramChooseIf); set => SetProperty(ref _DiagramChooseIf, value); }
 
+  private DiagramChooseIf? _DiagramChooseIf;
   /// <summary>
   /// Diagram Choose Else.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.DiagramChooseElse))]
-  public DiagramChooseElse? DiagramChooseElse
-  {
-    get => GetProperty(ref _DiagramChooseElse);
-    set => SetProperty(ref _DiagramChooseElse, value);
-  }
+  [OpenXmlElement(typeof(DXDD.DiagramChooseElse), Order = 1)]
+  public DiagramChooseElse? DiagramChooseElse { get => GetProperty(ref _DiagramChooseElse); set => SetProperty(ref _DiagramChooseElse, value); }
+
   private DiagramChooseElse? _DiagramChooseElse;
 }

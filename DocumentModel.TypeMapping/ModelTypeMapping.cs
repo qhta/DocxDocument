@@ -284,7 +284,17 @@ public static class ModelTypeMapping
         {
           var openXmlElementAttributes = property.GetCustomAttributes<OpenXmlElementAttribute>().ToArray();
           if (openXmlElementAttributes.Length > 0)
+          {
             modelPropertyInfo.OpenXmlElementTypes = openXmlElementAttributes.Select(attr => attr.OpenXmlType).ToArray();
+            modelPropertyInfo.OpenXmlElementOrders = openXmlElementAttributes.Select(attr => attr.Order).ToArray();
+          }
+
+          var openXmlElementCollectionAttribute = property.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>();
+          if (openXmlElementCollectionAttribute != null)
+          {
+            modelPropertyInfo.OpenXmlElementCollectionType = openXmlElementCollectionAttribute.OpenXmlType;
+            modelPropertyInfo.OpenXmlElementCollectionOrder = openXmlElementCollectionAttribute.Order;
+          }
 
           var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
           modelPropertyInfo.OpenXmlPropertyName = openXmlPropertyName;
@@ -728,20 +738,6 @@ public static class ModelTypeMapping
           return namedName;
       }
     }
-
-    return null;
-  }
-
-  private static Type? GetOpenXmlElementCollectionType(PropertyInfo property)
-  {
-    var attr = property.CustomAttributes
-      .FirstOrDefault(a => a.AttributeType.FullName == OpenXmlElementCollectionAttributeTypeName);
-    if (attr is null)
-      return null;
-
-    if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(Type) &&
-        attr.ConstructorArguments[0].Value is Type openXmlType)
-      return openXmlType;
 
     return null;
   }

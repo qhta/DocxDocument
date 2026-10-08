@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a date axis for a chart, including text properties, labeling, time units, and extension list.
 /// </summary>
@@ -25,95 +25,64 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   ///   Indicates whether labels are automatically generated.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AutoLabeled))]
-  public bool? AutoLabeled
-  {
-    get => GetProperty(ref _AutoLabeled);
-    set => SetProperty(ref _AutoLabeled, value);
-  }
-  private bool? _AutoLabeled;
+  [OpenXmlElement(typeof(DXDC.AutoLabeled), Order = 16)]
+  public bool? AutoLabeled { get => GetProperty(ref _AutoLabeled); set => SetProperty(ref _AutoLabeled, value); }
 
+  private bool? _AutoLabeled;
   /// <summary>
   ///   Offset for the axis labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.LabelOffset))]
-  public UInt16? LabelOffset
-  {
-    get => GetProperty(ref _LabelOffset);
-    set => SetProperty(ref _LabelOffset, value);
-  }
-  private UInt16? _LabelOffset;
+  [OpenXmlElement(typeof(DXDC.LabelOffset), Order = 17)]
+  public UInt16? LabelOffset { get => GetProperty(ref _LabelOffset); set => SetProperty(ref _LabelOffset, value); }
 
+  private UInt16? _LabelOffset;
   /// <summary>
   ///   Base time unit for the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.BaseTimeUnit))]
-  public TimeUnit? BaseTimeUnit
-  {
-    get => GetProperty(ref _BaseTimeUnit);
-    set => SetProperty(ref _BaseTimeUnit, value);
-  }
-  private TimeUnit? _BaseTimeUnit;
+  [OpenXmlElement(typeof(DXDC.BaseTimeUnit), Order = 18)]
+  public TimeUnit? BaseTimeUnit { get => GetProperty(ref _BaseTimeUnit); set => SetProperty(ref _BaseTimeUnit, value); }
 
+  private TimeUnit? _BaseTimeUnit;
   /// <summary>
   ///   Major unit value for the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.MajorUnit))]
-  public Double? MajorUnit
-  {
-    get => GetProperty(ref _MajorUnit);
-    set => SetProperty(ref _MajorUnit, value);
-  }
-  private Double? _MajorUnit;
+  [OpenXmlElement(typeof(DXDC.MajorUnit), Order = 19)]
+  public Double? MajorUnit { get => GetProperty(ref _MajorUnit); set => SetProperty(ref _MajorUnit, value); }
 
+  private Double? _MajorUnit;
   /// <summary>
   ///   Major time unit for the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.MajorTimeUnit))]
-  public TimeUnit? MajorTimeUnit
-  {
-    get => GetProperty(ref _MajorTimeUnit);
-    set => SetProperty(ref _MajorTimeUnit, value);
-  }
-  private TimeUnit? _MajorTimeUnit;
+  [OpenXmlElement(typeof(DXDC.MajorTimeUnit), Order = 20)]
+  public TimeUnit? MajorTimeUnit { get => GetProperty(ref _MajorTimeUnit); set => SetProperty(ref _MajorTimeUnit, value); }
 
+  private TimeUnit? _MajorTimeUnit;
   /// <summary>
   ///   Minor unit value for the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.MinorUnit))]
-  public Double? MinorUnit
-  {
-    get => GetProperty(ref _MinorUnit);
-    set => SetProperty(ref _MinorUnit, value);
-  }
-  private Double? _MinorUnit;
+  [OpenXmlElement(typeof(DXDC.MinorUnit), Order = 21)]
+  public Double? MinorUnit { get => GetProperty(ref _MinorUnit); set => SetProperty(ref _MinorUnit, value); }
 
+  private Double? _MinorUnit;
   /// <summary>
   ///   Minor time unit for the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.MinorTimeUnit))]
-  public TimeUnit? MinorTimeUnit
-  {
-    get => GetProperty(ref _MinorTimeUnit);
-    set => SetProperty(ref _MinorTimeUnit, value);
-  }
-  private TimeUnit? _MinorTimeUnit;
+  [OpenXmlElement(typeof(DXDC.MinorTimeUnit), Order = 22)]
+  public TimeUnit? MinorTimeUnit { get => GetProperty(ref _MinorTimeUnit); set => SetProperty(ref _MinorTimeUnit, value); }
 
+  private TimeUnit? _MinorTimeUnit;
   /// <summary>
   ///   Extension list for additional date axis properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DateAxExtensionList))]
-  public DateAxExtensionList? DateAxExtensionList
-  {
-    get => GetProperty(ref _DateAxExtensionList);
-    set => SetProperty(ref _DateAxExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.DateAxExtensionList), Order = 23)]
+  public DateAxExtensionList? DateAxExtensionList { get => GetProperty(ref _DateAxExtensionList); set => SetProperty(ref _DateAxExtensionList, value); }
+
   private DateAxExtensionList? _DateAxExtensionList;
 }

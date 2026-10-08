@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Diagrams;
-
+namespace DocumentModel.Drawings.Diagrams;
 /// <summary>
 ///   Color Transform Definitions.
 /// </summary>
@@ -15,89 +14,62 @@
 [DataContract]
 [XmlRoot("ColorDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(DMD.GraphicData))]
-public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
+public partial class ColorDefinition : ModelElement<DXDD.ColorsDefinition>
 {
   /// <summary>
   ///   Unique ID
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.UniqueId))]
-  public string? UniqueId
-  {
-    get => GetProperty(ref _UniqueId);
-    set => SetProperty(ref _UniqueId, value);
-  }
-  private string? _UniqueId;
+  public string? UniqueId { get => GetProperty(ref _UniqueId); set => SetProperty(ref _UniqueId, value); }
 
+  private string? _UniqueId;
   /// <summary>
   ///   Minimum Version
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.MinVersion))]
-  public string? MinVersion
-  {
-    get => GetProperty(ref _MinVersion);
-    set => SetProperty(ref _MinVersion, value);
-  }
-  private string? _MinVersion;
+  public string? MinVersion { get => GetProperty(ref _MinVersion); set => SetProperty(ref _MinVersion, value); }
 
+  private string? _MinVersion;
   /// <summary>
   /// Color Definition Titles.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.ColorDefinitionTitle))]
-  public ColorDefinitionTitles? ColorDefinitionTitles
-  {
-    get => GetProperty(ref _ColorDefinitionTitles);
-    set => SetProperty(ref _ColorDefinitionTitles, value);
-  }
-  private ColorDefinitionTitles? _ColorDefinitionTitles;
+  [OpenXmlElement(typeof(DXDD.ColorDefinitionTitle), Order = 0)]
+  public ColorDefinitionTitles? ColorDefinitionTitles { get => GetProperty(ref _ColorDefinitionTitles); set => SetProperty(ref _ColorDefinitionTitles, value); }
 
+  private ColorDefinitionTitles? _ColorDefinitionTitles;
   /// <summary>
   /// Color Transform Descriptions.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.ColorTransformDescription))]
-  public ColorTransformDescriptions? ColorTransformDescriptions
-  {
-    get => GetProperty(ref _ColorTransformDescriptions);
-    set => SetProperty(ref _ColorTransformDescriptions, value);
-  }
-  private ColorTransformDescriptions? _ColorTransformDescriptions;
+  [OpenXmlElement(typeof(DXDD.ColorTransformDescription), Order = 1)]
+  public ColorTransformDescriptions? ColorTransformDescriptions { get => GetProperty(ref _ColorTransformDescriptions); set => SetProperty(ref _ColorTransformDescriptions, value); }
 
+  private ColorTransformDescriptions? _ColorTransformDescriptions;
   /// <summary>
   /// Color Transform Categories.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.ColorTransformCategories))]
-  public ColorTransformCategories? ColorTransformCategories
-  {
-    get => GetProperty(ref _ColorTransformCategories);
-    set => SetProperty(ref _ColorTransformCategories, value);
-  }
-  private ColorTransformCategories? _ColorTransformCategories;
+  [OpenXmlElement(typeof(DXDD.ColorTransformCategories), Order = 2)]
+  public ColorTransformCategories? ColorTransformCategories { get => GetProperty(ref _ColorTransformCategories); set => SetProperty(ref _ColorTransformCategories, value); }
 
+  private ColorTransformCategories? _ColorTransformCategories;
   /// <summary>
   /// Color Transform GroupStyle Labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.ColorTransformStyleLabel))]
-  public ColorTransformStyleLabels? ColorTransformStyleLabels
-  {
-    get => GetProperty(ref _ColorTransformStyleLabels);
-    set => SetProperty(ref _ColorTransformStyleLabels, value);
-  }
-  private ColorTransformStyleLabels? _ColorTransformStyleLabels;
+  [OpenXmlElement(typeof(DXDD.ColorTransformStyleLabel), Order = 3)]
+  public ColorTransformStyleLabels? ColorTransformStyleLabels { get => GetProperty(ref _ColorTransformStyleLabels); set => SetProperty(ref _ColorTransformStyleLabels, value); }
 
+  private ColorTransformStyleLabels? _ColorTransformStyleLabels;
   /// <summary>
   /// Extension List.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDD.ExtensionList))]
-  public IExtensionList? ExtensionList
-  {
-    get => GetProperty(ref _ExtensionList);
-    set => SetProperty(ref _ExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDD.ExtensionList), Order = 4)]
+  public IExtensionList? ExtensionList { get => GetProperty(ref _ExtensionList); set => SetProperty(ref _ExtensionList, value); }
+
   private IExtensionList? _ExtensionList;
 }

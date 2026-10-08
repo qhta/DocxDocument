@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a line chart, including grouping, color variation, series, labels, drop lines, high-low lines, up-down bars, marker and smoothing options, axis identifiers, and extension list.
 /// </summary>
@@ -17,138 +16,94 @@
 [DataContract]
 [XmlRoot("LineChart", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(PlotArea))]
-public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
+public partial class LineChart : ModelElement<DXDC.LineChart>, AbstractChart
 {
   /// <summary>
   ///   Specifies the grouping type for the line chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChart.Grouping))]
-  public Grouping? Grouping
-  {
-    get => GetProperty(ref _Grouping);
-    set => SetProperty(ref _Grouping, value);
-  }
-  private Grouping? _Grouping;
+  public Grouping? Grouping { get => GetProperty(ref _Grouping); set => SetProperty(ref _Grouping, value); }
 
+  private Grouping? _Grouping;
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChart.VaryColors))]
-  public bool? VaryColors
-  {
-    get => GetProperty(ref _VaryColors);
-    set => SetProperty(ref _VaryColors, value);
-  }
-  private bool? _VaryColors;
+  public bool? VaryColors { get => GetProperty(ref _VaryColors); set => SetProperty(ref _VaryColors, value); }
 
+  private bool? _VaryColors;
   /// <summary>
   ///   Series displayed in the line chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.LineChartSeries))]
-  public LineChartSeriesList? LineChartSeries
-  {
-    get => GetProperty(ref _LineChartSeries);
-    set => SetProperty(ref _LineChartSeries, value);
-  }
-  private LineChartSeriesList? _LineChartSeries;
+  [OpenXmlElement(typeof(DXDC.LineChartSeries), Order = 2)]
+  public LineChartSeriesList? LineChartSeries { get => GetProperty(ref _LineChartSeries); set => SetProperty(ref _LineChartSeries, value); }
 
+  private LineChartSeriesList? _LineChartSeries;
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataLabels))]
-  public DataLabels? DataLabels
-  {
-    get => GetProperty(ref _DataLabels);
-    set => SetProperty(ref _DataLabels, value);
-  }
-  private DataLabels? _DataLabels;
+  [OpenXmlElement(typeof(DXDC.DataLabels), Order = 3)]
+  public DataLabels? DataLabels { get => GetProperty(ref _DataLabels); set => SetProperty(ref _DataLabels, value); }
 
+  private DataLabels? _DataLabels;
   /// <summary>
   ///   Drop lines configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DropLines))]
-  public DropLines? DropLines
-  {
-    get => GetProperty(ref _DropLines);
-    set => SetProperty(ref _DropLines, value);
-  }
-  private DropLines? _DropLines;
+  [OpenXmlElement(typeof(DXDC.DropLines), Order = 4)]
+  public DropLines? DropLines { get => GetProperty(ref _DropLines); set => SetProperty(ref _DropLines, value); }
 
+  private DropLines? _DropLines;
   /// <summary>
   ///   High-low lines configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.HighLowLines))]
-  public HighLowLines? HighLowLines
-  {
-    get => GetProperty(ref _HighLowLines);
-    set => SetProperty(ref _HighLowLines, value);
-  }
-  private HighLowLines? _HighLowLines;
+  [OpenXmlElement(typeof(DXDC.HighLowLines), Order = 5)]
+  public HighLowLines? HighLowLines { get => GetProperty(ref _HighLowLines); set => SetProperty(ref _HighLowLines, value); }
 
+  private HighLowLines? _HighLowLines;
   /// <summary>
   ///   Up-down bars configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.UpDownBars))]
-  public UpDownBars? UpDownBars
-  {
-    get => GetProperty(ref _UpDownBars);
-    set => SetProperty(ref _UpDownBars, value);
-  }
-  private UpDownBars? _UpDownBars;
+  [OpenXmlElement(typeof(DXDC.UpDownBars), Order = 6)]
+  public UpDownBars? UpDownBars { get => GetProperty(ref _UpDownBars); set => SetProperty(ref _UpDownBars, value); }
 
+  private UpDownBars? _UpDownBars;
   /// <summary>
   ///   Indicates whether markers are shown for data points.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowMarker))]
-  public bool? ShowMarker
-  {
-    get => GetProperty(ref _ShowMarker);
-    set => SetProperty(ref _ShowMarker, value);
-  }
-  private bool? _ShowMarker;
+  [OpenXmlElement(typeof(DXDC.ShowMarker), Order = 7)]
+  public bool? ShowMarker { get => GetProperty(ref _ShowMarker); set => SetProperty(ref _ShowMarker, value); }
 
+  private bool? _ShowMarker;
   /// <summary>
   ///   Indicates whether the lines are smoothed.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Smooth))]
-  public bool? Smooth
-  {
-    get => GetProperty(ref _Smooth);
-    set => SetProperty(ref _Smooth, value);
-  }
-  private bool? _Smooth;
+  [OpenXmlElement(typeof(DXDC.Smooth), Order = 8)]
+  public bool? Smooth { get => GetProperty(ref _Smooth); set => SetProperty(ref _Smooth, value); }
 
+  private bool? _Smooth;
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AxisId))]
-  public AxisIds? AxisIds
-  {
-    get => GetProperty(ref _AxisIds);
-    set => SetProperty(ref _AxisIds, value);
-  }
-  private AxisIds? _AxisIds;
+  [OpenXmlElement(typeof(DXDC.AxisId), Order = 9)]
+  public AxisIds? AxisIds { get => GetProperty(ref _AxisIds); set => SetProperty(ref _AxisIds, value); }
 
+  private AxisIds? _AxisIds;
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.LineChartExtensionList))]
-  public LineChartExtensionList? LineChartExtensionList
-  {
-    get => GetProperty(ref _LineChartExtensionList);
-    set => SetProperty(ref _LineChartExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.LineChartExtensionList), Order = 10)]
+  public LineChartExtensionList? LineChartExtensionList { get => GetProperty(ref _LineChartExtensionList); set => SetProperty(ref _LineChartExtensionList, value); }
+
   private LineChartExtensionList? _LineChartExtensionList;
 }
-

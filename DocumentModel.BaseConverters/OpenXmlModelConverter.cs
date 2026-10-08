@@ -1,4 +1,5 @@
 ﻿using System.Runtime.Serialization;
+using System.Collections.Concurrent;
 
 namespace DocumentModel.OpenXml;
 
@@ -629,7 +630,7 @@ public static partial class OpenXmlModelConverter
                               throw new InvalidOperationException(
                                 $"Failed to create instance of Open XML child element " +
                                 $"of type {openXmlChildType} for model property {modelProperty.Name}");
-        openXmlElement.AddChildUsingSchemaOrder(openXmlChildElement);
+        AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.GetOpenXmlElementOrder(openXmlChildType));
       }
       else
       { // false or null
@@ -668,7 +669,7 @@ public static partial class OpenXmlModelConverter
         return false;
       openXmlElement.RemoveChild(child);
     }
-    openXmlElement.AddChildUsingSchemaOrder(openXmlChildElement);
+    AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.GetOpenXmlElementOrder(openXmlChildType));
     return UpdateData(modelValue, openXmlChildElement);
   }
 
@@ -702,9 +703,9 @@ public static partial class OpenXmlModelConverter
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
 
-    //var children = openXmlElement.ChildElements.Where(item => item.GetType() == openXmlChildType).ToArray();
-    //foreach (var child in children)
-    //  openXmlElement.RemoveChild(child);
+    var children = openXmlElement.ChildElements.Where(item => item.GetType() == openXmlChildType).ToArray();
+    foreach (var child in children)
+      openXmlElement.RemoveChild(child);
     var modelElementsCollection = (IEnumerable<object>)modelValue;
     bool updated = false;
     foreach (var modelElement in modelElementsCollection)
@@ -714,7 +715,7 @@ public static partial class OpenXmlModelConverter
         throw new InvalidOperationException($"Converted Open XML child element is not of type DX.OpenXmlElement " +
                                             $"for model property {modelProperty.Name}");
 
-      openXmlElement.AddChildUsingSchemaOrder(o);
+      AddChildUsingSchemaOrder(openXmlElement, o, modelProperty.OpenXmlElementCollectionOrder);
       updated = true;
     }
     return updated;
@@ -755,10 +756,135 @@ public static partial class OpenXmlModelConverter
       if (openXmlChildElement is not DX.OpenXmlElement o)
         throw new InvalidOperationException($"Converted Open XML child element is not of a DX.OpenXmlElement");
 
-      if (!openXmlElement.AddChildUsingSchemaOrder(o))
+      if (!AddChildUsingSchemaOrder(openXmlElement, o, null))
         return false;
     }
     return true;
+  }
+
+  /// <summary>
+  /// Adds a child element to the specified parent element using model metadata order from <see cref="OpenXmlElementAttribute"/>.
+  /// </summary>
+  /// <param name="parentElement">The parent Open XML composite element.</param>
+  /// <param name="child">The child element to add.</param>
+  /// <param name="childOrder">Optional explicit order value to use for insertion.</param>
+  /// <returns><see langword="true"/> when the child element is added.</returns>
+  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child, int? childOrder = null)
+  {
+    if (parentElement == null)
+      throw new ArgumentNullException(nameof(parentElement));
+    if (child == null)
+      throw new ArgumentNullException(nameof(child));
+
+    var normalizedChildOrder = NormalizeOpenXmlElementOrder(childOrder) ??
+                               GetOpenXmlElementOrder(parentElement.GetType(), child.GetType());
+
+    if (normalizedChildOrder == null)
+    {
+      if (child.Parent != null)
+        child.Remove();
+      parentElement.AddChild(child);
+      return true;
+    }
+
+    DX.OpenXmlElement? insertAfter = null;
+    foreach (DX.OpenXmlElement existing in parentElement.ChildElements)
+    {
+      var existingOrder = GetOpenXmlElementOrder(parentElement.GetType(), existing.GetType());
+      if (existingOrder == null)
+      {
+        insertAfter = existing;
+        continue;
+      }
+
+      if (existingOrder.Value <= normalizedChildOrder.Value)
+      {
+        insertAfter = existing;
+        continue;
+      }
+
+      if (child.Parent != null)
+        child.Remove();
+
+      if (insertAfter != null)
+        parentElement.InsertAfter(child, insertAfter);
+      else
+        parentElement.InsertBefore(child, existing);
+
+      return true;
+    }
+
+    if (child.Parent != null)
+      child.Remove();
+    if (insertAfter != null)
+      parentElement.InsertAfter(child, insertAfter);
+    else
+      parentElement.AppendChild(child);
+    return true;
+  }
+
+  private static readonly ConcurrentDictionary<Type, Dictionary<Type, int>> OpenXmlChildOrderByParentType = new();
+
+  private static int? GetOpenXmlElementOrder(Type parentOpenXmlType, Type childOpenXmlType)
+  {
+    var orderMap = OpenXmlChildOrderByParentType.GetOrAdd(parentOpenXmlType, BuildOpenXmlChildOrderMap);
+    if (orderMap.TryGetValue(childOpenXmlType, out var directOrder))
+      return directOrder;
+
+    foreach (var entry in orderMap)
+    {
+      if (entry.Key.IsAssignableFrom(childOpenXmlType))
+        return entry.Value;
+    }
+
+    return null;
+  }
+
+  private static Dictionary<Type, int> BuildOpenXmlChildOrderMap(Type parentOpenXmlType)
+  {
+    var result = new Dictionary<Type, int>();
+
+    Type? parentModelType;
+    try
+    {
+      parentModelType = OpenXmlElementMapper.GetModelElementType(parentOpenXmlType, false);
+    }
+    catch
+    {
+      parentModelType = null;
+    }
+
+    if (parentModelType == null)
+      return result;
+
+    foreach (var modelProperty in parentModelType.GetModelPropertiesInfo())
+    {
+      var elementTypes = modelProperty.OpenXmlElementTypes;
+      var elementOrders = modelProperty.OpenXmlElementOrders;
+      if (elementTypes == null || elementOrders == null)
+        continue;
+
+      var length = Math.Min(elementTypes.Length, elementOrders.Length);
+      for (var i = 0; i < length; i++)
+      {
+        var normalizedOrder = NormalizeOpenXmlElementOrder(elementOrders[i]);
+        if (normalizedOrder == null)
+          continue;
+
+        var elementType = elementTypes[i];
+        if (!result.TryGetValue(elementType, out var existingOrder) || normalizedOrder.Value < existingOrder)
+          result[elementType] = normalizedOrder.Value;
+      }
+    }
+
+    return result;
+  }
+
+  private static int? NormalizeOpenXmlElementOrder(int? order)
+  {
+    if (!order.HasValue || order.Value == int.MaxValue)
+      return null;
+    return order.Value;
   }
 
   /// <summary>

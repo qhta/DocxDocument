@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a reference to numeric values for a chart, including formula, numbering cache, and extension list.
 /// </summary>
@@ -21,42 +20,30 @@
 [ChildOf(typeof(Values))]
 [ChildOf(typeof(XValues))]
 [ChildOf(typeof(YValues))]
-public partial class NumberReference: ModelElement<DXDC.NumberReference>
+public partial class NumberReference : ModelElement<DXDC.NumberReference>
 {
   /// <summary>
   ///   Formula used to reference the numeric values.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberReference.Formula))]
-  public string? Formula
-  {
-    get => GetProperty(ref _Formula);
-    set => SetProperty(ref _Formula, value);
-  }
-  private string? _Formula;
+  public string? Formula { get => GetProperty(ref _Formula); set => SetProperty(ref _Formula, value); }
 
+  private string? _Formula;
   /// <summary>
   ///   Numbering cache containing the referenced numeric values.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberReference.NumberingCache))]
-  public NumberingCache? NumberingCache
-  {
-    get => GetProperty(ref _NumberingCache);
-    set => SetProperty(ref _NumberingCache, value);
-  }
-  private NumberingCache? _NumberingCache;
+  public NumberingCache? NumberingCache { get => GetProperty(ref _NumberingCache); set => SetProperty(ref _NumberingCache, value); }
 
+  private NumberingCache? _NumberingCache;
   /// <summary>
   ///   Extension list for additional number reference properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.NumRefExtensionList))]
-  public NumRefExtension? NumRefExtension
-  {
-    get => GetProperty(ref _NumRefExtension);
-    set => SetProperty(ref _NumRefExtension, value);
-  }
+  [OpenXmlElement(typeof(DXDC.NumRefExtensionList), Order = 2)]
+  public NumRefExtension? NumRefExtension { get => GetProperty(ref _NumRefExtension); set => SetProperty(ref _NumRefExtension, value); }
+
   private NumRefExtension? _NumRefExtension;
 }
-

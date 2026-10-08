@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
-
+namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Specifies the set of properties that define the behavior, appearance, and functionality of a structured document tag (SDT) in a WordprocessingML document.
 /// This class provides configuration for identity, data binding, appearance, content type, behavior, locking, and specialized controls, enabling advanced management and customization of SDTs at block, inline, row, or cell level.
@@ -26,353 +25,238 @@
 [ChildOf(typeof(SdtRow))]
 [ChildOf(typeof(SdtRun))]
 [ChildOf(typeof(SdtRunRuby))]
-public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryContent
+public partial class SdtProperties : ModelElement<DXW.SdtProperties>, IStoryContent
 {
   /// <summary>
   /// Unique numerical identifier for this structured document tag.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtId))]
-  public HexInt? SdtId
-  {
-    get => GetProperty(ref _SdtId);
-    set => SetProperty(ref _SdtId, value);
-  }
-  private HexInt? _SdtId;
+  [OpenXmlElement(typeof(DXW.SdtId), Order = 3)]
+  public HexInt? SdtId { get => GetProperty(ref _SdtId); set => SetProperty(ref _SdtId, value); }
 
+  private HexInt? _SdtId;
   /// <summary>
   /// Run properties applied to text runs within the structured document tag.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.RunProperties))]
-  public RunProperties? RunProperties
-  {
-    get => GetProperty(ref _RunProperties);
-    set => SetProperty(ref _RunProperties, value);
-  }
-  private RunProperties? _RunProperties;
+  [OpenXmlElement(typeof(DXW.RunProperties), Order = 0)]
+  public RunProperties? RunProperties { get => GetProperty(ref _RunProperties); set => SetProperty(ref _RunProperties, value); }
 
+  private RunProperties? _RunProperties;
   /// <summary>
   /// Friendly name (alias) associated with this structured document tag.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtAlias))]
-  public string? SdtAlias
-  {
-    get => GetProperty(ref _SdtAlias);
-    set => SetProperty(ref _SdtAlias, value);
-  }
-  private string? _SdtAlias;
+  [OpenXmlElement(typeof(DXW.SdtAlias), Order = 1)]
+  public string? SdtAlias { get => GetProperty(ref _SdtAlias); set => SetProperty(ref _SdtAlias, value); }
 
+  private string? _SdtAlias;
   /// <summary>
   /// Locking behavior that controls how the content and the SDT itself can be edited.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.Lock))]
-  public Locking? Lock
-  {
-    get => GetProperty(ref _Lock);
-    set => SetProperty(ref _Lock, value);
-  }
-  private Locking? _Lock;
+  [OpenXmlElement(typeof(DXW.Lock), Order = 4)]
+  public Locking? Lock { get => GetProperty(ref _Lock); set => SetProperty(ref _Lock, value); }
 
+  private Locking? _Lock;
   /// <summary>
   /// Placeholder configuration that defines the text displayed when the SDT is empty.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtPlaceholder))]
-  public SdtPlaceholder? SdtPlaceholder
-  {
-    get => GetProperty(ref _SdtPlaceholder);
-    set => SetProperty(ref _SdtPlaceholder, value);
-  }
-  private SdtPlaceholder? _SdtPlaceholder;
+  [OpenXmlElement(typeof(DXW.SdtPlaceholder), Order = 5)]
+  public SdtPlaceholder? SdtPlaceholder { get => GetProperty(ref _SdtPlaceholder); set => SetProperty(ref _SdtPlaceholder, value); }
 
+  private SdtPlaceholder? _SdtPlaceholder;
   /// <summary>
   /// Indicates whether the SDT is currently displaying placeholder text.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.ShowingPlaceholder))]
-  public bool? ShowingPlaceholder
-  {
-    get => GetProperty(ref _ShowingPlaceholder);
-    set => SetProperty(ref _ShowingPlaceholder, value);
-  }
-  private bool? _ShowingPlaceholder;
+  [OpenXmlElement(typeof(DXW.ShowingPlaceholder), Order = 7)]
+  public bool? ShowingPlaceholder { get => GetProperty(ref _ShowingPlaceholder); set => SetProperty(ref _ShowingPlaceholder, value); }
 
+  private bool? _ShowingPlaceholder;
   /// <summary>
   /// Data binding configuration that maps this SDT to an XML element in a Custom XML Data part.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.DataBinding))]
-  public SdtDataBinding? DataBinding
-  {
-    get => GetProperty(ref _DataBinding);
-    set => SetProperty(ref _DataBinding, value);
-  }
-  private SdtDataBinding? _DataBinding;
+  [OpenXmlElement(typeof(DXW.DataBinding), Order = 8)]
+  public SdtDataBinding? DataBinding { get => GetProperty(ref _DataBinding); set => SetProperty(ref _DataBinding, value); }
 
+  private SdtDataBinding? _DataBinding;
   /// <summary>
   /// Indicates whether this SDT should be automatically removed when its contents are modified.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TemporarySdt))]
-  public bool? TemporarySdt
-  {
-    get => GetProperty(ref _TemporarySdt);
-    set => SetProperty(ref _TemporarySdt, value);
-  }
-  private bool? _TemporarySdt;
+  [OpenXmlElement(typeof(DXW.TemporarySdt), Order = 6)]
+  public bool? TemporarySdt { get => GetProperty(ref _TemporarySdt); set => SetProperty(ref _TemporarySdt, value); }
 
+  private bool? _TemporarySdt;
   /// <summary>
   /// Programmatic tag that identifies this SDT for application code.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.Tag))]
-  public string? Tag
-  {
-    get => GetProperty(ref _Tag);
-    set => SetProperty(ref _Tag, value);
-  }
-  private string? _Tag;
+  [OpenXmlElement(typeof(DXW.Tag), Order = 2)]
+  public string? Tag { get => GetProperty(ref _Tag); set => SetProperty(ref _Tag, value); }
 
+  private string? _Tag;
   /// <summary>
   /// Color used for visual highlighting or borders of the SDT.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Color))]
-  public WordColor? Color
-  {
-    get => GetProperty(ref _Color);
-    set => SetProperty(ref _Color, value);
-  }
-  private WordColor? _Color;
+  public WordColor? Color { get => GetProperty(ref _Color); set => SetProperty(ref _Color, value); }
 
+  private WordColor? _Color;
   /// <summary>
   /// Visual appearance style for this structured document tag.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.Appearance))]
-  public SdtAppearance? Appearance
-  {
-    get => GetProperty(ref _Appearance);
-    set => SetProperty(ref _Appearance, value);
-  }
-  private SdtAppearance? _Appearance;
+  public SdtAppearance? Appearance { get => GetProperty(ref _Appearance); set => SetProperty(ref _Appearance, value); }
 
+  private SdtAppearance? _Appearance;
   /// <summary>
   /// Indicates whether this SDT is linked to a web extension (Office Add-in).
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.WebExtensionLinked))]
-  public bool? WebExtensionLinked
-  {
-    get => GetProperty(ref _WebExtensionLinked);
-    set => SetProperty(ref _WebExtensionLinked, value);
-  }
-  private bool? _WebExtensionLinked;
+  public bool? WebExtensionLinked { get => GetProperty(ref _WebExtensionLinked); set => SetProperty(ref _WebExtensionLinked, value); }
 
+  private bool? _WebExtensionLinked;
   /// <summary>
   /// Indicates whether this SDT was created by a web extension (Office Add-in).
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.WebExtensionCreated))]
-  public bool? WebExtensionCreated
-  {
-    get => GetProperty(ref _WebExtensionCreated);
-    set => SetProperty(ref _WebExtensionCreated, value);
-  }
-  private bool? _WebExtensionCreated;
+  public bool? WebExtensionCreated { get => GetProperty(ref _WebExtensionCreated); set => SetProperty(ref _WebExtensionCreated, value); }
 
+  private bool? _WebExtensionCreated;
   /// <summary>
   /// Indicates whether this SDT represents an equation content control.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentEquation))]
-  public bool? SdtContentEquation
-  {
-    get => GetProperty(ref _SdtContentEquation);
-    set => SetProperty(ref _SdtContentEquation, value);
-  }
-  private bool? _SdtContentEquation;
+  [OpenXmlElement(typeof(DXW.SdtContentEquation), Order = 11)]
+  public bool? SdtContentEquation { get => GetProperty(ref _SdtContentEquation); set => SetProperty(ref _SdtContentEquation, value); }
 
+  private bool? _SdtContentEquation;
   /// <summary>
   /// Indicates whether this SDT represents a picture content control.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Picture))]
-  public bool? SdtContentPicture
-  {
-    get => GetProperty(ref _SdtContentPicture);
-    set => SetProperty(ref _SdtContentPicture, value);
-  }
-  private bool? _SdtContentPicture;
+  public bool? SdtContentPicture { get => GetProperty(ref _SdtContentPicture); set => SetProperty(ref _SdtContentPicture, value); }
 
+  private bool? _SdtContentPicture;
   /// <summary>
   /// Indicates whether this SDT represents a rich text content control.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentRichText))]
-  public bool? SdtContentRichText
-  {
-    get => GetProperty(ref _SdtContentRichText);
-    set => SetProperty(ref _SdtContentRichText, value);
-  }
-  private bool? _SdtContentRichText;
+  [OpenXmlElement(typeof(DXW.SdtContentRichText), Order = 18)]
+  public bool? SdtContentRichText { get => GetProperty(ref _SdtContentRichText); set => SetProperty(ref _SdtContentRichText, value); }
 
+  private bool? _SdtContentRichText;
   /// <summary>
   /// Indicates whether this SDT represents a citation content control.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentCitation))]
-  public bool? SdtContentCitation
-  {
-    get => GetProperty(ref _SdtContentCitation);
-    set => SetProperty(ref _SdtContentCitation, value);
-  }
-  private bool? _SdtContentCitation;
+  [OpenXmlElement(typeof(DXW.SdtContentCitation), Order = 20)]
+  public bool? SdtContentCitation { get => GetProperty(ref _SdtContentCitation); set => SetProperty(ref _SdtContentCitation, value); }
 
+  private bool? _SdtContentCitation;
   /// <summary>
   /// Indicates whether this SDT represents a group content control.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentGroup))]
-  public bool? SdtContentGroup
-  {
-    get => GetProperty(ref _SdtContentGroup);
-    set => SetProperty(ref _SdtContentGroup, value);
-  }
-  private bool? _SdtContentGroup;
+  [OpenXmlElement(typeof(DXW.SdtContentGroup), Order = 21)]
+  public bool? SdtContentGroup { get => GetProperty(ref _SdtContentGroup); set => SetProperty(ref _SdtContentGroup, value); }
 
+  private bool? _SdtContentGroup;
   /// <summary>
   /// Indicates whether this SDT represents a bibliography content control.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentBibliography))]
-  public bool? SdtContentBibliography
-  {
-    get => GetProperty(ref _SdtContentBibliography);
-    set => SetProperty(ref _SdtContentBibliography, value);
-  }
-  private bool? _SdtContentBibliography;
+  [OpenXmlElement(typeof(DXW.SdtContentBibliography), Order = 22)]
+  public bool? SdtContentBibliography { get => GetProperty(ref _SdtContentBibliography); set => SetProperty(ref _SdtContentBibliography, value); }
 
+  private bool? _SdtContentBibliography;
   /// <summary>
   /// Indicates whether the entity picker for this SDT is in an empty state.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.EntityPickerEmpty))]
-  public bool? EntityPickerEmpty
-  {
-    get => GetProperty(ref _EntityPickerEmpty);
-    set => SetProperty(ref _EntityPickerEmpty, value);
-  }
-  private bool? _EntityPickerEmpty;
+  public bool? EntityPickerEmpty { get => GetProperty(ref _EntityPickerEmpty); set => SetProperty(ref _EntityPickerEmpty, value); }
 
+  private bool? _EntityPickerEmpty;
   /// <summary>
   /// Indicates whether this SDT is an item within a repeating section.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.SdtRepeatedSectionItem))]
-  public bool? IsRepeatedSectionItem
-  {
-    get => GetProperty(ref _IsRepeatedSectionItem);
-    set => SetProperty(ref _IsRepeatedSectionItem, value);
-  }
-  private bool? _IsRepeatedSectionItem;
+  public bool? IsRepeatedSectionItem { get => GetProperty(ref _IsRepeatedSectionItem); set => SetProperty(ref _IsRepeatedSectionItem, value); }
 
+  private bool? _IsRepeatedSectionItem;
   /// <summary>
   /// Plain text or formatted text content control configuration.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentText))]
-  public SdtContentText? SdtContentText
-  {
-    get => GetProperty(ref _SdtContentText);
-    set => SetProperty(ref _SdtContentText, value);
-  }
-  private SdtContentText? _SdtContentText;
+  [OpenXmlElement(typeof(DXW.SdtContentText), Order = 19)]
+  public SdtContentText? SdtContentText { get => GetProperty(ref _SdtContentText); set => SetProperty(ref _SdtContentText, value); }
 
+  private SdtContentText? _SdtContentText;
   /// <summary>
   /// Checkbox content control configuration.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.SdtContentCheckBox))]
-  public SdtContentCheckBox? SdtContentCheckBox
-  {
-    get => GetProperty(ref _SdtContentCheckBox);
-    set => SetProperty(ref _SdtContentCheckBox, value);
-  }
-  private SdtContentCheckBox? _SdtContentCheckBox;
+  public SdtContentCheckBox? SdtContentCheckBox { get => GetProperty(ref _SdtContentCheckBox); set => SetProperty(ref _SdtContentCheckBox, value); }
 
+  private SdtContentCheckBox? _SdtContentCheckBox;
   /// <summary>
   /// Combo box content control configuration.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentComboBox))]
-  public SdtContentComboBox? SdtContentComboBox
-  {
-    get => GetProperty(ref _SdtContentComboBox);
-    set => SetProperty(ref _SdtContentComboBox, value);
-  }
-  private SdtContentComboBox? _SdtContentComboBox;
+  [OpenXmlElement(typeof(DXW.SdtContentComboBox), Order = 12)]
+  public SdtContentComboBox? SdtContentComboBox { get => GetProperty(ref _SdtContentComboBox); set => SetProperty(ref _SdtContentComboBox, value); }
 
+  private SdtContentComboBox? _SdtContentComboBox;
   /// <summary>
   /// Date picker content control configuration.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentDate))]
-  public SdtContentDate? SdtContentDate
-  {
-    get => GetProperty(ref _SdtContentDate);
-    set => SetProperty(ref _SdtContentDate, value);
-  }
-  private SdtContentDate? _SdtContentDate;
+  [OpenXmlElement(typeof(DXW.SdtContentDate), Order = 13)]
+  public SdtContentDate? SdtContentDate { get => GetProperty(ref _SdtContentDate); set => SetProperty(ref _SdtContentDate, value); }
 
+  private SdtContentDate? _SdtContentDate;
   /// <summary>
   /// Document part object content control configuration.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentDocPartObject))]
-  public SdtContentDocPartObject? SdtContentDocPartObject
-  {
-    get => GetProperty(ref _SdtContentDocPartObject);
-    set => SetProperty(ref _SdtContentDocPartObject, value);
-  }
-  private SdtContentDocPartObject? _SdtContentDocPartObject;
+  [OpenXmlElement(typeof(DXW.SdtContentDocPartObject), Order = 14)]
+  public SdtContentDocPartObject? SdtContentDocPartObject { get => GetProperty(ref _SdtContentDocPartObject); set => SetProperty(ref _SdtContentDocPartObject, value); }
 
+  private SdtContentDocPartObject? _SdtContentDocPartObject;
   /// <summary>
   /// Document part list content control configuration.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentDocPartList))]
-  public SdtContentDocPartObject? SdtContentDocPartList
-  {
-    get => GetProperty(ref _SdtContentDocPartList);
-    set => SetProperty(ref _SdtContentDocPartList, value);
-  }
-  private SdtContentDocPartObject? _SdtContentDocPartList;
+  [OpenXmlElement(typeof(DXW.SdtContentDocPartList), Order = 15)]
+  public SdtContentDocPartObject? SdtContentDocPartList { get => GetProperty(ref _SdtContentDocPartList); set => SetProperty(ref _SdtContentDocPartList, value); }
 
+  private SdtContentDocPartObject? _SdtContentDocPartList;
   /// <summary>
   /// Drop-down list content control configuration.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SdtContentDropDownList))]
-  public SdtContentDropDownList? SdtContentDropDownList
-  {
-    get => GetProperty(ref _SdtContentDropDownList);
-    set => SetProperty(ref _SdtContentDropDownList, value);
-  }
-  private SdtContentDropDownList? _SdtContentDropDownList;
+  [OpenXmlElement(typeof(DXW.SdtContentDropDownList), Order = 16)]
+  public SdtContentDropDownList? SdtContentDropDownList { get => GetProperty(ref _SdtContentDropDownList); set => SetProperty(ref _SdtContentDropDownList, value); }
 
+  private SdtContentDropDownList? _SdtContentDropDownList;
   /// <summary>
   /// Repeating section content control configuration.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.SdtRepeatedSection))]
-  public SdtRepeatedSection? SdtRepeatedSection
-  {
-    get => GetProperty(ref _SdtRepeatedSection);
-    set => SetProperty(ref _SdtRepeatedSection, value);
-  }
+  public SdtRepeatedSection? SdtRepeatedSection { get => GetProperty(ref _SdtRepeatedSection); set => SetProperty(ref _SdtRepeatedSection, value); }
+
   private SdtRepeatedSection? _SdtRepeatedSection;
 }

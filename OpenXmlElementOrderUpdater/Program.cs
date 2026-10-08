@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using System.Globalization;
 using System.Reflection;
 using System.Text.RegularExpressions;
@@ -5,6 +6,7 @@ using System.Xml;
 using System.Xml.Schema;
 
 using DocumentFormat.OpenXml;
+using DocumentFormat.OpenXml.Office.Y2022.FeaturePropertyBag;
 
 using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
@@ -30,7 +32,12 @@ internal static class Program
     }
 
     var projectRoot = Path.Combine(repoRoot, "DocumentModel.InOpenXml");
-    var schemaPath = Path.Combine(repoRoot, "DocumentModel.BaseConverters", "Schema", "wml.xsd");
+    var schemaDirectory = Path.Combine(repoRoot, "DocumentModel.BaseConverters", "Schema");
+    var schemaPaths = new[]
+    {
+      Path.Combine(schemaDirectory, "wml.xsd"),
+      Path.Combine(schemaDirectory, "vml-main.xsd")
+    };
 
     if (!Directory.Exists(projectRoot))
     {
@@ -38,13 +45,14 @@ internal static class Program
       return 1;
     }
 
-    if (!File.Exists(schemaPath))
+    var missingSchemaPaths = schemaPaths.Where(path => !File.Exists(path)).ToArray();
+    if (missingSchemaPaths.Length > 0)
     {
-      Console.WriteLine($"Schema file not found: {schemaPath}");
+      Console.WriteLine($"Schema file not found: {string.Join(", ", missingSchemaPaths)}");
       return 1;
     }
 
-    var schemaOrder = new SchemaOrderProvider(schemaPath);
+    var schemaOrder = new SchemaOrderProvider(schemaPaths);
 
     var files = Directory.GetFiles(projectRoot, "*.cs", SearchOption.AllDirectories)
       .Where(file => !file.Contains("\\bin\\", StringComparison.OrdinalIgnoreCase)
@@ -101,7 +109,7 @@ internal static class Program
     var rewriter = new OpenXmlElementOrderRewriter(aliasMap, schemaOrder, options.OnlyMissingOrder);
     var newRoot = rewriter.Visit(root);
 
-    if (!rewriter.Changed || newRoot == null)
+    if (!rewriter.Changed)
       return FileProcessResult.NoChanges with
       {
         Stats = rewriter.GetStats(),
@@ -336,7 +344,7 @@ internal sealed record ChangeRow(string FilePath, string ClassName, string Prope
 
 internal sealed class OpenXmlElementOrderRewriter : CSharpSyntaxRewriter
 {
-  private sealed record OpenXmlTypeRef(Type Type, string NamespaceUri, string LocalName, string DisplayName);
+  private sealed record OpenXmlTypeRef(Type Type, string NamespaceUri, string LocalName, string? SchemaTypeLocalName, string DisplayName);
 
   private readonly Dictionary<string, string> _aliasMap;
   private readonly SchemaOrderProvider _schemaOrder;
@@ -370,8 +378,7 @@ internal sealed class OpenXmlElementOrderRewriter : CSharpSyntaxRewriter
       return base.VisitClassDeclaration(node);
 
     _classesWithOpenXmlType++;
-
-    if (!_schemaOrder.TryGetOrder(classOpenXmlType.NamespaceUri, classOpenXmlType.LocalName, out var orderList))
+    if (!_schemaOrder.TryGetOrder(classOpenXmlType.NamespaceUri, classOpenXmlType.LocalName, classOpenXmlType.SchemaTypeLocalName, classOpenXmlType.Type, out var orderList))
       return base.VisitClassDeclaration(node);
 
     _classesWithSchemaOrder++;
@@ -543,13 +550,36 @@ internal sealed class OpenXmlElementOrderRewriter : CSharpSyntaxRewriter
       return null;
     }
 
-    var localName = GetSchemaLocalName(type);
-    var namespaceUri = GetSchemaNamespace(type);
-    return new OpenXmlTypeRef(type, namespaceUri, localName, type.Name);
+    var localName = GetElementLocalName(type);
+    var namespaceUri = GetElementNamespace(type);
+    var schemaTypeLocalName = GetSchemaTypeLocalName(type, localName);
+    return new OpenXmlTypeRef(type, namespaceUri, localName, schemaTypeLocalName, type.Name);
   }
 
-  private static string GetSchemaLocalName(Type type)
+  private static string? GetSchemaTypeLocalName(Type type, string elementLocalName)
   {
+    if (!string.IsNullOrWhiteSpace(elementLocalName))
+      return ToSchemaTypeNamePart(elementLocalName);
+
+    return !string.IsNullOrWhiteSpace(type.Name) ? type.Name : null;
+  }
+
+  private static string ToSchemaTypeNamePart(string value)
+  {
+    if (string.IsNullOrWhiteSpace(value))
+      return value;
+
+    if (value.Length == 1)
+      return value.ToUpperInvariant();
+
+    return char.ToUpperInvariant(value[0]) + value[1..];
+  }
+
+  private static string GetElementLocalName(Type type)
+  {
+    if (TryCreateOpenXmlElement(type, out var element) && !string.IsNullOrWhiteSpace(element.LocalName))
+      return element.LocalName;
+
     var schemaAttr = type.GetCustomAttributes(inherit: true)
       .FirstOrDefault(a => string.Equals(a.GetType().FullName, "DocumentFormat.OpenXml.SchemaAttrAttribute", StringComparison.Ordinal));
 
@@ -566,8 +596,11 @@ internal sealed class OpenXmlElementOrderRewriter : CSharpSyntaxRewriter
     return ToLowerCamel(type.Name);
   }
 
-  private static string GetSchemaNamespace(Type type)
+  private static string GetElementNamespace(Type type)
   {
+    if (TryCreateOpenXmlElement(type, out var element) && !string.IsNullOrWhiteSpace(element.NamespaceUri))
+      return element.NamespaceUri;
+
     var schemaAttr = type.GetCustomAttributes(inherit: true)
       .FirstOrDefault(a => string.Equals(a.GetType().FullName, "DocumentFormat.OpenXml.SchemaAttrAttribute", StringComparison.Ordinal));
 
@@ -590,6 +623,27 @@ internal sealed class OpenXmlElementOrderRewriter : CSharpSyntaxRewriter
       return "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
 
     return string.Empty;
+  }
+
+  private static bool TryCreateOpenXmlElement(Type type, out OpenXmlElement element)
+  {
+    element = null!;
+    if (type.IsAbstract)
+      return false;
+
+    try
+    {
+      if (Activator.CreateInstance(type) is OpenXmlElement created)
+      {
+        element = created;
+        return true;
+      }
+    }
+    catch
+    {
+    }
+
+    return false;
   }
 
   private static string ToLowerCamel(string value)
@@ -677,19 +731,22 @@ internal sealed class SchemaOrderProvider
   private readonly XmlSchemaSet _schemaSet;
   private readonly Dictionary<XmlQualifiedName, XmlSchemaElement> _elements;
   private readonly Dictionary<XmlQualifiedName, XmlSchemaGroup> _groups;
+  private readonly Dictionary<XmlQualifiedName, XmlSchemaComplexType> _complexTypes;
   private readonly Dictionary<(string Ns, string Local), IReadOnlyDictionary<(string Ns, string Local), int>> _cache = new();
   public int LookupCount { get; private set; }
   public int CacheHitCount { get; private set; }
   public int SuccessfulLookupCount { get; private set; }
 
-  public SchemaOrderProvider(string schemaPath)
+  public SchemaOrderProvider(IEnumerable<string> schemaPaths)
   {
     _schemaSet = new XmlSchemaSet { XmlResolver = new XmlUrlResolver() };
-    _schemaSet.Add(null, schemaPath);
+    foreach (var schemaPath in schemaPaths)
+      _schemaSet.Add(null, schemaPath);
     _schemaSet.Compile();
 
     _elements = new Dictionary<XmlQualifiedName, XmlSchemaElement>();
     _groups = new Dictionary<XmlQualifiedName, XmlSchemaGroup>();
+    _complexTypes = new Dictionary<XmlQualifiedName, XmlSchemaComplexType>();
 
     foreach (XmlSchema schema in _schemaSet.Schemas())
     {
@@ -699,14 +756,16 @@ internal sealed class SchemaOrderProvider
           _elements[element.QualifiedName] = element;
         else if (item is XmlSchemaGroup group && !group.QualifiedName.IsEmpty)
           _groups[group.QualifiedName] = group;
+        else if (item is XmlSchemaComplexType complexType && !complexType.QualifiedName.IsEmpty)
+          _complexTypes[complexType.QualifiedName] = complexType;
       }
     }
   }
 
-  public bool TryGetOrder(string namespaceUri, string localName, out IReadOnlyDictionary<(string Ns, string Local), int> order)
+  public bool TryGetOrder(string namespaceUri, string localName, string? schemaTypeLocalName, Type? parentOpenXmlType, out IReadOnlyDictionary<(string Ns, string Local), int> order)
   {
     LookupCount++;
-    var key = (namespaceUri ?? string.Empty, localName);
+    var key = (namespaceUri ?? string.Empty, schemaTypeLocalName ?? localName);
     if (_cache.TryGetValue(key, out order!))
     {
       CacheHitCount++;
@@ -715,8 +774,7 @@ internal sealed class SchemaOrderProvider
       return true;
     }
 
-    var parentQName = new XmlQualifiedName(localName, namespaceUri);
-    var names = GetChildOrder(parentQName);
+    var names = GetChildOrder(namespaceUri ?? string.Empty, localName, schemaTypeLocalName, parentOpenXmlType);
     if (names.Count == 0)
     {
       order = new Dictionary<(string Ns, string Local), int>();
@@ -739,14 +797,134 @@ internal sealed class SchemaOrderProvider
     return true;
   }
 
-  private IReadOnlyList<XmlQualifiedName> GetChildOrder(XmlQualifiedName elementName)
+  private IReadOnlyList<XmlQualifiedName> GetChildOrder(string namespaceUri, string elementLocalName, string? schemaTypeLocalName, Type? parentOpenXmlType)
+  {
+    if (!string.IsNullOrWhiteSpace(schemaTypeLocalName))
+    {
+      var byType = GetChildOrderByTypeName(namespaceUri, schemaTypeLocalName);
+      if (byType.Count > 0)
+        return byType;
+    }
+
+    var byElement = GetChildOrderByElementName(new XmlQualifiedName(elementLocalName, namespaceUri));
+    if (byElement.Count > 0)
+      return byElement;
+
+    return GetChildOrderFromChildElementInfo(parentOpenXmlType);
+  }
+
+  private static IReadOnlyList<XmlQualifiedName> GetChildOrderFromChildElementInfo(Type? parentOpenXmlType)
+  {
+    if (parentOpenXmlType == null)
+      return Array.Empty<XmlQualifiedName>();
+
+    var childInfos = parentOpenXmlType
+      .GetCustomAttributes(inherit: true)
+      .Where(a => string.Equals(a.GetType().FullName, "DocumentFormat.OpenXml.ChildElementInfoAttribute", StringComparison.Ordinal))
+      .ToArray();
+
+    if (childInfos.Length == 0)
+      return Array.Empty<XmlQualifiedName>();
+
+    var result = new List<XmlQualifiedName>(childInfos.Length);
+    foreach (var attr in childInfos)
+    {
+      var elementTypeProperty = attr.GetType().GetProperty("ElementType", BindingFlags.Public | BindingFlags.Instance);
+      if (elementTypeProperty?.GetValue(attr) is not Type childType)
+        continue;
+
+      var qName = GetTypeQualifiedName(childType);
+      if (!qName.IsEmpty)
+        result.Add(qName);
+    }
+
+    return result;
+  }
+
+  private static XmlQualifiedName GetTypeQualifiedName(Type type)
+  {
+    var schemaAttr = type.GetCustomAttributes(inherit: true)
+      .FirstOrDefault(a => string.Equals(a.GetType().FullName, "DocumentFormat.OpenXml.SchemaAttrAttribute", StringComparison.Ordinal));
+
+    if (schemaAttr != null)
+    {
+      var tagProp = schemaAttr.GetType().GetProperty("Tag", BindingFlags.Public | BindingFlags.Instance);
+      if (tagProp?.GetValue(schemaAttr) is string tag && !string.IsNullOrWhiteSpace(tag))
+      {
+        var idx = tag.IndexOf(':');
+        var localName = idx >= 0 ? tag[(idx + 1)..] : tag;
+        var namespaceUri = GetSchemaNamespace(type, schemaAttr);
+        if (!string.IsNullOrWhiteSpace(localName))
+          return new XmlQualifiedName(localName, namespaceUri ?? string.Empty);
+      }
+    }
+
+    if (TryCreateOpenXmlElement(type, out var instance) && !string.IsNullOrWhiteSpace(instance.LocalName))
+      return new XmlQualifiedName(instance.LocalName, instance.NamespaceUri ?? string.Empty);
+
+    return XmlQualifiedName.Empty;
+  }
+
+  private static string GetSchemaNamespace(Type type, object schemaAttr)
+  {
+    var nsIdProp = schemaAttr.GetType().GetProperty("NamespaceId", BindingFlags.Public | BindingFlags.Instance);
+    if (nsIdProp?.GetValue(schemaAttr) is byte nsId)
+    {
+      return nsId switch
+      {
+        23 => "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        24 => "urn:schemas-microsoft-com:office:word",
+        26 => "http://schemas.openxmlformats.org/drawingml/2006/main",
+        27 => "urn:schemas-microsoft-com:vml",
+        _ => string.Empty
+      };
+    }
+
+    if (type.Namespace?.Contains("Vml", StringComparison.Ordinal) == true)
+      return "urn:schemas-microsoft-com:vml";
+    return string.Empty;
+  }
+
+  private static bool TryCreateOpenXmlElement(Type type, out OpenXmlElement element)
+  {
+    element = null!;
+    if (type.IsAbstract)
+      return false;
+
+    try
+    {
+      if (Activator.CreateInstance(type) is OpenXmlElement created)
+      {
+        element = created;
+        return true;
+      }
+    }
+    catch
+    {
+    }
+
+    return false;
+  }
+
+  private IReadOnlyList<XmlQualifiedName> GetChildOrderByTypeName(string namespaceUri, string schemaTypeLocalName)
+  {
+    var typeQName = new XmlQualifiedName("CT_" + schemaTypeLocalName, namespaceUri);
+    if (!_complexTypes.TryGetValue(typeQName, out var complexType) || complexType.ContentTypeParticle == null)
+      return Array.Empty<XmlQualifiedName>();
+
+    var result = new List<XmlQualifiedName>();
+    VisitParticle(complexType.ContentTypeParticle, result);
+    return result;
+  }
+
+  private IReadOnlyList<XmlQualifiedName> GetChildOrderByElementName(XmlQualifiedName elementName)
   {
     var result = new List<XmlQualifiedName>();
 
     if (!_elements.TryGetValue(elementName, out var element))
       return result;
 
-    if (element.ElementSchemaType is not XmlSchemaComplexType ct || ct.ContentTypeParticle == null)
+    if (element.ElementSchemaType is not XmlSchemaComplexType ct)
       return result;
 
     VisitParticle(ct.ContentTypeParticle, result);

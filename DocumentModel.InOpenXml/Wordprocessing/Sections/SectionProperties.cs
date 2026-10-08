@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
+namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Defines the section properties for a section of the document.
 /// If it occurs as the last body element, then it specifies the properties of the last section of the document.
@@ -34,10 +34,10 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// Collection of header references associated with the current instance.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.HeaderReference))]
+  [OpenXmlElementCollection(typeof(DXW.HeaderReference), Order = 1)]
   public HeaderReferences? HeaderReferences
   {
-    get => GetElementCollection<HeaderReferences, DXW.HeaderReference>(ref _HeaderReferences, GetBackstageObject());
+    get => GetElementCollection<HeaderReferences, DXW.HeaderReference>(ref _HeaderReferences, GetBackstageObject()); 
     set => SetProperty(ref _HeaderReferences, value);
   }
   private HeaderReferences? _HeaderReferences;
@@ -46,9 +46,9 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// Collection of header references associated with the current instance.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.FooterReference))]
-  public FooterReferences? FooterReferences 
-  { 
+  [OpenXmlElementCollection(typeof(DXW.FooterReference), Order = 1)]
+  public FooterReferences? FooterReferences
+  {
     get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageObject()); 
     set => SetProperty(ref _FooterReferences, value);
   }
@@ -58,10 +58,10 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// Change information for the section properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SectionPropertiesChange))]
+  [OpenXmlElement(typeof(DXW.SectionPropertiesChange), Order = 21)]
   public SectionPropertiesChange? SectionPropertiesChange
   {
-    get => GetProperty(ref _SectionPropertiesChange);
+    get => GetProperty(ref _SectionPropertiesChange); 
     set => SetProperty(ref _SectionPropertiesChange, value);
   }
   private SectionPropertiesChange? _SectionPropertiesChange;

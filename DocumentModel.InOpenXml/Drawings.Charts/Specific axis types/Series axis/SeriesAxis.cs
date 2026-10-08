@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a series axis for a chart, including tick label and mark skipping, and extension list.
 /// </summary>
@@ -19,41 +18,30 @@
 [DataContract]
 [XmlRoot("SeriesAxis", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(PlotArea))]
-public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
+public partial class SeriesAxis : ModelElement<DXDC.SeriesAxis>
 {
   /// <summary>
   ///   Number of tick labels to skip on the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.TickLabelSkip))]
-  public Int32? TickLabelSkip
-  {
-    get => GetProperty(ref _TickLabelSkip);
-    set => SetProperty(ref _TickLabelSkip, value);
-  }
-  private Int32? _TickLabelSkip;
+  [OpenXmlElement(typeof(DXDC.TickLabelSkip), Order = 16)]
+  public Int32? TickLabelSkip { get => GetProperty(ref _TickLabelSkip); set => SetProperty(ref _TickLabelSkip, value); }
 
+  private Int32? _TickLabelSkip;
   /// <summary>
   ///   Number of tick marks to skip on the axis.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.TickMarkSkip))]
-  public Int32? TickMarkSkip
-  {
-    get => GetProperty(ref _TickMarkSkip);
-    set => SetProperty(ref _TickMarkSkip, value);
-  }
-  private Int32? _TickMarkSkip;
+  [OpenXmlElement(typeof(DXDC.TickMarkSkip), Order = 17)]
+  public Int32? TickMarkSkip { get => GetProperty(ref _TickMarkSkip); set => SetProperty(ref _TickMarkSkip, value); }
 
+  private Int32? _TickMarkSkip;
   /// <summary>
   ///   Extension list for additional series axis properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.SerAxExtensionList))]
-  public SerAxExtensionList? SerAxExtensionList
-  {
-    get => GetProperty(ref _SerAxExtensionList);
-    set => SetProperty(ref _SerAxExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.SerAxExtensionList), Order = 18)]
+  public SerAxExtensionList? SerAxExtensionList { get => GetProperty(ref _SerAxExtensionList); set => SetProperty(ref _SerAxExtensionList, value); }
+
   private SerAxExtensionList? _SerAxExtensionList;
 }

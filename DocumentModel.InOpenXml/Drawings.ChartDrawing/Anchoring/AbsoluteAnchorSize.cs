@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.ChartDrawing;
-
+namespace DocumentModel.Drawings.ChartDrawing;
 /// <summary>
 /// Describes the size and positioning of a shape anchored absolutely within a chart drawing, including anchor points, extent, and contained graphical elements.
 /// </summary>
@@ -25,83 +24,56 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// Starting anchor point for the shape within the drawing canvas.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.FromAnchor))]
-  public FromAnchor? FromAnchor
-  {
-    get => GetProperty(ref _FromAnchor);
-    set => SetProperty(ref _FromAnchor, value);
-  }
-  private FromAnchor? _FromAnchor;
+  [OpenXmlElement(typeof(DXDCD.FromAnchor), Order = 0)]
+  public FromAnchor? FromAnchor { get => GetProperty(ref _FromAnchor); set => SetProperty(ref _FromAnchor, value); }
 
+  private FromAnchor? _FromAnchor;
   /// <summary>
   /// Extent specifying the width and height of the anchored shape.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.Extent))]
-  public Extent? Extent
-  {
-    get => GetProperty(ref _Extent);
-    set => SetProperty(ref _Extent, value);
-  }
-  private Extent? _Extent;
+  [OpenXmlElement(typeof(DXDCD.Extent), Order = 1)]
+  public Extent? Extent { get => GetProperty(ref _Extent); set => SetProperty(ref _Extent, value); }
 
+  private Extent? _Extent;
   /// <summary>
   /// Shape element contained within the anchor.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.Shape))]
-  public Shape? Shape
-  {
-    get => GetProperty(ref _Shape);
-    set => SetProperty(ref _Shape, value);
-  }
-  private Shape? _Shape;
+  [OpenXmlElement(typeof(DXDCD.Shape), Order = 2)]
+  public Shape? Shape { get => GetProperty(ref _Shape); set => SetProperty(ref _Shape, value); }
 
+  private Shape? _Shape;
   /// <summary>
   /// Group shape element contained within the anchor.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.GroupShape))]
-  public GroupShape? GroupShape
-  {
-    get => GetProperty(ref _GroupShape);
-    set => SetProperty(ref _GroupShape, value);
-  }
-  private GroupShape? _GroupShape;
+  [OpenXmlElement(typeof(DXDCD.GroupShape), Order = 3)]
+  public GroupShape? GroupShape { get => GetProperty(ref _GroupShape); set => SetProperty(ref _GroupShape, value); }
 
+  private GroupShape? _GroupShape;
   /// <summary>
   /// Graphic frame element contained within the anchor.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
-  public GraphicFrame? GraphicFrame
-  {
-    get => GetProperty(ref _GraphicFrame);
-    set => SetProperty(ref _GraphicFrame, value);
-  }
-  private GraphicFrame? _GraphicFrame;
+  [OpenXmlElement(typeof(DXDCD.GraphicFrame), Order = 4)]
+  public GraphicFrame? GraphicFrame { get => GetProperty(ref _GraphicFrame); set => SetProperty(ref _GraphicFrame, value); }
 
+  private GraphicFrame? _GraphicFrame;
   /// <summary>
   /// Connection shape element contained within the anchor.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
-  public ConnectionShape? ConnectionShape
-  {
-    get => GetProperty(ref _ConnectionShape);
-    set => SetProperty(ref _ConnectionShape, value);
-  }
-  private ConnectionShape? _ConnectionShape;
+  [OpenXmlElement(typeof(DXDCD.ConnectionShape), Order = 5)]
+  public ConnectionShape? ConnectionShape { get => GetProperty(ref _ConnectionShape); set => SetProperty(ref _ConnectionShape, value); }
 
+  private ConnectionShape? _ConnectionShape;
   /// <summary>
   /// Picture element contained within the anchor.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.Picture))]
-  public Picture? Picture
-  {
-    get => GetProperty(ref _Picture);
-    set => SetProperty(ref _Picture, value);
-  }
+  [OpenXmlElement(typeof(DXDCD.Picture), Order = 6)]
+  public Picture? Picture { get => GetProperty(ref _Picture); set => SetProperty(ref _Picture, value); }
+
   private Picture? _Picture;
 }

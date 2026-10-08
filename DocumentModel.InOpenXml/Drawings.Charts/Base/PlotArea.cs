@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents the plot area of a chart, including layout, chart collection, axes, data table, shape properties, and extension list.
 /// </summary>
@@ -33,77 +32,54 @@
 [DataContract]
 [XmlRoot("PlotArea", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(Chart))]
-public partial class PlotArea: ModelElement<DXDC.PlotArea>
+public partial class PlotArea : ModelElement<DXDC.PlotArea>
 {
   /// <summary>
   ///   Layout configuration for the plot area.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Layout))]
-  public Layout? Layout
-  {
-    get => GetProperty(ref _Layout);
-    set => SetProperty(ref _Layout, value);
-  }
-  private Layout? _Layout;
+  [OpenXmlElement(typeof(DXDC.Layout), Order = 0)]
+  public Layout? Layout { get => GetProperty(ref _Layout); set => SetProperty(ref _Layout, value); }
 
+  private Layout? _Layout;
   /// <summary>
   ///   Collection of charts contained in the plot area.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.BarChart))]
-  public Charts? Charts
-  {
-    get => GetProperty(ref _Charts);
-    set => SetProperty(ref _Charts, value);
-  }
-  private Charts? _Charts;
+  [OpenXmlElement(typeof(DXDC.BarChart), Order = 11)]
+  public Charts? Charts { get => GetProperty(ref _Charts); set => SetProperty(ref _Charts, value); }
 
+  private Charts? _Charts;
   /// <summary>
   ///   List of axes used in the plot area.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DateAxis))]
-  public AxisList? Axes
-  {
-    get => GetProperty(ref _Axes);
-    set => SetProperty(ref _Axes, value);
-  }
-  private AxisList? _Axes;
+  [OpenXmlElement(typeof(DXDC.DateAxis), Order = 19)]
+  public AxisList? Axes { get => GetProperty(ref _Axes); set => SetProperty(ref _Axes, value); }
 
+  private AxisList? _Axes;
   /// <summary>
   ///   Data table associated with the plot area.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataTable))]
-  public DataTable? DataTable
-  {
-    get => GetProperty(ref _DataTable);
-    set => SetProperty(ref _DataTable, value);
-  }
-  private DataTable? _DataTable;
+  [OpenXmlElement(typeof(DXDC.DataTable), Order = 21)]
+  public DataTable? DataTable { get => GetProperty(ref _DataTable); set => SetProperty(ref _DataTable, value); }
 
+  private DataTable? _DataTable;
   /// <summary>
   ///   Shape properties for the plot area.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShapeProperties))]
-  public ShapeProperties? ShapeProperties
-  {
-    get => GetProperty(ref _ShapeProperties);
-    set => SetProperty(ref _ShapeProperties, value);
-  }
-  private ShapeProperties? _ShapeProperties;
+  [OpenXmlElement(typeof(DXDC.ShapeProperties), Order = 22)]
+  public ShapeProperties? ShapeProperties { get => GetProperty(ref _ShapeProperties); set => SetProperty(ref _ShapeProperties, value); }
 
+  private ShapeProperties? _ShapeProperties;
   /// <summary>
   ///   Extension list for additional plot area properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ExtensionList))]
-  public IExtensionList? ExtensionList
-  {
-    get => GetProperty(ref _ExtensionList);
-    set => SetProperty(ref _ExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.ExtensionList), Order = 23)]
+  public IExtensionList? ExtensionList { get => GetProperty(ref _ExtensionList); set => SetProperty(ref _ExtensionList, value); }
+
   private IExtensionList? _ExtensionList;
 }

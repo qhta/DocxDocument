@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
-
+namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Numbering Definitions.
 /// </summary>
@@ -14,18 +13,20 @@
 [DataContract]
 [XmlRoot("Numbering", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMD.GraphicData))]
-public sealed partial class Numbering: ModelElement<DXW.Numbering>
+public sealed partial class Numbering : ModelElement<DXW.Numbering>
 {
   /// <summary>
   /// Default constructor.
   /// </summary>
-  public Numbering() { }
+  public Numbering()
+  {
+  }
 
   /// <summary>
   /// Initializing constructor.
   /// </summary>
   /// <param name = "document">The document to attach to.</param>
-  public Numbering(Document document): this()
+  public Numbering(Document document) : this()
   {
     if (document.WordprocessingDocument != null)
       AttachAndLoad(document.WordprocessingDocument);
@@ -62,45 +63,33 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   /// by those consumers to indicate their progress (if not complete) in reviewing existing abstract numbering definitions.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.NumberingIdMacAtCleanup))]
-  public int? LastRevAbstractNumbering
-  {
-    get => GetProperty(ref _lastRevAbstractNumbering);
-    set => SetProperty(ref _lastRevAbstractNumbering, value);
-  }
-  private int? _lastRevAbstractNumbering;
+  [OpenXmlElement(typeof(DXW.NumberingIdMacAtCleanup), Order = 3)]
+  public int? LastRevAbstractNumbering { get => GetProperty(ref _lastRevAbstractNumbering); set => SetProperty(ref _lastRevAbstractNumbering, value); }
 
+  private int? _lastRevAbstractNumbering;
   /// <summary>
   /// Collection of abstract numbering definitions
   /// </summary>
   [DataMember]
   [OpenXmlElementCollection(typeof(DXW.AbstractNum))]
-  public AbstractNumberings AbstractNumberings
-  {
-    get => _AbstractNumberings ??= new AbstractNumberings(this);
-    set => AbstractNumberings.CopyFrom(value);
-  }
-  private AbstractNumberings? _AbstractNumberings;
+  public AbstractNumberings AbstractNumberings { get => _AbstractNumberings ??= new AbstractNumberings(this); set => AbstractNumberings.CopyFrom(value); }
 
+  private AbstractNumberings? _AbstractNumberings;
   /// <summary>
   /// Collection of numbering instances definitions
   /// </summary>
   [DataMember]
   [OpenXmlElementCollection(typeof(DXW.NumberingInstance))]
-  public NumberingInstances NumberingInstances
-  {
-    get => _NumberingInstances ??= new NumberingInstances(this);
-    set => NumberingInstances.CopyFrom(value);
-  }
-  private NumberingInstances? _NumberingInstances;
+  public NumberingInstances NumberingInstances { get => _NumberingInstances ??= new NumberingInstances(this); set => NumberingInstances.CopyFrom(value); }
 
-  //  /// <summary>
-  //  /// Collection of numbering picture bullets
-  //  /// </summary>
-  //  public NumberingPictureBullets? NumberingPictureBullets
-  //  {
-  //    get => _NumberingPictureBullets;
-  //    set => SetProperty(ref _NumberingPictureBullets, value);
-  //  }
-  //  private NumberingPictureBullets? _NumberingPictureBullets;
+  private NumberingInstances? _NumberingInstances;
+//  /// <summary>
+//  /// Collection of numbering picture bullets
+//  /// </summary>
+//  public NumberingPictureBullets? NumberingPictureBullets
+//  {
+//    get => _NumberingPictureBullets;
+//    set => SetProperty(ref _NumberingPictureBullets, value);
+//  }
+//  private NumberingPictureBullets? _NumberingPictureBullets;
 }

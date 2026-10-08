@@ -49,7 +49,7 @@ public static partial class OpenXmlModelConverter
   /// <param name="child">The child OpenXmlElement to add to the parent. This parameter cannot be null.</param>
   /// <exception cref="ArgumentNullException">Thrown when either the parentElement or child parameter is null.</exception>
   /// <returns>true if the child element was successfully added; otherwise, false.</returns>
-  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child)
+  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child, int? childOrder = null)
   {
     //bool ok;
     if (parentElement == null)
@@ -76,7 +76,7 @@ public static partial class OpenXmlModelConverter
       return true;
     }
 
-    var childIndex = WordprocessingSchema.GetChildOrderIndex(childrenOrder, child);
+    var childIndex = childOrder ?? WordprocessingSchema.GetChildOrderIndex(childrenOrder, child);
     if (childIndex == WordprocessingSchema.UnknownOrder)
     {
       if (child.Parent != null)

@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Drawings;
+namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a blip (binary large image or picture), providing references and effects for embedded or linked images in a drawing.
 /// </summary>
@@ -37,47 +37,31 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Embed))]
-  public string? Embed
-  {
-    get => GetProperty(ref _Embed);
-    set => SetProperty(ref _Embed, value);
-  }
-  private string? _Embed;
+  public string? Embed { get => GetProperty(ref _Embed); set => SetProperty(ref _Embed, value); }
 
+  private string? _Embed;
   /// <summary>
   /// Gets or sets the reference to a linked picture.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Link))]
-  public string? Link
-  {
-    get => GetProperty(ref _Link);
-    set => SetProperty(ref _Link, value);
-  }
-  private string? _Link;
+  public string? Link { get => GetProperty(ref _Link); set => SetProperty(ref _Link, value); }
 
+  private string? _Link;
   /// <summary>
   /// Gets or sets the compression state for the blip.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.CompressionState))]
-  public BlipCompression? CompressionState
-  {
-    get => GetProperty(ref _CompressionState);
-    set => SetProperty(ref _CompressionState, value);
-  }
-  private BlipCompression? _CompressionState;
+  public BlipCompression? CompressionState { get => GetProperty(ref _CompressionState); set => SetProperty(ref _CompressionState, value); }
 
+  private BlipCompression? _CompressionState;
   /// <summary>
   /// List of extensions for the blip.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.BlipExtensionList))]
-  public BlipExtensionList? ExtensionList
-  {
-    get => GetProperty(ref _ExtensionList);
-    set => SetProperty(ref _ExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXD.BlipExtensionList), Order = 17)]
+  public BlipExtensionList? ExtensionList { get => GetProperty(ref _ExtensionList); set => SetProperty(ref _ExtensionList, value); }
+
   private BlipExtensionList? _ExtensionList;
 }
-

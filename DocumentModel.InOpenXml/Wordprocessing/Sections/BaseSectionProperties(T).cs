@@ -1,22 +1,20 @@
-﻿namespace DocumentModel.Wordprocessing;
+namespace DocumentModel.Wordprocessing;
+
 /// <summary>
 /// Defines the section properties for a section of the document.
 /// If it occurs as the last body element, then it specifies the properties of the last section of the document.
 /// For any other section the properties are stored as a child element of the paragraph element corresponding to the last paragraph in the given section.
 /// </summary>
 [OpenXmlType(typeof(DXW.SectionProperties))]
-public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T : DX.OpenXmlCompositeElement
+public abstract partial class BaseSectionProperties<T>: ModelElement<T>
+  where T: DX.OpenXmlCompositeElement
 {
   /// <summary>
   /// Physical section mark character revision ID.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidRPr))]
-  public HexInt? RsidRPr
-  {
-    get => GetProperty(ref _RsidRPr);
-    set => SetProperty(ref _RsidRPr, value);
-  }
+  public HexInt? RsidRPr { get => GetProperty(ref _RsidRPr); set => SetProperty(ref _RsidRPr, value); }
   private HexInt? _RsidRPr;
 
   /// <summary>
@@ -24,11 +22,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidDel))]
-  public HexInt? RsidDel
-  {
-    get => GetProperty(ref _RsidDel);
-    set => SetProperty(ref _RsidDel, value);
-  }
+  public HexInt? RsidDel { get => GetProperty(ref _RsidDel); set => SetProperty(ref _RsidDel, value); }
   private HexInt? _RsidDel;
 
   /// <summary>
@@ -36,11 +30,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidR))]
-  public HexInt? RsidR
-  {
-    get => GetProperty(ref _RsidR);
-    set => SetProperty(ref _RsidR, value);
-  }
+  public HexInt? RsidR { get => GetProperty(ref _RsidR); set => SetProperty(ref _RsidR, value); }
   private HexInt? _RsidR;
 
   /// <summary>
@@ -48,18 +38,14 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidSect))]
-  public HexInt? RsidSect
-  {
-    get => GetProperty(ref _RsidSect);
-    set => SetProperty(ref _RsidSect, value);
-  }
+  public HexInt? RsidSect { get => GetProperty(ref _RsidSect); set => SetProperty(ref _RsidSect, value); }
   private HexInt? _RsidSect;
 
   /// <summary>
   /// Type of the section mark.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SectionType))]
+  [OpenXmlElement(typeof(DXW.SectionType), Order = 4)]
   public SectionStart? SectionType
   {
     get => GetProperty(ref _SectionType);
@@ -71,7 +57,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Indicates whether form protection is enabled.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.FormProtection))]
+  [OpenXmlElement(typeof(DXW.FormProtection), Order = 12)]
   public bool? FormProtection
   {
     get => GetProperty(ref _FormProtection);
@@ -95,31 +81,23 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Indicates whether endnotes are omitted from the document output.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.NoEndnote))]
-  public bool? NoEndnote
-  {
-    get => GetProperty(ref _NoEndnote);
-    set => SetProperty(ref _NoEndnote, value);
-  }
+  [OpenXmlElement(typeof(DXW.NoEndnote), Order = 14)]
+  public bool? NoEndnote { get => GetProperty(ref _NoEndnote); set => SetProperty(ref _NoEndnote, value); }
   private bool? _NoEndnote;
 
   /// <summary>
   /// Indicates whether the section occurs on a title page.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TitlePage))]
-  public bool? TitlePage
-  {
-    get => GetProperty(ref _TitlePage);
-    set => SetProperty(ref _TitlePage, value);
-  }
+  [OpenXmlElement(typeof(DXW.TitlePage), Order = 15)]
+  public bool? TitlePage { get => GetProperty(ref _TitlePage); set => SetProperty(ref _TitlePage, value); }
   private bool? _TitlePage;
 
   /// <summary>
   /// Text direction for the section.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TextDirection))]
+  [OpenXmlElement(typeof(DXW.TextDirection), Order = 16)]
   public TextDirection? TextDirection
   {
     get => GetProperty(ref _TextDirection);
@@ -131,24 +109,16 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Indicates whether bidirectional (BiDi) text support is enabled.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.BiDi))]
-  public bool? BiDi
-  {
-    get => GetProperty(ref _BiDi);
-    set => SetProperty(ref _BiDi, value);
-  }
+  [OpenXmlElement(typeof(DXW.BiDi), Order = 17)]
+  public bool? BiDi { get => GetProperty(ref _BiDi); set => SetProperty(ref _BiDi, value); }
   private bool? _BiDi;
 
   /// <summary>
   /// Indicates whether the gutter is displayed on the right side.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.GutterOnRight))]
-  public bool? GutterOnRight
-  {
-    get => GetProperty(ref _GutterOnRight);
-    set => SetProperty(ref _GutterOnRight, value);
-  }
+  [OpenXmlElement(typeof(DXW.GutterOnRight), Order = 18)]
+  public bool? GutterOnRight { get => GetProperty(ref _GutterOnRight); set => SetProperty(ref _GutterOnRight, value); }
   private bool? _GutterOnRight;
 
   /// <summary>
@@ -167,17 +137,19 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Collection of properties that define the formatting and behavior of footnotes.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.FootnoteProperties))]
-  public FootnoteProperties? FootnoteProperties 
-  { get => GetProperty(ref _FootnoteProperties); 
-    set => SetProperty(ref _FootnoteProperties, value); }
+  [OpenXmlElement(typeof(DXW.FootnoteProperties), Order = 2)]
+  public FootnoteProperties? FootnoteProperties
+  {
+    get => GetProperty(ref _FootnoteProperties);
+    set => SetProperty(ref _FootnoteProperties, value);
+  }
   private FootnoteProperties? _FootnoteProperties;
 
   /// <summary>
   /// Endnote properties for the document element.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.EndnoteProperties))]
+  [OpenXmlElement(typeof(DXW.EndnoteProperties), Order = 3)]
   public EndnoteProperties? EndnoteProperties
   {
     get => GetProperty(ref _EndnoteProperties);
@@ -189,55 +161,39 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Page size to use when retrieving paged results.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.PageSize))]
-  public PageSize? PageSize
-  {
-    get => GetProperty(ref _PageSize); 
-    set => SetProperty(ref _PageSize, value);
-  }
+  [OpenXmlElement(typeof(DXW.PageSize), Order = 5)]
+  public PageSize? PageSize { get => GetProperty(ref _PageSize); set => SetProperty(ref _PageSize, value); }
   private PageSize? _PageSize;
 
   /// <summary>
   /// Page margin settings for the document section.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.PageMargin))]
-  public PageMargin? PageMargin
-  {
-    get => GetProperty(ref _PageMargin);
-    set => SetProperty(ref _PageMargin, value);
-  }
+  [OpenXmlElement(typeof(DXW.PageMargin), Order = 6)]
+  public PageMargin? PageMargin { get => GetProperty(ref _PageMargin); set => SetProperty(ref _PageMargin, value); }
   private PageMargin? _PageMargin;
 
   /// <summary>
   /// Paper source to use for printing.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.PaperSource))]
-  public PaperSource? PaperSource
-  {
-    get => GetProperty(ref _PaperSource);
-    set => SetProperty(ref _PaperSource, value);
-  }
+  [OpenXmlElement(typeof(DXW.PaperSource), Order = 7)]
+  public PaperSource? PaperSource { get => GetProperty(ref _PaperSource); set => SetProperty(ref _PaperSource, value); }
   private PaperSource? _PaperSource;
 
   /// <summary>
   /// Borders applied to the page.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.PageBorders))]
-  public PageBorders? PageBorders
-  {
-    get => GetProperty(ref _PageBorders);
-    set => SetProperty(ref _PageBorders, value);
-  }
+  [OpenXmlElement(typeof(DXW.PageBorders), Order = 8)]
+  public PageBorders? PageBorders { get => GetProperty(ref _PageBorders); set => SetProperty(ref _PageBorders, value); }
   private PageBorders? _PageBorders;
 
   /// <summary>
   /// Type of line number.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.LineNumberType))]
+  [OpenXmlElement(typeof(DXW.LineNumberType), Order = 9)]
   public LineNumberType? LineNumberType
   {
     get => GetProperty(ref _LineNumberType);
@@ -249,7 +205,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Type of page numbering to use.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.PageNumberType))]
+  [OpenXmlElement(typeof(DXW.PageNumberType), Order = 10)]
   public PageNumberType? PageNumberType
   {
     get => GetProperty(ref _PageNumberType);
@@ -261,31 +217,23 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Columns in this section.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.Columns))]
-  public TextColumns? Columns
-  {
-    get => GetProperty(ref _Columns);
-    set => SetProperty(ref _Columns, value);
-  }
+  [OpenXmlElement(typeof(DXW.Columns), Order = 11)]
+  public TextColumns? Columns { get => GetProperty(ref _Columns); set => SetProperty(ref _Columns, value); }
   private TextColumns? _Columns;
 
   /// <summary>
   /// Document grid settings for the current document.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.DocGrid))]
-  public DocGrid? DocGrid
-  {
-    get => GetProperty(ref _DocGrid);
-    set => SetProperty(ref _DocGrid, value);
-  }
+  [OpenXmlElement(typeof(DXW.DocGrid), Order = 19)]
+  public DocGrid? DocGrid { get => GetProperty(ref _DocGrid); set => SetProperty(ref _DocGrid, value); }
   private DocGrid? _DocGrid;
 
   /// <summary>
   /// Reference to the printer settings associated with this object.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.PrinterSettingsReference))]
+  [OpenXmlElement(typeof(DXW.PrinterSettingsReference), Order = 20)]
   public PrinterSettingsReference? PrinterSettingsReference
   {
     get => GetProperty(ref _PrinterSettingsReference);
@@ -294,11 +242,3 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   private PrinterSettingsReference? _PrinterSettingsReference;
 }
 
-///// <summary>
-///// Concrete class of <see cref = "BaseSectionProperties{T}"/> representing the section properties for a section in a Wordprocessing document.
-///// </summary>
-//[DataContract]
-//[XmlRoot("BaseSectionProperties", Namespace = "DocumentModel.Wordprocessing")]
-//public class BaseSectionProperties : BaseSectionProperties<DXW.SectionProperties>
-//{
-//}

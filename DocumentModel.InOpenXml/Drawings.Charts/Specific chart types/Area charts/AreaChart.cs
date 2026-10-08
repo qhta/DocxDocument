@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an area chart, including grouping, color variation, series, labels, drop lines, axis identifiers, and extension list.
 /// </summary>
@@ -15,90 +14,62 @@
 [DataContract]
 [XmlRoot("AreaChart", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(PlotArea))]
-public partial class AreaChart: ModelElement<DXDC.AreaChart>
+public partial class AreaChart : ModelElement<DXDC.AreaChart>
 {
   /// <summary>
   ///   Specifies the grouping type for the area chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChart.Grouping))]
-  public Grouping? Grouping
-  {
-    get => GetProperty(ref _Grouping);
-    set => SetProperty(ref _Grouping, value);
-  }
-  private Grouping? _Grouping;
+  public Grouping? Grouping { get => GetProperty(ref _Grouping); set => SetProperty(ref _Grouping, value); }
 
+  private Grouping? _Grouping;
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChart.VaryColors))]
-  public bool? VaryColors
-  {
-    get => GetProperty(ref _VaryColors);
-    set => SetProperty(ref _VaryColors, value);
-  }
-  private bool? _VaryColors;
+  public bool? VaryColors { get => GetProperty(ref _VaryColors); set => SetProperty(ref _VaryColors, value); }
 
+  private bool? _VaryColors;
   /// <summary>
   ///   Area chart series displayed in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AreaChartSeries))]
-  public AreaChartSeriesList? AreaChartSeries
-  {
-    get => GetProperty(ref _AreaChartSeries);
-    set => SetProperty(ref _AreaChartSeries, value);
-  }
-  private AreaChartSeriesList? _AreaChartSeries;
+  [OpenXmlElement(typeof(DXDC.AreaChartSeries), Order = 2)]
+  public AreaChartSeriesList? AreaChartSeries { get => GetProperty(ref _AreaChartSeries); set => SetProperty(ref _AreaChartSeries, value); }
 
+  private AreaChartSeriesList? _AreaChartSeries;
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataLabels))]
-  public DataLabels? DataLabels
-  {
-    get => GetProperty(ref _DataLabels);
-    set => SetProperty(ref _DataLabels, value);
-  }
-  private DataLabels? _DataLabels;
+  [OpenXmlElement(typeof(DXDC.DataLabels), Order = 3)]
+  public DataLabels? DataLabels { get => GetProperty(ref _DataLabels); set => SetProperty(ref _DataLabels, value); }
 
+  private DataLabels? _DataLabels;
   /// <summary>
   ///   Drop lines configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DropLines))]
-  public DropLines? DropLines
-  {
-    get => GetProperty(ref _DropLines);
-    set => SetProperty(ref _DropLines, value);
-  }
-  private DropLines? _DropLines;
+  [OpenXmlElement(typeof(DXDC.DropLines), Order = 4)]
+  public DropLines? DropLines { get => GetProperty(ref _DropLines); set => SetProperty(ref _DropLines, value); }
 
+  private DropLines? _DropLines;
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AxisId))]
-  public AxisIds? AxisIds
-  {
-    get => GetProperty(ref _AxisIds);
-    set => SetProperty(ref _AxisIds, value);
-  }
-  private AxisIds? _AxisIds;
+  [OpenXmlElement(typeof(DXDC.AxisId), Order = 5)]
+  public AxisIds? AxisIds { get => GetProperty(ref _AxisIds); set => SetProperty(ref _AxisIds, value); }
 
+  private AxisIds? _AxisIds;
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AreaChartExtensionList))]
-  public AreaChartExtension? AreaChartExtension
-  {
-    get => GetProperty(ref _AreaChartExtension);
-    set => SetProperty(ref _AreaChartExtension, value);
-  }
+  [OpenXmlElement(typeof(DXDC.AreaChartExtensionList), Order = 6)]
+  public AreaChartExtension? AreaChartExtension { get => GetProperty(ref _AreaChartExtension); set => SetProperty(ref _AreaChartExtension, value); }
+
   private AreaChartExtension? _AreaChartExtension;
 }
-

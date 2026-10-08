@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a 3D surface chart, including wireframe, color variation, series, band formats, axis identifiers, and extension list.
 /// </summary>
@@ -16,78 +15,54 @@
 [DataContract]
 [XmlRoot("Surface3DChart", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(PlotArea))]
-public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
+public partial class Surface3DChart : ModelElement<DXDC.Surface3DChart>
 {
   /// <summary>
   ///   Indicates whether the chart is rendered as a wireframe.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.Wireframe))]
-  public bool? Wireframe
-  {
-    get => GetProperty(ref _Wireframe);
-    set => SetProperty(ref _Wireframe, value);
-  }
-  private bool? _Wireframe;
+  public bool? Wireframe { get => GetProperty(ref _Wireframe); set => SetProperty(ref _Wireframe, value); }
 
+  private bool? _Wireframe;
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.VaryColors))]
-  public bool? VaryColors
-  {
-    get => GetProperty(ref _VaryColors);
-    set => SetProperty(ref _VaryColors, value);
-  }
-  private bool? _VaryColors;
+  public bool? VaryColors { get => GetProperty(ref _VaryColors); set => SetProperty(ref _VaryColors, value); }
 
+  private bool? _VaryColors;
   /// <summary>
   ///   Series displayed in the 3D surface chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
-  public SurfaceChartSeriesList? SurfaceChartSeries
-  {
-    get => GetProperty(ref _SurfaceChartSeries);
-    set => SetProperty(ref _SurfaceChartSeries, value);
-  }
-  private SurfaceChartSeriesList? _SurfaceChartSeries;
+  [OpenXmlElement(typeof(DXDC.SurfaceChartSeries), Order = 1)]
+  public SurfaceChartSeriesList? SurfaceChartSeries { get => GetProperty(ref _SurfaceChartSeries); set => SetProperty(ref _SurfaceChartSeries, value); }
 
+  private SurfaceChartSeriesList? _SurfaceChartSeries;
   /// <summary>
   ///   Band formats configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.BandFormats))]
-  public BandFormats? BandFormats
-  {
-    get => GetProperty(ref _BandFormats);
-    set => SetProperty(ref _BandFormats, value);
-  }
-  private BandFormats? _BandFormats;
+  [OpenXmlElement(typeof(DXDC.BandFormats), Order = 2)]
+  public BandFormats? BandFormats { get => GetProperty(ref _BandFormats); set => SetProperty(ref _BandFormats, value); }
 
+  private BandFormats? _BandFormats;
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AxisId))]
-  public AxisIds? AxisIds
-  {
-    get => GetProperty(ref _AxisIds);
-    set => SetProperty(ref _AxisIds, value);
-  }
-  private AxisIds? _AxisIds;
+  [OpenXmlElement(typeof(DXDC.AxisId), Order = 3)]
+  public AxisIds? AxisIds { get => GetProperty(ref _AxisIds); set => SetProperty(ref _AxisIds, value); }
 
+  private AxisIds? _AxisIds;
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Surface3DChartExtensionList))]
-  public Surface3DChartExtensionList? Surface3DChartExtensionList
-  {
-    get => GetProperty(ref _Surface3DChartExtensionList);
-    set => SetProperty(ref _Surface3DChartExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.Surface3DChartExtensionList), Order = 4)]
+  public Surface3DChartExtensionList? Surface3DChartExtensionList { get => GetProperty(ref _Surface3DChartExtensionList); set => SetProperty(ref _Surface3DChartExtensionList, value); }
+
   private Surface3DChartExtensionList? _Surface3DChartExtensionList;
 }
-

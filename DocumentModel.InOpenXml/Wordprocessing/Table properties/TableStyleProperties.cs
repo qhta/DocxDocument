@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
-
+namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents style conditional table formatting properties for a table in a Wordprocessing document.
 /// This class provides properties for conditional formatting type, paragraph and run properties, and conditional formatting for tables, rows, and cells, enabling advanced styling and formatting options based on table style rules.
@@ -16,78 +15,54 @@
 [XmlRoot("TableStyleProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(Style))]
 [ChildOf(typeof(StyleDefinitions))]
-public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties>
+public partial class TableStyleProperties : ModelElement<DXW.TableStyleProperties>
 {
   /// <summary>
   /// Table style conditional formatting type, specifying the override kind for conditional formatting.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.Type))]
-  public TableStyleOverride? Type
-  {
-    get => GetProperty(ref _Type);
-    set => SetProperty(ref _Type, value);
-  }
-  private TableStyleOverride? _Type;
+  public TableStyleOverride? Type { get => GetProperty(ref _Type); set => SetProperty(ref _Type, value); }
 
+  private TableStyleOverride? _Type;
   /// <summary>
   /// Table style conditional formatting paragraph properties, specifying formatting for paragraphs within the table.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.StyleParagraphProperties))]
-  public StyleParagraphProperties? StyleParagraphProperties
-  {
-    get => GetProperty(ref _StyleParagraphProperties);
-    set => SetProperty(ref _StyleParagraphProperties, value);
-  }
-  private StyleParagraphProperties? _StyleParagraphProperties;
+  public StyleParagraphProperties? StyleParagraphProperties { get => GetProperty(ref _StyleParagraphProperties); set => SetProperty(ref _StyleParagraphProperties, value); }
 
+  private StyleParagraphProperties? _StyleParagraphProperties;
   /// <summary>
   /// Table style conditional formatting run properties, specifying formatting for text runs within the table.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.RunProperties))]
-  public TableStyleRunProperties? TableStyleRunProperties
-  {
-    get => GetProperty(ref _TableStyleRunProperties);
-    set => SetProperty(ref _TableStyleRunProperties, value);
-  }
-  private TableStyleRunProperties? _TableStyleRunProperties;
+  [OpenXmlElement(typeof(DXW.RunProperties), Order = 1)]
+  public TableStyleRunProperties? TableStyleRunProperties { get => GetProperty(ref _TableStyleRunProperties); set => SetProperty(ref _TableStyleRunProperties, value); }
 
+  private TableStyleRunProperties? _TableStyleRunProperties;
   /// <summary>
   /// Table style conditional formatting table properties, specifying formatting for the table as a whole.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableProperties))]
-  public TableStyleConditionalTableProperties? TableStyleConditionalTableProperties
-  {
-    get => GetProperty(ref _TableStyleConditionalTableProperties);
-    set => SetProperty(ref _TableStyleConditionalTableProperties, value);
-  }
-  private TableStyleConditionalTableProperties? _TableStyleConditionalTableProperties;
+  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableProperties), Order = 2)]
+  public TableStyleConditionalTableProperties? TableStyleConditionalTableProperties { get => GetProperty(ref _TableStyleConditionalTableProperties); set => SetProperty(ref _TableStyleConditionalTableProperties, value); }
 
+  private TableStyleConditionalTableProperties? _TableStyleConditionalTableProperties;
   /// <summary>
   /// Table style conditional formatting table row properties, specifying formatting for individual rows.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableRowProperties))]
-  public TableStyleConditionalRowProperties? TableStyleConditionalRowProperties
-  {
-    get => GetProperty(ref _TableStyleConditionalRowProperties);
-    set => SetProperty(ref _TableStyleConditionalRowProperties, value);
-  }
-  private TableStyleConditionalRowProperties? _TableStyleConditionalRowProperties;
+  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableRowProperties), Order = 3)]
+  public TableStyleConditionalRowProperties? TableStyleConditionalRowProperties { get => GetProperty(ref _TableStyleConditionalRowProperties); set => SetProperty(ref _TableStyleConditionalRowProperties, value); }
 
+  private TableStyleConditionalRowProperties? _TableStyleConditionalRowProperties;
   /// <summary>
   /// Table style conditional formatting table cell properties, specifying formatting for individual cells.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableCellProperties))]
-  public TableStyleConditionalCellProperties? TableStyleConditionalCellProperties
-  {
-    get => GetProperty(ref _TableStyleConditionalCellProperties);
-    set => SetProperty(ref _TableStyleConditionalCellProperties, value);
-  }
+  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableCellProperties), Order = 4)]
+  public TableStyleConditionalCellProperties? TableStyleConditionalCellProperties { get => GetProperty(ref _TableStyleConditionalCellProperties); set => SetProperty(ref _TableStyleConditionalCellProperties, value); }
+
   private TableStyleConditionalCellProperties? _TableStyleConditionalCellProperties;
 }
-

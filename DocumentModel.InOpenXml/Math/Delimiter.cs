@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Math;
-
+namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies the delimiter object, consisting of opening and closing delimiters 
 ///   (such as parentheses, braces, brackets, and vertical bars), and an element contained inside. 
@@ -33,30 +32,22 @@
 [ChildOf(typeof(DMW.RunTrackChangeType))]
 [ChildOf(typeof(DMW.SimpleField))]
 [ChildOf(typeof(DMW.SimpleFieldRuby))]
-public partial class Delimiter: ModelElement<DXM.Delimiter> //, IElementCollection<Argument>, ICommonMathContent
+public partial class Delimiter : ModelElement<DXM.Delimiter> //, IElementCollection<Argument>, ICommonMathContent
 {
   /// <summary>
   ///   Specifies Delimiter object properties.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Delimiter.DelimiterProperties))]
-  public DelimiterProperties? DelimiterProperties
-  {
-    get => GetProperty(ref _DelimiterProperties);
-    set => SetProperty(ref _DelimiterProperties, value);
-  }
-  private DelimiterProperties? _DelimiterProperties;
+  public DelimiterProperties? DelimiterProperties { get => GetProperty(ref _DelimiterProperties); set => SetProperty(ref _DelimiterProperties, value); }
 
+  private DelimiterProperties? _DelimiterProperties;
   /// <summary>
   ///  Specifies the argument object contained within the delimiter.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXM.Base))]
-  public Argument? Argument
-  {
-    get => GetProperty(ref _Argument);
-    set => SetProperty(ref _Argument, value);
-  }
+  [OpenXmlElement(typeof(DXM.Base), Order = 1)]
+  public Argument? Argument { get => GetProperty(ref _Argument); set => SetProperty(ref _Argument, value); }
+
   private Argument? _Argument;
 }
-

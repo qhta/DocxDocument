@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a scatter chart, including style, color variation, series, labels, axis identifiers, and extension list.
 /// </summary>
@@ -14,78 +13,54 @@
 [DataContract]
 [XmlRoot("ScatterChart", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(PlotArea))]
-public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChart
+public partial class ScatterChart : ModelElement<DXDC.ScatterChart>, AbstractChart
 {
   /// <summary>
   ///   GroupStyle of the scatter chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChart.ScatterStyle))]
-  public ScatterStyle? ScatterStyle
-  {
-    get => GetProperty(ref _ScatterStyle);
-    set => SetProperty(ref _ScatterStyle, value);
-  }
-  private ScatterStyle? _ScatterStyle;
+  public ScatterStyle? ScatterStyle { get => GetProperty(ref _ScatterStyle); set => SetProperty(ref _ScatterStyle, value); }
 
+  private ScatterStyle? _ScatterStyle;
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChart.VaryColors))]
-  public bool? VaryColors
-  {
-    get => GetProperty(ref _VaryColors);
-    set => SetProperty(ref _VaryColors, value);
-  }
-  private bool? _VaryColors;
+  public bool? VaryColors { get => GetProperty(ref _VaryColors); set => SetProperty(ref _VaryColors, value); }
 
+  private bool? _VaryColors;
   /// <summary>
   ///   Series displayed in the scatter chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ScatterChartSeries))]
-  public ScatterChartSeriesList? ScatterChartSeries
-  {
-    get => GetProperty(ref _ScatterChartSeries);
-    set => SetProperty(ref _ScatterChartSeries, value);
-  }
-  private ScatterChartSeriesList? _ScatterChartSeries;
+  [OpenXmlElement(typeof(DXDC.ScatterChartSeries), Order = 2)]
+  public ScatterChartSeriesList? ScatterChartSeries { get => GetProperty(ref _ScatterChartSeries); set => SetProperty(ref _ScatterChartSeries, value); }
 
+  private ScatterChartSeriesList? _ScatterChartSeries;
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataLabels))]
-  public DataLabels? DataLabels
-  {
-    get => GetProperty(ref _DataLabels);
-    set => SetProperty(ref _DataLabels, value);
-  }
-  private DataLabels? _DataLabels;
+  [OpenXmlElement(typeof(DXDC.DataLabels), Order = 3)]
+  public DataLabels? DataLabels { get => GetProperty(ref _DataLabels); set => SetProperty(ref _DataLabels, value); }
 
+  private DataLabels? _DataLabels;
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AxisId))]
-  public AxisIds? AxisIds
-  {
-    get => GetProperty(ref _AxisIds);
-    set => SetProperty(ref _AxisIds, value);
-  }
-  private AxisIds? _AxisIds;
+  [OpenXmlElement(typeof(DXDC.AxisId), Order = 4)]
+  public AxisIds? AxisIds { get => GetProperty(ref _AxisIds); set => SetProperty(ref _AxisIds, value); }
 
+  private AxisIds? _AxisIds;
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ScatterChartExtensionList))]
-  public ScatterChartExtensionList? ScatterChartExtensionList
-  {
-    get => GetProperty(ref _ScatterChartExtensionList);
-    set => SetProperty(ref _ScatterChartExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.ScatterChartExtensionList), Order = 5)]
+  public ScatterChartExtensionList? ScatterChartExtensionList { get => GetProperty(ref _ScatterChartExtensionList); set => SetProperty(ref _ScatterChartExtensionList, value); }
+
   private ScatterChartExtensionList? _ScatterChartExtensionList;
 }
-

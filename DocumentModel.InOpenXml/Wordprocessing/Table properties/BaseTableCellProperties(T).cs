@@ -16,47 +16,32 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.Shading))]
-  public Shading? Shading
-  {
-    get => GetProperty(ref _Shading);
-    set => SetProperty(ref _Shading, value);
-  }
-  private Shading? _Shading;
+  public Shading? Shading { get => GetProperty(ref _Shading); set => SetProperty(ref _Shading, value); }
 
+  private Shading? _Shading;
   /// <summary>
   /// Indicates whether text wrapping is disabled for the cell.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.NoWrap))]
-  public bool? NoWrap
-  {
-    get => GetProperty(ref _NoWrap);
-    set => SetProperty(ref _NoWrap, value);
-  }
-  private bool? _NoWrap;
+  public bool? NoWrap { get => GetProperty(ref _NoWrap); set => SetProperty(ref _NoWrap, value); }
 
+  private bool? _NoWrap;
   /// <summary>
   /// Margins for the table cell, specifying padding on each side.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TableCellMargin))]
-  public TableCellMargin? TableCellMargin
-  {
-    get => GetProperty(ref _TableCellMargin);
-    set => SetProperty(ref _TableCellMargin, value);
-  }
-  private TableCellMargin? _TableCellMargin;
+  [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellMargin))]
+  public TableCellMargin? TableCellMargin { get => GetProperty(ref _TableCellMargin); set => SetProperty(ref _TableCellMargin, value); }
 
+  private TableCellMargin? _TableCellMargin;
   /// <summary>
   /// Vertical alignment of content within the table cell.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellVerticalAlignment))]
-  public TableVerticalAlignment? TableCellVerticalAlignment
-  {
-    get => GetProperty(ref _TableCellVerticalAlignment);
-    set => SetProperty(ref _TableCellVerticalAlignment, value);
-  }
+  public TableVerticalAlignment? TableCellVerticalAlignment { get => GetProperty(ref _TableCellVerticalAlignment); set => SetProperty(ref _TableCellVerticalAlignment, value); }
+
   private TableVerticalAlignment? _TableCellVerticalAlignment;
 }
 

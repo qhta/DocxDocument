@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 /// Describes legend data and formatting for a chart, including position, entries, layout, overlay, shape formatting, text formatting, and extensions.
 /// </summary>
@@ -16,78 +15,54 @@
 [DataContract]
 [XmlRoot("Legend", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(Chart))]
-public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
+public partial class Legend : ModelElement<DXDC.Legend> //: ExtendableElement
 {
   /// <summary>
   /// Specifies the position of the legend within the chart area.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.Legend.LegendPosition))]
-  public LegendPosition? LegendPosition
-  {
-    get => GetProperty(ref _LegendPosition);
-    set => SetProperty(ref _LegendPosition, value);
-  }
-  private LegendPosition? _LegendPosition;
+  public LegendPosition? LegendPosition { get => GetProperty(ref _LegendPosition); set => SetProperty(ref _LegendPosition, value); }
 
+  private LegendPosition? _LegendPosition;
   /// <summary>
   /// Collection of legend entries representing individual series or data points.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.LegendEntry))]
-  public LegendEntries? LegendEntries
-  {
-    get => GetProperty(ref _LegendEntries);
-    set => SetProperty(ref _LegendEntries, value);
-  }
-  private LegendEntries? _LegendEntries;
+  [OpenXmlElement(typeof(DXDC.LegendEntry), Order = 1)]
+  public LegendEntries? LegendEntries { get => GetProperty(ref _LegendEntries); set => SetProperty(ref _LegendEntries, value); }
 
+  private LegendEntries? _LegendEntries;
   /// <summary>
   /// Layout information for the legend, such as size and alignment.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Layout))]
-  public Layout? Layout
-  {
-    get => GetProperty(ref _Layout);
-    set => SetProperty(ref _Layout, value);
-  }
-  private Layout? _Layout;
+  [OpenXmlElement(typeof(DXDC.Layout), Order = 2)]
+  public Layout? Layout { get => GetProperty(ref _Layout); set => SetProperty(ref _Layout, value); }
 
+  private Layout? _Layout;
   /// <summary>
   /// Indicates whether the legend overlays the chart area.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Overlay))]
-  public bool? Overlay
-  {
-    get => GetProperty(ref _Overlay);
-    set => SetProperty(ref _Overlay, value);
-  }
-  private bool? _Overlay;
+  [OpenXmlElement(typeof(DXDC.Overlay), Order = 3)]
+  public bool? Overlay { get => GetProperty(ref _Overlay); set => SetProperty(ref _Overlay, value); }
 
+  private bool? _Overlay;
   /// <summary>
   /// Shape formatting and visual properties for the legend background and border.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
-  public ChartShapeProperties? ChartShapeProperties
-  {
-    get => GetProperty(ref _ChartShapeProperties);
-    set => SetProperty(ref _ChartShapeProperties, value);
-  }
-  private ChartShapeProperties? _ChartShapeProperties;
+  [OpenXmlElement(typeof(DXDC.ChartShapeProperties), Order = 4)]
+  public ChartShapeProperties? ChartShapeProperties { get => GetProperty(ref _ChartShapeProperties); set => SetProperty(ref _ChartShapeProperties, value); }
 
+  private ChartShapeProperties? _ChartShapeProperties;
   /// <summary>
   /// Text formatting and properties for legend labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.TextProperties))]
-  public TextProperties? TextProperties
-  {
-    get => GetProperty(ref _TextProperties);
-    set => SetProperty(ref _TextProperties, value);
-  }
+  [OpenXmlElement(typeof(DXDC.TextProperties), Order = 5)]
+  public TextProperties? TextProperties { get => GetProperty(ref _TextProperties); set => SetProperty(ref _TextProperties, value); }
+
   private TextProperties? _TextProperties;
 }
-

@@ -1,9 +1,7 @@
-﻿using DocumentFormat.OpenXml.EMMA;
-
+using DocumentFormat.OpenXml.EMMA;
 using DocumentModel.Drawings.ChartDrawing;
 
 namespace DocumentModel.Drawings.Charts;
-
 /// <summary>
 ///   User Shapes.
 /// </summary>
@@ -18,29 +16,22 @@ namespace DocumentModel.Drawings.Charts;
 [DataContract]
 [XmlRoot("UserShapes", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(DMD.GraphicData))]
-public partial class UserShapes: ModelElement<DXDC.UserShapes>
+public partial class UserShapes : ModelElement<DXDC.UserShapes>
 {
   /// <summary>
   /// Relative Anchor Size of the user shape, defining how the shape's size is determined relative to its anchor point.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.RelativeAnchorSize))]
-  public RelativeAnchorSize? RelativeAnchorSize
-  {
-    get => GetProperty(ref _RelativeAnchorSize);
-    set => SetProperty(ref _RelativeAnchorSize, value);
-  }
-  private RelativeAnchorSize? _RelativeAnchorSize;
+  [OpenXmlElement(typeof(DXDCD.RelativeAnchorSize), Order = 0)]
+  public RelativeAnchorSize? RelativeAnchorSize { get => GetProperty(ref _RelativeAnchorSize); set => SetProperty(ref _RelativeAnchorSize, value); }
 
+  private RelativeAnchorSize? _RelativeAnchorSize;
   /// <summary>
   /// Absolute Anchor Size of the user shape, specifying the shape's size in absolute terms regardless of its anchor point.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDCD.AbsoluteAnchorSize))]
-  public AbsoluteAnchorSize? AbsoluteAnchorSize
-  {
-    get => GetProperty(ref _AbsoluteAnchorSize);
-    set => SetProperty(ref _AbsoluteAnchorSize, value);
-  }
+  [OpenXmlElement(typeof(DXDCD.AbsoluteAnchorSize), Order = 1)]
+  public AbsoluteAnchorSize? AbsoluteAnchorSize { get => GetProperty(ref _AbsoluteAnchorSize); set => SetProperty(ref _AbsoluteAnchorSize, value); }
+
   private AbsoluteAnchorSize? _AbsoluteAnchorSize;
 }

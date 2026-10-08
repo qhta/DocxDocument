@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a collection of data labels for a chart series or data points.
 ///   Data labels display values, names, or other information directly on the chart, providing context and clarity for the data being visualized.
@@ -42,179 +42,120 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   ///   Indicates whether all data labels are deleted and should not be displayed.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Delete))]
-  public bool? Delete
-  {
-    get => GetProperty(ref _Delete);
-    set => SetProperty(ref _Delete, value);
-  }
-  private bool? _Delete;
+  [OpenXmlElement(typeof(DXDC.Delete), Order = 1)]
+  public bool? Delete { get => GetProperty(ref _Delete); set => SetProperty(ref _Delete, value); }
 
+  private bool? _Delete;
   /// <summary>
   ///   Number format applied to the values displayed in the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.NumberingFormat))]
-  public NumberingFormat? NumberingFormat
-  {
-    get => GetProperty(ref _NumberingFormat);
-    set => SetProperty(ref _NumberingFormat, value);
-  }
-  private NumberingFormat? _NumberingFormat;
+  [OpenXmlElement(typeof(DXDC.NumberingFormat), Order = 2)]
+  public NumberingFormat? NumberingFormat { get => GetProperty(ref _NumberingFormat); set => SetProperty(ref _NumberingFormat, value); }
 
+  private NumberingFormat? _NumberingFormat;
   /// <summary>
   ///   Visual and shape properties for the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
-  public ChartShapeProperties? ChartShapeProperties
-  {
-    get => GetProperty(ref _ChartShapeProperties);
-    set => SetProperty(ref _ChartShapeProperties, value);
-  }
-  private ChartShapeProperties? _ChartShapeProperties;
+  [OpenXmlElement(typeof(DXDC.ChartShapeProperties), Order = 3)]
+  public ChartShapeProperties? ChartShapeProperties { get => GetProperty(ref _ChartShapeProperties); set => SetProperty(ref _ChartShapeProperties, value); }
 
+  private ChartShapeProperties? _ChartShapeProperties;
   /// <summary>
   ///   Text formatting and style properties for the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.TextProperties))]
-  public TextProperties? TextProperties
-  {
-    get => GetProperty(ref _TextProperties);
-    set => SetProperty(ref _TextProperties, value);
-  }
-  private TextProperties? _TextProperties;
+  [OpenXmlElement(typeof(DXDC.TextProperties), Order = 4)]
+  public TextProperties? TextProperties { get => GetProperty(ref _TextProperties); set => SetProperty(ref _TextProperties, value); }
 
+  private TextProperties? _TextProperties;
   /// <summary>
   ///   Position of the data labels relative to the data points.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataLabelPosition))]
-  public XlDataLabelPosition? DataLabelPosition
-  {
-    get => GetProperty(ref _DataLabelPosition);
-    set => SetProperty(ref _DataLabelPosition, value);
-  }
-  private XlDataLabelPosition? _DataLabelPosition;
+  [OpenXmlElement(typeof(DXDC.DataLabelPosition), Order = 5)]
+  public XlDataLabelPosition? DataLabelPosition { get => GetProperty(ref _DataLabelPosition); set => SetProperty(ref _DataLabelPosition, value); }
 
+  private XlDataLabelPosition? _DataLabelPosition;
   /// <summary>
   ///   Indicates whether the legend key is shown in the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowLegendKey))]
-  public bool? ShowLegendKey
-  {
-    get => GetProperty(ref _ShowLegendKey);
-    set => SetProperty(ref _ShowLegendKey, value);
-  }
-  private bool? _ShowLegendKey;
+  [OpenXmlElement(typeof(DXDC.ShowLegendKey), Order = 6)]
+  public bool? ShowLegendKey { get => GetProperty(ref _ShowLegendKey); set => SetProperty(ref _ShowLegendKey, value); }
 
+  private bool? _ShowLegendKey;
   /// <summary>
   ///   Indicates whether the value is shown in the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowValue))]
-  public bool? ShowValue
-  {
-    get => GetProperty(ref _ShowValue);
-    set => SetProperty(ref _ShowValue, value);
-  }
-  private bool? _ShowValue;
+  [OpenXmlElement(typeof(DXDC.ShowValue), Order = 7)]
+  public bool? ShowValue { get => GetProperty(ref _ShowValue); set => SetProperty(ref _ShowValue, value); }
 
+  private bool? _ShowValue;
   /// <summary>
   ///   Indicates whether the category name is shown in the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowCategoryName))]
-  public bool? ShowCategoryName
-  {
-    get => GetProperty(ref _ShowCategoryName);
-    set => SetProperty(ref _ShowCategoryName, value);
-  }
-  private bool? _ShowCategoryName;
+  [OpenXmlElement(typeof(DXDC.ShowCategoryName), Order = 8)]
+  public bool? ShowCategoryName { get => GetProperty(ref _ShowCategoryName); set => SetProperty(ref _ShowCategoryName, value); }
 
+  private bool? _ShowCategoryName;
   /// <summary>
   ///   Indicates whether the series name is shown in the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowSeriesName))]
-  public bool? ShowSeriesName
-  {
-    get => GetProperty(ref _ShowSeriesName);
-    set => SetProperty(ref _ShowSeriesName, value);
-  }
-  private bool? _ShowSeriesName;
+  [OpenXmlElement(typeof(DXDC.ShowSeriesName), Order = 9)]
+  public bool? ShowSeriesName { get => GetProperty(ref _ShowSeriesName); set => SetProperty(ref _ShowSeriesName, value); }
 
+  private bool? _ShowSeriesName;
   /// <summary>
   ///   Indicates whether the percentage value is shown in the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowPercent))]
-  public bool? ShowPercent
-  {
-    get => GetProperty(ref _ShowPercent);
-    set => SetProperty(ref _ShowPercent, value);
-  }
-  private bool? _ShowPercent;
+  [OpenXmlElement(typeof(DXDC.ShowPercent), Order = 10)]
+  public bool? ShowPercent { get => GetProperty(ref _ShowPercent); set => SetProperty(ref _ShowPercent, value); }
 
+  private bool? _ShowPercent;
   /// <summary>
   ///   Indicates whether the bubble size is shown in the data labels (for bubble charts).
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowBubbleSize))]
-  public bool? ShowBubbleSize
-  {
-    get => GetProperty(ref _ShowBubbleSize);
-    set => SetProperty(ref _ShowBubbleSize, value);
-  }
-  private bool? _ShowBubbleSize;
+  [OpenXmlElement(typeof(DXDC.ShowBubbleSize), Order = 11)]
+  public bool? ShowBubbleSize { get => GetProperty(ref _ShowBubbleSize); set => SetProperty(ref _ShowBubbleSize, value); }
 
+  private bool? _ShowBubbleSize;
   /// <summary>
   ///   Separator string used between different parts of the data label content.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Separator))]
-  public string? Separator
-  {
-    get => GetProperty(ref _Separator);
-    set => SetProperty(ref _Separator, value);
-  }
-  private string? _Separator;
+  [OpenXmlElement(typeof(DXDC.Separator), Order = 12)]
+  public string? Separator { get => GetProperty(ref _Separator); set => SetProperty(ref _Separator, value); }
 
+  private string? _Separator;
   /// <summary>
   ///   Indicates whether leader lines are shown for the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.ShowLeaderLines))]
-  public bool? ShowLeaderLines
-  {
-    get => GetProperty(ref _ShowLeaderLines);
-    set => SetProperty(ref _ShowLeaderLines, value);
-  }
-  private bool? _ShowLeaderLines;
+  [OpenXmlElement(typeof(DXDC.ShowLeaderLines), Order = 13)]
+  public bool? ShowLeaderLines { get => GetProperty(ref _ShowLeaderLines); set => SetProperty(ref _ShowLeaderLines, value); }
 
+  private bool? _ShowLeaderLines;
   /// <summary>
   ///   Leader lines configuration for the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.LeaderLines))]
-  public LeaderLines? LeaderLines
-  {
-    get => GetProperty(ref _LeaderLines);
-    set => SetProperty(ref _LeaderLines, value);
-  }
-  private LeaderLines? _LeaderLines;
+  [OpenXmlElement(typeof(DXDC.LeaderLines), Order = 14)]
+  public LeaderLines? LeaderLines { get => GetProperty(ref _LeaderLines); set => SetProperty(ref _LeaderLines, value); }
 
+  private LeaderLines? _LeaderLines;
   /// <summary>
   ///   Collection of extension elements for additional data label customization.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DLblsExtensionList))]
-  public DLblsExtensionList? DLblsExtensionList
-  {
-    get => GetProperty(ref _DLblsExtensionList);
-    set => SetProperty(ref _DLblsExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.DLblsExtensionList), Order = 15)]
+  public DLblsExtensionList? DLblsExtensionList { get => GetProperty(ref _DLblsExtensionList); set => SetProperty(ref _DLblsExtensionList, value); }
+
   private DLblsExtensionList? _DLblsExtensionList;
 }

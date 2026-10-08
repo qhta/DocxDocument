@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Math;
+namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies properties on control characters; that is, object characters that cannot be selected. 
 ///   Examples of control characters are n-ary operators (excluding their limits and bases), 
@@ -55,59 +55,40 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   /// Specifies formatting differences between the control character and the paragraph formatting.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.RunProperties))]
-  public DMW.RunProperties? RunProperties
-  {
-    get => GetProperty(ref _RunProperties);
-    set => SetProperty(ref _RunProperties, value);
-  }
-  private DMW.RunProperties? _RunProperties;
+  [OpenXmlElement(typeof(DXW.RunProperties), Order = 0)]
+  public DMW.RunProperties? RunProperties { get => GetProperty(ref _RunProperties); set => SetProperty(ref _RunProperties, value); }
 
+  private DMW.RunProperties? _RunProperties;
   /// <summary>
   /// Specifies revision information about inserted ControlProperties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.InsertedMathControl))]
-  public DMW.InsertedMathControl? InsertedMathControl
-  {
-    get => GetProperty(ref _InsertedMathControl);
-    set => SetProperty(ref _InsertedMathControl, value);
-  }
-  private DMW.InsertedMathControl? _InsertedMathControl;
+  [OpenXmlElement(typeof(DXW.InsertedMathControl), Order = 1)]
+  public DMW.InsertedMathControl? InsertedMathControl { get => GetProperty(ref _InsertedMathControl); set => SetProperty(ref _InsertedMathControl, value); }
 
+  private DMW.InsertedMathControl? _InsertedMathControl;
   /// <summary>
   /// Specifies revision information about deleted ControlProperties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.DeletedMathControl))]
-  public DMW.DeletedMathControl? DeletedMathControl
-  {
-    get => GetProperty(ref _DeletedMathControl);
-    set => SetProperty(ref _DeletedMathControl, value);
-  }
-  private DMW.DeletedMathControl? _DeletedMathControl;
+  [OpenXmlElement(typeof(DXW.DeletedMathControl), Order = 2)]
+  public DMW.DeletedMathControl? DeletedMathControl { get => GetProperty(ref _DeletedMathControl); set => SetProperty(ref _DeletedMathControl, value); }
 
+  private DMW.DeletedMathControl? _DeletedMathControl;
   /// <summary>
   /// Specifies revision information about move source of ControlProperties.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.MoveFromMathControl))]
-  public DMW.MoveFromMathControl? MoveFromMathControl
-  {
-    get => GetProperty(ref _MoveFromMathControl);
-    set => SetProperty(ref _MoveFromMathControl, value);
-  }
-  private DMW.MoveFromMathControl? _MoveFromMathControl;
+  public DMW.MoveFromMathControl? MoveFromMathControl { get => GetProperty(ref _MoveFromMathControl); set => SetProperty(ref _MoveFromMathControl, value); }
 
+  private DMW.MoveFromMathControl? _MoveFromMathControl;
   /// <summary>
   /// Specifies revision information about move target of ControlProperties.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.MoveToMathControl))]
-  public DMW.MoveToMathControl? MoveToMathControl
-  {
-    get => GetProperty(ref _MoveToMathControl);
-    set => SetProperty(ref _MoveToMathControl, value);
-  }
+  public DMW.MoveToMathControl? MoveToMathControl { get => GetProperty(ref _MoveToMathControl); set => SetProperty(ref _MoveToMathControl, value); }
+
   private DMW.MoveToMathControl? _MoveToMathControl;
 }

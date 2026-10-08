@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a bar chart, including direction, grouping, color variation, series, labels, gap settings, overlap, series lines, axis identifiers, and extension list.
 /// </summary>
@@ -15,126 +14,86 @@
 [DataContract]
 [XmlRoot("BarChart", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(PlotArea))]
-public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
+public partial class BarChart : ModelElement<DXDC.BarChart>, AbstractChart
 {
   /// <summary>
   ///   Direction of the bars in the chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChart.BarDirection))]
-  public BarDirection? BarDirection
-  {
-    get => GetProperty(ref _BarDirection);
-    set => SetProperty(ref _BarDirection, value);
-  }
-  private BarDirection? _BarDirection;
+  public BarDirection? BarDirection { get => GetProperty(ref _BarDirection); set => SetProperty(ref _BarDirection, value); }
 
+  private BarDirection? _BarDirection;
   /// <summary>
   ///   Grouping type for the bars in the chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChart.BarGrouping))]
-  public BarGrouping? BarGrouping
-  {
-    get => GetProperty(ref _BarGrouping);
-    set => SetProperty(ref _BarGrouping, value);
-  }
-  private BarGrouping? _BarGrouping;
+  public BarGrouping? BarGrouping { get => GetProperty(ref _BarGrouping); set => SetProperty(ref _BarGrouping, value); }
 
+  private BarGrouping? _BarGrouping;
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChart.VaryColors))]
-  public bool? VaryColors
-  {
-    get => GetProperty(ref _VaryColors);
-    set => SetProperty(ref _VaryColors, value);
-  }
-  private bool? _VaryColors;
+  public bool? VaryColors { get => GetProperty(ref _VaryColors); set => SetProperty(ref _VaryColors, value); }
 
+  private bool? _VaryColors;
   /// <summary>
   ///   Collection of bar chart series displayed in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.BarChartSeries))]
-  public BarChartSeriesList? BarChartSeries
-  {
-    get => GetProperty(ref _BarChartSeries);
-    set => SetProperty(ref _BarChartSeries, value);
-  }
-  private BarChartSeriesList? _BarChartSeries;
+  [OpenXmlElement(typeof(DXDC.BarChartSeries), Order = 3)]
+  public BarChartSeriesList? BarChartSeries { get => GetProperty(ref _BarChartSeries); set => SetProperty(ref _BarChartSeries, value); }
 
+  private BarChartSeriesList? _BarChartSeries;
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataLabels))]
-  public DataLabels? DataLabels
-  {
-    get => GetProperty(ref _DataLabels);
-    set => SetProperty(ref _DataLabels, value);
-  }
-  private DataLabels? _DataLabels;
+  [OpenXmlElement(typeof(DXDC.DataLabels), Order = 4)]
+  public DataLabels? DataLabels { get => GetProperty(ref _DataLabels); set => SetProperty(ref _DataLabels, value); }
 
+  private DataLabels? _DataLabels;
   /// <summary>
   ///   Width of the gap between bars.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.GapWidth))]
-  public UInt16? GapWidth
-  {
-    get => GetProperty(ref _GapWidth);
-    set => SetProperty(ref _GapWidth, value);
-  }
-  private UInt16? _GapWidth;
+  [OpenXmlElement(typeof(DXDC.GapWidth), Order = 5)]
+  public UInt16? GapWidth { get => GetProperty(ref _GapWidth); set => SetProperty(ref _GapWidth, value); }
 
+  private UInt16? _GapWidth;
   /// <summary>
   ///   Overlap value for the bars in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.Overlap))]
-  public SByte? Overlap
-  {
-    get => GetProperty(ref _Overlap);
-    set => SetProperty(ref _Overlap, value);
-  }
-  private SByte? _Overlap;
+  [OpenXmlElement(typeof(DXDC.Overlap), Order = 6)]
+  public SByte? Overlap { get => GetProperty(ref _Overlap); set => SetProperty(ref _Overlap, value); }
 
+  private SByte? _Overlap;
   /// <summary>
   ///   Series lines configuration for the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.SeriesLines))]
-  public SeriesLinesList? SeriesLines
-  {
-    get => GetProperty(ref _SeriesLines);
-    set => SetProperty(ref _SeriesLines, value);
-  }
-  private SeriesLinesList? _SeriesLines;
+  [OpenXmlElement(typeof(DXDC.SeriesLines), Order = 7)]
+  public SeriesLinesList? SeriesLines { get => GetProperty(ref _SeriesLines); set => SetProperty(ref _SeriesLines, value); }
 
+  private SeriesLinesList? _SeriesLines;
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.AxisId))]
-  public AxisIds? AxisIds
-  {
-    get => GetProperty(ref _AxisIds);
-    set => SetProperty(ref _AxisIds, value);
-  }
-  private AxisIds? _AxisIds;
+  [OpenXmlElement(typeof(DXDC.AxisId), Order = 8)]
+  public AxisIds? AxisIds { get => GetProperty(ref _AxisIds); set => SetProperty(ref _AxisIds, value); }
 
+  private AxisIds? _AxisIds;
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.BarChartExtensionList))]
-  public BarChartExtensionList? BarChartExtensionList
-  {
-    get => GetProperty(ref _BarChartExtensionList);
-    set => SetProperty(ref _BarChartExtensionList, value);
-  }
+  [OpenXmlElement(typeof(DXDC.BarChartExtensionList), Order = 9)]
+  public BarChartExtensionList? BarChartExtensionList { get => GetProperty(ref _BarChartExtensionList); set => SetProperty(ref _BarChartExtensionList, value); }
+
   private BarChartExtensionList? _BarChartExtensionList;
 }
-

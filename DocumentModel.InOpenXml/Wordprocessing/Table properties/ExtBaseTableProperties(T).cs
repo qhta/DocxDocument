@@ -2,13 +2,14 @@ namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Provides extended base table properties for WordprocessingML tables, including additional formatting and metadata not present in <see cref = "CurrentTableProperties{T}"/>.
 /// </summary>
+[OpenXmlType(typeof(DXW.TableProperties))]
 public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
   ///   Name of the table style applied to this table.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("TableStyle")]
+  [OpenXmlProperty(nameof(DXW.TableProperties.TableStyle))]
   public string? TableStyle 
   { 
     get => GetProperty(ref _TableStyle);
@@ -20,7 +21,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   ///   Properties controlling the positioning of the table within the document layout.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.TablePositionProperties))]
+  [OpenXmlProperty(nameof(DXW.TableProperties.TablePositionProperties))]
   public TablePositionProperties? TablePositionProperties
   {
     get => GetProperty(ref _TablePositionProperties);
@@ -32,7 +33,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   ///   Specifies how the table interacts or overlaps with other tables or document content.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("TableOverlap")]
+  [OpenXmlProperty(nameof(DXW.TableProperties.TableOverlap))]
   public TableOverlap? TableOverlap
   {
     get => GetProperty(ref _TableOverlap);
@@ -44,7 +45,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   ///   Indicates whether the table uses bidirectional (BiDi) visual layout for right-to-left scripts.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("BiDiVisual")]
+  [OpenXmlProperty(nameof(DXW.TableProperties.BiDiVisual))]
   public bool? BiDiVisual
   {
     get => GetProperty(ref _BiDiVisual);
@@ -56,7 +57,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   ///   Caption text providing a descriptive title for the table.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("TableCaption")]
+  [OpenXmlProperty(nameof(DXW.TableProperties.TableCaption))]
   public string? TableCaption
   {
     get => GetProperty(ref _TableCaption);
@@ -68,7 +69,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   ///   Additional description or metadata for the table, used for accessibility or documentation.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("TableDescription")]
+  [OpenXmlProperty(nameof(DXW.TableProperties.TableDescription))]
   public string? TableDescription
   {
     get => GetProperty(ref _TableDescription);

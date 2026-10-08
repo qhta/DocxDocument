@@ -172,9 +172,19 @@
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementAttribute"/> associated with the model property, if any.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementOrders">
+            <summary>
+            Gets or sets the order values corresponding to <see cref="P:DocumentModel.ModelPropertyInfo.OpenXmlElementTypes"/>.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementCollectionType">
             <summary>
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementCollectionOrder">
+            <summary>
+            Gets or sets the order value from <see cref="T:DocumentModel.OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.SortOrder">
@@ -203,6 +213,13 @@
             </summary>
             <param name="modelInstance">The instance of the model from which to get the property value.</param>
             <returns>The value of the model property.</returns>
+        </member>
+        <member name="M:DocumentModel.ModelPropertyInfo.GetOpenXmlElementOrder(System.Type)">
+            <summary>
+            Gets the configured Open XML element order for the provided Open XML child type.
+            </summary>
+            <param name="openXmlChildType">The Open XML child type to locate.</param>
+            <returns>The configured order value when available; otherwise, <see langword="null"/>.</returns>
         </member>
         <member name="M:DocumentModel.ModelPropertyInfo.SetValue(System.Object,System.Object)">
             <summary>

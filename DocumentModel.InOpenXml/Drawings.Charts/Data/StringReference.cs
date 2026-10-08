@@ -1,5 +1,4 @@
-﻿namespace DocumentModel.Drawings.Charts;
-
+namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a reference to string data for a chart.
 ///   This class defines the formula used to retrieve the string data, the cache of string values, and any extension lists.
@@ -18,42 +17,30 @@
 [ChildOf(typeof(ChartText))]
 [ChildOf(typeof(SeriesText))]
 [ChildOf(typeof(XValues))]
-public partial class StringReference: ModelElement<DXDC.StringReference>
+public partial class StringReference : ModelElement<DXDC.StringReference>
 {
   /// <summary>
   ///   Formula used to reference the string data.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringReference.Formula))]
-  public string? Formula
-  {
-    get => GetProperty(ref _Formula);
-    set => SetProperty(ref _Formula, value);
-  }
-  private string? _Formula;
+  public string? Formula { get => GetProperty(ref _Formula); set => SetProperty(ref _Formula, value); }
 
+  private string? _Formula;
   /// <summary>
   ///   SchemaElementCache of string values referenced by the formula.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringReference.StringCache))]
-  public StringCache? StringCache
-  {
-    get => GetProperty(ref _StringCache);
-    set => SetProperty(ref _StringCache, value);
-  }
-  private StringCache? _StringCache;
+  public StringCache? StringCache { get => GetProperty(ref _StringCache); set => SetProperty(ref _StringCache, value); }
 
+  private StringCache? _StringCache;
   /// <summary>
   ///   Extension element for additional string reference properties.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.StrRefExtensionList))]
-  public StrRefExtension? StrRefExtension
-  {
-    get => GetProperty(ref _StrRefExtension);
-    set => SetProperty(ref _StrRefExtension, value);
-  }
+  [OpenXmlElement(typeof(DXDC.StrRefExtensionList), Order = 2)]
+  public StrRefExtension? StrRefExtension { get => GetProperty(ref _StrRefExtension); set => SetProperty(ref _StrRefExtension, value); }
+
   private StrRefExtension? _StrRefExtension;
 }
-
