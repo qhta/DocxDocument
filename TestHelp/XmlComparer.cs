@@ -88,6 +88,11 @@ public class XmlComparer
   /// </summary>  
   public string ValidFileName { get; private set; } = null!;
 
+  /// <summary>
+  /// Specifies whether to ignore the order of elements during comparison.
+  /// </summary>
+  public bool IgnoreElementsOrder { get; set; }
+
   private XElement? TestRoot;
   private XElement? ValidRoot;
   private readonly string[] IdAttributes = ["ID", "key"];
@@ -152,8 +157,16 @@ public class XmlComparer
     var ok = true;
     if (!CompareAttributes(headElement, groupElement, testElement, validElement))
       ok = false;
-    if (!CompareChildElements(headElement, groupElement, testElement, validElement))
-      ok = false;
+    if (IgnoreElementsOrder)
+    {
+      if (!CompareChildElementsIgnoringOrder(headElement, groupElement, testElement, validElement))
+        ok = false;
+    }
+    else
+    {
+      if (!CompareChildElements(headElement, groupElement, testElement, validElement))
+        ok = false;
+    }
     return ok;
   }
 
@@ -177,7 +190,7 @@ public class XmlComparer
       {
         if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
-          if (validAttribute.Value!="")
+          if (validAttribute.Value != "")
           {
             EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}",
               WhereToAdd.FirstItem);
@@ -203,7 +216,7 @@ public class XmlComparer
       {
         // ignore xml:space="preserve"
         if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"
-              || testAttribute.Value == "1"  || testAttribute.Value == "on"))
+              || testAttribute.Value == "1" || testAttribute.Value == "on"))
         {
           EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
           ok = false;
@@ -214,7 +227,7 @@ public class XmlComparer
   }
 
   /// <summary>
-  /// Compares child elements of two XML elements and reports differences, including missing or excessive elements.
+  /// Compares child elements of two XML elements. Reports differences, including missing or excessive elements.
   /// </summary>
   /// <param name="headElement">The head element of the current comparison context.</param>
   /// <param name="groupElement">The name of the group to which the elements belong.</param>
@@ -222,6 +235,86 @@ public class XmlComparer
   /// <param name="validElement">The XML element from the valid file.</param>
   /// <returns>True if the child elements are identical; otherwise, false.</returns>
   private bool CompareChildElements(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
+  {
+    if (groupElement == null)
+    {
+      if (!_verbose)
+      {
+        if (elementsChecked % 1000 == 0)
+          Console.Write(".");
+        elementsChecked++;
+      }
+    }
+    bool ok = true;
+
+    var validItems = validElement.Elements().ToArray();
+    var testItems
+      = testElement.Elements().ToArray();
+    for (int i = 0, j = 0; i < validItems.Count() && j < testItems.Count(); i++, j++)
+    {
+      var validItem = validItems[i];
+      var testItem = testItems[j];
+
+      if (testItem!.Name != validItem.Name)
+      {
+        if (j < testItems.Count() - 1 && testItems[j + 1].Name == validItem.Name)
+        {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
+          EmitDiffEntry(headElement, groupElement, testItem, $"Excessive element {testItem.GetStartTag()}",
+              WhereToAdd.Before);
+          ok = false;
+          i--;  // test the same validItem with the next testItem
+        }
+        else
+        {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
+          EmitDiffEntry(headElement, groupElement, testItem, $"Missing element {validItem.GetStartTag()}",
+            WhereToAdd.Before);
+          ok = false;
+          j--;  // test the same testItem with the next validItem
+        }
+      }
+      else
+        if (!CompareXmlElements(headElement, groupElement, testItem, validItem))
+        {
+          ok = false;
+          continue;
+        }
+    }
+
+    if (validItems.Count() > testItems.Count())
+    {
+      var firstMissingItem = validItems[testItems.Count()];
+      if (groupElement == null)
+        groupElement = testElement.Parent ?? testElement;
+      EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {firstMissingItem.GetStartTag()}", WhereToAdd.LastItem);
+      ok = false;
+    }
+    else
+      if (testItems.Count() > validItems.Count())
+      {
+        var firstExtraItem = testItems[validItems.Count()];
+        if (groupElement == null)
+          groupElement = testElement.Parent ?? testElement;
+        EmitDiffEntry(headElement, groupElement, firstExtraItem, $"Excessive element {firstExtraItem.GetStartTag()}", WhereToAdd.Before);
+        ok = false;
+      }
+
+    return ok;
+
+  }
+
+  /// <summary>
+  /// Compares child elements of two XML elements ignoring their order. Reports differences, including missing or excessive elements.
+  /// </summary>
+  /// <param name="headElement">The head element of the current comparison context.</param>
+  /// <param name="groupElement">The name of the group to which the elements belong.</param>
+  /// <param name="testElement">The XML element from the test file.</param>
+  /// <param name="validElement">The XML element from the valid file.</param>
+  /// <returns>True if the child elements are identical; otherwise, false.</returns>
+  private bool CompareChildElementsIgnoringOrder(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
     if (groupElement == null)
     {
@@ -290,7 +383,7 @@ public class XmlComparer
           if (groupElement == null)
             groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, testElement,
-            $"Different type: {testItem.GetStartTag()} should be {validItem.NodeType}", WhereToAdd.Before);
+            $"Different tag type: {testItem.GetStartTag()} should be {validItem.NodeType}", WhereToAdd.Before);
           ok = false;
           continue;
         }
@@ -344,9 +437,15 @@ public class XmlComparer
   {
     if (_verbose)
       Console.WriteLine(testItemMessage);
-    var diffEntry = new DiffEntry { RootElement = TestRoot, HeadElement = headElement, 
-      GroupElement = groupElement, TestElement = testElement, 
-      Message = testItemMessage, WhereToAdd = whereToAdd };
+    var diffEntry = new DiffEntry
+    {
+      RootElement = TestRoot,
+      HeadElement = headElement,
+      GroupElement = groupElement,
+      TestElement = testElement,
+      Message = testItemMessage,
+      WhereToAdd = whereToAdd
+    };
     diffEntries.Add(diffEntry);
   }
 }
@@ -390,7 +489,7 @@ public static class XmlComparerTools
     using (var strWriter = new StringWriter())
     using (XmlWriter xmlWriter = XmlWriter.Create(strWriter,
              new XmlWriterSettings
-               { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
+             { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
     {
       if (diffEntry.RootElement != null)
         diffEntry.RootElement.CopyNamespaceAttributes(diffEntry.GroupElement);
