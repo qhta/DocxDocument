@@ -183,7 +183,10 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? Title
   {
     get => GetProperty(ref _Title);
-    set => SetProperty(ref _Title, value);
+    set 
+    { 
+      SetProperty(ref _Title, value); 
+    }
   }
   private string? _Title;
 

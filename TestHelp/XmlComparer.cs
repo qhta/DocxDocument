@@ -180,19 +180,19 @@ public class XmlComparer
     bool ok = true;
     if (groupElement == null)
       groupElement = testElement.Parent ?? testElement;
-    foreach (var validAttribute in validElement.Attributes())
+    var validAttributes = validElement.Attributes().ToList();
+    var testAttributes = testElement.Attributes().ToList();
+    foreach (var validAttribute in validAttributes)
     {
-      var testAttribute = testElement.Attribute(validAttribute.Name);
+      var testAttribute = testAttributes.FirstOrDefault(a => a.Name == validAttribute.Name);
       if (testAttribute == null)
       {
         if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
-          if (validAttribute.Value != "")
-          {
-            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}",
-              WhereToAdd.FirstItem);
-            ok = false;
-          }
+
+          EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}",
+            WhereToAdd.FirstItem);
+          ok = false;
         }
       }
       else if (testAttribute.Value.Replace("\x0A", "") != validAttribute.Value.Replace("\x0A", ""))
@@ -206,9 +206,9 @@ public class XmlComparer
       }
     }
 
-    foreach (var testAttribute in testElement.Attributes())
+    foreach (var testAttribute in testAttributes)
     {
-      var validAttribute = validElement.Attribute(testAttribute.Name);
+      var validAttribute = validAttributes.FirstOrDefault(a => a.Name == testAttribute.Name);
       if (validAttribute == null)
       {
         // ignore xml:space="preserve"
@@ -394,20 +394,20 @@ public class XmlComparer
   /// <param name="testItemMessage">An optional message for the test item.</param>
   /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
   public void EmitDiffEntry(XElement? headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
-{
-  if (_verbose)
-    Console.WriteLine(testItemMessage);
-  var diffEntry = new DiffEntry
   {
-    RootElement = TestRoot,
-    HeadElement = headElement,
-    GroupElement = groupElement,
-    TestElement = testElement,
-    Message = testItemMessage,
-    WhereToAdd = whereToAdd
-  };
-  diffEntries.Add(diffEntry);
-}
+    if (_verbose)
+      Console.WriteLine(testItemMessage);
+    var diffEntry = new DiffEntry
+    {
+      RootElement = TestRoot,
+      HeadElement = headElement,
+      GroupElement = groupElement,
+      TestElement = testElement,
+      Message = testItemMessage,
+      WhereToAdd = whereToAdd
+    };
+    diffEntries.Add(diffEntry);
+  }
 }
 
 

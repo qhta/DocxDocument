@@ -374,8 +374,8 @@ public abstract partial class ModelElement
   /// notification.</param>
   protected void SetProperty(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
   {
-    if (newValue is string stringValue && stringValue.Length == 0)
-      newValue = null;
+    //if (newValue is string stringValue && stringValue.Length == 0)
+    //  newValue = null;
     if (!Equals(fieldValue, newValue))
     {
       var oldValue = fieldValue;

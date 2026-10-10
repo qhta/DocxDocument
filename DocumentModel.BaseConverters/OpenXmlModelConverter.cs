@@ -321,6 +321,7 @@ public static partial class OpenXmlModelConverter
   {
     if (modelProperty.IsNotMapped == true)
       return false;
+
     var modelValue = modelProperty.GetValue(modelObject);
     return TryUpdateModelProperty(modelObject, modelProperty, openXmlObject, openXmlType, modelValue);
   }
