@@ -114,12 +114,10 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
           source.AppendLine($"        OpenXmlDefaultValue = {ToNullableStringLiteral(propertyInfo.OpenXmlDefaultValue)},");
         if (propertyInfo.OpenXmlElementTypeNames.Length > 0)
           source.AppendLine($"        OpenXmlElementTypeNames = {ToStringArrayLiteral(propertyInfo.OpenXmlElementTypeNames)},");
-        if (propertyInfo.OpenXmlElementOrders.Length > 0)
-          source.AppendLine($"        OpenXmlElementOrders = {ToIntArrayLiteral(propertyInfo.OpenXmlElementOrders)},");
+        if (propertyInfo.OpenXmlElementOrder.HasValue)
+          source.AppendLine($"        OpenXmlElementOrder = {ToNullableIntLiteral(propertyInfo.OpenXmlElementOrder)},");
         if (propertyInfo.OpenXmlElementCollectionTypeName != null)
           source.AppendLine($"        OpenXmlElementCollectionTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlElementCollectionTypeName)},");
-        if (propertyInfo.OpenXmlElementCollectionOrder.HasValue)
-          source.AppendLine($"        OpenXmlElementCollectionOrder = {ToNullableIntLiteral(propertyInfo.OpenXmlElementCollectionOrder)},");
         if (propertyInfo.OpenXmlItemTypeName != null)
           source.AppendLine($"        OpenXmlItemTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlItemTypeName)},");
         if (propertyInfo.XmlName != null)
@@ -185,20 +183,19 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("          if (resolvedElementTypes.Count > 0)");
     source.AppendLine("            modelPropertyInfo.OpenXmlElementTypes = resolvedElementTypes.ToArray();");
     source.AppendLine("        }");
-    source.AppendLine("        if (features.OpenXmlElementOrders.Length > 0)");
-    source.AppendLine("          modelPropertyInfo.OpenXmlElementOrders = features.OpenXmlElementOrders;");
+    source.AppendLine("        modelPropertyInfo.OpenXmlElementOrder = features.OpenXmlElementOrder;");
     source.AppendLine("        if (features.OpenXmlElementCollectionTypeName != null)");
     source.AppendLine("        {");
     source.AppendLine("          var openXmlElementCollectionTypeName = features.OpenXmlElementCollectionTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlElementCollectionTypeName.Substring(8) : features.OpenXmlElementCollectionTypeName;");
     source.AppendLine("          modelPropertyInfo.OpenXmlElementCollectionType = ResolveType(openXmlElementCollectionTypeName, modelType);");
     source.AppendLine("        }");
-    source.AppendLine("        modelPropertyInfo.OpenXmlElementCollectionOrder = features.OpenXmlElementCollectionOrder;");
     source.AppendLine("        if (features.OpenXmlItemTypeName != null)");
     source.AppendLine("        {");
     source.AppendLine("          var openXmlItemTypeName = features.OpenXmlItemTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlItemTypeName.Substring(8) : features.OpenXmlItemTypeName;");
     source.AppendLine("          modelPropertyInfo.OpenXmlItemType = ResolveType(openXmlItemTypeName, modelType);");
     source.AppendLine("        }");
     source.AppendLine("        modelPropertyInfo.XmlName = features.XmlName;");
+    source.AppendLine("        modelPropertyInfo.SortOrder = features.SortOrder;");
     source.AppendLine("        if (features.MeasureUnitValue.HasValue)");
     source.AppendLine("          modelPropertyInfo.MeasureUnit = (global::DocumentModel.MeasureUnit)features.MeasureUnitValue.Value;");
     source.AppendLine("        if (features.LoadMethodName != null)");
@@ -266,11 +263,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    public object? DefaultValue { get; init; }");
     source.AppendLine("    public string? OpenXmlDefaultValue { get; init; }");
     source.AppendLine("    public string[] OpenXmlElementTypeNames { get; init; } = global::System.Array.Empty<string>();");
-    source.AppendLine("    public int[] OpenXmlElementOrders { get; init; } = global::System.Array.Empty<int>();");
+    source.AppendLine("    public int? OpenXmlElementOrder { get; init; }");
     source.AppendLine("    public string? OpenXmlElementCollectionTypeName { get; init; }");
-    source.AppendLine("    public int? OpenXmlElementCollectionOrder { get; init; }");
     source.AppendLine("    public string? OpenXmlItemTypeName { get; init; }");
     source.AppendLine("    public string? XmlName { get; init; }");
+    source.AppendLine("    public int? SortOrder { get; init; }");
     source.AppendLine("    public int? MeasureUnitValue { get; init; }");
     source.AppendLine("    public string? LoadMethodName { get; init; }");
     source.AppendLine("    public string? UpdateMethodName { get; init; }");
@@ -385,9 +382,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       generated.DefaultValueLiteral = GetDefaultValueLiteral(property);
       generated.OpenXmlDefaultValue = GetOpenXmlDefaultValue(property);
       generated.OpenXmlElementTypeNames = GetOpenXmlElementTypeNames(property);
-      generated.OpenXmlElementOrders = GetOpenXmlElementOrders(property);
+      generated.OpenXmlElementOrder = GetOpenXmlElementOrder(property);
       generated.OpenXmlElementCollectionTypeName = GetOpenXmlElementCollectionTypeName(property);
-      generated.OpenXmlElementCollectionOrder = GetOpenXmlElementCollectionOrder(property);
       generated.OpenXmlItemTypeName = GetOpenXmlItemTypeName(property);
 
       var isSerializable = IsSerializableProperty(property, generated.IsXmlIgnore, generated.IsDataMember);
@@ -732,7 +728,31 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     => TryGetXmlName(property, "System.Xml.Serialization.XmlElementAttribute", "ElementName", out xmlName);
 
   /// <summary>
-  /// Gets all Open XML element type names configured for a property.
+  /// Gets the Open XML element order configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The Open XML element order value, or <see langword="null"/> when not configured.</returns>
+  private static int? GetOpenXmlElementOrder(IPropertySymbol property)
+  {
+    foreach (var attribute in property.GetAttributes())
+    {
+      if (IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementAttribute") ||
+          IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementsAttribute") ||
+          IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementCollectionAttribute"))
+      {
+        foreach (var namedArgument in attribute.NamedArguments)
+        {
+          if (namedArgument.Key == "Order" && namedArgument.Value.Value is int order)
+            return order;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  /// <summary>
+  /// Gets all Open XML element type names configured for a property using OpenXmlElement/OpenXmlElements attributes.
   /// </summary>
   /// <param name="property">The property to inspect.</param>
   /// <returns>The fully qualified Open XML element type names, or an empty array when not configured.</returns>
@@ -742,46 +762,35 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
     foreach (var attribute in property.GetAttributes())
     {
-      if (!IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementAttribute") ||
-          attribute.ConstructorArguments.Length == 0)
-        continue;
-
-      if (attribute.ConstructorArguments[0].Value is ITypeSymbol typeSymbol)
+      if (IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementAttribute"))
       {
-        var typeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
-        if (!string.IsNullOrEmpty(typeName))
-          typeNames.Add(typeName);
-      }
-    }
-
-    return [.. typeNames];
-  }
-
-  /// <summary>
-  /// Gets all Open XML element order values configured for a property.
-  /// </summary>
-  /// <param name="property">The property to inspect.</param>
-  /// <returns>The Open XML element order values, or an empty array when not configured.</returns>
-  private static int[] GetOpenXmlElementOrders(IPropertySymbol property)
-  {
-    var orders = new List<int>();
-
-    foreach (var attribute in property.GetAttributes())
-    {
-      if (!IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementAttribute"))
-        continue;
-
-      foreach (var namedArgument in attribute.NamedArguments)
-      {
-        if (namedArgument.Key == "Order" && namedArgument.Value.Value is int order)
+        if (attribute.ConstructorArguments.Length > 0 &&
+            attribute.ConstructorArguments[0].Value is ITypeSymbol singleTypeSymbol)
         {
-          orders.Add(order);
-          break;
+          var singleTypeName = singleTypeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+          if (!string.IsNullOrEmpty(singleTypeName))
+            typeNames.Add(singleTypeName);
+        }
+        continue;
+      }
+
+      if (IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementsAttribute") &&
+          attribute.ConstructorArguments.Length > 0 &&
+          attribute.ConstructorArguments[0].Values is { IsDefault: false } arrayValues)
+      {
+        foreach (var item in arrayValues)
+        {
+          if (item.Value is ITypeSymbol itemTypeSymbol)
+          {
+            var itemTypeName = itemTypeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+            if (!string.IsNullOrEmpty(itemTypeName))
+              typeNames.Add(itemTypeName);
+          }
         }
       }
     }
 
-    return [.. orders];
+    return [.. typeNames];
   }
 
   /// <summary>
@@ -855,26 +864,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       }
 
       current = current.BaseType;
-    }
-
-    return null;
-  }
-
-  /// <summary>
-  /// Gets the Open XML element collection order configured for a property.
-  /// </summary>
-  /// <param name="property">The property to inspect.</param>
-  /// <returns>The configured order value, or <see langword="null"/> when not configured.</returns>
-  private static int? GetOpenXmlElementCollectionOrder(IPropertySymbol property)
-  {
-    if (!TryFindPropertyAttribute(property, "DocumentModel.OpenXmlElementCollectionAttribute", out var attribute) ||
-        attribute is null)
-      return null;
-
-    foreach (var namedArgument in attribute.NamedArguments)
-    {
-      if (namedArgument.Key == "Order" && namedArgument.Value.Value is int order)
-        return order;
     }
 
     return null;
@@ -1379,17 +1368,13 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     /// </summary>
     public string[] OpenXmlElementTypeNames { get; set; } = [];
     /// <summary>
-    /// Gets or sets the Open XML element order values.
+    /// Gets or sets the Open XML element order value.
     /// </summary>
-    public int[] OpenXmlElementOrders { get; set; } = [];
+    public int? OpenXmlElementOrder { get; set; }
     /// <summary>
     /// Gets or sets the Open XML collection element type name.
     /// </summary>
     public string? OpenXmlElementCollectionTypeName { get; set; }
-    /// <summary>
-    /// Gets or sets the Open XML collection element order value.
-    /// </summary>
-    public int? OpenXmlElementCollectionOrder { get; set; }
     /// <summary>
     /// Gets or sets the Open XML item type name.
     /// </summary>
@@ -1398,6 +1383,10 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     /// Gets or sets the XML name override.
     /// </summary>
     public string? XmlName { get; set; }
+    /// <summary>
+    /// Gets or sets the sort order for serialization/update.
+    /// </summary>
+    public int? SortOrder { get; set; }
     /// <summary>
     /// Gets or sets the numeric measure unit value.
     /// </summary>

@@ -3,7 +3,7 @@
 /// <summary>
 /// Collection of color transformations that can be applied to drawing elements.
 /// </summary>
-[LazyLoad]
+[DirectAccess]
 public class ColorTransformations : ContentItemsCollection<ColorTransformation>, IEnumerable<ColorTransformation>
 {
   /// <summary>
@@ -27,5 +27,37 @@ public class ColorTransformations : ContentItemsCollection<ColorTransformation>,
   public new IEnumerator<ColorTransformation> GetEnumerator()
   {
     return base.GetEnumerator();
+  }
+  /// <summary>
+  /// Overrides the Add method to prevent adding items directly to the collection. Instead, use the AddModelElement method to add model elements to the collection.
+  /// </summary>
+  /// <param name="modelItem"></param>
+  public override void Add(ModelElement modelItem)
+  {
+    AddModelElement(modelItem);// Disable adding items directly to the collection. Use AddModelElement instead.
+  }
+
+  /// <summary>
+  /// Adds a model Item to the collection.
+  /// </summary>
+  /// <param name = "modelItem">The modelItem to add.</param>
+  public void AddModelElement(ModelElement modelItem)
+  {
+    var backstageElement = GetBackstageObject();
+    if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
+      throw new ApplicationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
+
+    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject() as DX.OpenXmlElement;
+    if (openXmlElement is null)
+    {
+      openXmlElement = modelItem.GetBackstageObject() as DX.OpenXmlElement;
+      if (openXmlElement is null)
+        throw new ApplicationException("Backstage element of modelItem must be a OpenXmlElement");
+      //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");
+    }
+    if (openXmlElement is not DXW.TextType)
+      modelItem.UpdateData(openXmlElement);
+    openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue - 1);
+
   }
 }

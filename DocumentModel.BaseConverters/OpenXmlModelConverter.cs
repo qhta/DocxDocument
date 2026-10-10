@@ -607,6 +607,7 @@ public static partial class OpenXmlModelConverter
   (object modelObject, ModelPropertyInfo modelProperty, DX.OpenXmlCompositeElement openXmlElement, Type openXmlType,
     Type? openXmlChildType, object? modelValue)
   {
+
     if (openXmlChildType == null)
     {
       var modelPropertyType = modelProperty.PropertyType.GetNotNullableType();
@@ -630,7 +631,7 @@ public static partial class OpenXmlModelConverter
                               throw new InvalidOperationException(
                                 $"Failed to create instance of Open XML child element " +
                                 $"of type {openXmlChildType} for model property {modelProperty.Name}");
-        AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.GetOpenXmlElementOrder(openXmlChildType));
+        AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.OpenXmlElementOrder);
       }
       else
       { // false or null
@@ -669,7 +670,7 @@ public static partial class OpenXmlModelConverter
         return false;
       openXmlElement.RemoveChild(child);
     }
-    AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.GetOpenXmlElementOrder(openXmlChildType));
+    AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.OpenXmlElementOrder);
     return UpdateData(modelValue, openXmlChildElement);
   }
 
@@ -715,7 +716,7 @@ public static partial class OpenXmlModelConverter
         throw new InvalidOperationException($"Converted Open XML child element is not of type DX.OpenXmlElement " +
                                             $"for model property {modelProperty.Name}");
 
-      AddChildUsingSchemaOrder(openXmlElement, o, modelProperty.OpenXmlElementCollectionOrder);
+      AddChildUsingSchemaOrder(openXmlElement, o, modelProperty.OpenXmlElementOrder);
       updated = true;
     }
     return updated;
@@ -775,7 +776,8 @@ public static partial class OpenXmlModelConverter
       throw new ArgumentNullException(nameof(parentElement));
     if (child == null)
       throw new ArgumentNullException(nameof(child));
-
+    if (child.GetType().Name=="NoFill")
+      Debug.Assert(true);
     var normalizedChildOrder = NormalizeOpenXmlElementOrder(childOrder) ??
                                GetOpenXmlElementOrder(parentElement.GetType(), child.GetType());
 
@@ -819,7 +821,7 @@ public static partial class OpenXmlModelConverter
     if (insertAfter != null)
       parentElement.InsertAfter(child, insertAfter);
     else
-      parentElement.AppendChild(child);
+      parentElement.Append(child);
     return true;
   }
 
@@ -860,18 +862,17 @@ public static partial class OpenXmlModelConverter
     foreach (var modelProperty in parentModelType.GetModelPropertiesInfo())
     {
       var elementTypes = modelProperty.OpenXmlElementTypes;
-      var elementOrders = modelProperty.OpenXmlElementOrders;
-      if (elementTypes == null || elementOrders == null)
+      var elementOrder = modelProperty.OpenXmlElementOrder;
+      if (elementTypes == null || elementOrder == null)
         continue;
 
-      var length = Math.Min(elementTypes.Length, elementOrders.Length);
-      for (var i = 0; i < length; i++)
-      {
-        var normalizedOrder = NormalizeOpenXmlElementOrder(elementOrders[i]);
-        if (normalizedOrder == null)
-          continue;
+      var normalizedOrder = NormalizeOpenXmlElementOrder(elementOrder);
 
-        var elementType = elementTypes[i];
+      if (normalizedOrder == null)
+        continue;
+
+      foreach (var elementType in elementTypes)
+      {
         if (!result.TryGetValue(elementType, out var existingOrder) || normalizedOrder.Value < existingOrder)
           result[elementType] = normalizedOrder.Value;
       }
@@ -882,7 +883,7 @@ public static partial class OpenXmlModelConverter
 
   private static int? NormalizeOpenXmlElementOrder(int? order)
   {
-    if (!order.HasValue || order.Value == int.MaxValue)
+    if (!order.HasValue || order.Value < 0)
       return null;
     return order.Value;
   }
@@ -1277,11 +1278,13 @@ public static partial class OpenXmlModelConverter
 
     object? modelValue = modelProperty.GetValue(modelObject);
     if (modelValue == null)
+    {
       modelValue = Activator.CreateInstance(modelPropertyType)!;
-
-    TryLoadCollectionChildren(modelValue, openXmlElement, openXmlItemType);
-
-    modelProperty.SetValue(modelObject, modelValue);
+      TryLoadCollectionChildren(modelValue, openXmlElement, openXmlItemType);
+      modelProperty.SetValue(modelObject, modelValue);
+    }
+    else
+      TryLoadCollectionChildren(modelValue, openXmlElement, openXmlItemType);
   }
 
   /// <summary>
@@ -1517,6 +1520,7 @@ public static partial class OpenXmlModelConverter
     }
     throw new NotSupportedException($"Default value for type {propertyType} is not supported.");
   }
+
 
   /// <param name="modelType">The model type to search for properties</param>
   extension(Type modelType)

@@ -126,17 +126,12 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <summary>
   /// Gets or sets the order values corresponding to <see cref="OpenXmlElementTypes"/>.
   /// </summary>
-  public int[]? OpenXmlElementOrders { [DebuggerStepThrough] get; set; }
+  public int? OpenXmlElementOrder { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
   /// </summary>
   public Type? OpenXmlElementCollectionType { [DebuggerStepThrough] get; set; }
-
-  /// <summary>
-  /// Gets or sets the order value from <see cref="OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
-  /// </summary>
-  public int? OpenXmlElementCollectionOrder { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the sort order for the model property, if any.
@@ -180,25 +175,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <returns>The configured order value when available; otherwise, <see langword="null"/>.</returns>
   public int? GetOpenXmlElementOrder(Type openXmlChildType)
   {
-    if (openXmlChildType == null)
-      throw new ArgumentNullException(nameof(openXmlChildType));
-    if (OpenXmlElementTypes == null || OpenXmlElementOrders == null)
-      return null;
-
-    var length = Math.Min(OpenXmlElementTypes.Length, OpenXmlElementOrders.Length);
-    for (var i = 0; i < length; i++)
-    {
-      if (OpenXmlElementTypes[i] == openXmlChildType)
-        return OpenXmlElementOrders[i];
-    }
-
-    if (OpenXmlElementCollectionType != null && OpenXmlElementCollectionOrder.HasValue)
-    {
-      if (OpenXmlElementCollectionType == openXmlChildType || OpenXmlElementCollectionType.IsAssignableFrom(openXmlChildType))
-        return OpenXmlElementCollectionOrder;
-    }
-
-    return null;
+    return OpenXmlElementOrder;
   }
 
   /// <summary>

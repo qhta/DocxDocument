@@ -55,7 +55,7 @@ public partial class ModelElement : IXmlSerializableObject
     if (reader.NodeType != XmlNodeType.EndElement)
       ReadItems(reader);
     if (isElement && !isEmptyElement)
-    { 
+    {
       if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
         throw new XmlException(
           $"Unexpected XML node. Expected end element for '{entryElement}', but found '{reader.Name}'.");
@@ -180,7 +180,7 @@ public partial class ModelElement : IXmlSerializableObject
         throw new ApplicationException(
           $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
 
-      if (elementType.Name=="TablePropertyExceptions")
+      if (elementType.Name == "TablePropertyExceptions")
         Debug.Assert(true);
       if (!AcceptsXmlItem(elementType))
       {
@@ -188,26 +188,43 @@ public partial class ModelElement : IXmlSerializableObject
         continue;
       }
       var item = Activator.CreateInstance(elementType)!;
+      if (item is DMD.BlipExtensionList)
+        Debug.Assert(true);
+      if (item is DMD.Grayscale)
+        Debug.Assert(true);
       var thisOpenXmlElement = this.GetBackstageObject("ReadItems") as DX.OpenXmlCompositeElement;
-      if (item is ModelElement modelItem)
-      {
-        var itemOpenXmlElement = modelItem.GetBackstageObject("ReadItems") as DX.OpenXmlElement;
-        if (thisOpenXmlElement is not null && itemOpenXmlElement is not null)
-        {
-          thisOpenXmlElement.Append(itemOpenXmlElement);
-        }
-      }
+      //if (item is ModelElement modelItem)
+      //{
+      //  var itemOpenXmlElement = modelItem.GetBackstageObject("ReadItems") as DX.OpenXmlElement;
+      //  if (thisOpenXmlElement is not null && itemOpenXmlElement is not null)
+      //  {
+      //    thisOpenXmlElement.Append(itemOpenXmlElement);
+      //  }
+      //}
 
       if (item is IXmlSerializable xmlSerializable)
       {
         xmlSerializable.ReadXml(reader);
-        var addMethod =
-          addMethods.FirstOrDefault(m => m.GetParameters()[0].ParameterType.IsAssignableFrom(elementType));
-        if (addMethod != null)
+        var contentPropertyInfo = this.GetType().GetContentPropertyInfo();
+        if (contentPropertyInfo != null && contentPropertyInfo.PropertyType.IsEnumerable())
+        {
+          if (item is DMD.LuminanceModulation)
+            Debug.Assert(true);
+          var contentPropertyInstance = contentPropertyInfo.GetValue(this);
+          if (contentPropertyInstance is IList list)
+              list.Add(item);
+          else
+          {
+            throw new ApplicationException(
+              $"Content property '{contentPropertyInfo.Name}' in {thisType.FullName} is not a collection type.");
+          }
+        }
+        else
+        if (contentPropertyInfo != null && contentPropertyInfo.PropertyType.IsAssignableFrom(elementType))
         {
           try
           {
-            addMethod.Invoke(this, BindingFlags.DoNotWrapExceptions, null, [item], null);
+            contentPropertyInfo.SetValue(this, item);
           }
           catch (Exception e)
           {
@@ -216,12 +233,14 @@ public partial class ModelElement : IXmlSerializableObject
         }
         else
         {
-          var contentProperty = this.GetType().GetContentPropertyInfo();
-          if (contentProperty != null && contentProperty.PropertyType.IsAssignableFrom(elementType))
+          var addMethod =
+            addMethods.FirstOrDefault(m => m.GetParameters()[0].ParameterType.IsAssignableFrom(elementType));
+
+          if (addMethod != null)
           {
             try
             {
-              contentProperty.SetValue(this, item);
+              addMethod.Invoke(this, BindingFlags.DoNotWrapExceptions, null, [item], null);
             }
             catch (Exception e)
             {
@@ -230,8 +249,11 @@ public partial class ModelElement : IXmlSerializableObject
           }
           else
           {
-            throw new ApplicationException(
-              $"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
+
+            {
+              throw new ApplicationException(
+                $"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
+            }
           }
         }
       }

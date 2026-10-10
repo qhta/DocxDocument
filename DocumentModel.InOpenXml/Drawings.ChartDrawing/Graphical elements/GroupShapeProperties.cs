@@ -53,12 +53,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// Fill formatting applied to the group shape.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.BlipFill))]
-  [OpenXmlElement(typeof(DXD.GradientFill))]
-  [OpenXmlElement(typeof(DXD.GroupFill))]
-  [OpenXmlElement(typeof(DXD.NoFill))]
-  [OpenXmlElement(typeof(DXD.PatternFill))]
-  [OpenXmlElement(typeof(DXD.SolidFill))]
+  [OpenXmlElements(typeof(DXD.BlipFill), typeof(DXD.GradientFill), typeof(DXD.GroupFill), typeof(DXD.NoFill), typeof(DXD.PatternFill), typeof(DXD.SolidFill))]
   public Fill? Fill
   {
     get => GetProperty(ref _Fill);

@@ -151,8 +151,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         if (contextString == "Init")
           return true;
       }
-      else if (context is not null)
-        Debug.WriteLine($"ModelElementCollection<{typeof(ItemType)},{typeof(OpenXmlCompositeElement)},{typeof(OpenXmlItemType)}>.UpdateDataCollection context is of type {context?.GetType().Name}");
+      //else if (context is not null)
+      //  Debug.WriteLine($"ModelElementCollection<{typeof(ItemType)},{typeof(OpenXmlCompositeElement)},{typeof(OpenXmlItemType)}>.UpdateDataCollection context is of type {context?.GetType().Name}");
       // else
       //  Debug.WriteLine("Context is null");
 

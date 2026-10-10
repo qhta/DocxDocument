@@ -282,18 +282,29 @@ public static class ModelTypeMapping
       {
         if (modelPropertyInfo.IsSerializable)
         {
-          var openXmlElementAttributes = property.GetCustomAttributes<OpenXmlElementAttribute>().ToArray();
-          if (openXmlElementAttributes.Length > 0)
+          var openXmlElementAttribute = property.GetCustomAttribute<OpenXmlElementAttribute>();
+          if (openXmlElementAttribute != null)
           {
-            modelPropertyInfo.OpenXmlElementTypes = openXmlElementAttributes.Select(attr => attr.OpenXmlType).ToArray();
-            modelPropertyInfo.OpenXmlElementOrders = openXmlElementAttributes.Select(attr => attr.Order).ToArray();
+            modelPropertyInfo.OpenXmlElementTypes = [openXmlElementAttribute.OpenXmlType];
+            modelPropertyInfo.OpenXmlElementOrder = openXmlElementAttribute.Order;
           }
-
-          var openXmlElementCollectionAttribute = property.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>();
-          if (openXmlElementCollectionAttribute != null)
+          else
           {
-            modelPropertyInfo.OpenXmlElementCollectionType = openXmlElementCollectionAttribute.OpenXmlType;
-            modelPropertyInfo.OpenXmlElementCollectionOrder = openXmlElementCollectionAttribute.Order;
+            var openXmlElementsAttribute = property.GetCustomAttribute<OpenXmlElementsAttribute>();
+            if (openXmlElementsAttribute != null)
+            {
+              modelPropertyInfo.OpenXmlElementTypes = openXmlElementsAttribute.OpenXmlTypes;
+              modelPropertyInfo.OpenXmlElementOrder = openXmlElementsAttribute.Order;
+            }
+            else
+            {
+              var openXmlElementCollectionAttribute = property.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>();
+              if (openXmlElementCollectionAttribute != null)
+              {
+                modelPropertyInfo.OpenXmlElementCollectionType = openXmlElementCollectionAttribute.OpenXmlType;
+                modelPropertyInfo.OpenXmlElementOrder = openXmlElementCollectionAttribute.Order;
+              }
+            }
           }
 
           var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);

@@ -172,7 +172,7 @@
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementAttribute"/> associated with the model property, if any.
             </summary>
         </member>
-        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementOrders">
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementOrder">
             <summary>
             Gets or sets the order values corresponding to <see cref="P:DocumentModel.ModelPropertyInfo.OpenXmlElementTypes"/>.
             </summary>
@@ -180,11 +180,6 @@
         <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementCollectionType">
             <summary>
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
-            </summary>
-        </member>
-        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementCollectionOrder">
-            <summary>
-            Gets or sets the order value from <see cref="T:DocumentModel.OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.SortOrder">

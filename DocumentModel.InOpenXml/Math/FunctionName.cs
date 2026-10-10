@@ -65,15 +65,7 @@
 [ChildOf(typeof(Function))]
 public partial class FunctionName : OfficeMathArgumentType<DXM.FunctionName>
 {
-  /// <summary>
-  ///   Specifies properties of argument object.
-  /// </summary>
-  public ArgumentProperties? ArgumentProperties
-  {
-    get => GetProperty(ref _ArgumentProperties);
-    set => SetProperty(ref _ArgumentProperties, value);
-  }
-  private ArgumentProperties? _ArgumentProperties;
+
   /// <summary>
   ///   Specifies formatting of argument object.
   /// </summary>

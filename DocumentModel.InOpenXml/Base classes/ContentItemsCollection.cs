@@ -46,6 +46,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     {
       if (item.GetType().Name.EndsWith("SectionProperties"))
         return true;
+      if (item.GetType().Name.EndsWith("ControlProperties"))
+        return true;
       if (item.GetType().Name.EndsWith("Properties"))
         return false;
       if (item.GetType().Name.EndsWith("ExtensionList"))
@@ -202,7 +204,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <param name="modelItem"></param>
   public override void Add(ModelElement modelItem)
   {
-    return; // Disable adding items directly to the collection. Use AddModelElement instead.
+    AddModelElement(modelItem);// Disable adding items directly to the collection. Use AddModelElement instead.
   }
 
   /// <summary>
@@ -225,7 +227,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     }
     if (openXmlElement is not DXW.TextType)
       modelItem.UpdateData(openXmlElement);
-    openXmlCompositeElement.AddChildElement(openXmlElement);
+    openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue-1);
 
   }
 }

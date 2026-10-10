@@ -65,15 +65,6 @@
 public partial class Denominator : OfficeMathArgumentType<DXM.Denominator>
 {
   /// <summary>
-  ///   Specifies properties of argument object.
-  /// </summary>
-  public ArgumentProperties? ArgumentProperties
-  {
-    get => GetProperty(ref _ArgumentProperties);
-    set => SetProperty(ref _ArgumentProperties, value);
-  }
-  private ArgumentProperties? _ArgumentProperties;
-  /// <summary>
   ///   Specifies formatting of argument object.
   /// </summary>
   public ControlProperties? ControlProperties

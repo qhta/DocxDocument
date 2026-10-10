@@ -8,17 +8,17 @@
 /// <param name="order">Optional order of the Open XML element in the parent element.
 /// Default is 0.</param>
 [AttributeUsage(AttributeTargets.Property | AttributeTargets.Class, Inherited = true, AllowMultiple = false)]
-public class OpenXmlElementCollectionAttribute(Type openXmlType) : Attribute
+public class OpenXmlElementCollectionAttribute(Type? openXmlType = null) : Attribute
 {
 
   /// <summary>
   /// The Open XML element type name associated with the decorated member.
   /// </summary>
-  public Type OpenXmlType { [DebuggerStepThrough] get; } = openXmlType;
+  public Type? OpenXmlType { [DebuggerStepThrough] get; } = openXmlType;
 
   /// <summary>
   /// Optional order of the Open XML element in the parent element.
   /// </summary>
-  public int Order { [DebuggerStepThrough] get; [DebuggerStepThrough] set; } = Int32.MaxValue;
+  public int Order { [DebuggerStepThrough] get; [DebuggerStepThrough] set; } = -1;
 
 }

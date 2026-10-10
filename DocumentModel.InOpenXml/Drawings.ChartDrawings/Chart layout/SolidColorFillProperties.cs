@@ -19,12 +19,7 @@ public partial class SolidColorFillProperties : ModelElement<DXO10W.SolidColorFi
   ///  Color.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.HslColor))]
-  [OpenXmlElement(typeof(DXD.PresetColor))]
-  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
-  [OpenXmlElement(typeof(DXD.RgbColorModelPercentage))]
-  [OpenXmlElement(typeof(DXD.SchemeColor))]
-  [OpenXmlElement(typeof(DXD.SystemColor))]
+  [OpenXmlElements(typeof(DXD.HslColor), typeof(DXD.PresetColor), typeof(DXD.RgbColorModelHex), typeof(DXD.RgbColorModelPercentage), typeof(DXD.SchemeColor), typeof(DXD.SystemColor))]
   public Color? Color
   {
     get => GetProperty(ref _Color);

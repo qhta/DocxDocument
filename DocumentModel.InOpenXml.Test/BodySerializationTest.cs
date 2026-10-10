@@ -20,7 +20,7 @@ public class BodySerializationTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(bool verbose)
   {
-    var t1 = DateTime.Now;
+    var t1 = DateTime.Now; 
     //if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
     if (!ValidateItemsDeserialization(false)) return false;

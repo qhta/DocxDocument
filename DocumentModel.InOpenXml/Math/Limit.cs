@@ -65,10 +65,7 @@
 [ChildOf(typeof(LimitUpper))]
 public partial class Limit : OfficeMathArgumentType<DXM.Limit>
 {
- /// <summary>
- ///   Specifies properties of argument object.
- /// </summary>
- public ArgumentProperties? ArgumentProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+
  /// <summary>
  ///   Specifies formatting of argument object.
  /// </summary>

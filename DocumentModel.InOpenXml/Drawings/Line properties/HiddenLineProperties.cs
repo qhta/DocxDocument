@@ -73,10 +73,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// Specifies the fill formatting for the line.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.GradientFill))]
-  [OpenXmlElement(typeof(DXD.NoFill))]
-  [OpenXmlElement(typeof(DXD.PatternFill))]
-  [OpenXmlElement(typeof(DXD.SolidFill))]
+  [OpenXmlElements(typeof(DXD.GradientFill), typeof(DXD.NoFill), typeof(DXD.PatternFill), typeof(DXD.SolidFill))]
   public Fill? Fill
   {
     get => GetProperty(ref _Fill);

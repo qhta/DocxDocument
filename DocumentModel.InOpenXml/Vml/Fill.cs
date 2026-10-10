@@ -9,6 +9,7 @@
 /// <item><description>DocumentModel.Vml.FillExtendedProperties</description></item>
 /// </list>
 /// </remarks>
+[DataContract]
 [OpenXmlType(typeof(DXV.Fill))]
 [ChildOf(typeof(DMD.GraphicData))]
 [ChildOf(typeof(Arc))]

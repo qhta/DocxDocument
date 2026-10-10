@@ -69,10 +69,7 @@ where T: DXD.LinePropertiesType
   ///   Specifies the fill properties for the line.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.NoFill))]
-  [OpenXmlElement(typeof(DXD.SolidFill))]
-  [OpenXmlElement(typeof(DXD.GradientFill))]
-  [OpenXmlElement(typeof(DXD.PatternFill))]
+  [OpenXmlElements(typeof(DXD.NoFill), typeof(DXD.SolidFill), typeof(DXD.GradientFill), typeof(DXD.PatternFill))]
   public Fill? Fill
   {
     get => GetProperty(ref _Fill);

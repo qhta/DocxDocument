@@ -10,4 +10,5 @@
 public class ContentPropertyAttribute(string propertyName) : Attribute
 {
   public string PropertyName { get; } = propertyName;
+
 }

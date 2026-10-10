@@ -34,7 +34,7 @@ namespace DocumentModel.Vml;
 [ChildOf(typeof(DMW.EmbeddedObject))]
 [ChildOf(typeof(DMW.Picture))]
 [ChildOf(typeof(DMWV.PictureBulletBase))]
-public partial class Line : ModelElement<DXV.Line>, IEmbeddedObjectContent
+public partial class Line : VmlElementWithProperties<DXV.Line>, IEmbeddedObjectContent
 {
   /// <summary>
   ///   Unique identifier for the line element.
@@ -42,598 +42,429 @@ public partial class Line : ModelElement<DXV.Line>, IEmbeddedObjectContent
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Id))]
   public string? Id { get => GetProperty(ref _Id); set => SetProperty(ref _Id, value); }
-
   private string? _Id;
+
   /// <summary>
   ///   CSS-style formatting properties for the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Style))]
   public string? Style { get => GetProperty(ref _Style); set => SetProperty(ref _Style, value); }
-
   private string? _Style;
+
   /// <summary>
   ///   Target URL for hyperlink associated with the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Href))]
   public string? Href { get => GetProperty(ref _Href); set => SetProperty(ref _Href, value); }
-
   private string? _Href;
+
   /// <summary>
   ///   Target frame or window for hyperlink navigation.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Target))]
   public string? Target { get => GetProperty(ref _Target); set => SetProperty(ref _Target, value); }
-
   private string? _Target;
+
   /// <summary>
   ///   CSS class name for styling the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Class))]
   public string? Class { get => GetProperty(ref _Class); set => SetProperty(ref _Class, value); }
-
   private string? _Class;
+
   /// <summary>
   ///   Descriptive title for the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Title))]
   public string? Title { get => GetProperty(ref _Title); set => SetProperty(ref _Title, value); }
-
   private string? _Title;
+
   /// <summary>
   ///   Alternative text description for accessibility.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Alternate))]
   public string? Alternate { get => GetProperty(ref _Alternate); set => SetProperty(ref _Alternate, value); }
-
   private string? _Alternate;
+
   /// <summary>
   ///   Dimensions of the coordinate space for shape measurements.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.CoordinateSize))]
   public string? CoordinateSize { get => GetProperty(ref _CoordinateSize); set => SetProperty(ref _CoordinateSize, value); }
-
   private string? _CoordinateSize;
+
   /// <summary>
   ///   Origin point of the coordinate system for the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.CoordinateOrigin))]
   public string? CoordinateOrigin { get => GetProperty(ref _CoordinateOrigin); set => SetProperty(ref _CoordinateOrigin, value); }
-
   private string? _CoordinateOrigin;
+
   /// <summary>
   ///   Polygon coordinates defining the text wrapping boundary.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.WrapCoordinates))]
   public string? WrapCoordinates { get => GetProperty(ref _WrapCoordinates); set => SetProperty(ref _WrapCoordinates, value); }
-
   private string? _WrapCoordinates;
+
   /// <summary>
   ///   Indicates whether the line should be printed.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Print))]
   public bool? Print { get => GetProperty(ref _Print); set => SetProperty(ref _Print, value); }
-
   private bool? _Print;
+
   /// <summary>
   ///   Additional optional text associated with the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.OptionalString))]
   public string? OptionalString { get => GetProperty(ref _OptionalString); set => SetProperty(ref _OptionalString, value); }
-
   private string? _OptionalString;
+
   /// <summary>
   ///   Indicates whether the shape uses one-dimensional handles.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Oned))]
   public bool? Oned { get => GetProperty(ref _Oned); set => SetProperty(ref _Oned, value); }
-
   private bool? _Oned;
+
   /// <summary>
   ///   Identifier for regrouping previously grouped shapes.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.RegroupId))]
   public Int64? RegroupId { get => GetProperty(ref _RegroupId); set => SetProperty(ref _RegroupId, value); }
-
   private Int64? _RegroupId;
+
   /// <summary>
   ///   Indicates whether double-click events should be notified.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DoubleClickNotify))]
   public bool? DoubleClickNotify { get => GetProperty(ref _DoubleClickNotify); set => SetProperty(ref _DoubleClickNotify, value); }
-
   private bool? _DoubleClickNotify;
+
   /// <summary>
   ///   Indicates whether the shape behaves as a clickable button.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Button))]
   public bool? Button { get => GetProperty(ref _Button); set => SetProperty(ref _Button, value); }
-
   private bool? _Button;
+
   /// <summary>
   ///   Indicates whether script anchor elements should be hidden.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.UserHidden))]
   public bool? UserHidden { get => GetProperty(ref _UserHidden); set => SetProperty(ref _UserHidden, value); }
-
   private bool? _UserHidden;
+
   /// <summary>
   ///   Indicates whether the shape is used as a graphical bullet.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Bullet))]
   public bool? Bullet { get => GetProperty(ref _Bullet); set => SetProperty(ref _Bullet, value); }
-
   private bool? _Bullet;
+
   /// <summary>
   ///   Indicates whether the shape represents a horizontal rule.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Horizontal))]
   public bool? Horizontal { get => GetProperty(ref _Horizontal); set => SetProperty(ref _Horizontal, value); }
-
   private bool? _Horizontal;
+
   /// <summary>
   ///   Indicates whether the horizontal rule uses standard display mode.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalStandard))]
   public bool? HorizontalStandard { get => GetProperty(ref _HorizontalStandard); set => SetProperty(ref _HorizontalStandard, value); }
-
   private bool? _HorizontalStandard;
+
   /// <summary>
   ///   Indicates whether 3D shading is disabled for the horizontal rule.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalNoShade))]
   public bool? HorizontalNoShade { get => GetProperty(ref _HorizontalNoShade); set => SetProperty(ref _HorizontalNoShade, value); }
-
   private bool? _HorizontalNoShade;
+
   /// <summary>
   ///   Percentage of available width for the horizontal rule.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalPercentage))]
   public Single? HorizontalPercentage { get => GetProperty(ref _HorizontalPercentage); set => SetProperty(ref _HorizontalPercentage, value); }
-
   private Single? _HorizontalPercentage;
+
   /// <summary>
   ///   Alignment of the horizontal rule within its container.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment { get => GetProperty(ref _HorizontalAlignment); set => SetProperty(ref _HorizontalAlignment, value); }
-
   private HorizontalRuleAlignment? _HorizontalAlignment;
+
   /// <summary>
   ///   Indicates whether the shape can be placed inside a table cell.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.AllowInCell))]
   public bool? AllowInCell { get => GetProperty(ref _AllowInCell); set => SetProperty(ref _AllowInCell, value); }
-
   private bool? _AllowInCell;
+
   /// <summary>
   ///   Indicates whether the shape can overlap other shapes.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.AllowOverlap))]
   public bool? AllowOverlap { get => GetProperty(ref _AllowOverlap); set => SetProperty(ref _AllowOverlap, value); }
-
   private bool? _AllowOverlap;
+
   /// <summary>
   ///   Indicates whether the shape was created by the user or exists in a master slide.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.UserDrawn))]
   public bool? UserDrawn { get => GetProperty(ref _UserDrawn); set => SetProperty(ref _UserDrawn, value); }
-
   private bool? _UserDrawn;
+
   /// <summary>
   ///   Color value for the top border of the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderTopColor))]
   public VmlColor? BorderTopColor { get => GetProperty(ref _BorderTopColor); set => SetProperty(ref _BorderTopColor, value); }
-
   private VmlColor? _BorderTopColor;
+
   /// <summary>
   ///   Color value for the left border of the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderLeftColor))]
   public VmlColor? BorderLeftColor { get => GetProperty(ref _BorderLeftColor); set => SetProperty(ref _BorderLeftColor, value); }
-
   private VmlColor? _BorderLeftColor;
+
   /// <summary>
   ///   Color value for the bottom border of the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderBottomColor))]
   public VmlColor? BorderBottomColor { get => GetProperty(ref _BorderBottomColor); set => SetProperty(ref _BorderBottomColor, value); }
-
   private VmlColor? _BorderBottomColor;
+
   /// <summary>
   ///   Color value for the right border of the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderRightColor))]
   public VmlColor? BorderRightColor { get => GetProperty(ref _BorderRightColor); set => SetProperty(ref _BorderRightColor, value); }
-
   private VmlColor? _BorderRightColor;
+
   /// <summary>
   ///   Identifier for the layout style of a diagram node.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DiagramLayout))]
   public Int64? DiagramLayout { get => GetProperty(ref _DiagramLayout); set => SetProperty(ref _DiagramLayout, value); }
-
   private Int64? _DiagramLayout;
+
   /// <summary>
   ///   Unique identifier for a node within a diagram structure.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DiagramNodeKind))]
   public Int64? DiagramNodeKind { get => GetProperty(ref _DiagramNodeKind); set => SetProperty(ref _DiagramNodeKind, value); }
-
   private Int64? _DiagramNodeKind;
+
   /// <summary>
   ///   Identifier for the most recently used layout for a diagram node.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed { get => GetProperty(ref _DiagramLayoutMostRecentUsed); set => SetProperty(ref _DiagramLayoutMostRecentUsed, value); }
-
   private Int64? _DiagramLayoutMostRecentUsed;
+
   /// <summary>
   ///   Specifies how text margins are calculated within the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.InsetMode))]
   public InsetMargin? InsetMode { get => GetProperty(ref _InsetMode); set => SetProperty(ref _InsetMode, value); }
-
   private InsetMargin? _InsetMode;
+
   /// <summary>
   ///   Indicates whether the line interior is filled.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Filled))]
   public bool? Filled { get => GetProperty(ref _Filled); set => SetProperty(ref _Filled, value); }
-
   private bool? _Filled;
+
   /// <summary>
   ///   Primary color used to fill the line interior.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.FillColor))]
   public VmlColor? FillColor { get => GetProperty(ref _FillColor); set => SetProperty(ref _FillColor, value); }
-
   private VmlColor? _FillColor;
+
   /// <summary>
   ///   Indicates whether the line outline is drawn.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Stroked))]
   public bool? Stroked { get => GetProperty(ref _Stroked); set => SetProperty(ref _Stroked, value); }
-
   private bool? _Stroked;
+
   /// <summary>
   ///   Color used for the line outline stroke.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.StrokeColor))]
   public VmlColor? StrokeColor { get => GetProperty(ref _StrokeColor); set => SetProperty(ref _StrokeColor, value); }
-
   private VmlColor? _StrokeColor;
+
   /// <summary>
   ///   Width of the line outline stroke.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.StrokeWeight))]
   public string? StrokeWeight { get => GetProperty(ref _StrokeWeight); set => SetProperty(ref _StrokeWeight, value); }
-
   private string? _StrokeWeight;
+
   /// <summary>
   ///   Indicates whether the border stroke is drawn inside the line path.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.InsetPen))]
   public bool? InsetPen { get => GetProperty(ref _InsetPen); set => SetProperty(ref _InsetPen, value); }
-
   private bool? _InsetPen;
+
   /// <summary>
   ///   Additional optional numeric value associated with the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.OptionalNumber))]
   public Int32? OptionalNumber { get => GetProperty(ref _OptionalNumber); set => SetProperty(ref _OptionalNumber, value); }
-
   private Int32? _OptionalNumber;
+
   /// <summary>
   ///   Type of connector line used when the line acts as a connector.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.ConnectorType))]
   public ConnectorType? ConnectorType { get => GetProperty(ref _ConnectorType); set => SetProperty(ref _ConnectorType, value); }
-
   private ConnectorType? _ConnectorType;
+
   /// <summary>
   ///   Rendering mode when displaying in black and white.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode { get => GetProperty(ref _BlackWhiteMode); set => SetProperty(ref _BlackWhiteMode, value); }
-
   private BlackAndWhiteMode? _BlackWhiteMode;
+
   /// <summary>
   ///   Rendering mode when displaying in pure black and white (no grayscale).
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode { get => GetProperty(ref _PureBlackWhiteMode); set => SetProperty(ref _PureBlackWhiteMode, value); }
-
   private BlackAndWhiteMode? _PureBlackWhiteMode;
+
   /// <summary>
   ///   Rendering mode when displaying in normal black and white with grayscale.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode { get => GetProperty(ref _NormalBlackWhiteMode); set => SetProperty(ref _NormalBlackWhiteMode, value); }
-
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
+
   /// <summary>
   ///   Indicates whether the outline stroke is forced to be dashed.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.ForceDash))]
   public bool? ForceDash { get => GetProperty(ref _ForceDash); set => SetProperty(ref _ForceDash, value); }
-
   private bool? _ForceDash;
+
   /// <summary>
   ///   Indicates whether the embedded object is displayed as an icon.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.OleIcon))]
   public bool? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
-
   private bool? _OleIcon;
+
   /// <summary>
   ///   Indicates whether the line contains an embedded OLE object.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Ole))]
   public bool? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
-
   private bool? _Ole;
+
   /// <summary>
   ///   Indicates whether the line prefers relative resizing.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.PreferRelative))]
   public bool? PreferRelative { get => GetProperty(ref _PreferRelative); set => SetProperty(ref _PreferRelative, value); }
-
   private bool? _PreferRelative;
+
   /// <summary>
   ///   Indicates whether the line is clipped to the text wrapping polygon.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.ClipToWrap))]
   public bool? ClipToWrap { get => GetProperty(ref _ClipToWrap); set => SetProperty(ref _ClipToWrap, value); }
-
   private bool? _ClipToWrap;
+
   /// <summary>
   ///   Indicates whether rendering of the line is clipped to its boundaries.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Clip))]
   public bool? Clip { get => GetProperty(ref _Clip); set => SetProperty(ref _Clip, value); }
-
   private bool? _Clip;
+
   /// <summary>
   ///   Base64-encoded binary package data embedded within the line.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Gfxdata))]
   public Base64Binary? GfxData { get => GetProperty(ref _GfxData); set => SetProperty(ref _GfxData, value); }
-
   private Base64Binary? _GfxData;
+
   /// <summary>
   ///   Starting point of the line, in coordinate space.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.From))]
   public string? From { get => GetProperty(ref _From); set => SetProperty(ref _From, value); }
-
   private string? _From;
+
   /// <summary>
   ///   Ending point of the line, in coordinate space.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.To))]
   public string? To { get => GetProperty(ref _To); set => SetProperty(ref _To, value); }
-
   private string? _To;
-  /// <summary>
-  ///   Defines the geometric path instructions.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Path), Order = 0)]
-  public Path? Path { get => GetProperty(ref _Path); set => SetProperty(ref _Path, value); }
-
-  private Path? _Path;
-  /// <summary>
-  ///   Lists formula definitions used by the line.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Formulas), Order = 1)]
-  public Formulas? Formulas { get => GetProperty(ref _Formulas); set => SetProperty(ref _Formulas, value); }
-
-  private Formulas? _Formulas;
-  /// <summary>
-  ///   Specifies available handles for interactive editing.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.ShapeHandles), Order = 2)]
-  public ShapeHandles? ShapeHandles { get => GetProperty(ref _ShapeHandles); set => SetProperty(ref _ShapeHandles, value); }
-
-  private ShapeHandles? _ShapeHandles;
-  /// <summary>
-  ///   Provides drawing fill settings for the line.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Fill), Order = 3)]
-  public Fill? Fill { get => GetProperty(ref _Fill); set => SetProperty(ref _Fill, value); }
-
-  private Fill? _Fill;
-  /// <summary>
-  ///   Describes stroke settings for the outline.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Stroke), Order = 4)]
-  public Stroke? Stroke { get => GetProperty(ref _Stroke); set => SetProperty(ref _Stroke, value); }
-
-  private Stroke? _Stroke;
-  /// <summary>
-  ///   Contains drop shadow properties.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Shadow), Order = 5)]
-  public Shadow? Shadow { get => GetProperty(ref _Shadow); set => SetProperty(ref _Shadow, value); }
-
-  private Shadow? _Shadow;
-  /// <summary>
-  ///   Holds text box content and formatting.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.TextBox), Order = 6)]
-  public TextBox? TextBox { get => GetProperty(ref _TextBox); set => SetProperty(ref _TextBox, value); }
-
-  private TextBox? _TextBox;
-  /// <summary>
-  ///   Defines decorative text path rendering.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.TextPath), Order = 7)]
-  public TextPath? TextPath { get => GetProperty(ref _TextPath); set => SetProperty(ref _TextPath, value); }
-
-  private TextPath? _TextPath;
-  /// <summary>
-  ///   References embedded image data.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.ImageData), Order = 8)]
-  public ImageData? ImageData { get => GetProperty(ref _ImageData); set => SetProperty(ref _ImageData, value); }
-
-  private ImageData? _ImageData;
-  /// <summary>
-  ///   Specifies skew transformation settings.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVO.Skew), Order = 9)]
-  public Skew? Skew { get => GetProperty(ref _Skew); set => SetProperty(ref _Skew, value); }
-
-  private Skew? _Skew;
-  /// <summary>
-  ///   Configures extrusion and 3D depth properties.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVO.Extrusion), Order = 10)]
-  public Extrusion? Extrusion { get => GetProperty(ref _Extrusion); set => SetProperty(ref _Extrusion, value); }
-
-  private Extrusion? _Extrusion;
-  /// <summary>
-  ///   Describes callout appearance and behavior.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVO.Callout), Order = 11)]
-  public Callout? Callout { get => GetProperty(ref _Callout); set => SetProperty(ref _Callout, value); }
-
-  private Callout? _Callout;
-  /// <summary>
-  ///   Contains locking flags that restrict editing.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVO.Lock), Order = 12)]
-  public Lock? Lock { get => GetProperty(ref _Lock); set => SetProperty(ref _Lock, value); }
-
-  private Lock? _Lock;
-  /// <summary>
-  ///   Stores clipping path geometry.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVO.ClipPath), Order = 13)]
-  public ClipPath? ClipPath { get => GetProperty(ref _ClipPath); set => SetProperty(ref _ClipPath, value); }
-
-  private ClipPath? _ClipPath;
-  /// <summary>
-  ///   Represents signature line metadata.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXO13D.SignatureLine))]
-  public SignatureLine? SignatureLine { get => GetProperty(ref _SignatureLine); set => SetProperty(ref _SignatureLine, value); }
-
-  private SignatureLine? _SignatureLine;
-  /// <summary>
-  ///   Defines text wrapping behavior.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVW.TextWrap), Order = 15)]
-  public TextWrap? TextWrap { get => GetProperty(ref _TextWrap); set => SetProperty(ref _TextWrap, value); }
-
-  private TextWrap? _TextWrap;
-  /// <summary>
-  ///   Indicates whether the line anchor is locked.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVW.AnchorLock), Order = 16)]
-  public bool? AnchorLock { get => GetProperty(ref _AnchorLock); set => SetProperty(ref _AnchorLock, value); }
-
-  private bool? _AnchorLock;
-  /// <summary>
-  ///   Specifies the top border definition.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVW.BorderType))]
-  public DMWV.Border? TopBorder { get => GetProperty(ref _TopBorder); set => SetProperty(ref _TopBorder, value); }
-
-  private DMWV.Border? _TopBorder;
-  /// <summary>
-  ///   Specifies the bottom border definition.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVW.BorderType))]
-  public DMWV.Border? BottomBorder { get => GetProperty(ref _BottomBorder); set => SetProperty(ref _BottomBorder, value); }
-
-  private DMWV.Border? _BottomBorder;
-  /// <summary>
-  ///   Specifies the left border definition.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVW.BorderType))]
-  public DMWV.Border? LeftBorder { get => GetProperty(ref _LeftBorder); set => SetProperty(ref _LeftBorder, value); }
-
-  private DMWV.Border? _LeftBorder;
-  /// <summary>
-  ///   Specifies the right border definition.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXVW.BorderType))]
-  public DMWV.Border? RightBorder { get => GetProperty(ref _RightBorder); set => SetProperty(ref _RightBorder, value); }
-
-  private DMWV.Border? _RightBorder;
 }
