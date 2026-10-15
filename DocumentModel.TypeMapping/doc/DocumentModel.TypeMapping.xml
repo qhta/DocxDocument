@@ -422,6 +422,13 @@
             <remarks>Corresponding OpenXML types are determined by the OpenXmlTypeAttribute applied to model element types.</remarks>
             <returns>The OpenXML type that is mapped to the specified model element type, or null if not found.</returns>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.GetModelTypeForOpenXmlType(System.Type)">
+            <summary>
+            Retrieves the corresponding model type for the specified OpenXML type.
+            </summary>
+            <param name="openXmlType">The OpenXML type for which to obtain the mapped model type. Cannot be null.</param>
+            <returns>The model type that is mapped to the specified OpenXML type, or null if not found.</returns>
+        </member>
         <member name="M:DocumentModel.ModelTypeMapping.GetUpdateDataMethod(System.Type)">
             <summary>
             Retrieves the update data method information for the model type.

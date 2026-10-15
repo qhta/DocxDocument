@@ -6,7 +6,6 @@ namespace DocumentModel;
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
-[LazyLoad]
 public abstract partial class ContentItemsQuery<ItemType> : ModelElement, ICollection<ItemType>
   where ItemType : ModelElement
 {

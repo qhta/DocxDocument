@@ -3,7 +3,6 @@ namespace DocumentModel.Drawings;
 ///   Abstract base class for font scheme definitions in DrawingML, providing configuration for Latin, East Asian, and complex script fonts, as well as supplemental fonts and extensibility.
 ///   Used to define font mappings for different language scripts in document themes and styles.
 /// </summary>
-[DirectAccess]
 public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.FontCollectionType
 {
   /// <summary>
@@ -79,7 +78,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   /// Loads the supplemental fonts collection from the specified OpenXml element, populating the SupplementalFonts property in the model based on the child elements of type DXD.SupplementalFont found in the OpenXml element. This method is called during the loading process to synchronize the model with the underlying OpenXml representation.
   /// </summary>
   /// <param name="openXmlElement"></param>
-  public void LoadSupplementalFonts(DX.OpenXmlElement openXmlElement)
+  public object? LoadSupplementalFonts(DX.OpenXmlElement openXmlElement)
   {
     SupplementalFonts?.Clear();
     var openXmlItems = openXmlElement.Elements<DXD.SupplementalFont>();
@@ -89,6 +88,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
       if (modelItem is DMD.SupplementalFont supplementalFont)
         SupplementalFonts?.Add(supplementalFont);
     }
+    return SupplementalFonts;
   }
   /// <summary>
   ///   List of extension elements for the scheme font, supporting extensibility and application-specific font data.

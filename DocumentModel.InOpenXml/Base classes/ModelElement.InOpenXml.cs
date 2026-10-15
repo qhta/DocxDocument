@@ -32,8 +32,9 @@ public abstract partial class ModelElement
   /// .NET models.</remarks>
   /// <param name = "openXmlElement">The OpenXml element to convert. Should be a DX.StringValue containing a valid GUID string, or null.</param>
   /// <param name = "modelType">The target model type. Must be typeof(Guid) to perform the conversion.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A Guid object if the OpenXml element contains a valid GUID string and the model type is Guid; otherwise, null.</returns>
-  private static object? ConvertGuidFromOpenXml(object? openXmlElement, Type modelType)
+  private static object? ConvertGuidFromOpenXml(object? openXmlElement, Type modelType, string? openXmlDefaultValue)
   {
     if (modelType == typeof(Guid))
     {
@@ -42,7 +43,7 @@ public abstract partial class ModelElement
         if (Guid.TryParse(stringValue.Value, out var guid))
           return guid;
       }
-      return SimpleValueConverter.ConvertFrom(openXmlElement, modelType);
+      return SimpleValueConverter.ConvertFrom(openXmlElement, modelType, openXmlDefaultValue);
     }
     return null;
   }
@@ -56,9 +57,10 @@ public abstract partial class ModelElement
   /// <param name = "modelObject">The object to convert. Must be a <see cref = "Guid"/> instance to perform the conversion; otherwise, no conversion
   /// is performed.</param>
   /// <param name = "openXmlType">The target OpenXml type to convert to. Currently, only <see cref = "DX.StringValue"/> is supported.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An instance of <see cref = "DX.StringValue"/> containing the uppercase, bracketed string representation of the <see 
   ///cref = "Guid"/> if conversion is successful; otherwise, <see langword="null"/>.</returns>
-  private static object? ConvertToGuidOpenXml(object? modelObject, Type openXmlType)
+  private static object? ConvertToGuidOpenXml(object? modelObject, Type openXmlType, string? openXmlDefaultValue)
   {
     if (modelObject is Guid guid)
     {
@@ -67,7 +69,7 @@ public abstract partial class ModelElement
         var text = guid.ToString("B").ToUpper();
         return new DX.StringValue(text);
       }
-      return SimpleValueConverter.ConvertTo(modelObject, openXmlType);
+      return SimpleValueConverter.ConvertTo(modelObject, openXmlType, openXmlDefaultValue);
     }
     return null;
   }
@@ -78,30 +80,31 @@ public abstract partial class ModelElement
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlParentElement">Composite element to search for the specified OpenXmlType.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
   /// <param name="openXmlTypes">An array of OpenXml types to search for. </param>
   /// <returns>The first element of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
   private ModelType? GetElement<ModelType>(ref ModelType? field,
-    DX.OpenXmlElement? openXmlParentElement, params Type[] openXmlTypes)
+    DX.OpenXmlElement? openXmlParentElement, string? openXmlDefaultValue, params Type[] openXmlTypes)
   {
     if (field != null)
       return field;
     if (openXmlParentElement == null)
       return default;
 
-    var modelType = typeof(ModelType);
+    var modelType = typeof(ModelType).GetNotNullableType();
     foreach (var openXmlType in openXmlTypes)
     {
       var openXmlElement = openXmlParentElement.ChildElements.FirstOrDefault(item => item.GetType() == openXmlType);
       if (openXmlElement != null)
       {
-        if (openXmlType.Name=="TableRowHeight")
+        if (openXmlType==typeof(DXW.VerticalMerge))
           Debug.Assert(true);
         var currentModelType = modelType;
         if (modelType.IsAbstract)
           currentModelType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
         if (currentModelType == null)
           continue;
-        var result = (ModelType?)OpenXmlModelConverter.ConvertFrom(openXmlElement, currentModelType);
+        var result = (ModelType?)OpenXmlModelConverter.ConvertFrom(openXmlElement, currentModelType, openXmlDefaultValue);
         field = result;
         return result;
       }
@@ -139,10 +142,13 @@ public abstract partial class ModelElement
     var modelItemType = modelTypeInterface.GenericTypeArguments.FirstOrDefault();
     if (modelItemType == null)
       throw new InvalidOperationException("ModelType does not have a generic type argument");
-    var result = new ModelType();
+    var result = Activator.CreateInstance<ModelType>();
+    if (result is ILoadable loadable)
+      loadable.SetBackstageObject(openXmlParentElement);
+
     foreach (var openXmlElement in openXmlElements)
     {
-      var modelElement = OpenXmlModelConverter.ConvertFrom(openXmlElement, modelItemType);
+      var modelElement = OpenXmlModelConverter.ConvertFrom(openXmlElement, modelItemType, null);
       if (modelElement != null)
         result.Add(modelElement);
     }
@@ -196,40 +202,47 @@ public abstract partial class ModelElement
     var modelPropertyInfo = thisType.GetModelPropertyInfo(callerName);
     if (modelPropertyInfo == null)
       throw new InvalidOperationException($"Model property info for '{callerName}' not found in type '{thisType.FullName}'.");
+
+
     var openXmlPropertyName = modelPropertyInfo.OpenXmlPropertyName;
     if (openXmlPropertyName == null)
     {
       var openXmlElementTypes = modelPropertyInfo.OpenXmlElementTypes;
       if (openXmlElementTypes != null)
       {
-        return GetElement(ref field, openXmlElement, openXmlElementTypes);
+        return GetElement(ref field, openXmlElement, modelPropertyInfo.OpenXmlDefaultValue, openXmlElementTypes);
       }
       var openXmlAttributeName = modelPropertyInfo.OpenXmlAttributeName;
       if (openXmlAttributeName != null)
-        return GetAttribute(ref field, openXmlElement, openXmlAttributeName);
-      throw new InvalidOperationException(
-        $"Property name missing in type '{thisType.FullName} in model property '{modelPropertyInfo.Name}'");
+        return GetAttribute(ref field, openXmlElement, openXmlAttributeName, modelPropertyInfo.OpenXmlDefaultValue);
+
     }
-
-    var openXmlType = openXmlElement.GetType();
-
-    var valProperty = openXmlType.GetProperty(openXmlPropertyName);
-    if (valProperty != null)
+    if (openXmlPropertyName!=null)
     {
-      if (openXmlPropertyName == "VerticalMerge")
-      {
-        if (openXmlElement.OuterXml.Contains("restart"))
-          Debug.Assert(true);
-      }
+      var openXmlType = openXmlElement.GetType();
 
-      var valValue = valProperty.GetValue(openXmlElement);
-      if (valValue != null)
+      var valProperty = openXmlType.GetProperty(openXmlPropertyName);
+      if (valProperty != null)
       {
-        field = GetValue(ref field, valValue);
-        return field;
+
+        var valValue = valProperty.GetValue(openXmlElement);
+        if (valValue != null)
+        {
+          field = GetValue(ref field, valValue);
+          return field;
+        }
       }
     }
-
+    //var loadPropertyMethod = modelPropertyInfo.LoadMethod;
+    //if (loadPropertyMethod != null)
+    //{
+    //  var loadResult = loadPropertyMethod.Invoke(this, [openXmlElement]);
+    //  if (loadResult is ModelType modelValue)
+    //  {
+    //    field = modelValue;
+    //    return modelValue;
+    //  }
+    //}
     return (ModelType?)result;
   }
 
@@ -242,8 +255,10 @@ public abstract partial class ModelElement
   /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
   /// <param name="openXmlElement">The OpenXmlElement from which to get the attribute value.</param>
   /// <param name="openXmlAttributeName">The name of the OpenXml attribute to get the value from.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  private ModelType? GetAttribute<ModelType>(ref ModelType? field, DX.OpenXmlElement openXmlElement, string openXmlAttributeName)
+  private ModelType? GetAttribute<ModelType>(ref ModelType? field, DX.OpenXmlElement openXmlElement, 
+    string openXmlAttributeName, string? openXmlDefaultValue)
   {
     if (field != null)
       return field;
@@ -255,7 +270,7 @@ public abstract partial class ModelElement
     var openXmlAttributeValue = openXmlAttribute.Value;
     if (!string.IsNullOrEmpty(openXmlAttributeValue))
     {
-      var modelValue = SimpleValueConverter.ConvertFrom(openXmlAttributeValue, typeof(ModelType));
+      var modelValue = SimpleValueConverter.ConvertFrom(openXmlAttributeValue, typeof(ModelType), openXmlDefaultValue);
       field = (ModelType?)modelValue;
       return (ModelType?)modelValue;
     }

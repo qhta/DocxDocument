@@ -430,8 +430,9 @@ public static class BytePercentConverter
   /// Converts an OpenXml OpenXmlLeafElement to BytePercent.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The BytePercent value, or null if the element has no content.</returns>
-  private static BytePercent? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
+  private static BytePercent? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -446,7 +447,7 @@ public static class BytePercentConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value);
+    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
     return (BytePercent)convertedValue!;
   }
 
@@ -455,8 +456,9 @@ public static class BytePercentConverter
   /// </summary>
   /// <param name="value">The BytePercent value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(BytePercent? value, Type targetType)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(BytePercent? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value is null) return null;
 
@@ -470,7 +472,7 @@ public static class BytePercentConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -484,11 +486,11 @@ public static class BytePercentConverter
   /// </summary>
   /// <param name="value">The BytePercent value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  /// <exception cref="NotSupportedException">Raised when the target type is not supported.</exception>
-  public static object? ConvertTo(BytePercent? value, Type targetType)
+  public static object? ConvertTo(BytePercent? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -496,11 +498,11 @@ public static class BytePercentConverter
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="BytePercent"/>. Can be <see langword="null"/>.</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="BytePercent"/> is not supported.</exception>
-  public static BytePercent? ConvertFrom(object? value)
+  public static BytePercent? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (BytePercent?)ConverterBase.ConvertFrom(value, typeof(BytePercent), ConversionFromMap);
+    return (BytePercent?)ConverterBase.ConvertFrom(value, typeof(BytePercent), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

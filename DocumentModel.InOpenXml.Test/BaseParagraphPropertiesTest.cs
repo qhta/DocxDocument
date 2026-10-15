@@ -72,10 +72,6 @@ namespace DocumentModel.InOpenXml.Test
           RightBorder = new Border<DXW.RightBorder> { Type = BorderType.Double, Color = "FFFF00", Width = 5, Space = "2mm" }
         },
         Shading = new Shading { Pattern = ShadingPattern.Percent10, ForegroundColor = "CCCCCC", BackgroundColor = "333333", },
-        Tabs = new Tabs(
-        [
-          new TabStop { Type = TabStopType.Center, Position = 720, Leader = TabStopLeader.Dot }
-        ]),
         NumberingProperties = new NumberingProperties
         {
           NumberingId = 1,

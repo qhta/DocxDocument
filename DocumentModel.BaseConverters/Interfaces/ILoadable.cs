@@ -8,11 +8,26 @@ namespace DocumentModel;
 public interface ILoadable
 {
   /// <summary>
+  /// Gets a value indicating whether the element has direct access to its underlying OpenXml representation.
+  /// </summary>
+  public bool HasDirectAccess { [DebuggerStepThrough] get; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether lazy loading is enabled.
+  /// </summary>
+  public bool IsLazyLoadEnabled { [DebuggerStepThrough] get; }
+
+  /// <summary>
+  /// If LazyLoad is enabled, this method loads the related data from the data source and disables lazy loading.
+  /// </summary>
+  public bool TryLazyLoad();
+
+  /// <summary>
   /// Checks if the object has been Loaded since it was last saved or loaded.
   /// This method should return true if any changes have been made to the object's state that would require saving.
   /// </summary>
   /// <returns></returns>
-  public bool IsLoading { get; }
+  public bool IsLoading { [DebuggerStepThrough] get; }
 
   /// <summary>
   /// Sets the loading state of the component.

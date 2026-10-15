@@ -169,9 +169,10 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   /// method to import numbering level information from an OpenXmlElement, such as when processing WordprocessingML
   /// documents.</remarks>
   /// <param name = "element">The OpenXmlElement that contains the numbering level definitions to load. Cannot be null.</param>
-  public void LoadNumberingLevels(DX.OpenXmlElement element)
+  public object? LoadNumberingLevels(DX.OpenXmlElement element)
   {
     Levels?.LoadLevels(element);
+    return Levels;
   }
 }
 

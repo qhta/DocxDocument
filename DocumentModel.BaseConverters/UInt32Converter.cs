@@ -425,8 +425,9 @@ public static class UInt32Converter
   /// Converts an OpenXml OpenXmlLeafElement to UInt32.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The UInt32 value, or null if the element has no content.</returns>
-  public static UInt32? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
+  public static UInt32? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -442,7 +443,7 @@ public static class UInt32Converter
     }
 
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value);
+    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
     return (UInt32)convertedValue!;
   }
 
@@ -451,8 +452,9 @@ public static class UInt32Converter
   /// </summary>
   /// <param name="value">The UInt32 value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(UInt32? value, Type targetType)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(UInt32? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value == null) return null;
 
@@ -466,7 +468,7 @@ public static class UInt32Converter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -512,23 +514,23 @@ public static class UInt32Converter
   /// </summary>
   /// <param name="value">The UInt32 value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  /// <exception cref="NotSupportedException">Raised when the target type is not supported.</exception>
-  public static object? ConvertTo(UInt32? value, Type targetType)
+  public static object? ConvertTo(UInt32? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="UInt32"/>. Can be <see langword="null"/>.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="UInt32"/> is not supported.</exception>
-  public static UInt32? ConvertFrom(object? value)
+  public static UInt32? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (UInt32?)ConverterBase.ConvertFrom(value, typeof(UInt32), ConversionFromMap);
+    return (UInt32?)ConverterBase.ConvertFrom(value, typeof(UInt32), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

@@ -31,7 +31,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <returns></returns>
   public override DX.OpenXmlCompositeElement? GetBackstageObject([CallerMemberName] string context = "")
   {
-    var openXmlElement = DataSource as DX.OpenXmlCompositeElement;
+    var openXmlElement = BackstageObject as DX.OpenXmlCompositeElement;
     return openXmlElement;
   }
 
@@ -58,8 +58,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
         return false;
       var modelItemType = OpenXmlElementMapper.GetModelElementType(item.GetType(), false);
       var accepted = true;
-      if (!accepted)
-        Debug.Assert(true);
       return accepted;
     }
     catch (ApplicationException)
@@ -78,7 +76,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   where ItemType : ModelElement
   {
     var modelType = typeof(ItemType);
-    if (DataSource is DX.OpenXmlCompositeElement openXmlElement)
+    if (BackstageObject is DX.OpenXmlCompositeElement openXmlElement)
     {
       var openXmlTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelType);
 
@@ -211,7 +209,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// Adds a model Item to the collection.
   /// </summary>
   /// <param name = "modelItem">The modelItem to add.</param>
-  public void AddModelElement(ModelElement modelItem)
+  public virtual void AddModelElement(ModelElement modelItem)
   {
     var backstageElement = GetBackstageObject();
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
@@ -225,8 +223,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
         throw new ApplicationException("Backstage element of modelItem must be a OpenXmlElement");
       //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");
     }
-    if (openXmlElement is not DXW.TextType)
-      modelItem.UpdateData(openXmlElement);
+    //if (openXmlElement is not DXW.TextType)
+    //  modelItem.UpdateData(openXmlElement);
     openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue-1);
 
   }

@@ -31,8 +31,9 @@ public static class TableMeasureOpenXmlConverter
   /// <param name = "openXmlElement">The Open XML element to convert. Must be an instance of DXW.TableWidth to perform the conversion;
   /// otherwise, the method returns null.</param>
   /// <param name = "modelType">The target model type. Conversion is performed only if this is typeof(TableMeasure).</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A TableMeasure object if the conversion is successful; otherwise, null.</returns>
-  private static TableMeasure? ConvertFromOpenXmlTableWidth(object? openXmlElement, Type modelType)
+  private static TableMeasure? ConvertFromOpenXmlTableWidth(object? openXmlElement, Type modelType, string? openXmlDefaultValue)
   {
     if (openXmlElement == null)
       return null;
@@ -60,14 +61,14 @@ public static class TableMeasureOpenXmlConverter
       TableMeasureType? type = null;
       if (typePropertyValue is DX.EnumValue<DXW.TableWidthUnitValues> enumValue)
       {
-        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(enumValue.Value, typeof(TableMeasureType));
+        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(enumValue.Value, typeof(TableMeasureType), openXmlDefaultValue);
         if (type == null)
           throw new InvalidOperationException($"Unexpected value for TableWidthUnitValues: {enumValue.Value}");
       }
       else
       if (typePropertyValue is DX.EnumValue<DXW.TableWidthValues> widthValue)
       {
-        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(widthValue.Value, typeof(TableMeasureType));
+        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(widthValue.Value, typeof(TableMeasureType), openXmlDefaultValue);
         if (type == null)
           throw new InvalidOperationException($"Unexpected value for TableWidthValues: {widthValue.Value}");
       }
@@ -85,9 +86,10 @@ public static class TableMeasureOpenXmlConverter
   /// <param name = "modelObject">The model object representing the table measurement to convert. This should be an instance of TableMeasure or
   /// null.</param>
   /// <param name = "openXmlType">The target OpenXml type for conversion. Must be typeof(DXW.TableWidth) to perform the conversion.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new DXW.TableWidth object representing the converted table measurement if the parameters are valid; otherwise,
   /// null.</returns>
-  private static object? ConvertToOpenXmlTableWidth(object? modelObject, Type openXmlType)
+  private static object? ConvertToOpenXmlTableWidth(object? modelObject, Type openXmlType, string? openXmlDefaultValue)
   {
     if (modelObject is TableMeasure tableMeasure)
     {
@@ -109,8 +111,6 @@ public static class TableMeasureOpenXmlConverter
         }
         if (typeProperty != null)
         {
-          if (tableMeasure.Type == TableMeasureType.Absolute)
-            Debug.Assert(true);
           if (typeProperty.PropertyType == typeof(DX.EnumValue<DXW.TableWidthUnitValues>))
           {
             var enumValue = EnumTypeConverter.ConvertTo(tableMeasure.Type, typeof(DXW.TableWidthUnitValues));

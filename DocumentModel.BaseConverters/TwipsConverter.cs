@@ -353,8 +353,9 @@ public static class TwipsConverter
   /// Converts an OpenXml OpenXmlLeafElement to Twips.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Twips value, or null if the element has no content.</returns>
-  private static Twips? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
+  private static Twips? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -369,7 +370,7 @@ public static class TwipsConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value);
+    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
     return (Twips)convertedValue!;
   }
 
@@ -378,8 +379,9 @@ public static class TwipsConverter
   /// </summary>
   /// <param name="value">The Twips value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Twips? value, Type targetType)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Twips? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value is null) return null;
 
@@ -393,7 +395,7 @@ public static class TwipsConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -403,27 +405,27 @@ public static class TwipsConverter
   #region Generic OpenXml conversion methods
 
   /// <summary>
-  /// Converts an Twips value to the specified target type using standard type conversion.
+  /// Converts a Twips value to the specified target type using standard type conversion.
   /// </summary>
   /// <param name="value">The Twips value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  /// <exception cref="NotSupportedException">Raised when the target type is not supported.</exception>
-  public static object? ConvertTo(Twips? value, Type targetType)
+  public static object? ConvertTo(Twips? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="Twips"/>. Can be <see langword="null"/>.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="Twips"/> is not supported.</exception>
-  public static Twips? ConvertFrom(object? value)
+  public static Twips? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Twips?)ConverterBase.ConvertFrom(value, typeof(Twips), ConversionFromMap);
+    return (Twips?)ConverterBase.ConvertFrom(value, typeof(Twips), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

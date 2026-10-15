@@ -81,7 +81,7 @@ public class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.Abstra
   /// only the numbering loaded from the specified element after the method completes.</remarks>
   /// <param name = "element">The OpenXmlElement containing the numbering to load. Must be of type DXW.Numbering.</param>
   /// <exception cref = "ArgumentException">Thrown if the provided element is not of type DXW.Numbering.</exception>
-  public void LoadLevels(DX.OpenXmlElement element)
+  public object? LoadLevels(DX.OpenXmlElement element)
   {
     if (element is not DXW.AbstractNum numbering)
       throw new ArgumentException($"Expected element of type {typeof(DXW.AbstractNum).FullName}, but got {element.GetType().FullName}.");
@@ -93,7 +93,7 @@ public class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.Abstra
       var numLevel = OpenXmlElementConverter.ConvertFrom(openXmlElement, typeof(DMW.NumberingLevel)) as DMW.NumberingLevel;
       this.Add(numLevel!);
     }
-
     SetIsLoading(false);
+    return null;
   }
 }

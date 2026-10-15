@@ -83,6 +83,7 @@
     <Compile Remove="Wordprocessing\Common\Color.XmlSerialization.cs" />
     <Compile Remove="Wordprocessing\Common\ColorJsonConverter.cs" />
     <Compile Remove="Wordprocessing\Document\Document.Interface.Impl.cs" />
+    <Compile Remove="Wordprocessing\Headers and footers\FooterReferences.cs" />
     <Compile Remove="Wordprocessing\Mail merge\FieldMapDataCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\ParagraphItemsCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\Paragraphs - Copy.cs" />

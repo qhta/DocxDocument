@@ -17,4 +17,8 @@
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public class BlipExtensionList : ExtensionList<BlipExtension, DXD.BlipExtensionList, DXD.BlipExtension>
 {
+  /// <summary>
+  /// Initializes a new instance of the <see cref="BlipExtensionList"/> class.
+  /// </summary>
+  public BlipExtensionList(): base() { }
 }

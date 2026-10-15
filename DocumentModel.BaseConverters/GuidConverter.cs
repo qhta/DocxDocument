@@ -135,8 +135,9 @@ public static class GuidConverter
   /// Converts an OpenXml OpenXmlLeafElement to Guid.
   /// </summary>
   /// <param name="element">The OpenXmlLeafElement to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Guid value, or null if the element has no content.</returns>
-  public static Guid? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element)
+  public static Guid? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element, string? openXmlDefaultValue)
   {
     if (element == null) return null;
 
@@ -151,7 +152,7 @@ public static class GuidConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(element);
-    var convertedValue = ConvertFrom(value);
+    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
     return (Guid)convertedValue!;
   }
 
@@ -160,8 +161,9 @@ public static class GuidConverter
   /// </summary>
   /// <param name="value">The Guid value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Guid? value, Type targetType)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Guid? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value == null) return null;
 
@@ -175,7 +177,7 @@ public static class GuidConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -189,11 +191,12 @@ public static class GuidConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
-  public static object? ConvertTo(Guid? value, Type targetType)
+  public static object? ConvertTo(Guid? value, Type targetType, string? openXmlDefaultValue)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -203,11 +206,11 @@ public static class GuidConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include GuidValue, GuidValue, GuidValue, UGuidValue, GuidValue,
   /// UGuidValue, UGuidValue, and StringValue. May be null.</param>
-  /// <returns>An Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
-  /// <exception cref="InvalidOperationException">Thrown if the type of value is not supported for conversion.</exception>
-  public static Guid? ConvertFrom(object? value)
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <returns>A Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
+  public static Guid? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (Guid?)ConverterBase.ConvertFrom(value, typeof(Guid), ConversionFromMap);
+    return (Guid?)ConverterBase.ConvertFrom(value, typeof(Guid), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

@@ -430,8 +430,9 @@ public static class HexIntConverter
   /// Converts an OpenXml OpenXmlLeafElement to HexInt.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The HexInt value, or null if the element has no content.</returns>
-  public static HexInt? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
+  public static HexInt? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -447,7 +448,7 @@ public static class HexIntConverter
     }
 
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value);
+    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
     return (HexInt)convertedValue!;
   }
 
@@ -456,8 +457,9 @@ public static class HexIntConverter
   /// </summary>
   /// <param name="value">The HexInt value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexInt? value, Type targetType)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexInt? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value == null) return null;
 
@@ -471,7 +473,7 @@ public static class HexIntConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -481,7 +483,7 @@ public static class HexIntConverter
   #region String conversion.
 
   /// <summary>
-  /// Converts the specified string representation of a number to its HexIntequivalent.
+  /// Converts the specified string representation of a number to its HexInt equivalent.
   /// </summary>
   /// <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
   /// <returns>A HexInt integer equivalent to the number contained in the input string, or null if the input is null or
@@ -517,23 +519,23 @@ public static class HexIntConverter
   /// </summary>
   /// <param name="value">The HexInt value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  /// <exception cref="NotSupportedException">Raised when the target type is not supported.</exception>
-  public static object? ConvertTo(HexInt? value, Type targetType)
+  public static object? ConvertTo(HexInt? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="HexInt"/>. Can be <see langword="null"/>.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="HexInt"/> is not supported.</exception>
-  public static HexInt? ConvertFrom(object? value)
+  public static HexInt? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexInt?)ConverterBase.ConvertFrom(value, typeof(HexInt), ConversionFromMap);
+    return (HexInt?)ConverterBase.ConvertFrom(value, typeof(HexInt), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

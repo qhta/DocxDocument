@@ -19,6 +19,7 @@ public static class BooleanConverter
     new(typeof(DX.BooleanValue), nameof(ConvertFromBooleanValue), nameof(ConvertToBooleanValue)),
     new(typeof(DXM.BooleanValues), nameof(ConvertFromBooleanValues), nameof(ConvertToBooleanValues)),
     new(typeof(DX.TrueFalseValue), nameof(ConvertFromTrueFalseValue), nameof(ConvertToTrueFalseValue)),
+    new(typeof(DX.TrueFalseBlankValue), nameof(ConvertFromTrueFalseBlankValue), nameof(ConvertToTrueFalseBlankValue)),
     new(typeof(DX.EnumValue<DXW.OnOffOnlyValues>), nameof(ConvertFromEnumValueOfOnOffOnlyValues), nameof(ConvertToEnumValueOfOnOffOnlyValues)),
     new(typeof(DX.EnumValue<DXO10W.OnOffValues>), nameof(ConvertFromEnumValueOfO10WOnOffValues), nameof(ConvertToEnumValueOfO10WOnOffValues)),
     new(typeof(DX.EnumValue<DXM.BooleanValues>), nameof(ConvertFromEnumValueOfBooleanValues), nameof(ConvertToEnumValueOfBooleanValues)),
@@ -164,7 +165,7 @@ public static class BooleanConverter
   #region TrueFalseValue conversion.
 
   /// <summary>
-  /// Retrieves a boolean openXmlElement from the specified TrueFalseValue element.
+  /// Retrieves a boolean from the specified TrueFalseValue element.
   /// </summary>
   /// <param name="openXmlElement">The TrueFalseValue element to check.</param>
   /// <returns>True if the openXmlElement is On, otherwise null or false.</returns>
@@ -185,6 +186,35 @@ public static class BooleanConverter
     if (value == null) return null;
 
     return new DX.TrueFalseValue(value);
+  }
+
+  #endregion
+
+  #region TrueFalseBlankValue conversion.
+
+  /// <summary>
+  /// Converts a <see cref="DX.TrueFalseBlankValue"/> into its boolean counterpart. Empty Value is treated as null.
+  /// </summary>
+  /// <param name="value">The Open XML three-state value to interpret.</param>
+  /// <returns>The equivalent boolean value.</returns>
+  public static Boolean? ConvertFromTrueFalseBlankValue(DX.TrueFalseBlankValue value)
+  {
+    if (!value.HasValue || value == "") return null;
+
+    return DX.TrueFalseBlankValue.ToBoolean(value) ? true : false;
+  }
+
+  /// <summary>
+  /// Creates a <see cref="DX.TrueFalseBlankValue"/> that mirrors the supplied boolean state.
+  /// </summary>
+  /// <param name="value">The tri-state value to serialize.</param>
+  /// <returns>A new <see cref="DX.TrueFalseBlankValue"/> instance representing the same logical state.</returns>
+  public static DX.TrueFalseBlankValue? ConvertToTrueFalseBlankValue(Boolean? value)
+  {
+    if (value == null)
+      return new DX.TrueFalseBlankValue();
+
+    return DX.TrueFalseBlankValue.FromBoolean(value == true);
   }
 
   #endregion
@@ -618,9 +648,10 @@ public static class BooleanConverter
   /// <param name="value">The Boolean value to create the OpenXmlLeafElement element. If <see langword="null"/>, the method returns <see
   /// langword="null"/>.</param>
   /// <param name="targetType">The type of OpenXmlLeafElement to instantiate. Must be a type derived from DX.OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new instance of the specified OpenXmlLeafElement with its value set to <paramref name="value"/>; or <see
   /// langword="null"/> if <paramref name="value"/> is <see langword="null"/>.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Boolean? value, Type targetType)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Boolean? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value == null) return null;
     if (targetType.GetConstructor([typeof(Boolean)]) != null)
@@ -630,7 +661,7 @@ public static class BooleanConverter
     var valProp = targetType.GetValProperty();
     if (valProp != null)
     {
-      var valValue = ConvertTo(value, valProp.PropertyType);
+      var valValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
       valProp.SetValue(element, valValue);
     }
     return element;
@@ -682,34 +713,37 @@ public static class BooleanConverter
   /// </summary>
   /// <param name="value">The boolean value to convert.</param>
   /// <param name="targetType">The type of the OpenXml element to create.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An OpenXml element representing the boolean value.</returns>
   /// <exception cref="NotSupportedException"></exception>
-  public static object? ConvertTo(bool? value, Type targetType)
+  public static object? ConvertTo(bool? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts an OpenXml value or element to a boolean value.
   /// </summary>
   /// <param name="value">The OpenXml value or element to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string which is used when no value is provided</param>
   /// <returns>The boolean value represented by the element.</returns>
   /// <exception cref="NotSupportedException"></exception>
-  public static bool? ConvertFrom(object? value)
+  public static bool? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (bool?)ConverterBase.ConvertFrom(value, typeof(bool), ConversionFromMap);
+    return (bool?)ConverterBase.ConvertFrom(value, typeof(bool), ConversionFromMap, openXmlDefaultValue);
   }
 
   /// <summary>
-  /// Strongly-typed version of <see cref="ConvertTo(bool?, Type)"/> for better usability in code.
+  /// Strongly-typed version of conersion to enum type for better usability in code.
   /// Converts a boolean value to an OpenXml value or element of the specified type.
   /// </summary>
   /// <typeparam name="T">Result type</typeparam>
   /// <param name="value">Value to convert</param>
-  /// <returns></returns>
-  public static T? ConvertTo<T>(bool? value)
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <returns>The OpenXml value or element of the specified type</returns>
+  public static T? ConvertTo<T>(bool? value, string? openXmlDefaultValue = null)
   {
-    return (T?)ConverterBase.ConvertTo(value, typeof(T), ConversionToMap);
+    return (T?)ConverterBase.ConvertTo(value, typeof(T), ConversionToMap, openXmlDefaultValue);
   }
   #endregion
 

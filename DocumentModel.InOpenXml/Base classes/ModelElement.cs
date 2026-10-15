@@ -8,6 +8,7 @@ namespace DocumentModel;
 /// <summary>
 /// Base class for all model elements, providing property change notification support.
 /// </summary>
+[DirectAccess]
 public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<ModelElement>,/* IChildItem,*/
   ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable, ISerializationEnabling, IEmptyCheckable,
   IPropertiesProvider, IWordprocessingDocumentAware
@@ -22,14 +23,34 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   protected ModelElement()
   {
+    var instanceType = this.GetType();
+    IsLazyLoadEnabled = ModelTypeMapping.IsLazyLoad(instanceType);
+    HasDirectAccess = ModelTypeMapping.HasDirectAccess(instanceType);
     PropertyChanged += ModelElement_PropertyChanged;
   }
+
+  /// <summary>
+  /// Enables or disables lazy loading for the collection. 
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
+  public bool IsLazyLoadEnabled { [DebuggerStepThrough] get; set; }
+
+  /// <summary>
+  /// Checks if the current model element has direct access to its underlying OpenXmlElement, based on the presence of the DirectAccessAttribute and the non-null state of the _openXmlElement field.
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
+  public bool HasDirectAccess { get; private set; }
 
   /// <summary>
   /// Initializes a new instance of the ModelElement class with the specified parent element. This constructor is used to establish a parent-child relationship between model elements.
   /// </summary>
   /// <param name="parent"></param>
-  protected ModelElement(ModelElement parent) : this()
+  /// <param name="openXmlElement"></param>
+  protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement = null) : this()
   {
     Parent = parent;
     if (this is IWordprocessingDocumentAware wordprocessingDocumentAware
@@ -338,6 +359,16 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   }
 
   /// <summary>
+  /// Gets the target model item type corresponding to the specified OpenXml element. This method is intended to be overridden in derived classes to provide a mapping between OpenXml elements and their associated model types. If no mapping is defined, it throws a NotImplementedException.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXml element for which to get the corresponding model item type.</param>
+  /// <returns>The target model item type corresponding to the specified OpenXml element.</returns>
+  public virtual Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement)
+  {
+    return null;
+  }
+
+  /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// </summary>
   [XmlIgnore]
@@ -539,6 +570,14 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
           return list[index + 1] as ModelElement;
       }
       return null;
+  }
+
+  /// <summary>
+  /// Tries to lazy load data for the current model element. If lazy loading is enabled and the element is not currently loading or already loaded, this method attempts to load the related data from the specified data source. If successful, it disables lazy loading and marks the element as loaded. Returns true if the data was successfully loaded; otherwise, false.
+  /// </summary>
+  public virtual bool TryLazyLoad()
+  {
+    return false;
   }
 
   /// <summary>

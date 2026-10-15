@@ -161,7 +161,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   /// conversion fails, it falls back to converting the border to an ArtStyle string.</remarks>
   /// <param name = "border">The border object from which to load the style. This parameter must not be null and should contain a valid border
   /// value.</param>
-  public void LoadBorderType(DXW.BorderType border)
+  public object? LoadBorderType(DXW.BorderType border)
   {
     if (border.Val != null)
     {
@@ -171,6 +171,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
       else
         ArtStyle = s;
     }
+    return null;
   }
 
   /// <summary>
@@ -186,7 +187,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
       border.Val = EnumTypeConverter.CreateOpenXmlEnumValue<DXW.BorderValues, BorderType>(Type.Value)!;
     else if (ArtStyle != null)
       border.Val =
-        (DX.EnumValue<DXW.BorderValues>)EnumTypeConverter.ConvertTo(ArtStyle, typeof(DX.EnumValue<DXW.BorderValues>))!;
+        (DX.EnumValue<DXW.BorderValues>)EnumTypeConverter.ConvertTo(ArtStyle, typeof(DX.EnumValue<DXW.BorderValues>), null)!;
     else
       border.Val = null;
   }

@@ -39,13 +39,14 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
   /// It must be public to fulfill JsonSerialization requirements.
   /// </remarks>
   // ReSharper disable once PublicConstructorInAbstractClass
-  public ElementCollection() { }
+  public ElementCollection() : base() { }
 
   /// <summary>
   /// 
   /// </summary>
   /// <param name="parent"></param>
-  protected ElementCollection(ModelElement parent) : base(parent)
+  /// <param name="openXmlCollection"></param>
+  protected ElementCollection(ModelElement parent, DX.OpenXmlElement? openXmlCollection = null) : base(parent, openXmlCollection)
   {
   }
 
@@ -80,8 +81,6 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
     Clear();
     foreach (var item in sourceArray)
     {
-      if (this.Count > 0)
-        Debug.Assert(true);
       Add(item);
     }
   }
@@ -289,9 +288,6 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
   /// <param name = "modelItem">The modelItem to add.</param>
   public virtual void Add(ItemType modelItem)
   {
-    if (this.Count > 0)
-      Debug.Assert(true);
-    //Debug.WriteLine($"Adding modelItem: {modelItem}");
     Items.Add(modelItem);
   }
 
@@ -314,8 +310,6 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
     Debug.WriteLine($"Trying to add item: {item}");
     try
     {
-      if (this.Count > 0)
-        Debug.Assert(true);
       Items.Add(item);
       return true;
     }

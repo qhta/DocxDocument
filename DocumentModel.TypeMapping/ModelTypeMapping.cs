@@ -9,7 +9,7 @@ namespace DocumentModel;
 /// <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
 /// <param name="modelType">Model object type to convert to.</param>
 /// <returns>Converted model object of the specified type.</returns>
-public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type modelType);
+public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type modelType, string? openXmlDefaultValue);
 
 /// <summary>
 /// Defines a delegate to convert an object from a model to OpenXml.
@@ -18,7 +18,7 @@ public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type mo
 /// <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
 /// <returns>Converted OpenXml object of the specified type.</returns>
 
-public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXmlType);
+public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXmlType, string? openXmlDefaultValue);
 
 /// <summary>
 /// Provides a mapping between DocumentModel element types and their corresponding OpenXML types.
@@ -385,13 +385,29 @@ public static class ModelTypeMapping
   public static Type? GetOpenXmlTypeForModelType(Type modelType)
   {
     if (modelType.IsAbstract)
+    {
       return null;
+    }
     var typeCandidates = OpenXmlElementMapper.GetOpenXmlElementTypes(modelType);
 
     if (typeCandidates.Count() > 1)
       throw new InvalidOperationException($"Ambiguous OpenXML type mapping for model element type {modelType}");
 
     return typeCandidates.First();
+  }
+
+  /// <summary>
+  /// Retrieves the corresponding model type for the specified OpenXML type.
+  /// </summary>
+  /// <param name="openXmlType">The OpenXML type for which to obtain the mapped model type. Cannot be null.</param>
+  /// <returns>The model type that is mapped to the specified OpenXML type, or null if not found.</returns>
+  public static Type? GetModelTypeForOpenXmlType(Type openXmlType)
+  {
+    if (openXmlType.IsAbstract)
+    {
+      return null;
+    }
+    return  OpenXmlElementMapper.GetModelElementType(openXmlType);
   }
 
   /// <summary>

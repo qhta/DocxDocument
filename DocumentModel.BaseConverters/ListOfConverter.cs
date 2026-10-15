@@ -12,15 +12,16 @@ public static class ListOfConverter
   /// Retrieves a list of strings from a ListValue of StringValue elements.
   /// </summary>
   /// <param name="element">The ListValue element to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A List strings, or null if the input is null.</returns>
-  public static List<String>? GetValue(DX.ListValue<DX.StringValue>? element)
+  public static List<String>? GetValue(DX.ListValue<DX.StringValue>? element, string? openXmlDefaultValue)
   {
     if (element == null) return null;
 
     var result = new List<String>();
     foreach (var item in element)
     {
-      var str = StringConverter.ConvertFrom(item);
+      var str = StringConverter.ConvertFrom(item, openXmlDefaultValue);
       if (str != null)
         result.Add(str);
     }

@@ -95,10 +95,7 @@ public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.Open
     {
       ColorType? color = ColorType.LoadColorFromOpenXmlStatic(element);
       if (color != null)
-      {
-        Color = color;
         return color;
-      }
     }
     return null;
   }

@@ -233,23 +233,23 @@ public static class StringListConverter
   /// </summary>
   /// <param name="value">The StringList value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  /// <exception cref="NotSupportedException">Raised when the target type is not supported.</exception>
-  public static object? ConvertTo(StringList? value, Type targetType)
+  public static object? ConvertTo(StringList? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="StringList"/>. Can be <see langword="null"/>.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="StringList"/> is not supported.</exception>
-  public static StringList? ConvertFrom(object? value)
+  public static StringList? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (StringList?)ConverterBase.ConvertFrom(value, typeof(StringList), ConversionFromMap);
+    return (StringList?)ConverterBase.ConvertFrom(value, typeof(StringList), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

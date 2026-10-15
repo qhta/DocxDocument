@@ -12,7 +12,6 @@
 [DataContract]
 [XmlRoot("CompatibilitySettings", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Compatibility))]
-[DirectAccess]
 [ChildOf(typeof(DocumentSettings))]
 public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibility>
 {

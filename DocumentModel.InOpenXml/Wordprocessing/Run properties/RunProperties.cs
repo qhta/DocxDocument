@@ -39,6 +39,30 @@ namespace DocumentModel.Wordprocessing;
 public partial class RunProperties : BaseRunProperties<DXW.RunProperties>
 {
   /// <summary>
+  /// Initializes a new instance of the RunProperties class.
+  /// </summary>
+  public RunProperties() { }
+
+  /// <summary>
+  /// Initializes a new instance of the RunProperties class with the specified parent element.
+  /// </summary>
+  /// <param name="parent">The parent ModelElement that contains this element. Can be null if this is a root element.</param>
+  public RunProperties(ModelElement parent) : base(parent) { }
+
+  /// <summary>
+  /// Initializes a new instance of the RunProperties class with the specified parent element and OpenXml RunProperties element.
+  /// </summary>
+  /// <param name="parent">The parent ModelElement that contains this element. Can be null if this is a root element.</param>
+  /// <param name="runProperties">The OpenXml RunProperties element that provides the underlying element for the run properties. Can be null.</param>
+  public RunProperties(ModelElement parent, DXW.RunProperties? runProperties) : base(parent, runProperties) { }
+
+  /// <summary>
+  /// Initializes a new instance of the RunProperties class with the specified OpenXml RunProperties element.
+  /// </summary>
+  /// <param name="runProperties">The OpenXml RunProperties element that provides the underlying element for the run properties.</param>
+  public RunProperties(DXW.RunProperties runProperties) : base(runProperties) { }
+
+  /// <summary>
   /// Run style identifier, referencing a style defined in the document's styles part.
   /// </summary>
   [DataMember]

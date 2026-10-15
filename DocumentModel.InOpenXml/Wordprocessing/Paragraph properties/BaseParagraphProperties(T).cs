@@ -4,10 +4,33 @@
 /// Base interface for all paragraph properties classes in a WordprocessingML document.
 /// Contains common properties for controlling paragraph formatting, layout, alignment, borders, spacing, indentation, and advanced typography features.
 /// </summary>
-[DirectAccess]
-public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IBaseParagraphProperties
-  where T: DX.OpenXmlCompositeElement
+public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, IBaseParagraphProperties
+  where T : DX.OpenXmlCompositeElement
 {
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "BaseParagraphProperties{T}"/> class with default values.
+  /// </summary>
+  protected BaseParagraphProperties() { }
+
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "BaseParagraphProperties{T}"/> class with the specified parent paragraph.
+  /// </summary>
+  /// <param name="parent">The parent paragraph that contains this paragraph properties element.</param>
+  protected BaseParagraphProperties(DMW.Paragraph parent) : base(parent) { }
+
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "BaseParagraphProperties{T}"/> class with the specified parent paragraph and data source.
+  /// </summary>
+  /// <param name="parent">The parent paragraph that contains this paragraph properties element.</param>
+  /// <param name="dataSource">The data source for the paragraph properties.</param>
+  protected BaseParagraphProperties(DMW.Paragraph parent, T dataSource) : base(parent, dataSource) { }
+
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "BaseParagraphProperties{T}"/> class with the specified data source.
+  /// </summary>
+  /// <param name="dataSource">The data source for the paragraph properties.</param>
+  protected BaseParagraphProperties(T dataSource) : base(dataSource) { }
+
   /// <summary>
   /// Indicates whether the paragraph should be kept on the same page as the next paragraph.
   /// </summary>
@@ -652,7 +675,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     }
     return null;
   }
-  
+
   /// <summary>
   /// Updates the left indentation properties of the specified OpenXmlElement to match the current left indentation settings.
   /// </summary>
@@ -939,4 +962,4 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
 /// </summary>
 [DataContract]
 [XmlRoot("BaseParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseParagraphProperties: BaseParagraphProperties<DXW.ParagraphPropertiesBaseStyle> { }
+public class BaseParagraphProperties : BaseParagraphProperties<DXW.ParagraphPropertiesBaseStyle> { }

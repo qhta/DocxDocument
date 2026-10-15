@@ -248,14 +248,14 @@ public sealed partial class CustomProperty : DocumentProperty
   /// Needed to get the value in OpenXml element.
   /// </summary>
   /// <param name = "openXmlElement">OpenXml element to set the value in.</param>
-  public void LoadValueFromOpenXml(DX.OpenXmlElement openXmlElement)
+  public object? LoadValueFromOpenXml(DX.OpenXmlElement openXmlElement)
   {
     var firstChild = openXmlElement.FirstChild;
     if (firstChild != null)
     {
       if (firstChild is DXVT.VTVector vtVector && vtVector.BaseType?.Value != null)
       {
-        ExpectedType = _documentPropertyTypeToVectorBaseValues.GetValue1(vtVector.BaseType.Value!);
+        return ExpectedType = _documentPropertyTypeToVectorBaseValues.GetValue1(vtVector.BaseType.Value!);
       }
       else
       {
@@ -263,8 +263,10 @@ public sealed partial class CustomProperty : DocumentProperty
         base.Value = value;
         base.ValueType = value?.GetType();
         SetBackstageObject(openXmlElement.Parent, "LoadValueFromOpenXml");
+        return value;
       }
     }
+    return null;
   }
 
   private static BiDiDictionary<DocumentPropertyType, DXVT.VectorBaseValues> _documentPropertyTypeToVectorBaseValues

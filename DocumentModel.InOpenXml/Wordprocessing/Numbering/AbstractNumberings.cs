@@ -17,7 +17,7 @@ public partial class AbstractNumberings : ModelElementCollection<AbstractNumberi
   /// Initializing constructor.
   /// </summary>
   /// <param name = "numbering">The parent numbering element.</param>
-  public AbstractNumberings(Numbering numbering) : base(numbering, numbering?.GetBackstageObject())
+  public AbstractNumberings(Numbering numbering) : base(numbering, numbering.GetBackstageObject()!)
   {
   }
 

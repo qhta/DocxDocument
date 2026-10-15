@@ -55,12 +55,11 @@
   <paragraphProperties>
     <paragraphMarkRunProperties languageEA="pl-PL" />
     <sectionProperties rsidRPr="000B1092" rsidR="000B1092" rsidSect="000B1092">
-      <headerReferences />
-      <footerReferences>
+      <headerFooterReferences>
         <w:FooterReference type="Even" id="rId9" />
         <w:FooterReference type="Default" id="rId10" />
         <w:FooterReference type="First" id="rId11" />
-      </footerReferences>
+      </headerFooterReferences>
       <pageSize width="595.3pt" height="841.9pt" paperSize="A4" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="34pt" footer="34pt" gutter="0" />
       <pageNumberType format="LowerRoman" />
@@ -7783,12 +7782,10 @@
 <w:Paragraph paragraphId="094B1A74" textId="77777777" rsidParagraphAddition="00C140C5" rsidParagraphProperties="00C140C5" rsidRunAdditionDefault="00C140C5">
   <paragraphProperties paragraphStyleId="BodyText">
     <sectionProperties rsidR="00C140C5" rsidSect="000B1092" sectionType="OddPage">
-      <headerReferences>
+      <headerFooterReferences>
         <w:HeaderReference type="Default" id="rId15" />
-      </headerReferences>
-      <footerReferences>
         <w:FooterReference type="Default" id="rId16" />
-      </footerReferences>
+      </headerFooterReferences>
       <pageSize width="595.3pt" height="841.9pt" paperSize="A4" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.45pt" footer="34pt" gutter="0" />
       <pageNumberType format="LowerRoman" start="1" />
@@ -24303,7 +24300,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="8422" dyaOriginal="5825" anchorId="4160FA74">
-      <v:Shape id="_x0000_i1025" style="width:388.5pt;height:266.25pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1025" style="width:388.5pt;height:266.25pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId34" />
       </v:Shape>
       <v:OleObject type="Embed" progId="CorelDRAWHome.Graphic.18" shapeId="_x0000_i1025" drawAspect="Content" objectId="_1834316799" id="rId35" xmlns:v="DocumentModel.Vml" />
@@ -24456,7 +24453,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="6461" dyaOriginal="3665" anchorId="4074F8AA">
-      <v:Shape id="_x0000_i1026" style="width:324pt;height:180pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1026" style="width:324pt;height:180pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId36" />
       </v:Shape>
       <v:OleObject type="Embed" progId="CorelDRAWHome.Graphic.18" shapeId="_x0000_i1026" drawAspect="Content" objectId="_1834316800" id="rId37" xmlns:v="DocumentModel.Vml" />
@@ -24626,7 +24623,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="9412" dyaOriginal="4350" anchorId="62745CAF">
-      <v:Shape id="_x0000_i1027" style="width:403.5pt;height:187.5pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1027" style="width:403.5pt;height:187.5pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId38" />
       </v:Shape>
       <v:OleObject type="Embed" progId="CorelDRAWHome.Graphic.18" shapeId="_x0000_i1027" drawAspect="Content" objectId="_1834316801" id="rId39" xmlns:v="DocumentModel.Vml" />
@@ -26294,8 +26291,6 @@
 <w:Paragraph paragraphId="782E7514" textId="77777777" rsidParagraphAddition="00240B37" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00240B37">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00240B37" rsidSect="0082038E" sectionType="OddPage" titlePage="true">
-      <headerReferences />
-      <footerReferences />
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
       <pageNumberType start="1" />
@@ -28925,7 +28920,7 @@
               </v:Formulas>
               <v:Path limo="10800,10800" textboxRectangle="0,0,21600,21600;5400,5400,16200,16200;10800,10800,10800,10800" allowGradientShape="true" connectionPointType="Custom" connectionPoints="@8,0;0,@9;@8,@7;@6,@9" />
               <v:ShapeHandles>
-                <v:ShapeHandle position="#0,topLeft" switch="false" xRange="0,10800" />
+                <v:ShapeHandle position="#0,topLeft" switch="Undefined" xRange="0,10800" />
               </v:ShapeHandles>
             </v:ShapeType>
             <v:Shape id="Krzyż 12" style="position:absolute;left:12699;top:10004;width:1093;height:1093;visibility:visible;mso-wrap-style:square;v-text-anchor:middle" optionalString="_x0000_s1169" fillColor="#bfbfbf [2412]" strokeColor="black [3213]" strokeWeight="1pt" type="#_x0000_t11">
@@ -48957,10 +48952,9 @@
 <w:Paragraph paragraphId="5CFEF469" textId="77777777" rsidParagraphAddition="00377D49" rsidParagraphProperties="00FA6E13" rsidRunAdditionDefault="00377D49">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00377D49" rsidSect="007C1E4D" sectionType="OddPage">
-      <headerReferences />
-      <footerReferences>
+      <headerFooterReferences>
         <w:FooterReference type="Default" id="rId67" />
-      </footerReferences>
+      </headerFooterReferences>
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
       <columns space="35.4pt" />
@@ -96737,7 +96731,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="8364" dyaOriginal="5898" anchorId="251497FE">
-      <v:Shape id="_x0000_i1028" style="width:417.75pt;height:295.5pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1028" style="width:417.75pt;height:295.5pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId83" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1028" drawAspect="Content" objectId="_1834316802" id="rId84" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -96892,7 +96886,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="8506" dyaOriginal="6438" anchorId="2217ACC3">
-      <v:Shape id="_x0000_i1029" style="width:424.5pt;height:324pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1029" style="width:424.5pt;height:324pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId85" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1029" drawAspect="Content" objectId="_1834316803" id="rId86" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -98556,7 +98550,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="6663" dyaOriginal="8600" anchorId="014B853E">
-      <v:Shape id="_x0000_i1030" style="width:331.5pt;height:6in" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1030" style="width:331.5pt;height:6in" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId87" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1030" drawAspect="Content" objectId="_1834316804" id="rId88" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -98866,7 +98860,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" justification="Center" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="7797" dyaOriginal="11999" anchorId="49434B2D">
-      <v:Shape id="_x0000_i1031" style="width:388.5pt;height:597.75pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1031" style="width:388.5pt;height:597.75pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId89" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1031" drawAspect="Content" objectId="_1834316805" id="rId90" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -98925,7 +98919,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
     <w:EmbeddedObject dxaOriginal="8506" dyaOriginal="6409" anchorId="35A7EB45">
-      <v:Shape id="_x0000_i1032" style="width:424.5pt;height:317.25pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1032" style="width:424.5pt;height:317.25pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId91" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1032" drawAspect="Content" objectId="_1834316806" id="rId92" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -137847,10 +137841,9 @@
 <w:Paragraph paragraphId="69C16E35" textId="77777777" rsidParagraphAddition="00CA0AEF" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00CA0AEF">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00CA0AEF" rsidSect="00992309" sectionType="Continuous">
-      <headerReferences />
-      <footerReferences>
+      <headerFooterReferences>
         <w:FooterReference type="Default" id="rId138" />
-      </footerReferences>
+      </headerFooterReferences>
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="35.4pt" gutter="0" />
       <columns space="35.4pt" />
@@ -139905,7 +139898,7 @@
               </v:Formulas>
               <v:Path limo="10800,10800" textboxRectangle="0,@0,@1,21600" allowGradientShape="true" connectionPointType="Custom" connectionPoints="@6,0;@4,@0;0,@3;@4,21600;@1,@3;21600,@5" connectAngles="270,270,180,90,0,0" allowExtrusion="false" />
               <v:ShapeHandles>
-                <v:ShapeHandle position="topLeft,#0" switch="false" yRange="0,21600" />
+                <v:ShapeHandle position="topLeft,#0" switch="Undefined" yRange="0,21600" />
               </v:ShapeHandles>
               <v:Complex extension="View" />
             </v:ShapeType>
@@ -144978,7 +144971,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <w:EmbeddedObject dxaOriginal="7797" dyaOriginal="2636" anchorId="0F7A434F">
-      <v:Shape id="_x0000_i1033" style="width:388.5pt;height:129pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1033" style="width:388.5pt;height:129pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId139" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1033" drawAspect="Content" objectId="_1834316807" id="rId140" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -208583,8 +208576,6 @@
 <w:Paragraph paragraphId="026500D4" textId="77777777" rsidParagraphAddition="009B061F" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="009B061F">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="009B061F" rsidSect="00CA0AEF" sectionType="OddPage">
-      <headerReferences />
-      <footerReferences />
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="35.4pt" gutter="0" />
       <columns space="35.4pt" />
@@ -210824,7 +210815,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <w:EmbeddedObject dxaOriginal="6402" dyaOriginal="845" anchorId="3864F0A8">
-      <v:Shape id="_x0000_i1034" style="width:320.25pt;height:42pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1034" style="width:320.25pt;height:42pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId156" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1034" drawAspect="Content" objectId="_1834316808" id="rId157" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -211451,7 +211442,7 @@
         <w:Run>
           <runProperties noProof="true" />
           <w:EmbeddedObject dxaOriginal="4497" dyaOriginal="1636" anchorId="4A10B84F">
-            <v:Shape id="_x0000_i1035" style="width:225pt;height:81.75pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+            <v:Shape id="_x0000_i1035" style="width:225pt;height:81.75pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
               <v:ImageData title="" relationshipId="rId158" />
             </v:Shape>
             <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1035" drawAspect="Content" objectId="_1834316809" id="rId159" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -211691,7 +211682,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <w:EmbeddedObject dxaOriginal="6942" dyaOriginal="1496" anchorId="71D9E360">
-      <v:Shape id="_x0000_i1036" style="width:345.75pt;height:74.25pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1036" style="width:345.75pt;height:74.25pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId160" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1036" drawAspect="Content" objectId="_1834316810" id="rId161" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -212579,7 +212570,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run>
     <w:EmbeddedObject dxaOriginal="8487" dyaOriginal="2985" anchorId="17BF0869">
-      <v:Shape id="_x0000_i1037" style="width:424.5pt;height:149.25pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1037" style="width:424.5pt;height:149.25pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId163" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1037" drawAspect="Content" objectId="_1834316811" id="rId164" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -260517,8 +260508,6 @@
 <w:Paragraph paragraphId="2012DA41" textId="71C2689E" rsidParagraphAddition="004F3BF4" rsidParagraphProperties="004F3BF4" rsidRunAdditionDefault="004F3BF4">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="004F3BF4" rsidSect="009B061F" sectionType="OddPage">
-      <headerReferences />
-      <footerReferences />
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="35.4pt" gutter="0" />
       <columns space="35.4pt" />
@@ -266270,10 +266259,9 @@
   <paragraphProperties paragraphStyleId="NormalIndent" leftIndent="0">
     <paragraphMarkRunProperties language="en-US" />
     <sectionProperties rsidR="005577F7" rsidSect="004B6FA3" sectionType="Continuous">
-      <headerReferences />
-      <footerReferences>
+      <headerFooterReferences>
         <w:FooterReference type="Default" id="rId390" />
-      </footerReferences>
+      </headerFooterReferences>
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="35.4pt" gutter="0" />
       <columns space="35.4pt" />
@@ -282471,8 +282459,6 @@
 <w:Paragraph paragraphId="79F709CB" textId="7AF54C10" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00992309" rsidRunAdditionDefault="00B6111E">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00B6111E" rsidSect="00992309" sectionType="Continuous">
-      <headerReferences />
-      <footerReferences />
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="35.4pt" gutter="0" />
       <columns space="35.4pt" />
@@ -284757,7 +284743,7 @@
   <w:Run>
     <runProperties language="en-US" />
     <w:EmbeddedObject dxaOriginal="7542" dyaOriginal="4270" anchorId="21BD29E5">
-      <v:Shape id="_x0000_i1038" style="width:373.5pt;height:3in" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1038" style="width:373.5pt;height:3in" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId409" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1038" drawAspect="Content" objectId="_1834316812" id="rId410" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -284932,7 +284918,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run>
     <w:EmbeddedObject dxaOriginal="7938" dyaOriginal="6529" anchorId="1884909F">
-      <v:Shape id="_x0000_i1039" style="width:396pt;height:326.25pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1039" style="width:396pt;height:326.25pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId411" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1039" drawAspect="Content" objectId="_1834316813" id="rId412" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -285159,7 +285145,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <w:EmbeddedObject dxaOriginal="7407" dyaOriginal="1683" anchorId="32160532">
-      <v:Shape id="_x0000_i1040" style="width:366pt;height:85.5pt" ole="false" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
+      <v:Shape id="_x0000_i1040" style="width:366pt;height:85.5pt" ole="Undefined" type="#_x0000_t75" xmlns:v="DocumentModel.Vml">
         <v:ImageData title="" relationshipId="rId413" />
       </v:Shape>
       <v:OleObject type="Embed" progId="Word.Document.12" shapeId="_x0000_i1040" drawAspect="Content" objectId="_1834316814" id="rId414" fieldCodes="\s" xmlns:v="DocumentModel.Vml" />
@@ -304581,10 +304567,9 @@
 <w:Paragraph paragraphId="559C329B" textId="7E1F0AA6" rsidParagraphAddition="0092171E" rsidParagraphProperties="0092171E" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="0092171E" rsidSect="00B6111E" sectionType="Continuous">
-      <headerReferences />
-      <footerReferences>
+      <headerFooterReferences>
         <w:FooterReference type="Default" id="rId418" />
-      </footerReferences>
+      </headerFooterReferences>
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
       <columns space="35.4pt" />
@@ -336821,8 +336806,6 @@
 <w:Paragraph paragraphId="14EDC628" textId="77777777" rsidParagraphAddition="00CE14CA" rsidParagraphProperties="008A6CA4" rsidRunAdditionDefault="00CE14CA">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00CE14CA" rsidSect="00CD7E28" sectionType="OddPage">
-      <headerReferences />
-      <footerReferences />
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
       <columns space="35.4pt" />
@@ -337029,8 +337012,6 @@
 <w:Paragraph paragraphId="34FD282A" textId="69F72D31" rsidParagraphAddition="000C35E4" rsidParagraphProperties="000C35E4" rsidRunAdditionDefault="000C35E4">
   <paragraphProperties paragraphStyleId="NormalIndent" leftIndent="0">
     <sectionProperties rsidR="000C35E4" rsidSect="00CE14CA">
-      <headerReferences />
-      <footerReferences />
       <pageSize width="595.3pt" height="841.9pt" />
       <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
       <columns space="35.4pt" />
@@ -343649,8 +343630,6 @@
   <paragraphProperties paragraphStyleId="NormalIndent" />
 </w:Paragraph>
 <w:SectionProperties rsidRPr="00001019" rsidR="008666FE" rsidSect="008B4431">
-  <headerReferences />
-  <footerReferences />
   <pageSize width="595.3pt" height="841.9pt" />
   <pageMargin top="70.85pt" right="70.85pt" bottom="70.85pt" left="70.85pt" header="35.4pt" footer="34pt" gutter="0" />
   <columns space="35.4pt" />

@@ -8,4 +8,5 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("TextBoxContent", Namespace = "DocumentModel.Wordprocessing")]
 public class TextBoxContent : ModelElementWithItems<DXW.TextBoxContent>
 {
+
 }

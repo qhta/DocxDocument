@@ -92,9 +92,10 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   /// <remarks>This method passes the specified element to the LevelOverrides collection for loading.</remarks>
   /// <param name = "element">The OpenXmlElement containing the level overrides to load. Must be of type DXW.NumberingInstance.</param>
   /// <exception cref = "ArgumentException">Thrown if the provided element is not of type DXW.NumberingInstance.</exception>
-  public void LoadLevelOverrides(DX.OpenXmlElement element)
+  public object? LoadLevelOverrides(DX.OpenXmlElement element)
   {
     LevelOverrides.LoadOverrides(element);
+    return LevelOverrides;
   }
 }
 

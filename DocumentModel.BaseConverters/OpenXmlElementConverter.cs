@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.OpenXml;
+﻿using DocumentModel.Attributes;
+
+namespace DocumentModel.OpenXml;
 
 
 /// <summary>
@@ -11,9 +13,9 @@ public static class OpenXmlElementConverter
   /// </summary>
   /// <param name="modelValue">The model modelValue to convert.</param>
   /// <param name="openXmlType">The target Open XML element type.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The converted Open XML element instance.</returns>
-  /// <exception cref="NotSupportedException">Thrown if the conversion is not supported for the specified type.</exception>
-  public static object? ConvertTo(object? modelValue, Type openXmlType)
+  public static object? ConvertTo(object? modelValue, Type openXmlType, string? openXmlDefaultValue = null)
   {
     if (modelValue == null)
       return null;
@@ -25,7 +27,7 @@ public static class OpenXmlElementConverter
     if (OpenXmlModelConverter.ConvertToOpenXmlDelegates.TryGetValue(modelType, out var convertDelegate)
         || OpenXmlModelConverter.ConvertToOpenXmlDelegates.TryGetValue(openXmlType, out convertDelegate))
     {
-      return convertDelegate(modelValue, openXmlType)!;
+      return convertDelegate(modelValue, openXmlType, openXmlDefaultValue)!;
     }
     if (openXmlType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)))
     {
@@ -36,7 +38,7 @@ public static class OpenXmlElementConverter
       return null;
     }
 
-    if (SimpleValueConverter.TryConvertTo(modelValue, openXmlType, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelValue, openXmlType, openXmlDefaultValue, out var result))
     {
       return result;
     }
@@ -51,10 +53,10 @@ public static class OpenXmlElementConverter
   /// Converts an Open XML openXmlElement to a model object of the specified type.
   /// </summary>
   /// <param name="openXmlElement">The Open XML openXmlElement to convert from.</param>
+  /// <param name="openXmlDefaultValue"></param>
   /// <param name="modelType">The target model type.</param>
   /// <returns>The converted model object.</returns>
-  /// <exception cref="NotSupportedException">Thrown if the conversion is not supported for the openXmlElement type.</exception>
-  public static object? ConvertFrom(DX.OpenXmlElement? openXmlElement, Type modelType)
+  public static object? ConvertFrom(DX.OpenXmlElement? openXmlElement, Type modelType, string? openXmlDefaultValue = null)
   {
     if (openXmlElement == null)
       return null;
@@ -63,21 +65,32 @@ public static class OpenXmlElementConverter
     if (openXmlType == modelType)
       return openXmlElement;
 
+    Type? newModelType = modelType;
+    if (newModelType.IsAbstract)
+      newModelType = ModelTypeMapping.GetModelTypeForOpenXmlType(openXmlType);
+    if (newModelType == null)
+      throw new InvalidOperationException($"No corresponding model type found for OpenXML type {openXmlType}");
     if (OpenXmlModelConverter.ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out var convertDelegate))
     {
-      return convertDelegate(openXmlElement, modelType)!;
+      return convertDelegate(openXmlElement, newModelType, openXmlDefaultValue)!;
     }
 
-    if (openXmlType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)) && modelType == typeof(bool))
+    if (openXmlType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)) && newModelType == typeof(bool))
     {
       return true;
     }
-    if (SimpleValueConverter.TryConvertFrom(openXmlElement, modelType, out var result))
+    if (SimpleValueConverter.TryConvertFrom(openXmlElement, newModelType, openXmlDefaultValue, out var result))
     {
       return result;
     }
-    var modelObject = Activator.CreateInstance(modelType)!;
-    (modelObject as ILoadable)?.LoadData(openXmlElement, null);
+    var modelObject = Activator.CreateInstance(newModelType)!;
+    if (modelObject is ILoadable loadable)
+    {
+      if (ModelTypeMapping.HasDirectAccess(newModelType) || ModelTypeMapping.IsLazyLoad(newModelType))
+        loadable.SetBackstageObject(openXmlElement);
+      else
+        loadable.LoadData(openXmlElement, null);
+    }
     return modelObject;
   }
 

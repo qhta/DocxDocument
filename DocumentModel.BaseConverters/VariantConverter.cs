@@ -276,9 +276,10 @@ public static class VariantConverter
   /// Creates an OpenXml element from a Variant object.
   /// </summary>
   /// <param name="variant">The Variant object to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An OpenXmlElement corresponding to the variant type and value.</returns>
   /// <exception cref="InvalidOperationException">Thrown when the variant type is not supported.</exception>
-  public static DX.OpenXmlElement CreateOpenXmlElement(Variant variant)
+  public static DX.OpenXmlElement CreateOpenXmlElement(Variant variant, string? openXmlDefaultValue = null)
   {
     switch (variant.VariantType)
     {
@@ -391,7 +392,7 @@ public static class VariantConverter
           return new DXVT.VTNull();
 
         if (OpenXmlModelConverter.ConvertToOpenXmlDelegates.TryGetValue(variant.Value!.GetType(), out var convertToOpenXmlDelegate))
-            return (DX.OpenXmlElement)convertToOpenXmlDelegate(variant.Value, typeof(DocumentFormat.OpenXml.VariantTypes.Variant))!;
+            return (DX.OpenXmlElement)convertToOpenXmlDelegate(variant.Value, typeof(DocumentFormat.OpenXml.VariantTypes.Variant), openXmlDefaultValue)!;
         throw new InvalidOperationException($"Can't convert value of type {variant.GetType()} to VT object");
     }
     throw new InvalidOperationException($"Can't convert value of type {variant.GetType()} to VT type");

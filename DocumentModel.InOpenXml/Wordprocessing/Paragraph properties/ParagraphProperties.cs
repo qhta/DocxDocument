@@ -20,7 +20,6 @@
 [OpenXmlType(typeof(DXW.ParagraphProperties))]
 [DataContract]
 [XmlRoot("ParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]
-[DirectAccess]
 [ChildOf(typeof(Paragraph))]
 public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphProperties>
 {
@@ -30,14 +29,24 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   public ParagraphProperties(): base() { }
 
   /// <summary>
-  /// Constructor that initializes the paragraph properties with a parent paragraph.
+  /// Constructor that initializes the paragraph properties with data source.
   /// </summary>
   /// <param name="parent">The parent paragraph to which these properties belong.</param>
-  public ParagraphProperties(DMW.Paragraph parent): base()
-  {
-    SetParent(parent);
-  }
-  
+  public ParagraphProperties(DMW.Paragraph parent): base(parent) { }
+
+  /// <summary>
+  /// Constructor that initializes the paragraph properties with a parent paragraph and data source.
+  /// </summary>
+  /// <param name="parent">The parent paragraph to which these properties belong.</param>
+  /// <param name="dataSource">The data source for the paragraph properties.</param>
+  public ParagraphProperties(DMW.Paragraph parent, DXW.ParagraphProperties dataSource) : base(parent, dataSource) { }
+
+  /// <summary>
+  /// Constructor that initializes the paragraph properties with a parent paragraph.
+  /// </summary>
+  /// <param name="dataSource">The data source for the paragraph properties.</param>
+  public ParagraphProperties( DXW.ParagraphProperties dataSource) : base(dataSource) { }
+
   /// <summary>
   /// GroupStyle ID of the paragraph style used to format the contents of this paragraph.
   /// </summary>

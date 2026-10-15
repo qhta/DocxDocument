@@ -401,16 +401,16 @@ public partial class RoundRectangle : VmlElementWithProperties<DXV.RoundRectangl
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OleIcon))]
-  public bool? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
-  private bool? _OleIcon;
+  public TSBoolean? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
+  private TSBoolean? _OleIcon;
 
   /// <summary>
   ///   Indicates whether the shape contains an embedded OLE object.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Ole))]
-  public bool? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
-  private bool? _Ole;
+  public TSBoolean? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
+  private TSBoolean? _Ole;
 
   /// <summary>
   ///   Indicates whether the shape prefers relative resizing.

@@ -30769,7 +30769,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="8422" w:dyaOrig="5825" w14:anchorId="4160FA74">
-          <v:shape id="_x0000_i1025" style="width:388.5pt;height:266.25pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1025" style="width:388.5pt;height:266.25pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId34" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="CorelDRAWHome.Graphic.18" ShapeID="_x0000_i1025" DrawAspect="Content" ObjectID="_1834316799" r:id="rId35" />
@@ -30944,7 +30944,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="6461" w:dyaOrig="3665" w14:anchorId="4074F8AA">
-          <v:shape id="_x0000_i1026" style="width:324pt;height:180pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1026" style="width:324pt;height:180pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId36" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="CorelDRAWHome.Graphic.18" ShapeID="_x0000_i1026" DrawAspect="Content" ObjectID="_1834316800" r:id="rId37" />
@@ -31142,7 +31142,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="9412" w:dyaOrig="4350" w14:anchorId="62745CAF">
-          <v:shape id="_x0000_i1027" style="width:403.5pt;height:187.5pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1027" style="width:403.5pt;height:187.5pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId38" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="CorelDRAWHome.Graphic.18" ShapeID="_x0000_i1027" DrawAspect="Content" ObjectID="_1834316801" r:id="rId39" />
@@ -36070,7 +36070,7 @@
                   </v:formulas>
                   <v:path limo="10800,10800" textboxrect="0,0,21600,21600;5400,5400,16200,16200;10800,10800,10800,10800" gradientshapeok="true" o:connecttype="custom" o:connectlocs="@8,0;0,@9;@8,@7;@6,@9" />
                   <v:handles>
-                    <v:h position="#0,topLeft" switch="false" xrange="0,10800" />
+                    <v:h position="#0,topLeft" switch="" xrange="0,10800" />
                   </v:handles>
                 </v:shapetype>
                 <v:shape id="Krzyż 12" style="position:absolute;left:12699;top:10004;width:1093;height:1093;visibility:visible;mso-wrap-style:square;v-text-anchor:middle" o:spid="_x0000_s1169" fillcolor="#bfbfbf [2412]" strokecolor="black [3213]" strokeweight="1pt" type="#_x0000_t11" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBWXdDjwAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRE/JasMwEL0X+g9iCrk1cg0JqRs5NBvkmrSUHqfW1DK2RsJSHPfvq0Agt3m8dZar0XZioD40jhW8TDMQxJXTDdcKPj/2zwsQISJr7ByTgj8KsCofH5ZYaHfhIw2nWIsUwqFABSZGX0gZKkMWw9R54sT9ut5iTLCvpe7xksJtJ/Msm0uLDacGg542hqr2dLYK8s26lTODr/PdV/3zPZ59N2y9UpOn8f0NRKQx3sU390Gn+Tlcf0kHyPIfAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAVl3Q48AAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPQCAAAAAA==" />
@@ -117555,7 +117555,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="8364" w:dyaOrig="5898" w14:anchorId="251497FE">
-          <v:shape id="_x0000_i1028" style="width:417.75pt;height:295.5pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1028" style="width:417.75pt;height:295.5pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId83" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1028" DrawAspect="Content" ObjectID="_1834316802" r:id="rId84">
@@ -117756,7 +117756,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="8506" w:dyaOrig="6438" w14:anchorId="2217ACC3">
-          <v:shape id="_x0000_i1029" style="width:424.5pt;height:324pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1029" style="width:424.5pt;height:324pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId85" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1029" DrawAspect="Content" ObjectID="_1834316803" r:id="rId86">
@@ -120822,7 +120822,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="6663" w:dyaOrig="8600" w14:anchorId="014B853E">
-          <v:shape id="_x0000_i1030" style="width:331.5pt;height:6in" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1030" style="width:331.5pt;height:6in" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId87" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1030" DrawAspect="Content" ObjectID="_1834316804" r:id="rId88">
@@ -121214,7 +121214,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="7797" w:dyaOrig="11999" w14:anchorId="49434B2D">
-          <v:shape id="_x0000_i1031" style="width:388.5pt;height:597.75pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1031" style="width:388.5pt;height:597.75pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId89" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1031" DrawAspect="Content" ObjectID="_1834316805" r:id="rId90">
@@ -121285,7 +121285,7 @@
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:object w:dxaOrig="8506" w:dyaOrig="6409" w14:anchorId="35A7EB45">
-          <v:shape id="_x0000_i1032" style="width:424.5pt;height:317.25pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1032" style="width:424.5pt;height:317.25pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId91" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1032" DrawAspect="Content" ObjectID="_1834316806" r:id="rId92">
@@ -181759,7 +181759,7 @@
                   </v:formulas>
                   <v:path limo="10800,10800" textboxrect="0,@0,@1,21600" gradientshapeok="true" o:connecttype="custom" o:connectlocs="@6,0;@4,@0;0,@3;@4,21600;@1,@3;21600,@5" o:connectangles="270,270,180,90,0,0" o:extrusionok="false" />
                   <v:handles>
-                    <v:h position="topLeft,#0" switch="false" yrange="0,21600" />
+                    <v:h position="topLeft,#0" switch="" yrange="0,21600" />
                   </v:handles>
                   <o:complex v:ext="view" />
                 </v:shapetype>
@@ -189544,7 +189544,7 @@
       </w:pPr>
       <w:r>
         <w:object w:dxaOrig="7797" w:dyaOrig="2636" w14:anchorId="0F7A434F">
-          <v:shape id="_x0000_i1033" style="width:388.5pt;height:129pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1033" style="width:388.5pt;height:129pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId139" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1033" DrawAspect="Content" ObjectID="_1834316807" r:id="rId140">
@@ -304172,7 +304172,7 @@
       </w:pPr>
       <w:r>
         <w:object w:dxaOrig="6402" w:dyaOrig="845" w14:anchorId="3864F0A8">
-          <v:shape id="_x0000_i1034" style="width:320.25pt;height:42pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1034" style="width:320.25pt;height:42pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId156" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1034" DrawAspect="Content" ObjectID="_1834316808" r:id="rId157">
@@ -304837,7 +304837,7 @@
                 <w:noProof />
               </w:rPr>
               <w:object w:dxaOrig="4497" w:dyaOrig="1636" w14:anchorId="4A10B84F">
-                <v:shape id="_x0000_i1035" style="width:225pt;height:81.75pt" o:ole="false" type="#_x0000_t75">
+                <v:shape id="_x0000_i1035" style="width:225pt;height:81.75pt" o:ole="" type="#_x0000_t75">
                   <v:imagedata o:title="" r:id="rId158" />
                 </v:shape>
                 <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1035" DrawAspect="Content" ObjectID="_1834316809" r:id="rId159">
@@ -305156,7 +305156,7 @@
       </w:pPr>
       <w:r>
         <w:object w:dxaOrig="6942" w:dyaOrig="1496" w14:anchorId="71D9E360">
-          <v:shape id="_x0000_i1036" style="width:345.75pt;height:74.25pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1036" style="width:345.75pt;height:74.25pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId160" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1036" DrawAspect="Content" ObjectID="_1834316810" r:id="rId161">
@@ -306339,7 +306339,7 @@
       </w:pPr>
       <w:r>
         <w:object w:dxaOrig="8487" w:dyaOrig="2985" w14:anchorId="17BF0869">
-          <v:shape id="_x0000_i1037" style="width:424.5pt;height:149.25pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1037" style="width:424.5pt;height:149.25pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId163" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1037" DrawAspect="Content" ObjectID="_1834316811" r:id="rId164">
@@ -406190,7 +406190,7 @@
           <w:lang w:val="en-US" />
         </w:rPr>
         <w:object w:dxaOrig="7542" w:dyaOrig="4270" w14:anchorId="21BD29E5">
-          <v:shape id="_x0000_i1038" style="width:373.5pt;height:3in" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1038" style="width:373.5pt;height:3in" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId409" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1038" DrawAspect="Content" ObjectID="_1834316812" r:id="rId410">
@@ -406407,7 +406407,7 @@
       </w:pPr>
       <w:r>
         <w:object w:dxaOrig="7938" w:dyaOrig="6529" w14:anchorId="1884909F">
-          <v:shape id="_x0000_i1039" style="width:396pt;height:326.25pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1039" style="width:396pt;height:326.25pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId411" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1039" DrawAspect="Content" ObjectID="_1834316813" r:id="rId412">
@@ -406744,7 +406744,7 @@
       </w:pPr>
       <w:r>
         <w:object w:dxaOrig="7407" w:dyaOrig="1683" w14:anchorId="32160532">
-          <v:shape id="_x0000_i1040" style="width:366pt;height:85.5pt" o:ole="false" type="#_x0000_t75">
+          <v:shape id="_x0000_i1040" style="width:366pt;height:85.5pt" o:ole="" type="#_x0000_t75">
             <v:imagedata o:title="" r:id="rId413" />
           </v:shape>
           <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1040" DrawAspect="Content" ObjectID="_1834316814" r:id="rId414">

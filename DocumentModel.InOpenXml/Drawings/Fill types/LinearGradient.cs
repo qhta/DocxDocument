@@ -24,10 +24,10 @@ public partial class LinearGradient : ModelElement<DXD.LinearGradientFill>
  /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.LinearGradientFill.Scaled))]
-  public Boolean Scaled
+  public Boolean? Scaled
   {
     get => GetProperty(ref _Scaled);
     set => SetProperty(ref _Scaled, value);
   }
-  private Boolean _Scaled;
+  private Boolean? _Scaled;
 }

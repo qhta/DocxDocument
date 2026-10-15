@@ -165,12 +165,12 @@ public static class ObjectToStringConverter
     }
     else if (targetType.IsEnum)
     {
-      return Enum.Parse(targetType, str);
+      return Enum.Parse(targetType, str, true);
     }
     else
     {
-      var parseMethod = targetType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static, null, [typeof(string)], null);
-      var result = parseMethod!.Invoke(null, [str])!;
+      var parseMethod = targetType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static, null, new[] { typeof(string) }, null);
+      var result = parseMethod!.Invoke(null, new object[] { str })!;
       return result;
     }
   }

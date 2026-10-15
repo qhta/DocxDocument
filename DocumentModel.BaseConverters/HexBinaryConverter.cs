@@ -168,8 +168,9 @@ public static class HexBinaryConverter
   /// Retrieves a HexBinary from an OpenXmlLeafElement having a "Value" property containing a base64 string.
   /// </summary>
   /// <param name="element">The element to retrieve the value from.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A HexBinary representing the value, or null if the element is null.</returns>
-  public static HexBinary? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element)
+  public static HexBinary? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element, string? openXmlDefaultValue)
   {
     if (element == null)
       return null;
@@ -179,7 +180,7 @@ public static class HexBinaryConverter
       throw new InvalidOperationException($"The OpenXml element of type {element.GetType()} does not have a valid 'Value' property.");
     var value = valProperty.GetValue(element);
     if (value != null)
-      return ConvertFrom(value);
+      return ConvertFrom(value, openXmlDefaultValue);
     return null;
   }
 
@@ -188,8 +189,9 @@ public static class HexBinaryConverter
   /// </summary>
   /// <param name="value">The HexBinary to convert.</param>
   /// <param name="targetType">The type of OpenXml element to create.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An instance of the element type, or null if the input value is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexBinary? value, Type targetType)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexBinary? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value == null)
       return null;
@@ -198,7 +200,7 @@ public static class HexBinaryConverter
     var valProperty = targetType.GetProperty("Value") ?? element.GetType().GetProperty("Val");
     if (valProperty != null)
     {
-      var valObject = ConvertTo(value, valProperty.PropertyType);
+      var valObject = ConvertTo(value, valProperty.PropertyType, openXmlDefaultValue);
       valProperty.SetValue(element, valObject);
     }
     return element;
@@ -273,11 +275,11 @@ public static class HexBinaryConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
-  /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
-  public static object? ConvertTo(HexBinary? value, Type targetType)
+  public static object? ConvertTo(HexBinary? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -287,11 +289,11 @@ public static class HexBinaryConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include HexBinaryValue, HexBinaryValue, HexBinaryValue, UHexBinaryValue, HexBinaryValue,
   /// UHexBinaryValue, UHexBinaryValue, and StringValue. May be null.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An HexBinary representation of the input value, or null if the input is null or cannot be converted.</returns>
-  /// <exception cref="InvalidOperationException">Thrown if the type of value is not supported for conversion.</exception>
-  public static HexBinary? ConvertFrom(object? value)
+  public static HexBinary? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexBinary?)ConverterBase.ConvertFrom(value, typeof(HexBinary), ConversionFromMap);
+    return (HexBinary?)ConverterBase.ConvertFrom(value, typeof(HexBinary), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

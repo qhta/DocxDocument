@@ -21,7 +21,7 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(bool verbose)
   {
     var t1 = DateTime.Now; 
-    //if (!TestBodyItemsSerialization(false)) return false;
+    if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
     if (!ValidateItemsDeserialization(false)) return false;
     if (!ValidateOpenXmlDocument(false)) return false;
@@ -249,6 +249,8 @@ public class BodySerializationTest : _AbstractTestClass
 
     var validFileName = Path.ChangeExtension(SampleFilePath, ".document.xml");
     var diffFileName = Path.ChangeExtension(testFileName, "diff");
+    if (File.Exists(diffFileName))
+      File.Delete(diffFileName);
 
     var comparer = new XmlComparer();
     var ok = comparer.CompareXmlFiles(testFileName, validFileName, verbose, out var differences);

@@ -1,4 +1,5 @@
 namespace DocumentModel.Wordprocessing;
+
 /// <summary>
 ///   Specifies all document-level properties that affect the handling, behavior, and appearance of the current Wordprocessing document.
 ///   Provides access to settings for proofing, borders, custom XML, templates, protection, printing, captions, compatibility, styles, and more.
@@ -38,9 +39,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Settings))]
 [DataContract]
 [XmlRoot("DocumentSettings", Namespace = "DocumentModel.Wordprocessing")]
-[DirectAccess]
 [ChildOf(typeof(DMD.GraphicData))]
-public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
+public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
 {
   /// <summary>
   /// Known properties that can be set in DocumentSettings.
@@ -48,12 +48,11 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   public static KnownProperties KnownProperties => _KnownProperties ??= new KnownProperties(typeof(DocumentSettings));
 
   private static KnownProperties? _KnownProperties;
+
   /// <summary>
   ///   Initializes a new instance of the <see cref = "DocumentSettings"/> class with default values.
   /// </summary>
-  public DocumentSettings()
-  {
-  }
+  public DocumentSettings() { }
 
   /// <summary>
   ///   Initializes a new instance of the <see cref = "DocumentSettings"/> class and attaches it to the specified Wordprocessing document model.
@@ -73,7 +72,7 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   {
     base.Attach(wordprocessingDocument);
     var documentSettings = wordprocessingDocument.GetDocumentSettings();
-    SetBackstageObject(documentSettings, "AttachAndLoad");
+    SetBackstageObject(documentSettings);
   }
 
   /// <summary>
@@ -85,9 +84,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Proofing")]
   [DataMember]
   [OpenXmlElementCollection(typeof(DXW.ActiveWritingStyle), Order = 22)]
-  public ActiveWritingStyles ActiveWritingStyles { get => _ActiveWritingStyles ??= new ActiveWritingStyles(this, GetBackstageObject()); set => SetProperty(ref _ActiveWritingStyles, value); }
-
+  public ActiveWritingStyles ActiveWritingStyles
+  {
+    get => _ActiveWritingStyles ??= new ActiveWritingStyles(this, GetBackstageObject());
+    set => SetProperty(ref _ActiveWritingStyles, value);
+  }
   private ActiveWritingStyles? _ActiveWritingStyles;
+
   /// <summary>
   /// Specifies that paragraph and table borders shall be adjusted to align with page borders if spacing is less than or equal to 10.5 points.
   /// </summary>
@@ -97,9 +100,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Page layout")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.AlignBorderAndEdges), Order = 15)]
-  public bool? AlignBorderAndEdges { get => GetProperty(ref _AlignBorderAndEdges); set => SetProperty(ref _AlignBorderAndEdges, value); }
-
+  public bool? AlignBorderAndEdges
+  {
+    get => GetProperty(ref _AlignBorderAndEdges);
+    set => SetProperty(ref _AlignBorderAndEdges, value);
+  }
   private bool? _AlignBorderAndEdges;
+
   /// <summary>
   /// Specifies whether custom XML markup with no associated namespace is treated as an error and moved into a special error namespace.
   /// </summary>
@@ -109,9 +116,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.AlwaysMergeEmptyNamespace), Order = 75)]
-  public bool? AlwaysMergeEmptyNamespace { get => GetProperty(ref _AlwaysMergeEmptyNamespace); set => SetProperty(ref _AlwaysMergeEmptyNamespace, value); }
-
+  public bool? AlwaysMergeEmptyNamespace
+  {
+    get => GetProperty(ref _AlwaysMergeEmptyNamespace);
+    set => SetProperty(ref _AlwaysMergeEmptyNamespace, value);
+  }
   private bool? _AlwaysMergeEmptyNamespace;
+
   /// <summary>
   /// Specifies that custom XML elements always show placeholder text when they contain no run content.
   /// </summary>
@@ -121,9 +132,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.AlwaysShowPlaceholderText), Order = 69)]
-  public bool? AlwaysShowPlaceholderText { get => GetProperty(ref _AlwaysShowPlaceholderText); set => SetProperty(ref _AlwaysShowPlaceholderText, value); }
-
+  public bool? AlwaysShowPlaceholderText
+  {
+    get => GetProperty(ref _AlwaysShowPlaceholderText);
+    set => SetProperty(ref _AlwaysShowPlaceholderText, value);
+  }
   private bool? _AlwaysShowPlaceholderText;
+
   /// <summary>
   /// Specifies the custom XML schemas to be associated with this document when loaded.
   /// </summary>
@@ -133,9 +148,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElementCollection(typeof(DXW.AttachedSchema), Order = 84)]
-  public AttachedSchemas? AttachedSchemas { get => _AttachedSchemas ??= new AttachedSchemas(this, GetBackstageObject()); set => SetProperty(ref _AttachedSchemas, value); }
-
+  public AttachedSchemas? AttachedSchemas
+  {
+    get => GetProperty(ref _AttachedSchemas);
+    set => SetProperty(ref _AttachedSchemas, value);
+  }
   private AttachedSchemas? _AttachedSchemas;
+
   /// <summary>
   /// Specifies the location of a document template to be attached to the current document.
   /// </summary>
@@ -145,9 +164,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Template")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.AttachedTemplate), Order = 24)]
-  public AttachedTemplate? AttachedTemplate { get => GetProperty(ref _AttachedTemplate); set => SetProperty(ref _AttachedTemplate, value); }
-
+  public AttachedTemplate? AttachedTemplate
+  {
+    get => GetProperty(ref _AttachedTemplate);
+    set => SetProperty(ref _AttachedTemplate, value);
+  }
   private AttachedTemplate? _AttachedTemplate;
+
   /// <summary>
   /// Specifies whether automatically applied formatting can override formatting protection.
   /// </summary>
@@ -157,9 +180,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Protection")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.AutoFormatOverride), Order = 35)]
-  public bool? AutoFormatOverride { get => GetProperty(ref _AutoFormatOverride); set => SetProperty(ref _AutoFormatOverride, value); }
-
+  public bool? AutoFormatOverride
+  {
+    get => GetProperty(ref _AutoFormatOverride);
+    set => SetProperty(ref _AutoFormatOverride, value);
+  }
   private bool? _AutoFormatOverride;
+
   /// <summary>
   /// Specifies whether the document should automatically be hyphenated by the hosting application.
   /// </summary>
@@ -169,9 +196,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Hyphenation")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.AutoHyphenation), Order = 39)]
-  public bool? AutoHyphenation { get => GetProperty(ref _AutoHyphenation); set => SetProperty(ref _AutoHyphenation, value); }
-
+  public bool? AutoHyphenation
+  {
+    get => GetProperty(ref _AutoHyphenation);
+    set => SetProperty(ref _AutoHyphenation, value);
+  }
   private bool? _AutoHyphenation;
+
   /// <summary>
   /// Specifies if the document should be printed as signatures for booklet binding.
   /// </summary>
@@ -181,9 +212,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Printing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.BookFoldPrinting), Order = 49)]
-  public bool? BookFoldPrinting { get => GetProperty(ref _BookFoldPrinting); set => SetProperty(ref _BookFoldPrinting, value); }
-
+  public bool? BookFoldPrinting
+  {
+    get => GetProperty(ref _BookFoldPrinting);
+    set => SetProperty(ref _BookFoldPrinting, value);
+  }
   private bool? _BookFoldPrinting;
+
   /// <summary>
   /// Specifies the number of pages to be included in each booklet when printing signatures.
   /// </summary>
@@ -193,9 +228,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Printing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.BookFoldPrintingSheets), Order = 50)]
-  public short? BookFoldPrintingSheets { get => GetProperty(ref _BookFoldPrintingSheets); set => SetProperty(ref _BookFoldPrintingSheets, value); }
-
+  public short? BookFoldPrintingSheets
+  {
+    get => GetProperty(ref _BookFoldPrintingSheets);
+    set => SetProperty(ref _BookFoldPrintingSheets, value);
+  }
   private short? _BookFoldPrintingSheets;
+
   /// <summary>
   /// Specifies if pages are to be printed as signatures in reverse order.
   /// </summary>
@@ -205,9 +244,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Printing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.BookFoldReversePrinting), Order = 48)]
-  public bool? BookFoldReversePrinting { get => GetProperty(ref _BookFoldReversePrinting); set => SetProperty(ref _BookFoldReversePrinting, value); }
-
+  public bool? BookFoldReversePrinting
+  {
+    get => GetProperty(ref _BookFoldReversePrinting);
+    set => SetProperty(ref _BookFoldReversePrinting, value);
+  }
   private bool? _BookFoldReversePrinting;
+
   /// <summary>
   /// Specifies that the page border should not surround contents of the footer.
   /// </summary>
@@ -217,9 +260,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Page layout")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.BordersDoNotSurroundFooter), Order = 17)]
-  public bool? BordersDoNotSurroundFooter { get => GetProperty(ref _BordersDoNotSurroundFooter); set => SetProperty(ref _BordersDoNotSurroundFooter, value); }
-
+  public bool? BordersDoNotSurroundFooter
+  {
+    get => GetProperty(ref _BordersDoNotSurroundFooter);
+    set => SetProperty(ref _BordersDoNotSurroundFooter, value);
+  }
   private bool? _BordersDoNotSurroundFooter;
+
   /// <summary>
   /// Specifies that the page border should not surround contents of the header.
   /// </summary>
@@ -229,9 +276,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Page layout")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.BordersDoNotSurroundHeader), Order = 16)]
-  public bool? BordersDoNotSurroundHeader { get => GetProperty(ref _BordersDoNotSurroundHeader); set => SetProperty(ref _BordersDoNotSurroundHeader, value); }
-
+  public bool? BordersDoNotSurroundHeader
+  {
+    get => GetProperty(ref _BordersDoNotSurroundHeader);
+    set => SetProperty(ref _BordersDoNotSurroundHeader, value);
+  }
   private bool? _BordersDoNotSurroundHeader;
+
   /// <summary>
   /// Information about captions in the document.
   /// </summary>
@@ -242,8 +293,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Captions), Order = 89)]
   public Captions? Captions { get => GetProperty(ref _Captions); set => SetProperty(ref _Captions, value); }
-
   private Captions? _Captions;
+
   /// <summary>
   /// Specifies how full-width characters should be compressed to remove additional whitespace.
   /// </summary>
@@ -253,9 +304,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Wordprocessing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.CharacterSpacingControl), Order = 60)]
-  public CharacterSpacing? CharacterSpacingControl { get => GetProperty(ref _CharacterSpacingControl); set => SetProperty(ref _CharacterSpacingControl, value); }
-
+  public CharacterSpacing? CharacterSpacingControl
+  {
+    get => GetProperty(ref _CharacterSpacingControl);
+    set => SetProperty(ref _CharacterSpacingControl, value);
+  }
   private CharacterSpacing? _CharacterSpacingControl;
+
   /// <summary>
   /// Specifies the paragraph style to be applied to automatically created paragraphs with no other style.
   /// </summary>
@@ -265,9 +320,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Styling")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.ClickAndTypeStyle), Order = 45)]
-  public string? ClickAndTypeStyle { get => GetProperty(ref _ClickAndTypeStyle); set => SetProperty(ref _ClickAndTypeStyle, value); }
-
+  public string? ClickAndTypeStyle
+  {
+    get => GetProperty(ref _ClickAndTypeStyle);
+    set => SetProperty(ref _ClickAndTypeStyle, value);
+  }
   private string? _ClickAndTypeStyle;
+
   /// <summary>
   /// Specifies the theme color mapping for the document.
   /// </summary>
@@ -277,9 +336,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.ColorSchemeMapping), Order = 85)]
-  public ColorSchemeMapping? ColorSchemeMapping { get => GetProperty(ref _ColorSchemeMapping); set => SetProperty(ref _ColorSchemeMapping, value); }
-
+  public ColorSchemeMapping? ColorSchemeMapping
+  {
+    get => GetProperty(ref _ColorSchemeMapping);
+    set => SetProperty(ref _ColorSchemeMapping, value);
+  }
   private ColorSchemeMapping? _ColorSchemeMapping;
+
   /// <summary>
   /// Specifies the maximum number of consecutive lines ending with a hyphen.
   /// </summary>
@@ -289,9 +352,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Hyphenation")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.ConsecutiveHyphenLimit), Order = 40)]
-  public ushort? ConsecutiveHyphenLimit { get => GetProperty(ref _ConsecutiveHyphenLimit); set => SetProperty(ref _ConsecutiveHyphenLimit, value); }
-
+  public ushort? ConsecutiveHyphenLimit
+  {
+    get => GetProperty(ref _ConsecutiveHyphenLimit);
+    set => SetProperty(ref _ConsecutiveHyphenLimit, value);
+  }
   private ushort? _ConsecutiveHyphenLimit;
+
   /// <summary>
   /// Specifies the character to be interpreted as the radix point in fields.
   /// </summary>
@@ -301,9 +368,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DecimalSymbol), Order = 94)]
-  public string? DecimalSymbol { get => GetProperty(ref _DecimalSymbol); set => SetProperty(ref _DecimalSymbol, value); }
-
+  public string? DecimalSymbol
+  {
+    get => GetProperty(ref _DecimalSymbol);
+    set => SetProperty(ref _DecimalSymbol, value);
+  }
   private string? _DecimalSymbol;
+
   /// <summary>
   /// Specifies the table style to be automatically applied to newly inserted tables.
   /// </summary>
@@ -313,9 +384,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Styling")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DefaultTableStyle), Order = 46)]
-  public string? DefaultTableStyle { get => GetProperty(ref _DefaultTableStyle); set => SetProperty(ref _DefaultTableStyle, value); }
-
+  public string? DefaultTableStyle
+  {
+    get => GetProperty(ref _DefaultTableStyle);
+    set => SetProperty(ref _DefaultTableStyle, value);
+  }
   private string? _DefaultTableStyle;
+
   /// <summary>
   /// Specifies the multiplier for automatic tab stops in the document.
   /// </summary>
@@ -326,9 +401,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.DefaultTabStop), Order = 38)]
   [MaxValue(Int16.MaxValue)]
-  public Twips? DefaultTabStop { get => GetProperty(ref _DefaultTabStop); set => SetProperty(ref _DefaultTabStop, value); }
-
+  public Twips? DefaultTabStop
+  {
+    get => GetProperty(ref _DefaultTabStop);
+    set => SetProperty(ref _DefaultTabStop, value);
+  }
   private Twips? _DefaultTabStop;
+
   /// <summary>
   /// Specifies whether background images and colors are displayed in print layout view.
   /// </summary>
@@ -338,9 +417,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("View")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayBackgroundShape), Order = 6)]
-  public bool? DisplayBackgroundShape { get => GetProperty(ref _DisplayBackgroundShape); set => SetProperty(ref _DisplayBackgroundShape, value); }
-
+  public bool? DisplayBackgroundShape
+  {
+    get => GetProperty(ref _DisplayBackgroundShape);
+    set => SetProperty(ref _DisplayBackgroundShape, value);
+  }
   private bool? _DisplayBackgroundShape;
+
   /// <summary>
   /// Specifies the number of horizontal grid units allowed between visible horizontal drawing grid lines.
   /// </summary>
@@ -350,9 +433,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayHorizontalDrawingGrid), Order = 53)]
-  public int? DisplayHorizontalDrawingGrid { get => GetProperty(ref _DisplayHorizontalDrawingGrid); set => SetProperty(ref _DisplayHorizontalDrawingGrid, value); }
-
+  public int? DisplayHorizontalDrawingGrid
+  {
+    get => GetProperty(ref _DisplayHorizontalDrawingGrid);
+    set => SetProperty(ref _DisplayHorizontalDrawingGrid, value);
+  }
   private int? _DisplayHorizontalDrawingGrid;
+
   /// <summary>
   /// Specifies the number of vertical grid units allowed between visible vertical drawing grid lines.
   /// </summary>
@@ -362,9 +449,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayVerticalDrawingGrid), Order = 54)]
-  public int? DisplayVerticalDrawingGrid { get => GetProperty(ref _DisplayVerticalDrawingGrid); set => SetProperty(ref _DisplayVerticalDrawingGrid, value); }
-
+  public int? DisplayVerticalDrawingGrid
+  {
+    get => GetProperty(ref _DisplayVerticalDrawingGrid);
+    set => SetProperty(ref _DisplayVerticalDrawingGrid, value);
+  }
   private int? _DisplayVerticalDrawingGrid;
+
   /// <summary>
   /// Specifies the set of document protection restrictions applied to the document.
   /// </summary>
@@ -374,9 +465,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Protection")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DocumentProtection), Order = 34)]
-  public DocumentProtection? DocumentProtection { get => GetProperty(ref _DocumentProtection); set => SetProperty(ref _DocumentProtection, value); }
-
+  public DocumentProtection? DocumentProtection
+  {
+    get => GetProperty(ref _DocumentProtection);
+    set => SetProperty(ref _DocumentProtection, value);
+  }
   private DocumentProtection? _DocumentProtection;
+
   /// <summary>
   /// Specifies the classification of the document for customized UI and formatting behaviors.
   /// </summary>
@@ -386,9 +481,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DocumentType), Order = 28)]
-  public DocumentType? DocumentType { get => GetProperty(ref _DocumentType); set => SetProperty(ref _DocumentType, value); }
-
+  public DocumentType? DocumentType
+  {
+    get => GetProperty(ref _DocumentType);
+    set => SetProperty(ref _DocumentType, value);
+  }
   private DocumentType? _DocumentType;
+
   /// <summary>
   /// Specifies that pictures shall not automatically be compressed when saving the document.
   /// </summary>
@@ -398,9 +497,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Images")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotAutoCompressPictures), Order = 87)]
-  public bool? DoNotAutoCompressPictures { get => GetProperty(ref _DoNotAutoCompressPictures); set => SetProperty(ref _DoNotAutoCompressPictures, value); }
-
+  public bool? DoNotAutoCompressPictures
+  {
+    get => GetProperty(ref _DoNotAutoCompressPictures);
+    set => SetProperty(ref _DoNotAutoCompressPictures, value);
+  }
   private bool? _DoNotAutoCompressPictures;
+
   /// <summary>
   /// Specifies whether a visual cue should be displayed around invalid custom XML markup.
   /// </summary>
@@ -410,9 +513,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotDemarcateInvalidXml), Order = 70)]
-  public bool? DoNotDemarcateInvalidXml { get => GetProperty(ref _DoNotDemarcateInvalidXml); set => SetProperty(ref _DoNotDemarcateInvalidXml, value); }
-
+  public bool? DoNotDemarcateInvalidXml
+  {
+    get => GetProperty(ref _DoNotDemarcateInvalidXml);
+    set => SetProperty(ref _DoNotDemarcateInvalidXml, value);
+  }
   private bool? _DoNotDemarcateInvalidXml;
+
   /// <summary>
   /// Specifies whether header and footer contents are displayed in print layout view.
   /// </summary>
@@ -422,9 +529,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("View")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotDisplayPageBoundaries), Order = 5)]
-  public bool? DoNotDisplayPageBoundaries { get => GetProperty(ref _DoNotDisplayPageBoundaries); set => SetProperty(ref _DoNotDisplayPageBoundaries, value); }
-
+  public bool? DoNotDisplayPageBoundaries
+  {
+    get => GetProperty(ref _DoNotDisplayPageBoundaries);
+    set => SetProperty(ref _DoNotDisplayPageBoundaries, value);
+  }
   private bool? _DoNotDisplayPageBoundaries;
+
   /// <summary>
   /// Specifies whether words in all capital letters shall be hyphenated.
   /// </summary>
@@ -434,9 +545,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Hyphenation")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotHyphenateCaps), Order = 42)]
-  public bool? DoNotHyphenateCaps { get => GetProperty(ref _DoNotHyphenateCaps); set => SetProperty(ref _DoNotHyphenateCaps, value); }
-
+  public bool? DoNotHyphenateCaps
+  {
+    get => GetProperty(ref _DoNotHyphenateCaps);
+    set => SetProperty(ref _DoNotHyphenateCaps, value);
+  }
   private bool? _DoNotHyphenateCaps;
+
   /// <summary>
   /// Specifies if content in text boxes, footnotes, and endnotes is excluded from document statistics.
   /// </summary>
@@ -446,9 +561,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotIncludeSubdocsInStats), Order = 86)]
-  public bool? DoNotIncludeSubdocsInStats { get => GetProperty(ref _DoNotIncludeSubdocsInStats); set => SetProperty(ref _DoNotIncludeSubdocsInStats, value); }
-
+  public bool? DoNotIncludeSubdocsInStats
+  {
+    get => GetProperty(ref _DoNotIncludeSubdocsInStats);
+    set => SetProperty(ref _DoNotIncludeSubdocsInStats, value);
+  }
   private bool? _DoNotIncludeSubdocsInStats;
+
   /// <summary>
   /// Specifies whether a visual cue should be displayed around form fields.
   /// </summary>
@@ -458,9 +577,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotShadeFormData), Order = 58)]
-  public bool? DoNotShadeFormData { get => GetProperty(ref _DoNotShadeFormData); set => SetProperty(ref _DoNotShadeFormData, value); }
-
+  public bool? DoNotShadeFormData
+  {
+    get => GetProperty(ref _DoNotShadeFormData);
+    set => SetProperty(ref _DoNotShadeFormData, value);
+  }
   private bool? _DoNotShadeFormData;
+
   /// <summary>
   /// Specifies that formatting revisions are not tracked when trackRevisions is turned on.
   /// </summary>
@@ -470,9 +593,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Tracking")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotTrackFormatting), Order = 33)]
-  public bool? DoNotTrackFormatting { get => GetProperty(ref _DoNotTrackFormatting); set => SetProperty(ref _DoNotTrackFormatting, value); }
-
+  public bool? DoNotTrackFormatting
+  {
+    get => GetProperty(ref _DoNotTrackFormatting);
+    set => SetProperty(ref _DoNotTrackFormatting, value);
+  }
   private bool? _DoNotTrackFormatting;
+
   /// <summary>
   /// Specifies that moves are not tracked as revisions when trackRevisions is turned on.
   /// </summary>
@@ -482,9 +609,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Tracking")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotTrackMoves), Order = 32)]
-  public bool? DoNotTrackMoves { get => GetProperty(ref _DoNotTrackMoves); set => SetProperty(ref _DoNotTrackMoves, value); }
-
+  public bool? DoNotTrackMoves
+  {
+    get => GetProperty(ref _DoNotTrackMoves);
+    set => SetProperty(ref _DoNotTrackMoves, value);
+  }
   private bool? _DoNotTrackMoves;
+
   /// <summary>
   /// Specifies that the top-left corner of the page is not used as the origin for the drawing grid.
   /// </summary>
@@ -494,9 +625,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotUseMarginsForDrawingGridOrigin), Order = 55)]
-  public bool? DoNotUseMarginsForDrawingGridOrigin { get => GetProperty(ref _DoNotUseMarginsForDrawingGridOrigin); set => SetProperty(ref _DoNotUseMarginsForDrawingGridOrigin, value); }
-
+  public bool? DoNotUseMarginsForDrawingGridOrigin
+  {
+    get => GetProperty(ref _DoNotUseMarginsForDrawingGridOrigin);
+    set => SetProperty(ref _DoNotUseMarginsForDrawingGridOrigin, value);
+  }
   private bool? _DoNotUseMarginsForDrawingGridOrigin;
+
   /// <summary>
   /// Specifies that custom XML markup is not validated against schemas.
   /// </summary>
@@ -506,9 +641,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotValidateAgainstSchema), Order = 66)]
-  public bool? DoNotValidateAgainstSchema { get => GetProperty(ref _DoNotValidateAgainstSchema); set => SetProperty(ref _DoNotValidateAgainstSchema, value); }
-
+  public bool? DoNotValidateAgainstSchema
+  {
+    get => GetProperty(ref _DoNotValidateAgainstSchema);
+    set => SetProperty(ref _DoNotValidateAgainstSchema, value);
+  }
   private bool? _DoNotValidateAgainstSchema;
+
   /// <summary>
   /// Specifies the origin for horizontal gridlines used by the drawing grid.
   /// </summary>
@@ -518,9 +657,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridHorizontalOrigin), Order = 56)]
-  public Twips? DrawingGridHorizontalOrigin { get => GetProperty(ref _DrawingGridHorizontalOrigin); set => SetProperty(ref _DrawingGridHorizontalOrigin, value); }
-
+  public Twips? DrawingGridHorizontalOrigin
+  {
+    get => GetProperty(ref _DrawingGridHorizontalOrigin);
+    set => SetProperty(ref _DrawingGridHorizontalOrigin, value);
+  }
   private Twips? _DrawingGridHorizontalOrigin;
+
   /// <summary>
   /// Specifies the width of horizontal grid units in the document.
   /// </summary>
@@ -530,9 +673,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridHorizontalSpacing), Order = 51)]
-  public Twips? DrawingGridHorizontalSpacing { get => GetProperty(ref _DrawingGridHorizontalSpacing); set => SetProperty(ref _DrawingGridHorizontalSpacing, value); }
-
+  public Twips? DrawingGridHorizontalSpacing
+  {
+    get => GetProperty(ref _DrawingGridHorizontalSpacing);
+    set => SetProperty(ref _DrawingGridHorizontalSpacing, value);
+  }
   private Twips? _DrawingGridHorizontalSpacing;
+
   /// <summary>
   /// Specifies the origin for vertical gridlines used by the drawing grid.
   /// </summary>
@@ -542,9 +689,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridVerticalOrigin), Order = 57)]
-  public Twips? DrawingGridVerticalOrigin { get => GetProperty(ref _DrawingGridVerticalOrigin); set => SetProperty(ref _DrawingGridVerticalOrigin, value); }
-
+  public Twips? DrawingGridVerticalOrigin
+  {
+    get => GetProperty(ref _DrawingGridVerticalOrigin);
+    set => SetProperty(ref _DrawingGridVerticalOrigin, value);
+  }
   private Twips? _DrawingGridVerticalOrigin;
+
   /// <summary>
   /// Specifies the width of vertical grid units in the document.
   /// </summary>
@@ -554,9 +705,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Document grid")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridVerticalSpacing), Order = 52)]
-  public Twips? DrawingGridVerticalSpacing { get => GetProperty(ref _DrawingGridVerticalSpacing); set => SetProperty(ref _DrawingGridVerticalSpacing, value); }
-
+  public Twips? DrawingGridVerticalSpacing
+  {
+    get => GetProperty(ref _DrawingGridVerticalSpacing);
+    set => SetProperty(ref _DrawingGridVerticalSpacing, value);
+  }
   private Twips? _DrawingGridVerticalSpacing;
+
   /// <summary>
   /// Specifies that system fonts are embedded when font embedding is enabled.
   /// </summary>
@@ -566,9 +721,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Fonts")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.EmbedSystemFonts), Order = 11)]
-  public bool? EmbedSystemFonts { get => GetProperty(ref _EmbedSystemFonts); set => SetProperty(ref _EmbedSystemFonts, value); }
-
+  public bool? EmbedSystemFonts
+  {
+    get => GetProperty(ref _EmbedSystemFonts);
+    set => SetProperty(ref _EmbedSystemFonts, value);
+  }
   private bool? _EmbedSystemFonts;
+
   /// <summary>
   /// Specifies that fonts in use are embedded when the document is saved.
   /// </summary>
@@ -578,18 +737,26 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Fonts")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.EmbedTrueTypeFonts), Order = 10)]
-  public bool? EmbedTrueTypeFonts { get => GetProperty(ref _EmbedTrueTypeFonts); set => SetProperty(ref _EmbedTrueTypeFonts, value); }
-
+  public bool? EmbedTrueTypeFonts
+  {
+    get => GetProperty(ref _EmbedTrueTypeFonts);
+    set => SetProperty(ref _EmbedTrueTypeFonts, value);
+  }
   private bool? _EmbedTrueTypeFonts;
+
   /// <summary>
   /// Specifies the endnote properties for the document.
   /// </summary>
   [MultiCategory("Footnotes and endnotes")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.EndnoteDocumentWideProperties), Order = 78)]
-  public EndnoteDocumentWideProperties? EndnoteDocumentWideProperties { get => GetProperty(ref _EndnoteDocumentWideProperties); set => SetProperty(ref _EndnoteDocumentWideProperties, value); }
-
+  public EndnoteDocumentWideProperties? EndnoteDocumentWideProperties
+  {
+    get => GetProperty(ref _EndnoteDocumentWideProperties);
+    set => SetProperty(ref _EndnoteDocumentWideProperties, value);
+  }
   private EndnoteDocumentWideProperties? _EndnoteDocumentWideProperties;
+
   /// <summary>
   /// Specifies whether sections have different headers and footers for even and odd pages.
   /// </summary>
@@ -599,18 +766,26 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Pagination")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.EvenAndOddHeaders), Order = 47)]
-  public bool? EvenAndOddHeaders { get => GetProperty(ref _EvenAndOddHeaders); set => SetProperty(ref _EvenAndOddHeaders, value); }
-
+  public bool? EvenAndOddHeaders
+  {
+    get => GetProperty(ref _EvenAndOddHeaders);
+    set => SetProperty(ref _EvenAndOddHeaders, value);
+  }
   private bool? _EvenAndOddHeaders;
+
   /// <summary>
   /// Specifies the footnote properties for the document.
   /// </summary>
   [DataMember]
   [MultiCategory("Footnotes and endnotes")]
   [OpenXmlElement(typeof(DXW.FootnoteDocumentWideProperties), Order = 77)]
-  public FootnoteDocumentWideProperties? FootnoteDocumentWideProperties { get => GetProperty(ref _FootnoteDocumentWideProperties); set => SetProperty(ref _FootnoteDocumentWideProperties, value); }
-
+  public FootnoteDocumentWideProperties? FootnoteDocumentWideProperties
+  {
+    get => GetProperty(ref _FootnoteDocumentWideProperties);
+    set => SetProperty(ref _FootnoteDocumentWideProperties, value);
+  }
   private FootnoteDocumentWideProperties? _FootnoteDocumentWideProperties;
+
   /// <summary>
   /// Specifies that the document can be upgraded and is not limited to earlier word processing formats.
   /// </summary>
@@ -621,8 +796,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.ForceUpgrade), Order = 88)]
   public bool? ForceUpgrade { get => GetProperty(ref _ForceUpgrade); set => SetProperty(ref _ForceUpgrade, value); }
-
   private bool? _ForceUpgrade;
+
   /// <summary>
   /// Specifies that the document was last saved while placeholder text of all structured document tags was being edited.
   /// </summary>
@@ -633,8 +808,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.FormsDesign), Order = 23)]
   public bool? FormsDesign { get => GetProperty(ref _FormsDesign); set => SetProperty(ref _FormsDesign, value); }
-
   private bool? _FormsDesign;
+
   /// <summary>
   /// Specifies that the gutter is positioned at the top of the document's pages.
   /// </summary>
@@ -645,8 +820,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.GutterAtTop), Order = 18)]
   public bool? GutterAtTop { get => GetProperty(ref _GutterAtTop); set => SetProperty(ref _GutterAtTop, value); }
-
   private bool? _GutterAtTop;
+
   /// <summary>
   /// Specifies whether a visual cue should be displayed around grammatical errors.
   /// </summary>
@@ -656,9 +831,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Proofing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.HideGrammaticalErrors), Order = 20)]
-  public bool? HideGrammaticalErrors { get => GetProperty(ref _HideGrammaticalErrors); set => SetProperty(ref _HideGrammaticalErrors, value); }
-
+  public bool? HideGrammaticalErrors
+  {
+    get => GetProperty(ref _HideGrammaticalErrors);
+    set => SetProperty(ref _HideGrammaticalErrors, value);
+  }
   private bool? _HideGrammaticalErrors;
+
   /// <summary>
   /// Specifies whether a visual cue should be displayed around spelling errors.
   /// </summary>
@@ -668,9 +847,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Proofing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.HideSpellingErrors), Order = 19)]
-  public bool? HideSpellingErrors { get => GetProperty(ref _HideSpellingErrors); set => SetProperty(ref _HideSpellingErrors, value); }
-
+  public bool? HideSpellingErrors
+  {
+    get => GetProperty(ref _HideSpellingErrors);
+    set => SetProperty(ref _HideSpellingErrors, value);
+  }
   private bool? _HideSpellingErrors;
+
   /// <summary>
   /// Specifies the hyphenation zone used for automatic or manual hyphenation.
   /// </summary>
@@ -680,9 +863,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Hyphenation")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.HyphenationZone), Order = 41)]
-  public Twips? HyphenationZone { get => GetProperty(ref _HyphenationZone); set => SetProperty(ref _HyphenationZone, value); }
-
+  public Twips? HyphenationZone
+  {
+    get => GetProperty(ref _HyphenationZone);
+    set => SetProperty(ref _HyphenationZone, value);
+  }
   private Twips? _HyphenationZone;
+
   /// <summary>
   /// Specifies that only leaf custom XML elements are validated against schemas.
   /// </summary>
@@ -692,9 +879,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.IgnoreMixedContent), Order = 68)]
-  public bool? IgnoreMixedContent { get => GetProperty(ref _IgnoreMixedContent); set => SetProperty(ref _IgnoreMixedContent, value); }
-
+  public bool? IgnoreMixedContent
+  {
+    get => GetProperty(ref _IgnoreMixedContent);
+    set => SetProperty(ref _IgnoreMixedContent, value);
+  }
   private bool? _IgnoreMixedContent;
+
   /// <summary>
   /// Specifies that styles are updated to match the attached template when the document is opened.
   /// </summary>
@@ -705,8 +896,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.LinkStyles), Order = 25)]
   public bool? LinkStyles { get => GetProperty(ref _LinkStyles); set => SetProperty(ref _LinkStyles, value); }
-
   private bool? _LinkStyles;
+
   /// <summary>
   /// Specifies the character used as a list item separator in fields.
   /// </summary>
@@ -716,9 +907,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.ListSeparator), Order = 95)]
-  public string? ListSeparator { get => GetProperty(ref _ListSeparator); set => SetProperty(ref _ListSeparator, value); }
-
+  public string? ListSeparator
+  {
+    get => GetProperty(ref _ListSeparator);
+    set => SetProperty(ref _ListSeparator, value);
+  }
   private string? _ListSeparator;
+
   /// <summary>
   /// Specifies that left and right margins are swapped on every second page.
   /// </summary>
@@ -729,26 +924,34 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.MirrorMargins), Order = 14)]
   public bool? MirrorMargins { get => GetProperty(ref _MirrorMargins); set => SetProperty(ref _MirrorMargins, value); }
-
   private bool? _MirrorMargins;
+
   /// <summary>
   /// Specifies the set of characters restricted from ending a line for custom line breaking logic.
   /// </summary>
   [MultiCategory("Multilanguage")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.NoLineBreaksAfterKinsoku), Order = 63)]
-  public NoLineBreaksAfterKinsoku? NoLineBreaksAfterKinsoku { get => GetProperty(ref _NoLineBreaksAfterKinsoku); set => SetProperty(ref _NoLineBreaksAfterKinsoku, value); }
-
+  public NoLineBreaksAfterKinsoku? NoLineBreaksAfterKinsoku
+  {
+    get => GetProperty(ref _NoLineBreaksAfterKinsoku);
+    set => SetProperty(ref _NoLineBreaksAfterKinsoku, value);
+  }
   private NoLineBreaksAfterKinsoku? _NoLineBreaksAfterKinsoku;
+
   /// <summary>
   /// Specifies the set of characters restricted from beginning a new line for custom line breaking logic.
   /// </summary>
   [MultiCategory("Multilanguage")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.NoLineBreaksBeforeKinsoku), Order = 64)]
-  public NoLineBreaksBeforeKinsoku? NoLineBreaksBeforeKinsoku { get => GetProperty(ref _NoLineBreaksBeforeKinsoku); set => SetProperty(ref _NoLineBreaksBeforeKinsoku, value); }
-
+  public NoLineBreaksBeforeKinsoku? NoLineBreaksBeforeKinsoku
+  {
+    get => GetProperty(ref _NoLineBreaksBeforeKinsoku);
+    set => SetProperty(ref _NoLineBreaksBeforeKinsoku, value);
+  }
   private NoLineBreaksBeforeKinsoku? _NoLineBreaksBeforeKinsoku;
+
   /// <summary>
   /// Specifies that punctuation characters are not kerned when kerning is enabled.
   /// </summary>
@@ -758,9 +961,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.NoPunctuationKerning), Order = 59)]
-  public bool? NoPunctuationKerning { get => GetProperty(ref _NoPunctuationKerning); set => SetProperty(ref _NoPunctuationKerning, value); }
-
+  public bool? NoPunctuationKerning
+  {
+    get => GetProperty(ref _NoPunctuationKerning);
+    set => SetProperty(ref _NoPunctuationKerning, value);
+  }
   private bool? _NoPunctuationKerning;
+
   /// <summary>
   /// Specifies that only WordprocessingML form fields are printed, suppressing all other content.
   /// </summary>
@@ -770,9 +977,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Printing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.PrintFormsData), Order = 9)]
-  public bool? PrintFormsData { get => GetProperty(ref _PrintFormsData); set => SetProperty(ref _PrintFormsData, value); }
-
+  public bool? PrintFormsData
+  {
+    get => GetProperty(ref _PrintFormsData);
+    set => SetProperty(ref _PrintFormsData, value);
+  }
   private bool? _PrintFormsData;
+
   /// <summary>
   /// Specifies that fractional character widths are used when printing the document.
   /// </summary>
@@ -782,9 +993,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Printing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.PrintFractionalCharacterWidth), Order = 8)]
-  public bool? PrintFractionalCharacterWidth { get => GetProperty(ref _PrintFractionalCharacterWidth); set => SetProperty(ref _PrintFractionalCharacterWidth, value); }
-
+  public bool? PrintFractionalCharacterWidth
+  {
+    get => GetProperty(ref _PrintFractionalCharacterWidth);
+    set => SetProperty(ref _PrintFractionalCharacterWidth, value);
+  }
   private bool? _PrintFractionalCharacterWidth;
+
   /// <summary>
   /// Specifies that PostScript codes are included in foreground with printed data.
   /// </summary>
@@ -794,9 +1009,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Printing")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.PrintPostScriptOverText), Order = 7)]
-  public bool? PrintPostScriptOverText { get => GetProperty(ref _PrintPostScriptOverText); set => SetProperty(ref _PrintPostScriptOverText, value); }
-
+  public bool? PrintPostScriptOverText
+  {
+    get => GetProperty(ref _PrintPostScriptOverText);
+    set => SetProperty(ref _PrintPostScriptOverText, value);
+  }
   private bool? _PrintPostScriptOverText;
+
   /// <summary>
   /// Specifies whether two pages are printed on one sheet of paper.
   /// </summary>
@@ -807,8 +1026,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PrintTwoOnOne), Order = 61)]
   public bool? PrintTwoOnOne { get => GetProperty(ref _PrintTwoOnOne); set => SetProperty(ref _PrintTwoOnOne, value); }
-
   private bool? _PrintTwoOnOne;
+
   /// <summary>
   /// Specifies if grammar and spell-checking engines completed checking before the document was last saved.
   /// </summary>
@@ -819,17 +1038,21 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.ProofState), Order = 22)]
   public ProofState? ProofState { get => GetProperty(ref _ProofState); set => SetProperty(ref _ProofState, value); }
-
   private ProofState? _ProofState;
+
   /// <summary>
   /// Specifies the exact set of page and text sizing parameters for displaying the document, used for ink annotations.
   /// </summary>
   [MultiCategory("View")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.ReadModeInkLockDown), Order = 90)]
-  public DMWD.ReadModeInkLockDown? ReadModeInkLockDown { get => GetProperty(ref _ReadModeInkLockDown); set => SetProperty(ref _ReadModeInkLockDown, value); }
-
+  public DMWD.ReadModeInkLockDown? ReadModeInkLockDown
+  {
+    get => GetProperty(ref _ReadModeInkLockDown);
+    set => SetProperty(ref _ReadModeInkLockDown, value);
+  }
   private DMWD.ReadModeInkLockDown? _ReadModeInkLockDown;
+
   /// <summary>
   /// Specifies that date and time information is removed from all annotations when the document is saved.
   /// </summary>
@@ -839,9 +1062,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.RemoveDateAndTime), Order = 4)]
-  public bool? RemoveDateAndTime { get => GetProperty(ref _RemoveDateAndTime); set => SetProperty(ref _RemoveDateAndTime, value); }
-
+  public bool? RemoveDateAndTime
+  {
+    get => GetProperty(ref _RemoveDateAndTime);
+    set => SetProperty(ref _RemoveDateAndTime, value);
+  }
   private bool? _RemoveDateAndTime;
+
   /// <summary>
   /// Specifies that all personal information of document authors is removed upon saving.
   /// </summary>
@@ -851,9 +1078,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.RemovePersonalInformation), Order = 3)]
-  public bool? RemovePersonalInformation { get => GetProperty(ref _RemovePersonalInformation); set => SetProperty(ref _RemovePersonalInformation, value); }
-
+  public bool? RemovePersonalInformation
+  {
+    get => GetProperty(ref _RemovePersonalInformation);
+    set => SetProperty(ref _RemovePersonalInformation, value);
+  }
   private bool? _RemovePersonalInformation;
+
   /// <summary>
   /// Specifies which forms of annotations are visible when the document is displayed.
   /// </summary>
@@ -863,9 +1094,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("View")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.RevisionView), Order = 30)]
-  public RevisionView? RevisionView { get => GetProperty(ref _RevisionView); set => SetProperty(ref _RevisionView, value); }
-
+  public RevisionView? RevisionView
+  {
+    get => GetProperty(ref _RevisionView);
+    set => SetProperty(ref _RevisionView, value);
+  }
   private RevisionView? _RevisionView;
+
   /// <summary>
   /// Specifies that only WordprocessingML form fields are saved in a comma-delimited text format.
   /// </summary>
@@ -876,8 +1111,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.SaveFormsData), Order = 13)]
   public bool? SaveFormsData { get => GetProperty(ref _SaveFormsData); set => SetProperty(ref _SaveFormsData, value); }
-
   private bool? _SaveFormsData;
+
   /// <summary>
   /// Specifies that the document can be saved as a single XML file even when its contents are invalid based on XML schema validation.
   /// </summary>
@@ -887,9 +1122,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.SaveInvalidXml), Order = 67)]
-  public bool? SaveInvalidXml { get => GetProperty(ref _SaveInvalidXml); set => SetProperty(ref _SaveInvalidXml, value); }
-
+  public bool? SaveInvalidXml
+  {
+    get => GetProperty(ref _SaveInvalidXml);
+    set => SetProperty(ref _SaveInvalidXml, value);
+  }
   private bool? _SaveInvalidXml;
+
   /// <summary>
   /// Specifies if a document's thumbnail part should be generated for the first page when saved.
   /// </summary>
@@ -899,9 +1138,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.SavePreviewPicture), Order = 65)]
-  public bool? SavePreviewPicture { get => GetProperty(ref _SavePreviewPicture); set => SetProperty(ref _SavePreviewPicture, value); }
-
+  public bool? SavePreviewPicture
+  {
+    get => GetProperty(ref _SavePreviewPicture);
+    set => SetProperty(ref _SavePreviewPicture, value);
+  }
   private bool? _SavePreviewPicture;
+
   /// <summary>
   /// Specifies that fonts are subsetted when font embedding is enabled.
   /// </summary>
@@ -911,27 +1154,39 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.SaveSubsetFonts), Order = 12)]
-  public bool? SaveSubsetFonts { get => GetProperty(ref _SaveSubsetFonts); set => SetProperty(ref _SaveSubsetFonts, value); }
-
+  public bool? SaveSubsetFonts
+  {
+    get => GetProperty(ref _SaveSubsetFonts);
+    set => SetProperty(ref _SaveSubsetFonts, value);
+  }
   private bool? _SaveSubsetFonts;
+
   /// <summary>
   /// Specifies the location of a custom XSL transform to be used when saving as a single XML file.
   /// </summary>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.SaveThroughXslt), Order = 73)]
-  public SaveThroughXslt? SaveThroughXslt { get => GetProperty(ref _SaveThroughXslt); set => SetProperty(ref _SaveThroughXslt, value); }
-
+  public SaveThroughXslt? SaveThroughXslt
+  {
+    get => GetProperty(ref _SaveThroughXslt);
+    set => SetProperty(ref _SaveThroughXslt, value);
+  }
   private SaveThroughXslt? _SaveThroughXslt;
+
   /// <summary>
   /// Specifies that only custom XML markup is saved as an XML file.
   /// </summary>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.SaveXmlDataOnly), Order = 71)]
-  public bool? SaveXmlDataOnly { get => GetProperty(ref _SaveXmlDataOnly); set => SetProperty(ref _SaveXmlDataOnly, value); }
-
+  public bool? SaveXmlDataOnly
+  {
+    get => GetProperty(ref _SaveXmlDataOnly);
+    set => SetProperty(ref _SaveXmlDataOnly, value);
+  }
   private bool? _SaveXmlDataOnly;
+
   /// <summary>
   /// Specifies that an e-mail message header is displayed when the document is opened.
   /// </summary>
@@ -942,8 +1197,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.ShowEnvelope), Order = 43)]
   public bool? ShowEnvelope { get => GetProperty(ref _ShowEnvelope); set => SetProperty(ref _ShowEnvelope, value); }
-
   private bool? _ShowEnvelope;
+
   /// <summary>
   /// Specifies that a visual indicator is provided for the start and end locations of custom XML markup.
   /// </summary>
@@ -954,8 +1209,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.ShowXmlTags), Order = 74)]
   public bool? ShowXmlTags { get => GetProperty(ref _ShowXmlTags); set => SetProperty(ref _ShowXmlTags, value); }
-
   private bool? _ShowXmlTags;
+
   /// <summary>
   /// Specifies that the strict set of Multilanguage rules is applied to Japanese text in the document.
   /// </summary>
@@ -965,18 +1220,26 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Multilanguage")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.StrictFirstAndLastChars), Order = 62)]
-  public bool? StrictFirstAndLastChars { get => GetProperty(ref _StrictFirstAndLastChars); set => SetProperty(ref _StrictFirstAndLastChars, value); }
-
+  public bool? StrictFirstAndLastChars
+  {
+    get => GetProperty(ref _StrictFirstAndLastChars);
+    set => SetProperty(ref _StrictFirstAndLastChars, value);
+  }
   private bool? _StrictFirstAndLastChars;
+
   /// <summary>
   /// Specifies suggested filters to be applied to the list of document styles in the application UI.
   /// </summary>
   [MultiCategory("StylePane")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.StylePaneFormatFilter), Order = 26)]
-  public StylePaneFormatFilter? StylePaneFormatFilter { get => GetProperty(ref _StylePaneFormatFilter); set => SetProperty(ref _StylePaneFormatFilter, value); }
-
+  public StylePaneFormatFilter? StylePaneFormatFilter
+  {
+    get => GetProperty(ref _StylePaneFormatFilter);
+    set => SetProperty(ref _StylePaneFormatFilter, value);
+  }
   private StylePaneFormatFilter? _StylePaneFormatFilter;
+
   /// <summary>
   /// Specifies a sorting to be applied to the list of styles in the document UI.
   /// </summary>
@@ -986,9 +1249,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("StylePane")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.StylePaneSortMethods), Order = 27)]
-  public StylePaneSortMethods? StylePaneSortMethods { get => GetProperty(ref _StylePaneSortMethods); set => SetProperty(ref _StylePaneSortMethods, value); }
-
+  public StylePaneSortMethods? StylePaneSortMethods
+  {
+    get => GetProperty(ref _StylePaneSortMethods);
+    set => SetProperty(ref _StylePaneSortMethods, value);
+  }
   private StylePaneSortMethods? _StylePaneSortMethods;
+
   /// <summary>
   /// Specifies the size for automatic document summaries performed on the content of the document.
   /// </summary>
@@ -1003,18 +1270,26 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Automation")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.SummaryLength), Order = 44)]
-  public Percentage? SummaryLength { get => GetProperty(ref _SummaryLength); set => SetProperty(ref _SummaryLength, value); }
-
+  public Percentage? SummaryLength
+  {
+    get => GetProperty(ref _SummaryLength);
+    set => SetProperty(ref _SummaryLength, value);
+  }
   private Percentage? _SummaryLength;
+
   /// <summary>
   /// Specifies the language used to determine theme fonts in the document's Theme part.
   /// </summary>
   [MultiCategory("Theme")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.ThemeFontLanguages), Order = 84)]
-  public Languages? ThemeFontLanguages { get => GetProperty(ref _ThemeFontLanguages); set => SetProperty(ref _ThemeFontLanguages, value); }
-
+  public Languages? ThemeFontLanguages
+  {
+    get => GetProperty(ref _ThemeFontLanguages);
+    set => SetProperty(ref _ThemeFontLanguages, value);
+  }
   private Languages? _ThemeFontLanguages;
+
   /// <summary>
   /// Specifies that revisions are tracked in the document.
   /// </summary>
@@ -1024,9 +1299,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Tracking")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.TrackRevisions), Order = 31)]
-  public bool? TrackRevisions { get => GetProperty(ref _TrackRevisions); set => SetProperty(ref _TrackRevisions, value); }
-
+  public bool? TrackRevisions
+  {
+    get => GetProperty(ref _TrackRevisions);
+    set => SetProperty(ref _TrackRevisions, value);
+  }
   private bool? _TrackRevisions;
+
   /// <summary>
   /// Disables features incompatible with earlier word processing formats.
   /// </summary>
@@ -1036,9 +1315,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.UICompatibleWith97To2003), Order = 96)]
-  public bool? UICompatibleWith97To2003 { get => GetProperty(ref _UICompatibleWith97To2003); set => SetProperty(ref _UICompatibleWith97To2003, value); }
-
+  public bool? UICompatibleWith97To2003
+  {
+    get => GetProperty(ref _UICompatibleWith97To2003);
+    set => SetProperty(ref _UICompatibleWith97To2003, value);
+  }
   private bool? _UICompatibleWith97To2003;
+
   /// <summary>
   /// Specifies whether fields should automatically have their result recalculated when the document is opened.
   /// </summary>
@@ -1048,9 +1331,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Automation")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.UpdateFieldsOnOpen), Order = 76)]
-  public bool? UpdateFieldsOnOpen { get => GetProperty(ref _UpdateFieldsOnOpen); set => SetProperty(ref _UpdateFieldsOnOpen, value); }
-
+  public bool? UpdateFieldsOnOpen
+  {
+    get => GetProperty(ref _UpdateFieldsOnOpen);
+    set => SetProperty(ref _UpdateFieldsOnOpen, value);
+  }
   private bool? _UpdateFieldsOnOpen;
+
   /// <summary>
   /// Specifies that the document should be saved through the custom XSLT transform when saved as a single XML file.
   /// </summary>
@@ -1060,9 +1347,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Saving")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.UseXsltWhenSaving), Order = 72)]
-  public bool? UseXsltWhenSaving { get => GetProperty(ref _UseXsltWhenSaving); set => SetProperty(ref _UseXsltWhenSaving, value); }
-
+  public bool? UseXsltWhenSaving
+  {
+    get => GetProperty(ref _UseXsltWhenSaving);
+    set => SetProperty(ref _UseXsltWhenSaving, value);
+  }
   private bool? _UseXsltWhenSaving;
+
   /// <summary>
   /// Specifies the manner in which the document should be displayed when opened by an application.
   /// </summary>
@@ -1073,8 +1364,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.View), Order = 1)]
   public ViewType? View { get => GetProperty(ref _View); set => SetProperty(ref _View, value); }
-
   private ViewType? _View;
+
   /// <summary>
   /// Specifies the write protection settings applied to the document.
   /// </summary>
@@ -1084,9 +1375,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Protection")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.WriteProtection), Order = 0)]
-  public WriteProtection? WriteProtection { get => GetProperty(ref _WriteProtection); set => SetProperty(ref _WriteProtection, value); }
-
+  public WriteProtection? WriteProtection
+  {
+    get => GetProperty(ref _WriteProtection);
+    set => SetProperty(ref _WriteProtection, value);
+  }
   private WriteProtection? _WriteProtection;
+
   /// <summary>
   /// Specifies the magnification level to be applied when the document is displayed.
   /// </summary>
@@ -1097,8 +1392,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Zoom), Order = 2)]
   public Zoom? Zoom { get => GetProperty(ref _Zoom); set => SetProperty(ref _Zoom, value); }
-
   private Zoom? _Zoom;
+
   /// <summary>
   /// Specifies all mail merge information for the document.
   /// </summary>
@@ -1106,35 +1401,47 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.MailMerge), Order = 29)]
   public MailMerge? MailMerge { get => GetProperty(ref _MailMerge); set => SetProperty(ref _MailMerge, value); }
-
   private MailMerge? _MailMerge;
+
   /// <summary>
   /// Specifies the default parameters for VML objects inserted in the header and footer.
   /// </summary>
   [MultiCategory("VML")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.HeaderShapeDefaults), Order = 132)]
-  public DMWV.HeaderShapeDefaults? HeaderShapeDefaults { get => GetProperty(ref _HeaderShapeDefaults); set => SetProperty(ref _HeaderShapeDefaults, value); }
-
+  public DMWV.HeaderShapeDefaults? HeaderShapeDefaults
+  {
+    get => GetProperty(ref _HeaderShapeDefaults);
+    set => SetProperty(ref _HeaderShapeDefaults, value);
+  }
   private DMWV.HeaderShapeDefaults? _HeaderShapeDefaults;
+
   /// <summary>
   /// Specifies the document-level properties for all math in the document.
   /// </summary>
   [MultiCategory("Math")]
   [DataMember]
   [OpenXmlElement(typeof(DXM.MathProperties), Order = 82)]
-  public DMM.MathProperties? MathProperties { get => GetProperty(ref _MathProperties); set => SetProperty(ref _MathProperties, value); }
-
+  public DMM.MathProperties? MathProperties
+  {
+    get => GetProperty(ref _MathProperties);
+    set => SetProperty(ref _MathProperties, value);
+  }
   private DMM.MathProperties? _MathProperties;
+
   /// <summary>
   /// Specifies the set of XML namespaces associated with custom XML markup in the document.
   /// </summary>
   [MultiCategory("CustomXml")]
   [DataMember]
   [OpenXmlElement(typeof(DXCXSR.SchemaLibrary), Order = 92)]
-  public DMCX.SchemaLibrary? SchemaLibrary { get => GetProperty(ref _SchemaLibrary); set => SetProperty(ref _SchemaLibrary, value); }
-
+  public DMCX.SchemaLibrary? SchemaLibrary
+  {
+    get => GetProperty(ref _SchemaLibrary);
+    set => SetProperty(ref _SchemaLibrary, value);
+  }
   private DMCX.SchemaLibrary? _SchemaLibrary;
+
   /// <summary>
   /// Specifies that the user was resolving conflicting edits when the document was saved.
   /// </summary>
@@ -1145,8 +1452,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.ConflictMode), Order = 111)]
   public bool? ConflictMode { get => GetProperty(ref _ConflictMode); set => SetProperty(ref _ConflictMode, value); }
-
   private bool? _ConflictMode;
+
   /// <summary>
   /// Specifies the resolution in DPI at which images will be saved.
   /// </summary>
@@ -1156,9 +1463,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Images")]
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.DefaultImageDpi), Order = 112)]
-  public int? DefaultImageDpi { get => GetProperty(ref _DefaultImageDpi); set => SetProperty(ref _DefaultImageDpi, value); }
-
+  public int? DefaultImageDpi
+  {
+    get => GetProperty(ref _DefaultImageDpi);
+    set => SetProperty(ref _DefaultImageDpi, value);
+  }
   private int? _DefaultImageDpi;
+
   /// <summary>
   /// Specifies that cropped-out areas of images are not to be saved.
   /// </summary>
@@ -1168,9 +1479,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Images")]
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.DiscardImageEditingData), Order = 113)]
-  public bool? DiscardImageEditingData { get => GetProperty(ref _DiscardImageEditingData); set => SetProperty(ref _DiscardImageEditingData, value); }
-
+  public bool? DiscardImageEditingData
+  {
+    get => GetProperty(ref _DiscardImageEditingData);
+    set => SetProperty(ref _DiscardImageEditingData, value);
+  }
   private bool? _DiscardImageEditingData;
+
   /// <summary>
   /// Specifies an arbitrary identifier for the context of paragraph identifiers in the document.
   /// </summary>
@@ -1181,8 +1496,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.DocumentId), Order = 114)]
   public HexInt? DocumentId { get => GetProperty(ref _DocumentId); set => SetProperty(ref _DocumentId, value); }
-
   private HexInt? _DocumentId;
+
   /// <summary>
   /// Specifies how chart datapoint properties and data labels behave in all charts in the document.
   /// </summary>
@@ -1192,9 +1507,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Tracking")]
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.ChartTrackingRefBased), Order = 121)]
-  public bool? ChartTrackingRefBased { get => GetProperty(ref _ChartTrackingRefBased); set => SetProperty(ref _ChartTrackingRefBased, value); }
-
+  public bool? ChartTrackingRefBased
+  {
+    get => GetProperty(ref _ChartTrackingRefBased);
+    set => SetProperty(ref _ChartTrackingRefBased, value);
+  }
   private bool? _ChartTrackingRefBased;
+
   /// <summary>
   /// Specifies a unique identifier for a set of documents derived from a common source.
   /// </summary>
@@ -1204,9 +1523,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Identification")]
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.PersistentDocumentId), Order = 122)]
-  public Guid? PersistentDocumentId { get => GetProperty(ref _PersistentDocumentId); set => SetProperty(ref _PersistentDocumentId, value); }
-
+  public Guid? PersistentDocumentId
+  {
+    get => GetProperty(ref _PersistentDocumentId);
+    set => SetProperty(ref _PersistentDocumentId, value);
+  }
   private Guid? _PersistentDocumentId;
+
   /// <summary>
   /// Specifies the defaults used when creating new shapes, stored once per document.
   /// </summary>
@@ -1214,9 +1537,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [DataMember]
   [OpenXmlElement(typeof(DXW.ShapeDefaults), Order = 131)]
   [Obsolete]
-  public DMWD.ShapeDefaults? ShapeDefaults { get => GetProperty(ref _ShapeDefaults); set => SetProperty(ref _ShapeDefaults, value); }
-
+  public DMWD.ShapeDefaults? ShapeDefaults
+  {
+    get => GetProperty(ref _ShapeDefaults);
+    set => SetProperty(ref _ShapeDefaults, value);
+  }
   private DMWD.ShapeDefaults? _ShapeDefaults;
+
   /// <summary>
   /// Specifies a set of optional compatibility options for the document.
   /// </summary>
@@ -1226,9 +1553,13 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
   [MultiCategory("Conformance")]
   [DataMember]
   [OpenXmlElement(typeof(DXW.Compatibility), Order = 79)]
-  public CompatibilitySettings? Compatibility { get => GetProperty(ref _Compatibility); set => SetProperty(ref _Compatibility, value); }
-
+  public CompatibilitySettings? Compatibility
+  {
+    get => GetProperty(ref _Compatibility);
+    set => SetProperty(ref _Compatibility, value);
+  }
   private CompatibilitySettings? _Compatibility;
+
   /// <summary>
   /// Adds a compatibility setting to the document settings. If the compatibility settings element does not exist, it will be created.
   /// </summary>
@@ -1244,10 +1575,8 @@ public sealed partial class DocumentSettings : ModelElement<DXW.Settings>
       {
         updatableElement.AppendChild(openXmlCompatibility);
       }
-
       _Compatibility ??= new CompatibilitySettings(this, openXmlCompatibility);
     }
-
     _Compatibility.OtherSettings.Add(compatibilitySetting);
   }
 }

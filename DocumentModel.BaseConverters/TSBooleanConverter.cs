@@ -22,7 +22,7 @@ public static class TSBooleanConverter
     ConverterBase.RegisterConversionMethods(typeof(TSBooleanConverter), typeof(TSBoolean), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
-  #region TrueFalseOnlyValue conversion.
+  #region TrueFalseBlankValue conversion.
 
   /// <summary>
   /// Converts a <see cref="DX.TrueFalseBlankValue"/> into its <see cref="TSBoolean"/> counterpart, preserving the blank state.
@@ -31,7 +31,7 @@ public static class TSBooleanConverter
   /// <returns>The equivalent <see cref="TSBoolean"/> value.</returns>
   public static TSBoolean ConvertFromTrueFalseBlankValue(DX.TrueFalseBlankValue value)
   {
-    if (!value.HasValue) return TSBoolean.Undefined;
+    if (!value.HasValue || value=="") return TSBoolean.Undefined;
 
     return DX.TrueFalseBlankValue.ToBoolean(value) ? TSBoolean.True : TSBoolean.False;
   }
@@ -96,23 +96,23 @@ public static class TSBooleanConverter
   /// </summary>
   /// <param name="value">The tri-state source value.</param>
   /// <param name="targetType">The desired Open XML target type.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object suitable for the specified target type.</returns>
-  /// <exception cref="NotSupportedException">Thrown when no converter exists for <paramref name="targetType"/>.</exception>
-  public static object? ConvertTo(TSBoolean? value, Type targetType)
+  public static object? ConvertTo(TSBoolean? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a <see cref="TSBoolean"/> instance, if a supported conversion exists. 
   /// </summary>
   /// <param name="value">The value to convert to <see cref="TSBoolean"/>. Can be <see langword="null"/>.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A <see cref="TSBoolean"/> representation of the specified value, or <see langword="null"/> if <paramref
   /// name="value"/> is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="TSBoolean"/> is not supported.</exception>
-  public static TSBoolean? ConvertFrom(object? value)
+  public static TSBoolean? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (TSBoolean?)ConverterBase.ConvertFrom(value, typeof(TSBoolean), ConversionFromMap);
+    return (TSBoolean?)ConverterBase.ConvertFrom(value, typeof(TSBoolean), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

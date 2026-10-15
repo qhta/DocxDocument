@@ -1,3 +1,5 @@
+using DocumentFormat.OpenXml.Office2013.PowerPoint.Roaming;
+
 namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Defines the section properties for a section of the document.
@@ -34,25 +36,26 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// Collection of header references associated with the current instance.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.HeaderReference), Order = 1)]
-  public HeaderReferences? HeaderReferences
+  [OpenXmlElementCollection(typeof(DXW.HeaderFooterReferenceType), Order = 1)]
+  public HeaderFooterReferences? HeaderFooterReferences
   {
-    get => GetElementCollection<HeaderReferences, DXW.HeaderReference>(ref _HeaderReferences, GetBackstageObject()); 
-    set => SetProperty(ref _HeaderReferences, value);
+    get => GetElementCollection<HeaderFooterReferences, DXW.HeaderFooterReferenceType>(ref _HeaderFooterReferences, GetBackstageObject());
+    set => SetProperty(ref _HeaderFooterReferences, value);
   }
-  private HeaderReferences? _HeaderReferences;
 
-  /// <summary>
-  /// Collection of header references associated with the current instance.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.FooterReference), Order = 1)]
-  public FooterReferences? FooterReferences
-  {
-    get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageObject()); 
-    set => SetProperty(ref _FooterReferences, value);
-  }
-  private FooterReferences? _FooterReferences;
+  private HeaderFooterReferences? _HeaderFooterReferences;
+
+  ///// <summary>
+  ///// Collection of header references associated with the current instance.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElementCollection(typeof(DXW.FooterReference), Order = 1)]
+  //public FooterReferences? FooterReferences
+  //{
+  //  get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageObject()); 
+  //  set => SetProperty(ref _FooterReferences, value);
+  //}
+  //private FooterReferences? _FooterReferences;
 
   /// <summary>
   /// Change information for the section properties.

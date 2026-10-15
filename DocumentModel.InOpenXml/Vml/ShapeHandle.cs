@@ -74,12 +74,12 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Switch))]
-  public bool? Switch
+  public TSBoolean? Switch
   {
     get => GetProperty(ref _Switch);
     set => SetProperty(ref _Switch, value);
   }
-  private bool? _Switch;
+  private TSBoolean? _Switch;
 
   /// <summary>
   ///   Handle X Position Range

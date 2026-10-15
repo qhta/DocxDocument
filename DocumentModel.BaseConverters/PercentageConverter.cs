@@ -168,8 +168,9 @@ public static class PercentageConverter
   /// Converts an OpenXml OpenXmlLeafElement to Percentage.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Percentage value, or null if the element has no content.</returns>
-  private static Percentage? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
+  private static Percentage? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -184,7 +185,7 @@ public static class PercentageConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value);
+    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
     return (Percentage)convertedValue!;
   }
 
@@ -193,8 +194,9 @@ public static class PercentageConverter
   /// </summary>
   /// <param name="value">The Percentage value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Percentage? value, Type targetType)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Percentage? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value is null) return null;
 
@@ -208,7 +210,7 @@ public static class PercentageConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -218,27 +220,27 @@ public static class PercentageConverter
   #region Generic OpenXml conversion methods
 
   /// <summary>
-  /// Converts an Percentage value to the specified target type using standard type conversion.
+  /// Converts a Percentage value to the specified target type using standard type conversion.
   /// </summary>
   /// <param name="value">The Percentage value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  /// <exception cref="NotSupportedException">Raised when the target type is not supported.</exception>
-  public static object? ConvertTo(Percentage? value, Type targetType)
+  public static object? ConvertTo(Percentage? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap);
+    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="Percentage"/>. Can be <see langword="null"/>.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  /// <exception cref="NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="Percentage"/> is not supported.</exception>
-  public static Percentage? ConvertFrom(object? value)
+  public static Percentage? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Percentage?)ConverterBase.ConvertFrom(value, typeof(Percentage), ConversionFromMap);
+    return (Percentage?)ConverterBase.ConvertFrom(value, typeof(Percentage), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

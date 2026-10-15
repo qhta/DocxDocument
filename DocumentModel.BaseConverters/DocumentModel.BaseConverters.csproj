@@ -17,6 +17,8 @@
     <Compile Remove="ElementCollectionConverter%28T%29.cs" />
     <Compile Remove="IdPartPairConverter.cs" />
     <Compile Remove="Int64ValueConverter.cs" />
+    <Compile Remove="Interfaces\IDirectAccessElement.cs" />
+    <Compile Remove="Interfaces\ILazyLoadable.cs" />
     <Compile Remove="ModelElementConverter.cs" />
     <Compile Remove="ModelObjectComparer.cs" />
     <Compile Remove="NumericValueConverter.cs" />

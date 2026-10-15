@@ -34,7 +34,6 @@
 [OpenXmlType(typeof(DXW.SdtBlock))]
 [DataContract]
 [XmlRoot("SdtBlock", Namespace = "DocumentModel.Wordprocessing")]
-[DirectAccess]
 [ChildOf(typeof(AbstractBody<>))]
 [ChildOf(typeof(Comment))]
 [ChildOf(typeof(CustomXmlBlock))]

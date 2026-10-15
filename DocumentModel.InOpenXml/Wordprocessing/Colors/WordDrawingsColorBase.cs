@@ -66,7 +66,8 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
-  public DMD.ColorTransformations ColorTransformations => _ColorTransformations ??= new DMD.ColorTransformations(this, GetBackstageObject());
+  public DMD.ColorTransformations ColorTransformations => 
+    _ColorTransformations ??= new DMD.ColorTransformations(this, GetBackstageObject());
 
   /// <summary>
   /// ColorTransformations as serialized, but ignored if null or empty.

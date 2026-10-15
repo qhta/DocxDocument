@@ -28,6 +28,18 @@ public class ExtensionList<ModelExtensionType, ExtensionListType, OpenXmlExtensi
   where ExtensionListType: DX.OpenXmlCompositeElement, new()
   where OpenXmlExtensionType : DX.OpenXmlCompositeElement, new()
 {
+  /// <summary>
+  /// Initializes a new instance of the <see cref="ExtensionList{ModelExtensionType, ExtensionListType, OpenXmlExtensionType}"/> class.
+  /// </summary>
+  public ExtensionList(): base() { }
+
+  /// <summary>
+  /// Initializes a new instance of the <see cref="ExtensionList{ModelExtensionType, ExtensionListType, OpenXmlExtensionType}"/> class with the specified OpenXml collection.
+  /// </summary>
+  /// <param name="parent">The parent ModelElement that owns this collection. Cannot be null.</param>
+  /// <param name="openXmlCollection">The Open XML composite element that represents the collection. Cannot be null.</param>
+  public ExtensionList(ModelElement parent, ExtensionListType openXmlCollection): base(parent, openXmlCollection) { }
+
   bool IElementCollection<IExtension>.TryAdd(IExtension item)
     => base.TryAdd((ModelExtensionType)item);
 

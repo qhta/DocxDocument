@@ -408,16 +408,16 @@ public partial class Curve : VmlElementWithProperties<DXV.Curve>, IEmbeddedObjec
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Curve.OleIcon))]
-  public bool? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
-  private bool? _OleIcon;
+  public TSBoolean? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
+  private TSBoolean? _OleIcon;
 
   /// <summary>
   ///   Indicates whether the curve contains an embedded OLE object.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Curve.Ole))]
-  public bool? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
-  private bool? _Ole;
+  public TSBoolean? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
+  private TSBoolean? _Ole;
 
   /// <summary>
   ///   Indicates whether the curve prefers relative resizing.

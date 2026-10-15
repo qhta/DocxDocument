@@ -2,8 +2,16 @@ namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a reference to a section header or footer in a WordprocessingML document.
 /// </summary>
-public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IChildItem<Paragraph>, ISectionPropertiesContent where T : DX.OpenXmlElement
+[KnownType(typeof(HeaderReference))]
+[KnownType(typeof(FooterReference))]
+[OpenXmlType(typeof(DXW.HeaderFooterReferenceType))]
+public abstract partial class HeaderFooterReference : ModelElement, IChildItem<Paragraph>, ISectionPropertiesContent
 {
+  /// <summary>
+  ///  Gets the specific OpenXml element type associated with this fill formatting instance, enabling type-safe operations and interactions with the underlying OpenXml structure.
+  /// </summary>
+  protected abstract Type OpenXmlElementType { get; }
+
   /// <summary>
   /// Specifies which header or footer (even, default, first) is referred to by this reference.
   /// </summary>

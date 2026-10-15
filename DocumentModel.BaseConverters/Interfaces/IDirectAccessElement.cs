@@ -10,7 +10,7 @@ public interface IDirectAccessElement
   /// <summary>
   /// Gets a value indicating whether the element has direct access to its underlying OpenXml representation.
   /// </summary>
-  public bool HasDirectAccess { get; }
+  public bool HasDirectAccess { [DebuggerStepThrough] get; }
 
   /// <summary>
   /// Gets a backstage object that can be used for updating the state of the implementing object.

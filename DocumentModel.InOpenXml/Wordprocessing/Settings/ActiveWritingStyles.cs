@@ -24,11 +24,4 @@ public class ActiveWritingStyles : ModelElementCollection<ActiveWritingStyle, DX
   {
   }
 
-  /// <summary>
-  /// Initializes the collection with the specified styles.
-  /// </summary>
-  /// <param name = "styles">Initial collection of active writing styles.</param>
-  public ActiveWritingStyles(IEnumerable<ActiveWritingStyle> styles) : base(styles)
-  {
-  }
 }

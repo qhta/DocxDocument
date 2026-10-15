@@ -1,13 +1,14 @@
 using DocumentModel;
 
+using Microsoft.Office.Interop.Word;
+
 namespace DocumentModel;
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, providing synchronization between the document model and OpenXml representation.
 ///   Supports initialization from an existing collection and advanced collection management for WordprocessingML or other OpenXml-based elements.
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
-[LazyLoad]
-public abstract partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>, IDirectAccessElement, ILazyLoadable
+public abstract partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>
 
   where ItemType : ModelElement
 {
@@ -15,18 +16,8 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElementCollection{ItemType}"/> class.
   /// </summary>
-  protected ModelElementCollection()
+  protected ModelElementCollection(): base()
   {
-  }
-
-  /// <summary>
-  /// Initializes a new instance of the ModelElementCollection class using the specified OpenXmlCompositeElement as the
-  /// underlying XML element.
-  /// </summary>
-  /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the XML content for the collection. Cannot be null.</param>
-  protected ModelElementCollection(DX.OpenXmlCompositeElement openXmlElement) : base()
-  {
-    SetDataSource(openXmlElement);
   }
 
   /// <summary>
@@ -37,35 +28,15 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   /// <param name="openXmlElement">The OpenXmlCompositeElement that serves as the data source for the collection. Can be null.</param>
   protected ModelElementCollection(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
-    SetDataSource(openXmlElement);
-    var instanceType = this.GetType();
-    IsLazyLoadEnabled = ModelTypeMapping.IsLazyLoad(instanceType);
-    HasDirectAccess = ModelTypeMapping.HasDirectAccess(instanceType);
+    SetBackstageObject(openXmlElement);
   }
-
-  /// <summary>
-  /// Specifies whether the collection has direct access to its underlying OpenXmlCompositeElement, indicating that it can manipulate the XML content directly without lazy loading. This property is set to true when the collection is initialized with an OpenXmlCompositeElement and false otherwise.
-  /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  public bool HasDirectAccess { get; private set; }
-
-  /// <summary>
-  /// Changes the value of the HasDirectAccess property,
-  /// allowing external code to enable or disable direct access to the underlying OpenXmlCompositeElement.
-  /// This method should be used with caution, as enabling direct access may bypass lazy loading and other collection management features.
-  /// </summary>
-  /// <param name="value"></param>
-  public void SetHasDirectAccess(bool value) => HasDirectAccess = value;
 
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElementCollection{ItemType}"/> class that contains elements copied from the specified collection.
   /// </summary>
   /// <param name = "items">The collection of items to copy into the new collection. Cannot be null.</param>
-  protected ModelElementCollection(IEnumerable<ItemType> items) : this()
+  protected ModelElementCollection(IEnumerable<ItemType> items) : base(items)
   {
-    SetDataSource(items);
-    IsLazyLoadEnabled = true;
   }
 
   /// <summary>
@@ -164,11 +135,34 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   /// </summary>
   protected virtual IEnumerable<DX.OpenXmlElement> GetSourceElements()
   {
-    if (SourceCollection is null)
-      throw new ApplicationException("Can't enumerate source elements because the source collection is null.");
-    foreach (var element in SourceCollection)
+
+    bool done = false;
+    var sourceCollection = SourceCollection;
+    if (sourceCollection != null)
     {
-      yield return element;
+        foreach (var element in sourceCollection)
+        {
+          done = true;
+          yield return element;
+        }
+    }
+    if (!done)
+    {
+      foreach (var item in Items)
+      {
+        if (item.BackstageObject is DX.OpenXmlElement result)
+          yield return result;
+
+        var openXmlElementType = ModelTypeMapping.GetOpenXmlTypeForModelType(item.GetType());
+        if (openXmlElementType!=null)
+        {
+          if (OpenXmlModelConverter.ConvertTo(item, openXmlElementType) is DX.OpenXmlElement element)
+          {
+            item.SetBackstageObject(element);
+            yield return element;
+          }
+        }
+      }
     }
   }
 
@@ -187,7 +181,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
       var modelItemType = GetTargetModelItemType(openXmlItem);
       if (modelItemType == null)
         continue;
-      var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
+      var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
       if (modelItem is not ItemType item)
         throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {typeof(ItemType).Name}");
       item.SetParent(this);
@@ -238,50 +232,29 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   }
 
   /// <summary>
-  /// Enables or disables lazy loading for the collection. 
-  /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [NotMapped]
-  public bool IsLazyLoadEnabled { [DebuggerStepThrough] get; set; }
-
-  /// <summary>
-  /// Data source for lazy loading or direct access. 
-  /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [NotMapped]
-  public object? DataSource { [DebuggerStepThrough] get => _DataSource;
-    set => SetDataSource(value);
-  }
-  private object? _DataSource;
-
-  /// <summary>
-  /// Sets the data source for lazy loading. 
-  /// </summary>
-  /// <param name="dataSource">The data source to be set for lazy loading or direct access.</param>
-  public void SetDataSource(object? dataSource) => _DataSource = dataSource;
-
-  /// <summary>
   /// Source collection for lazy loading.
-  /// If the DataSource is an OpenXmlCompositeElement, this property returns its child elements;
-  /// otherwise, it returns DataSource as IEnumerable&lt;DX.OpenXmlElement&gt;.
-  /// Setting this property updates the DataSource.
+  /// If the <see cref="BackstageObject"/> is an OpenXmlCompositeElement, this property returns its child elements;
+  /// otherwise, it returns BackstageObject as IEnumerable&lt;DX.OpenXmlElement&gt;.
+  /// Setting this property updates the BackstageObject.
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
   public virtual IEnumerable<DX.OpenXmlElement>? SourceCollection
   {
-    get => DataSource is DX.OpenXmlCompositeElement openXmlElement ? openXmlElement.Elements() :
-      DataSource as IEnumerable<DX.OpenXmlElement>;
-    set => SetDataSource(value);
+    get
+    {
+      return _SourceCollection ??= (BackstageObject as DX.OpenXmlCompositeElement)?.Elements()
+        ?? BackstageObject as IEnumerable<DX.OpenXmlElement>;
+    }
+    set => _SourceCollection = value;
   }
+  private IEnumerable<DX.OpenXmlElement>? _SourceCollection;
 
   /// <summary>
   /// If LazyLoad is enabled, this method loads the related data from the data source and disables lazy loading.
   /// </summary>
-  public virtual bool TryLazyLoad()
+  public override bool TryLazyLoad()
   {
     return TryLazyLoad(int.MaxValue);
   }
@@ -319,7 +292,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         if (modelItemType == null)
           throw new ApplicationException($"Model item type unknown when converting from {openXmlItem}");
         //Debug.WriteLine($"TryLazyLoad {openXmlItem.LocalName}, {modelItemType}, {justLoading}");
-        var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
+        var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
         if (modelItem is ItemType item)
         {
           Add(item);
@@ -342,7 +315,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement to get the target model item type for.</param>
   /// <returns>The target model item type.  </returns>
-  public virtual Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
+  public override Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
 
   /// <summary>
   /// Checks if the specified OpenXmlElement should be accepted as a valid source item for this collection.

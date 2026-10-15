@@ -31,10 +31,11 @@ public partial class ContentProperties
   /// <summary>
   /// Converts an Open XML HeadingPairs element to its corresponding domain model representation.
   /// </summary>
-  /// <param name = "openXmlElement"></param>
-  /// <param name = "modelType"></param>
+  /// <param name = "openXmlElement">The OpenXmlElement to convert</param>
+  /// <param name = "modelType">The model type to convert to</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns></returns>
-  private static object? ConvertHeadingPairsFromOpenXml(object? openXmlElement, Type modelType)
+  private static object? ConvertHeadingPairsFromOpenXml(object? openXmlElement, Type modelType, string? openXmlDefaultValue)
   {
     if (openXmlElement is DXEP.HeadingPairs headingPairs)
     {
@@ -83,8 +84,9 @@ public partial class ContentProperties
   /// <param name = "modelObject">The model object to convert. Must be an instance of DocumentModel.HeadingPairs to perform the conversion;
   /// otherwise, the method returns null.</param>
   /// <param name = "openXmlType">The target Open XML type. Conversion is performed only if this is typeof(DXEP.HeadingPairs).</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An Open XML HeadingPairs object if the conversion is successful; otherwise, null.</returns>
-  private static object? ConvertHeadingPairsToOpenXml(object? modelObject, Type openXmlType)
+  private static object? ConvertHeadingPairsToOpenXml(object? modelObject, Type openXmlType, string? openXmlDefaultValue)
   {
     if (modelObject is DMDPR.HeadingPairs headingPairs)
     {
@@ -128,9 +130,10 @@ public partial class ContentProperties
   /// <param name = "openXmlElement">The OpenXml element to convert. If not a TitlesOfParts element, the method returns null.</param>
   /// <param name = "modelType">The target model type for conversion. This parameter is reserved for future extensibility and does not affect the
   /// current conversion logic.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A list of strings representing the titles contained in the OpenXml TitlesOfParts element; or null if the input is
   /// not a valid TitlesOfParts element or contains no titles.</returns>
-  private static object? ConvertTitlesOfPartsFromOpenXml(object? openXmlElement, Type modelType)
+  private static object? ConvertTitlesOfPartsFromOpenXml(object? openXmlElement, Type modelType, string? openXmlDefaultValue)
   {
     if (openXmlElement is DXEP.TitlesOfParts titlesOfParts)
     {
@@ -160,8 +163,9 @@ public partial class ContentProperties
   /// openXmlType does not match DXEP.TitlesOfParts.</remarks>
   /// <param name = "modelObject">The model object to convert. Must be a DocumentModel.StringList representing the titles of parts, or null.</param>
   /// <param name = "openXmlType">The target OpenXml type. Conversion is performed only if this is typeof(DXEP.TitlesOfParts).</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An instance of DXEP.TitlesOfParts if conversion is successful; otherwise, null.</returns>
-  private static object? ConvertTitlesOfPartsToOpenXml(object? modelObject, Type openXmlType)
+  private static object? ConvertTitlesOfPartsToOpenXml(object? modelObject, Type openXmlType, string? openXmlDefaultValue)
   {
     if (modelObject is DMDPR.TitlesOfParts titlesOfParts)
     {
@@ -179,8 +183,9 @@ public partial class ContentProperties
   /// </summary>
   /// <param name = "openXmlElement">The Open XML element to convert. This should be an instance of a HyperlinkList or null.</param>
   /// <param name = "modelType">The target model type to which the Open XML element should be converted.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An object representing the converted HyperlinkList, or null if the input is not a valid HyperlinkList element.</returns>
-  private static object? ConvertHyperlinkListFromOpenXml(object? openXmlElement, Type modelType)
+  private static object? ConvertHyperlinkListFromOpenXml(object? openXmlElement, Type modelType, string? openXmlDefaultValue)
   {
     if (openXmlElement is DXEP.HyperlinkList hyperlinkList)
     {
@@ -262,8 +267,9 @@ public partial class ContentProperties
   /// <param name = "modelObject">The model object to convert. Expected to be a DocumentModel.HyperlinkList instance if conversion is desired. Can
   /// be null.</param>
   /// <param name = "openXmlType">The target Open XML type. Conversion is performed only if this is typeof(DXEP.HyperlinkList).</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An instance of DXEP.HyperlinkList if the conversion is successful; otherwise, null.</returns>
-  private static object? ConvertHyperlinkListToOpenXml(object? modelObject, Type openXmlType)
+  private static object? ConvertHyperlinkListToOpenXml(object? modelObject, Type openXmlType, string? openXmlDefaultValue)
   {
     if (modelObject is DMDPR.HyperlinkList hyperlinkList)
     {
@@ -312,9 +318,10 @@ public partial class ContentProperties
   /// <param name = "openXmlElement">The Open XML element to convert. Expected to be a digital signature element or null.</param>
   /// <param name = "modelType">The target model type for the conversion. This parameter is reserved for future extensibility and is not currently
   /// used.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A byte array containing the digital signature data if the input is a valid digital signature element with a value;
   /// otherwise, null.</returns>
-  private static object? ConvertDigitalSignatureFromOpenXml(object? openXmlElement, Type modelType)
+  private static object? ConvertDigitalSignatureFromOpenXml(object? openXmlElement, Type modelType, string? openXmlDefaultValue)
   {
     if (openXmlElement is DXEP.DigitalSignature digitalSignature)
     {
@@ -339,9 +346,10 @@ public partial class ContentProperties
   /// </summary>
   /// <param name = "modelObject">The model object to convert. Must be a byte array representing the digital signature, or null.</param>
   /// <param name = "openXmlType">The target Open XML type for conversion. Must be typeof(DigitalSignature) to perform the conversion.</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An instance of DigitalSignature if the model object is a byte array and the target type is DigitalSignature;
   /// otherwise, null.</returns>
-  private static object? ConvertDigitalSignatureToOpenXml(object? modelObject, Type openXmlType)
+  private static object? ConvertDigitalSignatureToOpenXml(object? modelObject, Type openXmlType, string? openXmlDefaultValue)
   {
     if (modelObject is HexBinary digitalSignature)
     {

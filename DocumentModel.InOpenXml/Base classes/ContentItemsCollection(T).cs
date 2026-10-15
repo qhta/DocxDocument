@@ -4,7 +4,6 @@ namespace DocumentModel;
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
-[LazyLoad]
 public abstract partial class ContentItemsCollection<ItemType> : ContentItemsCollection, IEnumerable<ItemType>
   where ItemType : ModelElement
 {
@@ -12,10 +11,7 @@ public abstract partial class ContentItemsCollection<ItemType> : ContentItemsCol
   /// <summary>
   /// Default constructor needed for XML serialization. Initializes a new instance of the StoryItemsCollection class.
   /// </summary>
-  protected ContentItemsCollection()
-  {
-    IsLazyLoadEnabled = true;
-  }
+  protected ContentItemsCollection(): base() { }
 
   /// <summary>
   /// Initializes a new instance of the ContentItemsCollection class with the specified parent model element and Open

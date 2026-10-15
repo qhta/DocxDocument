@@ -18,8 +18,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// </summary>
   protected OpenXmlCollectionType? SourceOpenXmlCompositeElement
   {
-    get => DataSource as OpenXmlCollectionType;
-    set => SetDataSource(value);
+    get => BackstageObject as OpenXmlCollectionType;
+    //set => SetBackstageObject(value);
   }
 
   /// <summary>
@@ -39,11 +39,11 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// </remarks>
 
   // ReSharper disable once PublicConstructorInAbstractClass
-  public ModelElementCollection()
+  protected ModelElementCollection(): base()
   {
     InitCollectionChangedEventHandler();
   }
-
+  
   /// <summary>
   /// Initializes a new instance of the <see cref = "ModelElementCollection{ItemType, OpenXmlCollectionType}"/> class with the specified parent element.
   /// </summary>
@@ -52,11 +52,17 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   protected ModelElementCollection
     (ModelElement parent, DX.OpenXmlElement? openXmlCollection = null): base(parent, openXmlCollection)
   {
-    SourceOpenXmlCompositeElement = openXmlCollection as OpenXmlCollectionType;
     if (SourceOpenXmlCompositeElement != null && !IsLazyLoadEnabled && !HasDirectAccess)
       LoadDataOnInit(SourceOpenXmlCompositeElement);
     InitCollectionChangedEventHandler();
   }
+
+  /// 
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "ModelElementCollection{ItemType, OpenXmlCollectionType}"/> class with the specified collection of items.
+  /// </summary>
+  /// <param name="items">The collection of items to initialize the collection with.</param>
+  protected ModelElementCollection(IEnumerable<ItemType> items) : base(items) { }
 
   /// <summary>
   /// Initializes collection changed event handler to update data on change.
@@ -153,7 +159,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// </summary>
   public override OpenXmlCollectionType? GetBackstageObject([CallerMemberName] string context = "")
   {
-    var openXmlElement = base.GetBackstageObject(context) as OpenXmlCollectionType;
+    var openXmlElement = base.GetBackstageObject(context);
     if (openXmlElement == null)
     {
       var modelItemType = this.GetType();
@@ -166,7 +172,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
       openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlCollectionType;
       base.SetBackstageObject(openXmlElement);
     }
-    return openXmlElement;
+    return (OpenXmlCollectionType?)openXmlElement;
   }
 
 

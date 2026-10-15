@@ -401,16 +401,16 @@ public partial class ImageFile : VmlElementWithProperties<DXV.ImageFile>, IEmbed
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.OleIcon))]
-  public bool? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
-  private bool? _OleIcon;
+  public TSBoolean? OleIcon { get => GetProperty(ref _OleIcon); set => SetProperty(ref _OleIcon, value); }
+  private TSBoolean? _OleIcon;
 
   /// <summary>
   ///   Indicates whether the image file contains an embedded OLE object.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Ole))]
-  public bool? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
-  private bool? _Ole;
+  public TSBoolean? Ole { get => GetProperty(ref _Ole); set => SetProperty(ref _Ole, value); }
+  private TSBoolean? _Ole;
 
   /// <summary>
   ///   Indicates whether the image file prefers relative resizing.

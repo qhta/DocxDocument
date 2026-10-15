@@ -20,7 +20,6 @@ namespace DocumentModel.Math;
 /// </remarks>
 [OpenXmlType(typeof(DXM.ControlProperties))]
 [DataContract]
-[DirectAccess]
 [XmlRoot("ControlProperties", Namespace = "DocumentModel.Math")]
 [ChildOf(typeof(AccentProperties))]
 [ChildOf(typeof(BarProperties))]

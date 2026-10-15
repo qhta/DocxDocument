@@ -53,7 +53,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   [OpenXmlUpdateData(nameof(UpdateForegroundColor))]
   public DMW.WordColor? ForegroundColor
   {
-    get => _ForegroundColor;
+    get => _ForegroundColor ??= LoadForegroundColor(GetBackstageObject()!);
     set => SetProperty(ref _ForegroundColor, value);
   }
   private DMW.WordColor? _ForegroundColor;
@@ -66,7 +66,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   [OpenXmlUpdateData(nameof(UpdateBackgroundColor))]
   public DMW.WordColor? BackgroundColor
   {
-    get => _BackgroundColor;
+    get => _BackgroundColor ?? LoadBackgroundColor(GetBackstageObject()!);
     set => SetProperty(ref _BackgroundColor, value);
   }
   private DMW.WordColor? _BackgroundColor;
@@ -79,9 +79,9 @@ public partial class Shading: ModelElement<DXW.Shading>
   /// color representation, ensuring that theme-related adjustments are applied as defined in the source
   /// document.</remarks>
   /// <param name = "shading">The OpenXML shading element containing color, theme color, tint, and shade information to be loaded.</param>
-  public void LoadForegroundColor(DXW.Shading shading)
+  public DMW.WordColor? LoadForegroundColor(DXW.Shading shading)
   {
-    this.ForegroundColor =
+    return 
       DMW.WordColor.FromOpenXml(shading.Color, shading.ThemeColor, shading.ThemeTint, shading.ThemeShade);
   }
 
@@ -116,9 +116,9 @@ public partial class Shading: ModelElement<DXW.Shading>
   /// color representation, ensuring that theme-related adjustments are applied as defined in the source
   /// document.</remarks>
   /// <param name = "shading">The OpenXML shading element containing color, theme color, tint, and shade information to be loaded.</param>
-  public void LoadBackgroundColor(DXW.Shading shading)
+  public DMW.WordColor? LoadBackgroundColor(DXW.Shading shading)
   {
-    this.BackgroundColor =
+    return 
       DMW.WordColor.FromOpenXml(shading.Fill, shading.ThemeFill, shading.ThemeFillTint, shading.ThemeFillShade);
   }
 

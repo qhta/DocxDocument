@@ -11,6 +11,7 @@ public abstract class MathElementProperties<OpenXmlType> : ModelElement<OpenXmlT
   ///   Specifies formatting of element argument.
   /// </summary>
   [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

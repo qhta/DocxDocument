@@ -8,8 +8,7 @@ namespace DocumentModel;
 ///   Supports loading, updating, and detaching data from WordprocessingML or other OpenXml-based elements.
 /// </summary>
 /// <typeparam name = "OpenXmlElementType">Specifies the type of the underlying OpenXml element being wrapped and synchronized.</typeparam>
-public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
-  IUpdatableElement, IDirectAccessElement
+public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   where OpenXmlElementType: class
   //where OpenXmlElementTypes : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
 {
@@ -46,7 +45,8 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   /// <param name="openXmlElement">The OpenXmlElement that provides the underlying Open XML data for this model element. Must not be null.</param>
   protected ModelElement(ModelElement parent, OpenXmlElementType? openXmlElement) : base(parent)
   {
-    SetBackstageObject((OpenXmlElementType?)openXmlElement);
+    if (openXmlElement!=null)
+      SetBackstageObject((OpenXmlElementType?)openXmlElement);
   }
 
   /// <summary>
@@ -58,14 +58,13 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
     SetBackstageObject((OpenXmlElementType)openXmlElement);
   }
 
-
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
   /// </summary>
   /// <param name="openXmlElement">The OpenXml element for which to get the corresponding model item type.</param>
   /// <returns>The target model item type corresponding to the specified OpenXml element.</returns>
   /// <exception cref="NotSupportedException"></exception>
-  public virtual Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement)
+  public override Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement)
   {
     var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
     Debug.Assert(modelItemType != null, "modelItemType should not be null");
@@ -142,14 +141,6 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   }
 
   /// <summary>
-  /// Checks if the current model element has direct access to its underlying OpenXmlElement, based on the presence of the DirectAccessAttribute and the non-null state of the _openXmlElement field.
-  /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [NotMapped]
-  public bool HasDirectAccess => true;//ModelTypeMapping.HasDirectAccess(this.GetType());
-
-  /// <summary>
   /// Gets the next ModelElement in the collection or sequence, based on the current element's position within its parent collection or OpenXml structure. Returns null if there is no next element.
   /// </summary>
   public override ModelElement? GetNext()
@@ -170,15 +161,15 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
       }
     }
 
-    if (Parent is IDirectAccessElement directAccessElement && directAccessElement.HasDirectAccess)
+    if (Parent is ModelElement parentElement && parentElement.HasDirectAccess)
     {
-      var backstageObject = directAccessElement.GetBackstageObject();
+      var backstageObject = parentElement.GetBackstageObject();
       if (backstageObject is DX.OpenXmlCompositeElement compositeElement)
       {
         var nextElement = compositeElement.NextElement();
         if (nextElement != null)
         {
-          var modelItemType = directAccessElement.GetTargetModelItemType(nextElement);
+          var modelItemType = parentElement.GetTargetModelItemType(nextElement);
           Debug.Assert(modelItemType != null, "modelItemType should not be null");
           return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, modelItemType);
         }

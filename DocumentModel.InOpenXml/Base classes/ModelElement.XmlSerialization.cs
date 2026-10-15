@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using DocumentFormat.OpenXml.Spreadsheet;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Provides XML serialization support for the <see cref="DocumentProperty"/> class.
@@ -136,7 +138,7 @@ public partial class ModelElement : IXmlSerializableObject
         }
         else
         {
-          var value = /*property.GetValue(this) ?? */Activator.CreateInstance(propertyType);
+          var value = Activator.CreateInstance(propertyType);
           if (value is IXmlSerializable xmlSerializable)
           {
             xmlSerializable.ReadXml(reader);
@@ -180,36 +182,18 @@ public partial class ModelElement : IXmlSerializableObject
         throw new ApplicationException(
           $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
 
-      if (elementType.Name == "TablePropertyExceptions")
-        Debug.Assert(true);
       if (!AcceptsXmlItem(elementType))
       {
         reader.Skip();
         continue;
       }
       var item = Activator.CreateInstance(elementType)!;
-      if (item is DMD.BlipExtensionList)
-        Debug.Assert(true);
-      if (item is DMD.Grayscale)
-        Debug.Assert(true);
-      var thisOpenXmlElement = this.GetBackstageObject("ReadItems") as DX.OpenXmlCompositeElement;
-      //if (item is ModelElement modelItem)
-      //{
-      //  var itemOpenXmlElement = modelItem.GetBackstageObject("ReadItems") as DX.OpenXmlElement;
-      //  if (thisOpenXmlElement is not null && itemOpenXmlElement is not null)
-      //  {
-      //    thisOpenXmlElement.Append(itemOpenXmlElement);
-      //  }
-      //}
-
       if (item is IXmlSerializable xmlSerializable)
       {
         xmlSerializable.ReadXml(reader);
         var contentPropertyInfo = this.GetType().GetContentPropertyInfo();
         if (contentPropertyInfo != null && contentPropertyInfo.PropertyType.IsEnumerable())
         {
-          if (item is DMD.LuminanceModulation)
-            Debug.Assert(true);
           var contentPropertyInstance = contentPropertyInfo.GetValue(this);
           if (contentPropertyInstance is IList list)
               list.Add(item);
@@ -324,8 +308,6 @@ public partial class ModelElement : IXmlSerializableObject
         var value = property.GetValue(this);
         if (value != null)
         {
-          if (property.Name == "VerticalMerge")
-            Debug.Assert(true);
           var valueType = value.GetType();
 
           TypeToStringConverter.RegisterType(valueType);

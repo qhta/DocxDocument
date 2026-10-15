@@ -26,9 +26,12 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDP.NonVisualPictureProperties), Order = 0)]
-  public NonVisualPictureProperties? NonVisualPictureProperties { get => GetProperty(ref _NonVisualPictureProperties); set => SetProperty(ref _NonVisualPictureProperties, value); }
-
+  public NonVisualPictureProperties? NonVisualPictureProperties
+  {
+    get => GetProperty(ref _NonVisualPictureProperties); set => SetProperty(ref _NonVisualPictureProperties, value);
+  }
   private NonVisualPictureProperties? _NonVisualPictureProperties;
+
   /// <summary>
   ///   Picture Fill.
   /// </summary>
@@ -37,35 +40,31 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   public BlipFill? BlipFill
   {
     get => GetProperty(ref _BlipFill);
-    set
-    {
-      SetProperty(ref _BlipFill, value);
-    }
+    set => SetProperty(ref _BlipFill, value);
   }
-
   private BlipFill? _BlipFill;
+
   /// <summary>
   ///   Shape Properties.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDP.ShapeProperties), Order = 2)]
   public ShapeProperties? ShapeProperties { get => GetProperty(ref _ShapeProperties); set => SetProperty(ref _ShapeProperties, value); }
-
   private ShapeProperties? _ShapeProperties;
+
   /// <summary>
   ///   ShapeStyle.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.ShapeStyle))]
   public ShapeStyle? ShapeStyle { get => GetProperty(ref _ShapeStyle); set => SetProperty(ref _ShapeStyle, value); }
-
   private ShapeStyle? _ShapeStyle;
+
   /// <summary>
   ///   OfficeArtExtensionList.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList { get => GetProperty(ref _OfficeArtExtensionList); set => SetProperty(ref _OfficeArtExtensionList, value); }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

@@ -131,15 +131,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   //[XmlArrayItem("Text", typeof(DMW.RunText))]
   //[XmlArrayItem("YearLong", typeof(DMW.YearLong))]
   //[XmlArrayItem("YearShort", typeof(DMW.YearShort))]
-  public StoryItemsCollection Items
-  {
-    get
-    {
-      var result = _Items ??= new StoryItemsCollection(this, GetBackstageObject());
-      result.SetHasDirectAccess(this.HasDirectAccess);
-      return result;
-    }
-  }
+  public StoryItemsCollection Items => _Items ??= new StoryItemsCollection(this, GetBackstageObject());
   private StoryItemsCollection? _Items;
 
   /// <summary>

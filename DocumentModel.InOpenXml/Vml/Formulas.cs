@@ -24,4 +24,21 @@
 [ChildOf(typeof(ShapeType))]
 public class Formulas : ModelElementCollection<Formula, DXV.Formulas, DXV.Formula>
 {
+  /// <summary>
+  /// Initializes a new instance of the Formulas class with default settings.
+  /// </summary>
+  public Formulas(): base() { }
+
+  /// <summary>
+  /// Initializes a new instance of the Formulas class with the specified parent element and Open XML composite element.
+  /// </summary>
+  /// <param name="parent">The parent model element.</param>
+  /// <param name="openXmlElement">The Open XML composite element.</param>
+  public Formulas(DM.ModelElement parent, DXV.Formulas? openXmlElement) : base(parent, openXmlElement) { }
+
+  /// <summary>
+  /// Initializes a new instance of the Formulas class with the specified collection of Formula items.
+  /// </summary>
+  /// <param name="items">The collection of Formula items to initialize the Formulas class with.</param>
+  public Formulas(IEnumerable<Formula> items) : base(items) { }
 }

@@ -168,7 +168,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// Otherwise, the Distance property is used. If neither is available, the Charset property remains unchanged.</remarks>
   /// <param name = "fontElement">The font source from which to load the character set. Cannot be null; if the FontCharSet property of the source is
   /// null, no action is taken.</param>
-  public void LoadCharset(DXW.Font fontElement)
+  public object? LoadCharset(DXW.Font fontElement)
   {
     if (fontElement.FontCharSet == null)
       Charset = null;
@@ -178,6 +178,7 @@ public partial class Font: ModelElement<DXW.Font>
       Charset = strictCharacterSets.GetValue2(fontElement.FontCharSet.StrictCharacterSet);
     else
       Charset = null;
+    return Charset;
   }
 
   /// <summary>

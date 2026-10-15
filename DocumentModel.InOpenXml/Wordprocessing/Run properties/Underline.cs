@@ -53,10 +53,9 @@ public partial class Underline: ModelElement<DXW.Underline>
   /// color representation, ensuring that theme-related adjustments are applied as defined in the source
   /// document.</remarks>
   /// <param name = "underline">The OpenXML underline element containing color, theme color, tint, and shade information to be loaded.</param>
-  public void LoadColor(DXW.Underline underline)
+  public DMW.WordColor? LoadColor(DXW.Underline underline)
   {
-    this.Color =
-      DMW.WordColor.FromOpenXml(underline.Color, underline.ThemeColor, underline.ThemeTint, underline.ThemeShade);
+    return DMW.WordColor.FromOpenXml(underline.Color, underline.ThemeColor, underline.ThemeTint, underline.ThemeShade);
   }
 
   /// <summary>

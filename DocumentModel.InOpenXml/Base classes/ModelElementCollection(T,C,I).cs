@@ -18,26 +18,23 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
   /// It must be public to fulfill JsonSerialization requirements.
   /// </remarks>
   // ReSharper disable once PublicConstructorInAbstractClass
-  public ModelElementCollection()
-  {
-  }
+  public ModelElementCollection() { }
 
   /// <summary>
   /// Initializes a new instance of the ModelElementCollection class with the specified parent element.
   /// </summary>
   /// <param name = "parent">The parent ModelElement that owns this collection. Cannot be null.</param>
   /// <param name = "openXmlCollection">The Open XML composite element that represents the collection. Can be null.</param>
-  protected ModelElementCollection(ModelElement parent, DX.OpenXmlCompositeElement? openXmlCollection) : base(parent, openXmlCollection)
+  protected ModelElementCollection(ModelElement parent, DX.OpenXmlCompositeElement? openXmlCollection) : 
+    base(parent, openXmlCollection)
   {
   }
 
   /// <summary>
-  /// Initializes a new instance of the collection from an enumerable of model elements.
+  /// Initializes a new instance of the ModelElementCollection class with the specified collection of items.
   /// </summary>
-  /// <param name = "itemTypeCollection">The collection of model elements to add.</param>
-  protected ModelElementCollection(IEnumerable<ItemType> itemTypeCollection) : base()
-  {
-  }
+  /// <param name="items">The collection of items to initialize the collection with.</param>
+  protected ModelElementCollection(IEnumerable<ItemType> items) : base(items) { }
 
   /// <summary>
   /// Determines whether the specified Open XML element is of the type that this collection can accept.

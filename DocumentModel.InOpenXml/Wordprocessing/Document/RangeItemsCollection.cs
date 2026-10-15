@@ -10,7 +10,6 @@ public class RangeItemsCollections : ContentItemsCollection
   /// </summary>
   public RangeItemsCollections()
   {
-    SetHasDirectAccess(true);
   }
 
   /// <summary>
@@ -23,7 +22,6 @@ public class RangeItemsCollections : ContentItemsCollection
     (DMW.Range parent, ModelElement? sourceElement) : base(parent,
     sourceElement?.GetBackstageObject("GetRange") as DX.OpenXmlCompositeElement)
   {
-    SetHasDirectAccess(true);
   }
 
   /// <summary>

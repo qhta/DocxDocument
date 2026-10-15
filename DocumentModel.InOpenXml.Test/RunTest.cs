@@ -127,8 +127,7 @@ public class RunTest : _AbstractTestClass
         && !type.IsSubclassOf(typeof(DocumentModel.ModelElementCollection<>))
         //&& !IsXmlAnonymousType(type) && (type.BaseType == null || !IsXmlAnonymousType(type.BaseType))
         && type != typeof(Run)
-        && type != typeof(FooterReferences)
-        && type != typeof(HeaderReferences)
+        && type != typeof(HeaderFooterReferences)
         //&& type != typeof(Tabs)
         && type.GetCustomAttributeDiag<XmlTypeAttribute>()?.AnonymousType != true)
     {

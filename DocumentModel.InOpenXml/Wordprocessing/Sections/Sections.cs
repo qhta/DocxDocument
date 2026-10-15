@@ -16,30 +16,14 @@ public class Sections : ModelElementCollection<Section>
     if (parent is not IStory)
       throw new ArgumentException("Parent must implement IStory interface.", nameof(parent));
     SetParent(parent);
-    SetDataSource(parent);
     IsLazyLoadEnabled = true;
   }
 
-  /// <summary>
-  /// Gets a value indicating whether the parent IStory element has direct access to its content, which affects how sections are loaded and managed in the collection.
-  /// </summary>
-  public new bool HasDirectAccess => (Parent as IStory)?.HasDirectAccess == true;
 
   /// <summary>
   /// Gets the collection of content items from the parent IStory element, which is used to manage and synchronize the sections in this collection.
   /// </summary>
   public ContentItemsCollection? ParentItemsCollection => (Parent as IStory)?.Items;
-
-  /// <summary>
-  /// Sets the HasDirectAccess property for the parent IStory element.
-  /// This method is intentionally left blank because sections cannot have direct access;
-  /// it is provided to maintain consistency with the base class interface.
-  /// </summary>
-  /// <param name="value"></param>
-  public new void SetHasDirectAccess(bool value)
-  {
-    // sections can't have direct access; this method is intentionally left blank.
-  }
 
   /// <summary>
   /// Enumerates the sections in the collection lazily, loading them from the parent IStory element as needed.
@@ -51,7 +35,7 @@ public class Sections : ModelElementCollection<Section>
     if (IsLazyLoadEnabled && !IsLoading && !IsLoaded)
     {
       SetIsLoading(true);
-      if (DataSource is IStory modelBody)
+      if (Parent is IStory modelBody)
       {
         foreach (var item in modelBody.Items)
         {
@@ -139,7 +123,7 @@ public class Sections : ModelElementCollection<Section>
   /// <returns>true if the data was loaded successfully; otherwise, false.</returns>
   public override bool LoadBackstageData(object? context)
   {
-    if (DataSource is IStory modelBody)
+    if (Parent is IStory modelBody)
     {
       foreach (var item in modelBody.Items)
       {

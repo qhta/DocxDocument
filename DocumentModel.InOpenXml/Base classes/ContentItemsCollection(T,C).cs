@@ -2,7 +2,6 @@ namespace DocumentModel;
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
-[LazyLoad]
 public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : ModelElementCollection<ItemType, OpenXmlElementType>
   where ItemType : ModelElement
   where OpenXmlElementType: DX.OpenXmlCompositeElement
@@ -14,18 +13,6 @@ public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : Mode
   protected ContentItemsCollection()
   {
     IsLazyLoadEnabled = true;
-  }
-
-  /// <summary>
-  /// Initializes a new instance of the ContentItemsCollection class with the specified parent model element and Open
-  /// XML composite element.
-  /// </summary>
-  /// <param name="parent">The parent ModelElement that owns this collection. Cannot be null.</param>
-  /// <param name="dataSource">The underlying OpenXmlCompositeElement that provides the XML structure for the collection. Can be null.</param>
-  protected ContentItemsCollection(ModelElement parent, OpenXmlElementType? dataSource) :
-    base(parent)
-  {
-    SetDataSource(dataSource);
   }
 
   /// <summary>

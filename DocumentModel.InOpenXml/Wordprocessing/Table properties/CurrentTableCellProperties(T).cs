@@ -64,7 +64,8 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// Indicates that this cell is part of a vertically merged set of cells in a table.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.TableCellProperties.VerticalMerge))]
+  //[OpenXmlProperty(nameof(DXW.TableCellProperties.VerticalMerge))]
+  [OpenXmlElement(typeof(DXW.VerticalMerge))]
   [OpenXmlDefaultValue(nameof(DXW.MergedCellValues.Continue))]
   public MergedCell? VerticalMerge
   {

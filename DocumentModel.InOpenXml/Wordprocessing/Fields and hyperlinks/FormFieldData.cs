@@ -16,7 +16,6 @@
 [OpenXmlType(typeof(DXW.FormFieldData))]
 [DataContract]
 [XmlRoot("FormFieldData", Namespace = "DocumentModel.Wordprocessing")]
-[DirectAccess(true)]
 [ChildOf(typeof(FieldChar))]
 public partial class FormFieldData : ModelElement<DXW.FormFieldData>
 {

@@ -3,7 +3,6 @@
 /// <summary>
 /// Collection of color transformations that can be applied to drawing elements.
 /// </summary>
-[DirectAccess]
 public class ColorTransformations : ContentItemsCollection<ColorTransformation>, IEnumerable<ColorTransformation>
 {
   /// <summary>
@@ -41,7 +40,7 @@ public class ColorTransformations : ContentItemsCollection<ColorTransformation>,
   /// Adds a model Item to the collection.
   /// </summary>
   /// <param name = "modelItem">The modelItem to add.</param>
-  public void AddModelElement(ModelElement modelItem)
+  public override void AddModelElement(ModelElement modelItem)
   {
     var backstageElement = GetBackstageObject();
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)

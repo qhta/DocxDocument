@@ -64,9 +64,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         continue;
 
       var propertyInfos = GetModelPropertyInfos(typeSymbol).ToArray();
-      if (propertyInfos.Length == 0)
-        continue;
-
       var (xmlRootName, xmlRootNamespace) = GetTypeXmlRootInfo(typeSymbol);
       var loadMethodName = GetTypeLoadMethodName(typeSymbol);
       var updateMethodName = GetTypeUpdateMethodName(typeSymbol);
@@ -74,6 +71,19 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var isLazyLoad = GetTypeAttributeEnabled(typeSymbol, "DocumentModel.LazyLoadAttribute");
       var (openXmlItemAttributeCount, openXmlItemTypeName) = GetTypeOpenXmlItemInfo(typeSymbol);
       var openXmlTypeName = GetTypeOpenXmlTypeName(typeSymbol);
+
+      var hasTypeLevelMetadata = hasDirectAccess ||
+                                 isLazyLoad ||
+                                 !string.IsNullOrEmpty(xmlRootName) ||
+                                 !string.IsNullOrEmpty(xmlRootNamespace) ||
+                                 !string.IsNullOrEmpty(loadMethodName) ||
+                                 !string.IsNullOrEmpty(updateMethodName) ||
+                                 openXmlItemAttributeCount > 0 ||
+                                 !string.IsNullOrEmpty(openXmlItemTypeName) ||
+                                 !string.IsNullOrEmpty(openXmlTypeName);
+
+      if (propertyInfos.Length == 0 && !hasTypeLevelMetadata)
+        continue;
 
       var fullyQualifiedTypeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
       source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, {ToTypeOfLiteral(openXmlTypeName)}, new Dictionary<string, GeneratedPropertyFeatures>(System.StringComparer.Ordinal)");

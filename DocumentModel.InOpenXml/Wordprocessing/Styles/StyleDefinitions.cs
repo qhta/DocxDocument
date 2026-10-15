@@ -6,7 +6,6 @@
 [OpenXmlType(typeof(DXW.Style))]
 [DataContract]
 [XmlRoot("DefinedStyles", Namespace = "DocumentModel.Wordprocessing")]
-//[DirectAccess]
 [ChildOf(typeof(Styles))]
 public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles, DXW.Style>
 {

@@ -8,6 +8,10 @@
 [XmlRoot("FooterReference", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(BaseSectionProperties<>))]
 [ChildOf(typeof(SectionProperties))]
-public class FooterReference : HeaderFooterReferenceType<DXW.FooterReference>
+public class FooterReference : HeaderFooterReference
 {
+  /// <summary>
+  /// Gets the specific OpenXml element type associated with this footer reference, enabling type-safe operations and interactions with the underlying OpenXml structure.
+  /// </summary>
+  protected override Type OpenXmlElementType => typeof(DXW.FooterReference);
 }
