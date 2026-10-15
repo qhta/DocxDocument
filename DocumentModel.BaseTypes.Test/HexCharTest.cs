@@ -12,7 +12,7 @@ public static class HexCharTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== HexChar Serialization Test Program ===");
+    Console.WriteLine("=== HexChar Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

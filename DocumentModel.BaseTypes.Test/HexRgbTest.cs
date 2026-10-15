@@ -12,7 +12,7 @@ public static class HexRgbTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== HexRgb Serialization Test Program ===");
+    Console.WriteLine("=== HexRgb Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

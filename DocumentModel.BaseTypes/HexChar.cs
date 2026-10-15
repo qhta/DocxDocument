@@ -43,13 +43,6 @@ public readonly partial struct HexChar : IConvertible, IEquatable<HexChar>
   private readonly int value;
 
   /// <summary>
-  /// Default constructor needed for XML deserialization. Initializes the HexChar with a default value of 0 (null character).
-  /// </summary>
-  public HexChar()
-  {
-  }
-
-  /// <summary>
   ///   Initializes a new instance of the <see cref="HexChar"/> struct from a hexadecimal string.
   /// </summary>
   /// <param name="str">

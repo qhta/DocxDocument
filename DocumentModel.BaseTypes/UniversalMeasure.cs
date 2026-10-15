@@ -144,7 +144,7 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
       str = str.Substring(0, str.Length - 2).Trim();
       if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
-        this.value = value * UnitsPerMM;
+        this.value = decimalValue * UnitsPerMM;
         unit = MeasureUnit.Millimeters;
         return true;
       }
@@ -199,7 +199,7 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
       str = str.Substring(0, str.Length - 5).Trim();
       if (Decimal.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out decimalValue))
       {
-        this.value = value * UnitsPerTwips;
+        this.value = decimalValue * UnitsPerTwips;
         unit = MeasureUnit.Twips;
         return true;
       }

@@ -6,7 +6,7 @@
 public static class HPSTest
 {
   /// <summary>
-  /// Runs a comprehensive suite of tests for the HPS Serialization Test Program, including validation of basic
+  /// Runs a comprehensive suite of tests for the HPS Serialization Tests, including validation of basic
   /// operations, unit conversions, serialization formats, edge cases, and performance.
   /// </summary>
   /// <remarks>This method writes the test program title to the console and executes multiple test methods in
@@ -14,7 +14,7 @@ public static class HPSTest
   /// <returns>true if all tests pass; otherwise, false.</returns>
   public static bool Run()
   {
-    Console.WriteLine("=== HPS Serialization Test Program ===");
+    Console.WriteLine("=== HPS Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

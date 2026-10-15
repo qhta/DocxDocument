@@ -12,7 +12,7 @@ public static class VectorVariantTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== VectorVariant Serialization Test Program ===");
+    Console.WriteLine("=== VectorVariant Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

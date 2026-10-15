@@ -11,7 +11,7 @@ public static class CPSTest
   /// <returns>true if all tests pass; otherwise, false.</returns>
   public static bool Run()
   {
-    Console.WriteLine("=== CPS Serialization Test Program ===");
+    Console.WriteLine("=== CPS Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

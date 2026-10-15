@@ -12,7 +12,7 @@ public static class BytePercentTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== BytePercent Serialization Test Program ===");
+    Console.WriteLine("=== BytePercent Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

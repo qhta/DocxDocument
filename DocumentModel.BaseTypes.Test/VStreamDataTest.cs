@@ -10,7 +10,7 @@ public static class VStreamDataTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== VStreamData Serialization Test Program ===");
+    Console.WriteLine("=== VStreamData Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

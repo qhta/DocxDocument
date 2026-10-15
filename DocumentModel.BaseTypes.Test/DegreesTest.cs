@@ -14,7 +14,7 @@ public static class DegreesTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== Degrees Serialization Test Program ===");
+    Console.WriteLine("=== Degrees Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

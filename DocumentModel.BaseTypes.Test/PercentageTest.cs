@@ -14,7 +14,7 @@ public static class PercentageTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== Percentage Serialization Test Program ===");
+    Console.WriteLine("=== Percentage Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

@@ -15,7 +15,7 @@ public static class StringListTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== StringList Serialization Test Program ===");
+    Console.WriteLine("=== StringList Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

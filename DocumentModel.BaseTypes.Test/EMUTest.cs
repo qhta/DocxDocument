@@ -15,7 +15,7 @@ public static class EMUTest
   /// <returns>true if all tests pass; otherwise, false.</returns>
   public static bool Run()
   {
-    Console.WriteLine("=== EMU Serialization Test Program ===");
+    Console.WriteLine("=== EMU Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

@@ -12,7 +12,7 @@ public static class VariantTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== Variant Serialization Test Program ===");
+    Console.WriteLine("=== Variant Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

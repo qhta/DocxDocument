@@ -10,7 +10,7 @@ public static class PTSTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== PTS Serialization Test Program ===");
+    Console.WriteLine("=== PTS Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

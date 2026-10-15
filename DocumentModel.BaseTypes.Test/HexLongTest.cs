@@ -10,7 +10,7 @@ public static class HexLongTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== HexLong Serialization Test Program ===");
+    Console.WriteLine("=== HexLong Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

@@ -10,7 +10,7 @@ public static class VClipboardDataTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== VClipboardData Serialization Test Program ===");
+    Console.WriteLine("=== VClipboardData Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

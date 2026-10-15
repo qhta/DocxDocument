@@ -10,7 +10,7 @@ public static class TwipsTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== Twips Serialization Test Program ===");
+    Console.WriteLine("=== Twips Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

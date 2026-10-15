@@ -10,7 +10,7 @@ public static class ListOfTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== List<T> Serialization Test Program ===");
+    Console.WriteLine("=== List<T> Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests
@@ -25,7 +25,7 @@ public static class ListOfTest
     return true;
   }
 
-
+  
   static bool TestListOfBasicOperations()
   {
     Console.WriteLine("--- Testing List<T> Basic Operations ---");      // Test with integer type

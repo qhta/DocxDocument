@@ -3273,11 +3273,6 @@
               </para>
             </remarks>
         </member>
-        <member name="M:DocumentModel.HexChar.#ctor">
-            <summary>
-            Default constructor needed for XML deserialization. Initializes the HexChar with a default value of 0 (null character).
-            </summary>
-        </member>
         <member name="M:DocumentModel.HexChar.#ctor(System.String)">
             <summary>
               Initializes a new instance of the <see cref="T:DocumentModel.HexChar"/> struct from a hexadecimal string.

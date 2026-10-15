@@ -10,7 +10,7 @@ public static class TSBooleanTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== TSBoolean Serialization Test Program ===");
+    Console.WriteLine("=== TSBoolean Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

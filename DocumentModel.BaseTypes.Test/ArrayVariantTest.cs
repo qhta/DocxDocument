@@ -12,7 +12,7 @@ public static class ArrayVariantTests
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== ArrayVariant Serialization Test Program ===");
+    Console.WriteLine("=== ArrayVariant Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

@@ -46,27 +46,22 @@ public readonly partial struct HexPercent : IEquatable<HexPercent>, IComparable<
   /// </exception>
   public HexPercent(string str)
   {
-    if (str.StartsWith("#"))
+    if (str.EndsWith("%"))
     {
-      str = str.Substring(1);
-      var byteVal = Convert.ToByte(str, 16);
-      Value = byteVal;
+      str = str.TrimEnd('%');
+      var decVal = decimal.Parse(str.Replace(',', '.'), CultureInfo.InvariantCulture);
+      if (decVal < 0)
+        throw new OverflowException($"Hex percent value less than 0 is not allowed.");
+      if (decVal > 100)
+        throw new OverflowException($"Hex percent value greater than 100% is not allowed.");
+      Value = (byte)(decVal * 255 / 100);
+      return;
     }
-    else
-      if (str.EndsWith("%"))
-      {
-        str = str.TrimEnd('%');
-        var decVal = decimal.Parse(str.Replace(',', '.'), CultureInfo.InvariantCulture);
-        if (decVal < 0)
-          throw new OverflowException($"Hex percent value less than 0 is not allowed.");
-        if (decVal > 100)
-          throw new OverflowException($"Hex percent value greater than 100% is not allowed.");
-        Value = (byte)(decVal * 255 / 100);
-      }
-      else
-      {
-        throw new ApplicationException("HexPercent string value should be started with '#' prefix or ended with '%' suffix.");
-      }
+    if (str.StartsWith("#"))
+      str = str.Substring(1);
+    var byteVal = Convert.ToByte(str, 16);
+    Value = byteVal;
+
   }
 
   /// <summary>

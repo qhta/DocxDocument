@@ -10,7 +10,7 @@ public static class Base64BinaryTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== Base64Binary Serialization Test Program ===");
+    Console.WriteLine("=== Base64Binary Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

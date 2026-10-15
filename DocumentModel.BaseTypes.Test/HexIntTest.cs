@@ -10,7 +10,7 @@ public static class HexIntTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== HexInt Serialization Test Program ===");
+    Console.WriteLine("=== HexInt Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

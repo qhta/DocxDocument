@@ -12,7 +12,7 @@ public static class HexBinaryTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== HexBinary Serialization Test Program ===");
+    Console.WriteLine("=== HexBinary Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests

@@ -10,7 +10,7 @@ public static class StrNumPairTest
   /// </summary>
   public static bool Run()
   {
-    Console.WriteLine("=== StrNumPair Serialization Test Program ===");
+    Console.WriteLine("=== StrNumPair Serialization Tests ===");
     Console.WriteLine();
 
     // Run all tests
