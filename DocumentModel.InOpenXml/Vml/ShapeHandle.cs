@@ -50,24 +50,24 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertX))]
-  public bool? InvertX
+  public TSBoolean? InvertX
   {
     get => GetProperty(ref _InvertX);
     set => SetProperty(ref _InvertX, value);
   }
-  private bool? _InvertX;
+  private TSBoolean? _InvertX;
 
   /// <summary>
   ///   Invert Handle's Y Position
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertY))]
-  public bool? InvertY
+  public TSBoolean? InvertY
   {
     get => GetProperty(ref _InvertY);
     set => SetProperty(ref _InvertY, value);
   }
-  private bool? _InvertY;
+  private TSBoolean? _InvertY;
 
   /// <summary>
   ///   Handle Inversion Toggle
