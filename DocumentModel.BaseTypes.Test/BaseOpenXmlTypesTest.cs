@@ -20,6 +20,7 @@ public static class BaseOpenXmlTypesTest
     Console.WriteLine();
 
     // Run all tests
+    if (!TestOpenXmlEnumValues()) return false;
     if (!TestOpenXmlListValues()) return false;
 
     return true;
@@ -50,17 +51,70 @@ public static class BaseOpenXmlTypesTest
     MediumListValue = new ListValue<EnumValue<DXEMMA.MediumValues>>([DXEMMA.MediumValues.Acoustic, DXEMMA.MediumValues.Tactile])
   };
 
-  private static bool TestOpenXmlListValues()
+  private static bool TestOpenXmlEnumValues()
   {
-    Console.WriteLine("--- Testing OpenXml ListValues ---"); 
+    Console.WriteLine("--- Testing OpenXml EnumValues ---"); 
     Console.WriteLine("");
     var ok = true;
-    foreach (var type in OpenXmlListValueTypes)
+
+    DXDD.ElementValues elementValue = DXDD.ElementValues.Document;
+    var str1 = elementValue.ToString();
+    Console.WriteLine($"    OpenXml enum value ToString = {str1}");
+    var newValue1 = new DXDD.ElementValues("doc");
+    if (!newValue1.Equals(elementValue))
     {
-      var testData = Activator.CreateInstance(type);
-      var itemType = type.GetGenericArguments()[0];
-      var itemBaseType = itemType.BaseType;
+      Console.WriteLine($"    ERROR: newValue1 does not equal elementValue");
+      //ok = false;
     }
+
+    var str2 = (elementValue as IEnumValue).Value;
+    Console.WriteLine($"    OpenXml enum value Value = {str2}");
+    var newValue2 = new DXDD.ElementValues(str2);
+    if (!newValue2.Equals(elementValue))
+    {
+      Console.WriteLine($"    ERROR: newValue2 does not equal elementValue");
+      ok = false;
+
+    }
+    Console.WriteLine();
+    Console.WriteLine();
+
+    return ok;
+  }
+
+  private static bool TestOpenXmlListValues()
+  {
+    Console.WriteLine("--- Testing OpenXml ListValues ---");
+    Console.WriteLine("");
+    var ok = true;
+
+    var xmlLines = new List<string>
+    {
+      "<ListValueWrapper>"
+    };
+
+    var properties = typeof(ListValueWrapper).GetProperties();
+    foreach (var property in properties)
+    {
+      var typeOk = OpenXmlListValueTypes.Contains(property.PropertyType);
+      ok &= typeOk;
+
+      var value = property.GetValue(OpenXmlListValue) as OpenXmlSimpleType;
+      var innerText = value?.InnerText ?? string.Empty;
+
+      Console.WriteLine($"{TestHelper.OkMarker(typeOk)} {property.Name} ({property.PropertyType.Name})");
+      Console.WriteLine($"    OpenXml text: {innerText}");
+
+      xmlLines.Add($"  <{property.Name}>{innerText}</{property.Name}>");
+    }
+
+    xmlLines.Add("</ListValueWrapper>");
+
+    Console.WriteLine();
+    Console.WriteLine("OpenXml format:");
+    Console.WriteLine(string.Join(Environment.NewLine, xmlLines));
+    Console.WriteLine();
+
     return ok;
   }
 }

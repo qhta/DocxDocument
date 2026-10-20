@@ -39,6 +39,21 @@
             Simple wrapper class for testing nullable scenarios.
             </summary>
         </member>
+        <member name="T:DocumentModel.BaseTypes.Test.BaseOpenXmlTypesTest">
+            <summary>
+            Test suite for HexPercent type serialization in both XML and JSON formats.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.BaseTypes.Test.BaseOpenXmlTypesTest.Run">
+            <summary>
+            Runs all HexPercent serialization tests.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.BaseTypes.Test.ListValueWrapper">
+            <summary>
+            Simple wrapper class for testing Serialization scenarios.
+            </summary>
+        </member>
         <member name="T:DocumentModel.BaseTypes.Test.BytePercentTest">
             <summary>
             Test suite for BytePercent type serialization in both XML and JSON formats.
@@ -417,7 +432,7 @@
         </member>
         <member name="M:DocumentModel.BaseTypes.Test.HPSTest.Run">
             <summary>
-            Runs a comprehensive suite of tests for the HPS Serialization Test Program, including validation of basic
+            Runs a comprehensive suite of tests for the HPS Serialization Tests, including validation of basic
             operations, unit conversions, serialization formats, edge cases, and performance.
             </summary>
             <remarks>This method writes the test program title to the console and executes multiple test methods in
