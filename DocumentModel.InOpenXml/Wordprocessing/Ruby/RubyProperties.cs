@@ -27,12 +27,12 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideTextFontSize))]
-  public HPS? PhoneticGuideTextFontSize
+  public HalfPoints? PhoneticGuideTextFontSize
   {
     get => GetProperty(ref _PhoneticGuideTextFontSize);
     set => SetProperty(ref _PhoneticGuideTextFontSize, value);
   }
-  private HPS? _PhoneticGuideTextFontSize;
+  private HalfPoints? _PhoneticGuideTextFontSize;
 
   /// <summary>
   /// Distance between the phonetic guide text and the base text, specified in twips.
@@ -51,12 +51,12 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideBaseTextSize))]
-  public HPS? PhoneticGuideBaseTextSize
+  public HalfPoints? PhoneticGuideBaseTextSize
   {
     get => GetProperty(ref _PhoneticGuideBaseTextSize);
     set => SetProperty(ref _PhoneticGuideBaseTextSize, value);
   }
-  private HPS? _PhoneticGuideBaseTextSize;
+  private HalfPoints? _PhoneticGuideBaseTextSize;
 
   /// <summary>
   /// Languages ID for the phonetic guide, specifying the language used for annotation.

@@ -4,7 +4,7 @@
 /// Represents a color structure with Red, Green, Blue compacted to UInt32 and written in hexadecimal format.
 /// </summary>
 /// <remarks>
-/// The RGB value is stored as a 32-bit unsigned integer where:
+/// The TRGB value is stored as a 32-bit unsigned integer where:
 /// - Bits 16-23 represent the Red component
 /// - Bits 8-15 represent the Green component
 /// - Bits 0-7 represent the Blue component

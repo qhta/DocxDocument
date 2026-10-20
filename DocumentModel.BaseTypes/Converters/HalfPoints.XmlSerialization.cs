@@ -1,14 +1,14 @@
 ﻿namespace DocumentModel;
 
 /// <summary>
-/// Provides XML serialization support for the <see cref="CPS"/> structure.
+/// Provides XML serialization support for the <see cref="HalfPoints"/> structure.
 /// </summary>
-public partial class CPS : IXmlSerializableObject
+public partial class HalfPoints : IXmlSerializableObject
 {
   /// <summary>
   /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  bool IXmlSerializableObject.ShouldSerialize() => true;
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   /// <summary>
   /// Gets the XML schema for the object. This method is not implemented and returns null.
@@ -16,7 +16,7 @@ public partial class CPS : IXmlSerializableObject
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>
-  /// Deserializes the <see cref="CPS"/> value from XML.
+  /// Deserializes the <see cref="HalfPoints"/> value from XML.
   /// Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
   /// </summary>
   /// <param name="reader">The <see cref="XmlReader"/> to read from.</param>
@@ -48,7 +48,7 @@ public partial class CPS : IXmlSerializableObject
 
       if (!string.IsNullOrEmpty(halfPointsString))
       {
-        CPS parsedValue = new CPS(halfPointsString);
+        HalfPoints parsedValue = new HalfPoints(halfPointsString);
 
         System.Runtime.CompilerServices.Unsafe.AsRef(in value) = parsedValue.value;
         System.Runtime.CompilerServices.Unsafe.AsRef(in unit) = parsedValue.Unit;
@@ -64,7 +64,7 @@ public partial class CPS : IXmlSerializableObject
   }
 
   /// <summary>
-  /// Serializes the <see cref="CPS"/> value to XML.
+  /// Serializes the <see cref="HalfPoints"/> value to XML.
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to write to.</param>
   /// <remarks>

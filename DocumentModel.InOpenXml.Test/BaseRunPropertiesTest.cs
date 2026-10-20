@@ -45,7 +45,7 @@ namespace DocumentModel.InOpenXml.Test
         Italic = true,
         ItalicCS = false,
         FontSize = isUpdated ? 28 : 24,
-        FontSizeCS = isUpdated ? new HPS("12 pt") : "10 pt",
+        FontSizeCS = isUpdated ? new HalfPoints("12 pt") : "10 pt",
         AllCaps = isUpdated ? false : true,
         SmallCaps = true,
         Strike = true,
@@ -55,7 +55,7 @@ namespace DocumentModel.InOpenXml.Test
         Spacing = isUpdated ? new Twips(30) : new Twips(20),
         CharacterScale = isUpdated ? new BytePercent(115) : new BytePercent(110),
         NoProof = true,
-        Kern = isUpdated ? new HPS("10 pt") : new HPS("12 pt"),
+        Kern = isUpdated ? new HalfPoints("10 pt") : new HalfPoints("12 pt"),
         Languages = isUpdated ? "en-US" : new Languages("fr-FR", "ar-SA", "ja-JP"),
         Border = new DMW.Border<DXW.Border>
         {

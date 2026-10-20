@@ -1,9 +1,9 @@
 ﻿namespace DocumentModel;
 
 /// <summary>
-/// Provides XML serialization support for the <see cref="PTS"/> structure.
+/// Provides XML serialization support for the <see cref="Points"/> structure.
 /// </summary>
-public partial class PTS : IXmlSerializableObject
+public partial class Points : IXmlSerializableObject
 {
   /// <summary>
   /// Checks if the instance is empty and should be serialized.
@@ -16,7 +16,7 @@ public partial class PTS : IXmlSerializableObject
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>
-  /// Deserializes the <see cref="PTS"/> value from XML.
+  /// Deserializes the <see cref="Points"/> value from XML.
   /// Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
   /// </summary>
   /// <param name="reader">The <see cref="XmlReader"/> to read from.</param>
@@ -48,7 +48,7 @@ public partial class PTS : IXmlSerializableObject
 
       if (!string.IsNullOrEmpty(pointsString))
       {
-        PTS parsedValue = new PTS(pointsString);
+        Points parsedValue = new Points(pointsString);
 
         System.Runtime.CompilerServices.Unsafe.AsRef(in value) = parsedValue.value;
         System.Runtime.CompilerServices.Unsafe.AsRef(in unit) = parsedValue.Unit;
@@ -64,7 +64,7 @@ public partial class PTS : IXmlSerializableObject
   }
 
   /// <summary>
-  /// Serializes the <see cref="PTS"/> value to XML.
+  /// Serializes the <see cref="Points"/> value to XML.
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to write to.</param>
   /// <remarks>

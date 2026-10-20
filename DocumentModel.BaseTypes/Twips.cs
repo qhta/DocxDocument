@@ -11,12 +11,8 @@
 /// </remarks>
 [DataContract]
 [JsonConverter(typeof(TwipsJsonConverter))]
-public sealed partial class Twips : PTS
+public sealed partial class Twips : Points
 {
-  static Twips()
-  {
-    ObjectToStringConverter.RegisterConverter(typeof(Twips), new UniversalMeasureToStringConverter<Twips> { MeasureUnits = MeasureUnit.Points });
-  }
 
   /// <summary>
   /// Override the scale factor for the Twips measurement. A scale of 20 means that the value is in twips.

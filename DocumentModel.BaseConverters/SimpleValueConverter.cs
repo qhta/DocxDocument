@@ -20,7 +20,7 @@ public static class SimpleValueConverter
     { typeof(Boolean), typeof(BooleanConverter) },
     { typeof(Byte), typeof(ByteConverter) },
     { typeof(BytePercent), typeof(BytePercentConverter) },
-    { typeof(CPS), typeof(CPSConverter) },
+    { typeof(CentiPoints), typeof(CentiPointsConverter) },
     { typeof(DateTime), typeof(DateTimeConverter) },
     { typeof(Decimal), typeof(DecimalConverter) },
     { typeof(Degrees), typeof(DegreesConverter) },
@@ -34,11 +34,11 @@ public static class SimpleValueConverter
     { typeof(HexColor), typeof(HexColorConverter) },
     { typeof(HexInt), typeof(HexIntConverter) },
     { typeof(HexLong), typeof(HexLongConverter) },
-    { typeof(HPS), typeof(HPSConverter) },
+    { typeof(HalfPoints), typeof(HalfPointsConverter) },
     { typeof(Int32), typeof(Int32Converter) },
     { typeof(Int64), typeof(Int64Converter) },
     { typeof(Percentage), typeof(PercentageConverter) },
-    { typeof(PTS), typeof(PTSConverter) },
+    { typeof(Points), typeof(PointsConverter) },
     { typeof(SByte), typeof(SByteConverter) },
     { typeof(Single), typeof(SingleConverter) },
     { typeof(String), typeof(StringConverter) },
@@ -127,7 +127,7 @@ public static class SimpleValueConverter
   {
     [typeof(Twips)] = typeof(Int32),
     [typeof(EMU)] = typeof(Int64),
-    [typeof(HPS)] = typeof(Int32),
+    [typeof(HalfPoints)] = typeof(Int32),
   };
 
   /// <summary>

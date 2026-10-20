@@ -6,7 +6,7 @@
 /// </summary>
 [DataContract]
 [JsonConverter(typeof(EMUJsonConverter))]
-public partial class EMU : PTS
+public partial class EMU : Points
 {
   /// <summary>
   /// Defines the number of EMU in one inch.

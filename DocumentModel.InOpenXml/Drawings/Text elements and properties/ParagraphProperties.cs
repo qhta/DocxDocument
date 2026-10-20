@@ -270,11 +270,11 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.BulletSizePoints))]
-  public CPS? BulletSizePoints
+  public CentiPoints? BulletSizePoints
   {
     get => GetProperty(ref _BulletSizePoints);
     set => SetProperty(ref _BulletSizePoints, value);
   }
-  private CPS? _BulletSizePoints;
+  private CentiPoints? _BulletSizePoints;
 }
 

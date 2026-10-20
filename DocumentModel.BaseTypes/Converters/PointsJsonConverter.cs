@@ -1,21 +1,21 @@
 ﻿namespace DocumentModel;
 
 /// <summary>
-/// Provides JSON serialization and deserialization support for the <see cref="PTS"/> structure.
+/// Provides JSON serialization and deserialization support for the <see cref="Points"/> structure.
 /// </summary>
 /// <remarks>
 /// This converter handles both string and numeric JSON tokens for deserialization,
 /// and writes points values as strings for compatibility with Office Open XML conventions.
 /// </remarks>
-public class PTSJsonConverter : JsonConverter<PTS>
+public class PointsJsonConverter : JsonConverter<Points>
 {
   /// <summary>
-  /// Reads and converts JSON to a <see cref="PTS"/> value.
+  /// Reads and converts JSON to a <see cref="Points"/> value.
   /// </summary>
   /// <param name="reader">The <see cref="Utf8JsonReader"/> to read from.</param>
   /// <param name="typeToConvert">The type to convert.</param>
   /// <param name="options">The <see cref="JsonSerializerOptions"/> to use.</param>
-  /// <returns>A <see cref="PTS"/> value parsed from the JSON input.</returns>
+  /// <returns>A <see cref="Points"/> value parsed from the JSON input.</returns>
   /// <exception cref="JsonException">
   /// Thrown when:
   /// <list type="bullet">
@@ -32,7 +32,7 @@ public class PTSJsonConverter : JsonConverter<PTS>
   /// <item><description>Numeric tokens as integer values representing points directly</description></item>
   /// </list>
   /// </remarks>
-  public override PTS Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+  public override Points Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
   {
     if (reader.TokenType == JsonTokenType.String)
     {
@@ -42,7 +42,7 @@ public class PTSJsonConverter : JsonConverter<PTS>
 
       try
       {
-        return new PTS(value);
+        return new Points(value);
       }
       catch (FormatException ex)
       {
@@ -57,7 +57,7 @@ public class PTSJsonConverter : JsonConverter<PTS>
       {
         if (reader.TryGetInt64(out long longValue))
         {
-          return new PTS(longValue);
+          return new Points(longValue);
         }
 
         throw new JsonException($"Invalid numeric value for IPoints");
@@ -72,16 +72,16 @@ public class PTSJsonConverter : JsonConverter<PTS>
   }
 
   /// <summary>
-  /// Writes a <see cref="PTS"/> value as JSON.
+  /// Writes a <see cref="Points"/> value as JSON.
   /// </summary>
   /// <param name="writer">The <see cref="Utf8JsonWriter"/> to write to.</param>
-  /// <param name="value">The <see cref="PTS"/> value to serialize.</param>
+  /// <param name="value">The <see cref="Points"/> value to serialize.</param>
   /// <param name="options">The <see cref="JsonSerializerOptions"/> to use.</param>
   /// <remarks>
   /// Writes the points value as a numeric string without unit suffix.
   /// For example, a value of 72 points is written as "72".
   /// </remarks>
-  public override void Write(Utf8JsonWriter writer, PTS value, JsonSerializerOptions options)
+  public override void Write(Utf8JsonWriter writer, Points value, JsonSerializerOptions options)
   {
     writer.WriteStringValue(value.ToString(CultureInfo.InvariantCulture));
   }

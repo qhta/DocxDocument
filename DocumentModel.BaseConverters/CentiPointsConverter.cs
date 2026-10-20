@@ -1,9 +1,9 @@
 ﻿namespace DocumentModel.OpenXml;
 
 /// <summary>
-/// Provides conversion methods for HPS value to/from Open XML.
+/// Provides conversion methods for CPS value to/from Open XML.
 /// </summary>
-public static class HPSConverter
+public static class CentiPointsConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
@@ -24,18 +24,18 @@ public static class HPSConverter
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int32Converter"/>.
   /// </summary>
-  static HPSConverter()
+  static CentiPointsConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(HPSConverter), typeof(HPS), supportedConversions, ConversionToMap, ConversionFromMap);
+    ConverterBase.RegisterConversionMethods(typeof(CentiPointsConverter), typeof(CentiPoints), supportedConversions, ConversionToMap, ConversionFromMap);
   }
   #region Int32Value conversion.
 
   /// <summary>
-  /// Converts an OpenXml Int32Value to HPS.
+  /// Converts an OpenXml Int32Value to CPS.
   /// </summary>
   /// <param name="Int32Value">The Int32Value to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromInt32Value(DX.Int32Value? Int32Value)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromInt32Value(DX.Int32Value? Int32Value)
   {
     if (Int32Value == null) return null;
 
@@ -43,11 +43,11 @@ public static class HPSConverter
   }
 
   /// <summary>
-  /// Creates an OpenXml Int32Value from an HPS value.
+  /// Creates an OpenXml Int32Value from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <returns>A new Int32Value, or null if the input is null.</returns>
-  private static DX.Int32Value? ConvertToInt32Value(HPS? value)
+  private static DX.Int32Value? ConvertToInt32Value(CentiPoints? value)
   {
     if (value is null) return null;
     if ((double)value < (double)Int32.MinValue || (double)value > (double)Int32.MaxValue)
@@ -61,28 +61,28 @@ public static class HPSConverter
   #region Int64Value conversion.
 
   /// <summary>
-  /// Converts an OpenXml Int64Value to HPS.
+  /// Converts an OpenXml Int64Value to CPS.
   /// </summary>
   /// <param name="Int64Value">The Int64Value to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromInt64Value(DX.Int64Value? Int64Value)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromInt64Value(DX.Int64Value? Int64Value)
   {
     if (Int64Value == null) return null;
 
-    return (HPS)Int64Value.Value;
+    return (CentiPoints)Int64Value.Value;
   }
 
   /// <summary>
-  /// Creates an OpenXml Int64Value from an HPS value.
+  /// Creates an OpenXml Int64Value from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <returns>A new Int64Value, or null if the input is null.</returns>
-  private static DX.Int64Value? ConvertToInt64Value(HPS? value)
+  private static DX.Int64Value? ConvertToInt64Value(CentiPoints? value)
   {
     if (value is null) return null;
 
     if ((double)value < Int64.MinValue || (double)value > Int64.MaxValue)
-      throw new OverflowException($"Value {value} is out of range for HPS");
+      throw new OverflowException($"Value {value} is out of range for CPS");
 
     return new DX.Int64Value { Value = (Int64)value };
   }
@@ -92,27 +92,27 @@ public static class HPSConverter
   #region IntegerValue conversion.
 
   /// <summary>
-  /// Converts an OpenXml IntegerValue to HPS.
+  /// Converts an OpenXml IntegerValue to CPS.
   /// </summary>
   /// <param name="IntegerValue">The IntegerValue to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromIntegerValue(DX.IntegerValue? IntegerValue)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromIntegerValue(DX.IntegerValue? IntegerValue)
   {
     if (IntegerValue == null) return null;
 
-    return (HPS)IntegerValue.Value;
+    return (CentiPoints)IntegerValue.Value;
   }
 
   /// <summary>
-  /// Creates an OpenXml IntegerValue from an HPS value.
+  /// Creates an OpenXml IntegerValue from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <returns>A new IntegerValue, or null if the input is null.</returns>
-  private static DX.IntegerValue? ConvertToIntegerValue(HPS? value)
+  private static DX.IntegerValue? ConvertToIntegerValue(CentiPoints? value)
   {
     if (value is null) return null;
     if ((double)value < Int64.MinValue || (double)value > Int64.MaxValue)
-      throw new OverflowException($"Value {value} is out of range for HPS");
+      throw new OverflowException($"Value {value} is out of range for CPS");
 
     return new DX.IntegerValue { Value = (Int64)value };
   }
@@ -122,11 +122,11 @@ public static class HPSConverter
   #region UInt32Value conversion.
 
   /// <summary>
-  /// Converts an OpenXml UInt32Value to HPS.
+  /// Converts an OpenXml UInt32Value to CPS.
   /// </summary>
   /// <param name="UInt32Value">The UInt32Value to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromUInt32Value(DX.UInt32Value? UInt32Value)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromUInt32Value(DX.UInt32Value? UInt32Value)
   {
     if (UInt32Value == null) return null;
 
@@ -134,11 +134,11 @@ public static class HPSConverter
   }
 
   /// <summary>
-  /// Creates an OpenXml UInt32Value from an HPS value.
+  /// Creates an OpenXml UInt32Value from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <returns>A new UInt32Value, or null if the input is null.</returns>
-  private static DX.UInt32Value? ConvertToUInt32Value(HPS? value)
+  private static DX.UInt32Value? ConvertToUInt32Value(CentiPoints? value)
   {
     if (value is null) return null;
     if ((double)value < (double)UInt32.MinValue || (double)value > (double)UInt32.MaxValue)
@@ -152,28 +152,28 @@ public static class HPSConverter
   #region UInt64Value conversion.
 
   /// <summary>
-  /// Converts an OpenXml UInt64Value to HPS.
+  /// Converts an OpenXml UInt64Value to CPS.
   /// </summary>
   /// <param name="UInt64Value">The UInt64Value to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromUInt64Value(DX.UInt64Value? UInt64Value)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromUInt64Value(DX.UInt64Value? UInt64Value)
   {
     if (UInt64Value == null) return null;
 
-    return (HPS)UInt64Value.Value;
+    return (CentiPoints)UInt64Value.Value;
   }
 
   /// <summary>
-  /// Creates an OpenXml UInt64Value from an HPS value.
+  /// Creates an OpenXml UInt64Value from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <returns>A new UInt64Value, or null if the input is null.</returns>
-  private static DX.UInt64Value? ConvertToUInt64Value(HPS? value)
+  private static DX.UInt64Value? ConvertToUInt64Value(CentiPoints? value)
   {
     if (value is null) return null;
 
     if ((double)value < UInt64.MinValue || (double)value > UInt64.MaxValue)
-      throw new OverflowException($"Value {value} is out of range for HPS");
+      throw new OverflowException($"Value {value} is out of range for CPS");
 
     return new DX.UInt64Value { Value = (UInt64)value };
   }
@@ -183,11 +183,11 @@ public static class HPSConverter
   #region StringValue conversion.
 
   /// <summary>
-  /// Converts an OpenXml StringValue to HPS.
+  /// Converts an OpenXml StringValue to CPS.
   /// </summary>
   /// <param name="StringValue">The StringValue to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromStringValue(DX.StringValue? StringValue)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromStringValue(DX.StringValue? StringValue)
   {
     if (StringValue == null) return null;
 
@@ -195,16 +195,16 @@ public static class HPSConverter
     if (text == null)
       throw new InvalidOperationException("StringValue has no content.");
 
-    return HPS.Parse(text);
+    return CentiPoints.Parse(text);
   }
 
   /// <summary>
-  /// Creates an OpenXml StringValue from an HPS value.
+  /// Creates an OpenXml StringValue from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
   /// <returns>A new StringValue, or null if the input is null.</returns>
-  private static DX.StringValue? ConvertToStringValue(HPS? value, Type targetType)
+  private static DX.StringValue? ConvertToStringValue(CentiPoints? value, Type targetType)
   {
     if (value is null) return null;
 
@@ -224,10 +224,10 @@ public static class HPSConverter
   /// <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
   /// <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
   /// not a valid integer.</returns>
-  private static HPS? ConvertFromString(string? value)
+  private static CentiPoints? ConvertFromString(string? value)
   {
     if (value is null) return null;
-    if (!HPS.TryParse(value, out var result))
+    if (!CentiPoints.TryParse(value, out var result))
       return null;
 
     return result;
@@ -238,7 +238,7 @@ public static class HPSConverter
   /// </summary>
   /// <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
   /// <returns>A string representation of the specified value, or null if the value is null.</returns>
-  private static String? ConvertToString(HPS? value)
+  private static String? ConvertToString(CentiPoints? value)
   {
     if (value is null) return null;
 
@@ -251,28 +251,28 @@ public static class HPSConverter
   #region OpenXmlLeafTextElement conversion.
 
   /// <summary>
-  /// Converts an OpenXml OpenXmlLeafTextElement to HPS.
+  /// Converts an OpenXml OpenXmlLeafTextElement to CPS.
   /// </summary>
   /// <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromOpenXmlLeafTextElement(DX.OpenXmlLeafTextElement? OpenXmlLeafTextElement)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromOpenXmlLeafTextElement(DX.OpenXmlLeafTextElement? OpenXmlLeafTextElement)
   {
     if (OpenXmlLeafTextElement == null) return null;
 
     var text = OpenXmlLeafTextElement.Text;
-    if (!HPS.TryParse(text, out var result))
+    if (!CentiPoints.TryParse(text, out var result))
       return null;
 
     return result;
   }
 
   /// <summary>
-  /// Creates an OpenXml OpenXmlLeafTextElement from an HPS value.
+  /// Creates an OpenXml OpenXmlLeafTextElement from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
   /// <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafTextElement? ConvertToOpenXmlLeafTextElement(HPS? value, Type targetType)
+  private static DX.OpenXmlLeafTextElement? ConvertToOpenXmlLeafTextElement(CentiPoints? value, Type targetType)
   {
     if (value is null) return null;
 
@@ -287,12 +287,12 @@ public static class HPSConverter
   #region OpenXmlLeafElement conversion.
 
   /// <summary>
-  /// Converts an OpenXml OpenXmlLeafElement to HPS.
+  /// Converts an OpenXml OpenXmlLeafElement to CPS.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
-  /// <returns>The HPS value, or null if the element has no content.</returns>
-  private static HPS? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  /// <returns>The CPS value, or null if the element has no content.</returns>
+  private static CentiPoints? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -308,17 +308,17 @@ public static class HPSConverter
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
     var convertedValue = ConvertFrom(value, openXmlDefaultValue);
-    return (HPS)convertedValue!;
+    return (CentiPoints)convertedValue!;
   }
 
   /// <summary>
-  /// Creates an OpenXml OpenXmlLeafElement from an HPS value.
+  /// Creates an OpenXml OpenXmlLeafElement from an CPS value.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HPS? value, Type targetType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(CentiPoints? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value is null) return null;
 
@@ -342,13 +342,13 @@ public static class HPSConverter
   #region Generic OpenXml conversion methods
 
   /// <summary>
-  /// Converts an HPS value to the specified target type using standard type conversion.
+  /// Converts an CPS value to the specified target type using standard type conversion.
   /// </summary>
-  /// <param name="value">The HPS value to convert.</param>
+  /// <param name="value">The CPS value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(HPS? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(CentiPoints? value, Type targetType, string? openXmlDefaultValue)
   {
     return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
@@ -356,13 +356,13 @@ public static class HPSConverter
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
-  /// <param name="value">The value to convert to an <see cref="HPS"/>. Can be <see langword="null"/>.</param>
-  /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
+  /// <param name="value">The value to convert to an <see cref="CentiPoints"/>. Can be <see langword="null"/>.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static HPS? ConvertFrom(object? value, string? openXmlDefaultValue)
+  public static CentiPoints? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (HPS?)ConverterBase.ConvertFrom(value, typeof(HPS), ConversionFromMap, openXmlDefaultValue);
+    return (CentiPoints?)ConverterBase.ConvertFrom(value, typeof(CentiPoints), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

@@ -896,6 +896,166 @@
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             is <see langword="null"/>.</returns>
         </member>
+        <member name="T:DocumentModel.OpenXml.CentiPointsConverter">
+            <summary>
+            Provides conversion methods for CPS value to/from Open XML.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.#cctor">
+            <summary>
+            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.Int32Converter"/>.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value)">
+            <summary>
+            Converts an OpenXml Int32Value to CPS.
+            </summary>
+            <param name="Int32Value">The Int32Value to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToInt32Value(DocumentModel.CentiPoints)">
+            <summary>
+            Creates an OpenXml Int32Value from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <returns>A new Int32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value)">
+            <summary>
+            Converts an OpenXml Int64Value to CPS.
+            </summary>
+            <param name="Int64Value">The Int64Value to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToInt64Value(DocumentModel.CentiPoints)">
+            <summary>
+            Creates an OpenXml Int64Value from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <returns>A new Int64Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue)">
+            <summary>
+            Converts an OpenXml IntegerValue to CPS.
+            </summary>
+            <param name="IntegerValue">The IntegerValue to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToIntegerValue(DocumentModel.CentiPoints)">
+            <summary>
+            Creates an OpenXml IntegerValue from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <returns>A new IntegerValue, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
+            <summary>
+            Converts an OpenXml UInt32Value to CPS.
+            </summary>
+            <param name="UInt32Value">The UInt32Value to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToUInt32Value(DocumentModel.CentiPoints)">
+            <summary>
+            Creates an OpenXml UInt32Value from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <returns>A new UInt32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value)">
+            <summary>
+            Converts an OpenXml UInt64Value to CPS.
+            </summary>
+            <param name="UInt64Value">The UInt64Value to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToUInt64Value(DocumentModel.CentiPoints)">
+            <summary>
+            Creates an OpenXml UInt64Value from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <returns>A new UInt64Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
+            <summary>
+            Converts an OpenXml StringValue to CPS.
+            </summary>
+            <param name="StringValue">The StringValue to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToStringValue(DocumentModel.CentiPoints,System.Type)">
+            <summary>
+            Creates an OpenXml StringValue from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
+            <returns>A new StringValue, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromString(System.String)">
+            <summary>
+            Converts the specified string representation of a number to its 32-bit signed integer equivalent.
+            </summary>
+            <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
+            <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
+            not a valid integer.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToString(DocumentModel.CentiPoints)">
+            <summary>
+            Converts a nullable 32-bit integer value to its string representation.
+            </summary>
+            <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
+            <returns>A string representation of the specified value, or null if the value is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
+            <summary>
+            Converts an OpenXml OpenXmlLeafTextElement to CPS.
+            </summary>
+            <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToOpenXmlLeafTextElement(DocumentModel.CentiPoints,System.Type)">
+            <summary>
+            Creates an OpenXml OpenXmlLeafTextElement from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
+            <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFromOpenXmlLeafElement(DocumentFormat.OpenXml.OpenXmlLeafElement,System.String)">
+            <summary>
+            Converts an OpenXml OpenXmlLeafElement to CPS.
+            </summary>
+            <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <returns>The CPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToOpenXmlLeafElement(DocumentModel.CentiPoints,System.Type,System.String)">
+            <summary>
+            Creates an OpenXml OpenXmlLeafElement from an CPS value.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertTo(DocumentModel.CentiPoints,System.Type,System.String)">
+            <summary>
+            Converts an CPS value to the specified target type using standard type conversion.
+            </summary>
+            <param name="value">The CPS value to convert.</param>
+            <param name="targetType">The target type to convert to.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <returns>The converted value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFrom(System.Object,System.String)">
+            <summary>
+            Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
+            </summary>
+            <param name="value">The value to convert to an <see cref="T:DocumentModel.CentiPoints"/>. Can be <see langword="null"/>.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
+            is <see langword="null"/>.</returns>
+        </member>
         <member name="T:DocumentModel.OpenXml.ConversionMethodInfo">
             <summary>
             Single conversion method information.
@@ -1085,166 +1245,6 @@
             <param name="targetType">Target type to convert.</param>
             <param name="result">Converted result.</param>
             <returns></returns>
-        </member>
-        <member name="T:DocumentModel.OpenXml.CPSConverter">
-            <summary>
-            Provides conversion methods for CPS value to/from Open XML.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.#cctor">
-            <summary>
-            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.Int32Converter"/>.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value)">
-            <summary>
-            Converts an OpenXml Int32Value to CPS.
-            </summary>
-            <param name="Int32Value">The Int32Value to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToInt32Value(DocumentModel.CPS)">
-            <summary>
-            Creates an OpenXml Int32Value from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <returns>A new Int32Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value)">
-            <summary>
-            Converts an OpenXml Int64Value to CPS.
-            </summary>
-            <param name="Int64Value">The Int64Value to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToInt64Value(DocumentModel.CPS)">
-            <summary>
-            Creates an OpenXml Int64Value from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <returns>A new Int64Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue)">
-            <summary>
-            Converts an OpenXml IntegerValue to CPS.
-            </summary>
-            <param name="IntegerValue">The IntegerValue to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToIntegerValue(DocumentModel.CPS)">
-            <summary>
-            Creates an OpenXml IntegerValue from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <returns>A new IntegerValue, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
-            <summary>
-            Converts an OpenXml UInt32Value to CPS.
-            </summary>
-            <param name="UInt32Value">The UInt32Value to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToUInt32Value(DocumentModel.CPS)">
-            <summary>
-            Creates an OpenXml UInt32Value from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <returns>A new UInt32Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value)">
-            <summary>
-            Converts an OpenXml UInt64Value to CPS.
-            </summary>
-            <param name="UInt64Value">The UInt64Value to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToUInt64Value(DocumentModel.CPS)">
-            <summary>
-            Creates an OpenXml UInt64Value from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <returns>A new UInt64Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
-            <summary>
-            Converts an OpenXml StringValue to CPS.
-            </summary>
-            <param name="StringValue">The StringValue to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToStringValue(DocumentModel.CPS,System.Type)">
-            <summary>
-            Creates an OpenXml StringValue from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
-            <returns>A new StringValue, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromString(System.String)">
-            <summary>
-            Converts the specified string representation of a number to its 32-bit signed integer equivalent.
-            </summary>
-            <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
-            <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
-            not a valid integer.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToString(DocumentModel.CPS)">
-            <summary>
-            Converts a nullable 32-bit integer value to its string representation.
-            </summary>
-            <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
-            <returns>A string representation of the specified value, or null if the value is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
-            <summary>
-            Converts an OpenXml OpenXmlLeafTextElement to CPS.
-            </summary>
-            <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToOpenXmlLeafTextElement(DocumentModel.CPS,System.Type)">
-            <summary>
-            Creates an OpenXml OpenXmlLeafTextElement from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
-            <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFromOpenXmlLeafElement(DocumentFormat.OpenXml.OpenXmlLeafElement,System.String)">
-            <summary>
-            Converts an OpenXml OpenXmlLeafElement to CPS.
-            </summary>
-            <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
-            <returns>The CPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertToOpenXmlLeafElement(DocumentModel.CPS,System.Type,System.String)">
-            <summary>
-            Creates an OpenXml OpenXmlLeafElement from an CPS value.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
-            <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertTo(DocumentModel.CPS,System.Type,System.String)">
-            <summary>
-            Converts an CPS value to the specified target type using standard type conversion.
-            </summary>
-            <param name="value">The CPS value to convert.</param>
-            <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
-            <returns>The converted value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.CPSConverter.ConvertFrom(System.Object,System.String)">
-            <summary>
-            Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
-            </summary>
-            <param name="value">The value to convert to an <see cref="T:DocumentModel.CPS"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
-            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
-            is <see langword="null"/>.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.DateTimeConverter">
             <summary>
@@ -2408,6 +2408,166 @@
             UGuidValue, UGuidValue, and StringValue. May be null.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
+        </member>
+        <member name="T:DocumentModel.OpenXml.HalfPointsConverter">
+            <summary>
+            Provides conversion methods for HPS value to/from Open XML.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.#cctor">
+            <summary>
+            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.Int32Converter"/>.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value)">
+            <summary>
+            Converts an OpenXml Int32Value to HPS.
+            </summary>
+            <param name="Int32Value">The Int32Value to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToInt32Value(DocumentModel.HalfPoints)">
+            <summary>
+            Creates an OpenXml Int32Value from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <returns>A new Int32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value)">
+            <summary>
+            Converts an OpenXml Int64Value to HPS.
+            </summary>
+            <param name="Int64Value">The Int64Value to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToInt64Value(DocumentModel.HalfPoints)">
+            <summary>
+            Creates an OpenXml Int64Value from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <returns>A new Int64Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue)">
+            <summary>
+            Converts an OpenXml IntegerValue to HPS.
+            </summary>
+            <param name="IntegerValue">The IntegerValue to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToIntegerValue(DocumentModel.HalfPoints)">
+            <summary>
+            Creates an OpenXml IntegerValue from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <returns>A new IntegerValue, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
+            <summary>
+            Converts an OpenXml UInt32Value to HPS.
+            </summary>
+            <param name="UInt32Value">The UInt32Value to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToUInt32Value(DocumentModel.HalfPoints)">
+            <summary>
+            Creates an OpenXml UInt32Value from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <returns>A new UInt32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value)">
+            <summary>
+            Converts an OpenXml UInt64Value to HPS.
+            </summary>
+            <param name="UInt64Value">The UInt64Value to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToUInt64Value(DocumentModel.HalfPoints)">
+            <summary>
+            Creates an OpenXml UInt64Value from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <returns>A new UInt64Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
+            <summary>
+            Converts an OpenXml StringValue to HPS.
+            </summary>
+            <param name="StringValue">The StringValue to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToStringValue(DocumentModel.HalfPoints,System.Type)">
+            <summary>
+            Creates an OpenXml StringValue from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
+            <returns>A new StringValue, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromString(System.String)">
+            <summary>
+            Converts the specified string representation of a number to its 32-bit signed integer equivalent.
+            </summary>
+            <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
+            <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
+            not a valid integer.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToString(DocumentModel.HalfPoints)">
+            <summary>
+            Converts a nullable 32-bit integer value to its string representation.
+            </summary>
+            <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
+            <returns>A string representation of the specified value, or null if the value is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
+            <summary>
+            Converts an OpenXml OpenXmlLeafTextElement to HPS.
+            </summary>
+            <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToOpenXmlLeafTextElement(DocumentModel.HalfPoints,System.Type)">
+            <summary>
+            Creates an OpenXml OpenXmlLeafTextElement from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
+            <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFromOpenXmlLeafElement(DocumentFormat.OpenXml.OpenXmlLeafElement,System.String)">
+            <summary>
+            Converts an OpenXml OpenXmlLeafElement to HPS.
+            </summary>
+            <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <returns>The HPS value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToOpenXmlLeafElement(DocumentModel.HalfPoints,System.Type,System.String)">
+            <summary>
+            Creates an OpenXml OpenXmlLeafElement from an HPS value.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertTo(DocumentModel.HalfPoints,System.Type,System.String)">
+            <summary>
+            Converts an HPS value to the specified target type using standard type conversion.
+            </summary>
+            <param name="value">The HPS value to convert.</param>
+            <param name="targetType">The target type to convert to.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <returns>The converted value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFrom(System.Object,System.String)">
+            <summary>
+            Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
+            </summary>
+            <param name="value">The value to convert to an <see cref="T:DocumentModel.HalfPoints"/>. Can be <see langword="null"/>.</param>
+            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            is <see langword="null"/>.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.HexBinaryConverter">
             <summary>
@@ -3802,166 +3962,6 @@
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexPercent"/>. Can be <see langword="null"/>.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
-            is <see langword="null"/>.</returns>
-        </member>
-        <member name="T:DocumentModel.OpenXml.HPSConverter">
-            <summary>
-            Provides conversion methods for HPS value to/from Open XML.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.#cctor">
-            <summary>
-            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.Int32Converter"/>.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value)">
-            <summary>
-            Converts an OpenXml Int32Value to HPS.
-            </summary>
-            <param name="Int32Value">The Int32Value to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToInt32Value(DocumentModel.HPS)">
-            <summary>
-            Creates an OpenXml Int32Value from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <returns>A new Int32Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value)">
-            <summary>
-            Converts an OpenXml Int64Value to HPS.
-            </summary>
-            <param name="Int64Value">The Int64Value to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToInt64Value(DocumentModel.HPS)">
-            <summary>
-            Creates an OpenXml Int64Value from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <returns>A new Int64Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue)">
-            <summary>
-            Converts an OpenXml IntegerValue to HPS.
-            </summary>
-            <param name="IntegerValue">The IntegerValue to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToIntegerValue(DocumentModel.HPS)">
-            <summary>
-            Creates an OpenXml IntegerValue from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <returns>A new IntegerValue, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
-            <summary>
-            Converts an OpenXml UInt32Value to HPS.
-            </summary>
-            <param name="UInt32Value">The UInt32Value to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToUInt32Value(DocumentModel.HPS)">
-            <summary>
-            Creates an OpenXml UInt32Value from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <returns>A new UInt32Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value)">
-            <summary>
-            Converts an OpenXml UInt64Value to HPS.
-            </summary>
-            <param name="UInt64Value">The UInt64Value to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToUInt64Value(DocumentModel.HPS)">
-            <summary>
-            Creates an OpenXml UInt64Value from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <returns>A new UInt64Value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
-            <summary>
-            Converts an OpenXml StringValue to HPS.
-            </summary>
-            <param name="StringValue">The StringValue to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToStringValue(DocumentModel.HPS,System.Type)">
-            <summary>
-            Creates an OpenXml StringValue from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
-            <returns>A new StringValue, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromString(System.String)">
-            <summary>
-            Converts the specified string representation of a number to its 32-bit signed integer equivalent.
-            </summary>
-            <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
-            <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
-            not a valid integer.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToString(DocumentModel.HPS)">
-            <summary>
-            Converts a nullable 32-bit integer value to its string representation.
-            </summary>
-            <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
-            <returns>A string representation of the specified value, or null if the value is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
-            <summary>
-            Converts an OpenXml OpenXmlLeafTextElement to HPS.
-            </summary>
-            <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToOpenXmlLeafTextElement(DocumentModel.HPS,System.Type)">
-            <summary>
-            Creates an OpenXml OpenXmlLeafTextElement from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
-            <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFromOpenXmlLeafElement(DocumentFormat.OpenXml.OpenXmlLeafElement,System.String)">
-            <summary>
-            Converts an OpenXml OpenXmlLeafElement to HPS.
-            </summary>
-            <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
-            <returns>The HPS value, or null if the element has no content.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertToOpenXmlLeafElement(DocumentModel.HPS,System.Type,System.String)">
-            <summary>
-            Creates an OpenXml OpenXmlLeafElement from an HPS value.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
-            <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertTo(DocumentModel.HPS,System.Type,System.String)">
-            <summary>
-            Converts an HPS value to the specified target type using standard type conversion.
-            </summary>
-            <param name="value">The HPS value to convert.</param>
-            <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
-            <returns>The converted value, or null if the input is null.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.HPSConverter.ConvertFrom(System.Object,System.String)">
-            <summary>
-            Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
-            </summary>
-            <param name="value">The value to convert to an <see cref="T:DocumentModel.HPS"/>. Can be <see langword="null"/>.</param>
-            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             is <see langword="null"/>.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.Int16Converter">
@@ -5493,94 +5493,94 @@
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
-        <member name="T:DocumentModel.OpenXml.PTSConverter">
+        <member name="T:DocumentModel.OpenXml.PointsConverter">
             <summary>
             Provides conversion methods for PTS value to/from Open XML.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.#cctor">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.#cctor">
             <summary>
             Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.Int32Converter"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value)">
             <summary>
             Converts an OpenXml Int32Value to PTS.
             </summary>
             <param name="Int32Value">The Int32Value to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToInt32Value(DocumentModel.PTS)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToInt32Value(DocumentModel.Points)">
             <summary>
             Creates an OpenXml Int32Value from an PTS value.
             </summary>
             <param name="value">The PTS value to convert.</param>
             <returns>A new Int32Value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value)">
             <summary>
             Converts an OpenXml Int64Value to PTS.
             </summary>
             <param name="Int64Value">The Int64Value to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToInt64Value(DocumentModel.PTS)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToInt64Value(DocumentModel.Points)">
             <summary>
             Creates an OpenXml Int64Value from an PTS value.
             </summary>
             <param name="value">The PTS value to convert.</param>
             <returns>A new Int64Value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue)">
             <summary>
             Converts an OpenXml IntegerValue to PTS.
             </summary>
             <param name="IntegerValue">The IntegerValue to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToIntegerValue(DocumentModel.PTS)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToIntegerValue(DocumentModel.Points)">
             <summary>
             Creates an OpenXml IntegerValue from an PTS value.
             </summary>
             <param name="value">The PTS value to convert.</param>
             <returns>A new IntegerValue, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
             <summary>
             Converts an OpenXml UInt32Value to PTS.
             </summary>
             <param name="UInt32Value">The UInt32Value to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToUInt32Value(DocumentModel.PTS)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToUInt32Value(DocumentModel.Points)">
             <summary>
             Creates an OpenXml UInt32Value from an PTS value.
             </summary>
             <param name="value">The PTS value to convert.</param>
             <returns>A new UInt32Value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value)">
             <summary>
             Converts an OpenXml UInt64Value to PTS.
             </summary>
             <param name="UInt64Value">The UInt64Value to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToUInt64Value(DocumentModel.PTS)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToUInt64Value(DocumentModel.Points)">
             <summary>
             Creates an OpenXml UInt64Value from an PTS value.
             </summary>
             <param name="value">The PTS value to convert.</param>
             <returns>A new UInt64Value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
             <summary>
             Converts an OpenXml StringValue to PTS.
             </summary>
             <param name="StringValue">The StringValue to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToStringValue(DocumentModel.PTS,System.Type)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToStringValue(DocumentModel.Points,System.Type)">
             <summary>
             Creates an OpenXml StringValue from an PTS value.
             </summary>
@@ -5588,7 +5588,7 @@
             <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
             <returns>A new StringValue, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromString(System.String)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromString(System.String)">
             <summary>
             Converts the specified string representation of a number to its 32-bit signed integer equivalent.
             </summary>
@@ -5596,21 +5596,21 @@
             <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
             not a valid integer.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToString(DocumentModel.PTS)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToString(DocumentModel.Points)">
             <summary>
             Converts a nullable 32-bit integer value to its string representation.
             </summary>
             <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
             <returns>A string representation of the specified value, or null if the value is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
             <summary>
             Converts an OpenXml OpenXmlLeafTextElement to PTS.
             </summary>
             <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToOpenXmlLeafTextElement(DocumentModel.PTS,System.Type)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToOpenXmlLeafTextElement(DocumentModel.Points,System.Type)">
             <summary>
             Creates an OpenXml OpenXmlLeafTextElement from an PTS value.
             </summary>
@@ -5618,7 +5618,7 @@
             <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
             <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFromOpenXmlLeafElement(DocumentFormat.OpenXml.OpenXmlLeafElement,System.String)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFromOpenXmlLeafElement(DocumentFormat.OpenXml.OpenXmlLeafElement,System.String)">
             <summary>
             Converts an OpenXml OpenXmlLeafElement to PTS.
             </summary>
@@ -5626,7 +5626,7 @@
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertToOpenXmlLeafElement(DocumentModel.PTS,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToOpenXmlLeafElement(DocumentModel.Points,System.Type,System.String)">
             <summary>
             Creates an OpenXml OpenXmlLeafElement from an PTS value.
             </summary>
@@ -5635,7 +5635,7 @@
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertTo(DocumentModel.PTS,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertTo(DocumentModel.Points,System.Type,System.String)">
             <summary>
             Converts an PTS value to the specified target type using standard type conversion.
             </summary>
@@ -5644,11 +5644,11 @@
             <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PTSConverter.ConvertFrom(System.Object,System.String)">
+        <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFrom(System.Object,System.String)">
             <summary>
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
-            <param name="value">The value to convert to an <see cref="T:DocumentModel.PTS"/>. Can be <see langword="null"/>.</param>
+            <param name="value">The value to convert to an <see cref="T:DocumentModel.Points"/>. Can be <see langword="null"/>.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>

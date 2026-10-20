@@ -42,7 +42,7 @@ public static class HPSTest
     // Test string to HPS conversion (plain number)
     long hps1Val = 7315200;
     var hps1Str = hps1Val.ToString();
-    HPS hps1 = hps1Str;
+    HalfPoints hps1 = hps1Str;
     var longHPS = (long)hps1;
     Console.WriteLine($"\n✓ String to HPS: {hps1} = {longHPS} HPS");
     if (longHPS != 7315200)
@@ -51,7 +51,7 @@ public static class HPSTest
       return false;
     }
     // Test string to HPS conversion (with unit)
-    HPS hps2 = "1in";
+    HalfPoints hps2 = "1in";
     var inchHPS = hps2.ToInch();
     Console.WriteLine($"\n✓ String with unit to HPS: {hps2} ({inchHPS}in)");
     if (inchHPS != 1.0m)
@@ -61,7 +61,7 @@ public static class HPSTest
     }
 
     // Test integer to HPS conversion
-    HPS hps3 = hps1Val;
+    HalfPoints hps3 = hps1Val;
     var intHPS = (int)hps3;
     Console.WriteLine($"\n✓ Int to HPS: {intHPS}");
     if (intHPS != hps1Val)
@@ -91,7 +91,7 @@ public static class HPSTest
     }
 
     // Test comparison
-    HPS hps4 = hps1Val * 2; // 2 inches
+    HalfPoints hps4 = hps1Val * 2; // 2 inches
     Console.WriteLine($"\n✓ CompareTo ({hps1Val} vs {hps4}): {hps1.CompareTo(hps4)} (expected < 0)");
 
     Console.WriteLine("\n✓ All basic operations passed");
@@ -120,7 +120,7 @@ public static class HPSTest
     Console.WriteLine("--- Testing HPS Unit Conversions ---");
     // Test inch conversions
     Console.WriteLine("Testing inch conversions:");
-    HPS oneInch = "1in";
+    HalfPoints oneInch = "1in";
     Console.WriteLine($"  1in = {oneInch} HPS (expected {hps1Inch})");
     Console.WriteLine($"  {hps1Inch} HPS = {oneInch.ToInch()}in");
     if (!oneInch.Equals(hps1Inch))
@@ -131,7 +131,7 @@ public static class HPSTest
 
     // Test millimeter conversions
     Console.WriteLine("\nTesting millimeter conversions:");
-    HPS oneMM = "1mm";
+    HalfPoints oneMM = "1mm";
     Console.WriteLine($"  1mm = {oneMM} HPS (expected {hps1MM})");
     Console.WriteLine($"  {hps1MM} HPS = {oneMM.ToMillimeters()}mm");
     if (!oneMM.Equals(hps1MM))
@@ -142,7 +142,7 @@ public static class HPSTest
 
     // Test centimeter conversions
     Console.WriteLine("\nTesting centimeter conversions:");
-    HPS oneCM = "1cm";
+    HalfPoints oneCM = "1cm";
     Console.WriteLine($"  1cm = {oneCM} HPS (expected ~{hps1CM})");
     Console.WriteLine($"  {hps1CM} HPS = {oneCM.ToCentimeters()}cm");
     if (!oneCM.Equals(hps1CM))
@@ -153,7 +153,7 @@ public static class HPSTest
 
     // Test point conversions
     Console.WriteLine("\nTesting point conversions:");
-    HPS twelvePoints = "12pt";
+    HalfPoints twelvePoints = "12pt";
     Console.WriteLine($"  12pt = {twelvePoints} HPS (expected {hps12PT})");
     Console.WriteLine($"  {hps12PT} HPS = {twelvePoints.ToPoints()}pt");
     if (!twelvePoints.Equals(hps12PT))
@@ -164,7 +164,7 @@ public static class HPSTest
 
     // Test twips conversions
     Console.WriteLine("\nTesting twips conversions:");
-    HPS tenTwips = "10tw";
+    HalfPoints tenTwips = "10tw";
     Console.WriteLine($"  10tw = {tenTwips} HPS (expected {hps10Twips})");
     Console.WriteLine($"  {hps10Twips} HPS = {tenTwips.ToTwips()}tw");
     if (!tenTwips.Equals(hps10Twips))
@@ -175,9 +175,9 @@ public static class HPSTest
 
     // Test conversion accuracy
     Console.WriteLine("\nTesting round-trip conversion accuracy:");
-    HPS original = hps1Inch; // 1 inch
+    HalfPoints original = hps1Inch; // 1 inch
     decimal inches = original.ToInch();
-    HPS roundTrip = new HPS($"{inches:F6}in");
+    HalfPoints roundTrip = new HalfPoints($"{inches:F6}in");
     Console.WriteLine($"  Original: {(long)original} HPS");
     Console.WriteLine($"  To inches: {inches:F6}in");
     Console.WriteLine($"  Back to HPS: {(long)roundTrip} HPS");
@@ -387,16 +387,16 @@ public static class HPSTest
   {
     return new HPSTestData
     {
-      FontSize = new HPS(24),       // 12 points
-      LineHeight = new HPS(36),     // 18 points
-      LetterSpacing = new HPS(1),   // 0.5 points
-      WordSpacing = new HPS(2),     // 1 point
-      SuperscriptOffset = new HPS(10), // 5 points
-      SubscriptOffset = new HPS(6), // 3 points
-      BorderWidth = new HPS(4),     // 2 points
-      ZeroValue = new HPS(0),
-      SmallValue = new HPS(1),      // 0.5 points
-      LargeValue = new HPS(2000)    // ~13.9 inches
+      FontSize = new HalfPoints(24),       // 12 points
+      LineHeight = new HalfPoints(36),     // 18 points
+      LetterSpacing = new HalfPoints(1),   // 0.5 points
+      WordSpacing = new HalfPoints(2),     // 1 point
+      SuperscriptOffset = new HalfPoints(10), // 5 points
+      SubscriptOffset = new HalfPoints(6), // 3 points
+      BorderWidth = new HalfPoints(4),     // 2 points
+      ZeroValue = new HalfPoints(0),
+      SmallValue = new HalfPoints(1),      // 0.5 points
+      LargeValue = new HalfPoints(2000)    // ~13.9 inches
     };
   }
 
@@ -416,47 +416,47 @@ public static class HPSTest
     {
       // Test zero value
       Console.WriteLine("Testing zero value:");
-      HPS zero = 0;
+      HalfPoints zero = 0;
       Console.WriteLine($"  Zero: '{zero}' ({(Int64)zero} HPS)");
 
       // Test boundary values
       Console.WriteLine("\nTesting boundary values:");
-      HPS minInt32 = Int32.MinValue;
-      HPS maxInt32 = Int32.MaxValue;
+      HalfPoints minInt32 = Int32.MinValue;
+      HalfPoints maxInt32 = Int32.MaxValue;
       Console.WriteLine($"  Int32.MinValue: {minInt32} ({minInt32.ToInch()}in)");
       Console.WriteLine($"  Int32.MaxValue: {maxInt32} ({maxInt32.ToInch()}in)");
 
       // Test half-point precision (unique to HPS)
       Console.WriteLine("\nTesting half-point precision:");
-      HPS oneHalfPoint = 1;
-      HPS twoHPS = 2;
+      HalfPoints oneHalfPoint = 1;
+      HalfPoints twoHPS = 2;
       Console.WriteLine($"  1 half-point = {oneHalfPoint.ToPoints():F1}pt");
       Console.WriteLine($"  2 HPS = {twoHPS.ToPoints():F1}pt (1 full point)");
 
       // Test common fine-grained adjustments
       Console.WriteLine("\nTesting fine-grained typography adjustments:");
-      HPS letterSpacing = new HPS(1);    // 0.5pt letter spacing
-      HPS kerning = new HPS(2);          // 1pt kerning
-      HPS tracking = new HPS(3);         // 1.5pt tracking
+      HalfPoints letterSpacing = new HalfPoints(1);    // 0.5pt letter spacing
+      HalfPoints kerning = new HalfPoints(2);          // 1pt kerning
+      HalfPoints tracking = new HalfPoints(3);         // 1.5pt tracking
       Console.WriteLine($"  Letter spacing (1 half-point): {letterSpacing.ToPoints():F1}pt");
       Console.WriteLine($"  Kerning (2 HPS): {kerning.ToPoints():F1}pt");
       Console.WriteLine($"  Tracking (3 HPS): {tracking.ToPoints():F1}pt");
 
       // Test common font sizes in HPS
       Console.WriteLine("\nTesting common font sizes:");
-      HPS font10pt = new HPS(20);   // 10pt
-      HPS font12pt = new HPS(24);   // 12pt
-      HPS font14pt = new HPS(28);   // 14pt
+      HalfPoints font10pt = new HalfPoints(20);   // 10pt
+      HalfPoints font12pt = new HalfPoints(24);   // 12pt
+      HalfPoints font14pt = new HalfPoints(28);   // 14pt
       Console.WriteLine($"  10pt = {(Int64)font10pt} HPS");
       Console.WriteLine($"  12pt = {(Int64)font12pt} HPS");
       Console.WriteLine($"  14pt = {(Int64)font14pt} HPS");
 
       // Test string parsing variations
       Console.WriteLine("\nTesting string parsing variations:");
-      HPS fromPlainNumber = "144";
-      HPS fromInches = "1in";
-      HPS fromPoints = "12pt";
-      HPS fromHPS = "0.5pt";
+      HalfPoints fromPlainNumber = "144";
+      HalfPoints fromInches = "1in";
+      HalfPoints fromPoints = "12pt";
+      HalfPoints fromHPS = "0.5pt";
       Console.WriteLine($"  \"144\" → {(Int64)fromPlainNumber} HPS");
       Console.WriteLine($"  \"1in\" → {(Int64)fromInches} HPS");
       Console.WriteLine($"  \"12pt\" → {(Int64)fromPoints} HPS");
@@ -464,14 +464,14 @@ public static class HPSTest
 
       // Test decimal values with units
       Console.WriteLine("\nTesting decimal values with units:");
-      HPS halfInch = new HPS("0.5in");
-      HPS quarterInch = new HPS("0.25in");
+      HalfPoints halfInch = new HalfPoints("0.5in");
+      HalfPoints quarterInch = new HalfPoints("0.25in");
       Console.WriteLine($"  0.5in = {(Int64)halfInch} HPS (expected 72)");
       Console.WriteLine($"  0.25in = {(Int64)quarterInch} HPS (expected 36)");
 
       // Test comma decimal separator
       Console.WriteLine("\nTesting comma decimal separator:");
-      HPS commaDecimal = new HPS("2,54cm");
+      HalfPoints commaDecimal = new HalfPoints("2,54cm");
       Console.WriteLine($"  \"2,54cm\" → {(Int64)commaDecimal} HPS");
 
       // Test Deserialization from different formats
@@ -499,7 +499,7 @@ public static class HPSTest
 
       // Test output with units
       Console.WriteLine("\nTesting output format with different units:");
-      HPS measurement = 144;
+      HalfPoints measurement = 144;
       Console.WriteLine($"  As HPS: {measurement}");
       Console.WriteLine($"  As inches (no precision): {measurement.ToString(MeasureUnit.Inches)}");
       Console.WriteLine($"  As inches (2 decimal): {measurement.ToString("F2", MeasureUnit.Inches)}");
@@ -509,15 +509,15 @@ public static class HPSTest
 
       // Test comparison
       Console.WriteLine("\nTesting comparison:");
-      HPS small = 72;  // 0.5 inch
-      HPS large = 144; // 1 inch
+      HalfPoints small = 72;  // 0.5 inch
+      HalfPoints large = 144; // 1 inch
       Console.WriteLine($"  72 < 144: {small.CompareTo(large) < 0}");
       Console.WriteLine($"  144 > 72: {large.CompareTo(small) > 0}");
-      Console.WriteLine($"  144 == 144: {large.CompareTo(new HPS(144)) == 0}");
+      Console.WriteLine($"  144 == 144: {large.CompareTo(new HalfPoints(144)) == 0}");
 
       // Test implicit conversions
       Console.WriteLine("\nTesting implicit conversions:");
-      HPS fromInt64 = 144L;
+      HalfPoints fromInt64 = 144L;
       Int64 toInt64 = fromInt64;
       Console.WriteLine($"  From Int64: {fromInt64}");
       Console.WriteLine($"  To Int64: {toInt64}");
@@ -556,7 +556,7 @@ public static class HPSTest
       var sw = System.Diagnostics.Stopwatch.StartNew();
       for (int i = 0; i < iterations; i++)
       {
-        HPS hp = "1in";
+        HalfPoints hp = "1in";
       }
       sw.Stop();
       Console.WriteLine($"Construction from string with unit x {iterations}: {sw.ElapsedMilliseconds}ms");
@@ -565,7 +565,7 @@ public static class HPSTest
       sw.Restart();
       for (int i = 0; i < iterations; i++)
       {
-        HPS hp = "144";
+        HalfPoints hp = "144";
       }
       sw.Stop();
       Console.WriteLine($"Construction from plain string x {iterations}: {sw.ElapsedMilliseconds}ms");
@@ -574,13 +574,13 @@ public static class HPSTest
       sw.Restart();
       for (int i = 0; i < iterations; i++)
       {
-        HPS hp = 144;
+        HalfPoints hp = 144;
       }
       sw.Stop();
       Console.WriteLine($"Construction from integer x {iterations}: {sw.ElapsedMilliseconds}ms");
 
       // Test ToString performance
-      HPS testHp = 144;
+      HalfPoints testHp = 144;
       sw.Restart();
       for (int i = 0; i < iterations; i++)
       {
@@ -626,16 +626,16 @@ public static class HPSTest
       // Test JSON serialization performance
       var testObj = new HPSTestData
       {
-        FontSize = new HPS(24),
-        LineHeight = new HPS(36),
-        LetterSpacing = new HPS(1),
-        WordSpacing = new HPS(2),
-        SuperscriptOffset = new HPS(10),
-        SubscriptOffset = new HPS(6),
-        BorderWidth = new HPS(4),
-        ZeroValue = new HPS(0),
-        SmallValue = new HPS(1),
-        LargeValue = new HPS(2000)
+        FontSize = new HalfPoints(24),
+        LineHeight = new HalfPoints(36),
+        LetterSpacing = new HalfPoints(1),
+        WordSpacing = new HalfPoints(2),
+        SuperscriptOffset = new HalfPoints(10),
+        SubscriptOffset = new HalfPoints(6),
+        BorderWidth = new HalfPoints(4),
+        ZeroValue = new HalfPoints(0),
+        SmallValue = new HalfPoints(1),
+        LargeValue = new HalfPoints(2000)
       };
 
       sw.Restart();
@@ -657,8 +657,8 @@ public static class HPSTest
       Console.WriteLine($"Deserialization x {iterations / 10}: {sw.ElapsedMilliseconds}ms");
 
       // Test comparison performance
-      HPS hp1 = 144;
-      HPS hp2 = 144;
+      HalfPoints hp1 = 144;
+      HalfPoints hp2 = 144;
       sw.Restart();
       for (int i = 0; i < iterations; i++)
       {
@@ -709,34 +709,34 @@ public class HPSTestData
   [XmlElement("FontSize")]
 #pragma warning disable CS1591 // Missing XML comment for publicly visible type or member
 #pragma warning disable CS8618 // Non-nullable field must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring as nullable.
-  public HPS FontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints FontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LineHeight")]
-  public HPS LineHeight { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints LineHeight { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LetterSpacing")]
-  public HPS LetterSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints LetterSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("WordSpacing")]
-  public HPS WordSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints WordSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SuperscriptOffset")]
-  public HPS SuperscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints SuperscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SubscriptOffset")]
-  public HPS SubscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints SubscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("BorderWidth")]
-  public HPS BorderWidth { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints BorderWidth { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("ZeroValue")]
-  public HPS ZeroValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints ZeroValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SmallValue")]
-  public HPS SmallValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints SmallValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LargeValue")]
-  public HPS LargeValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints LargeValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
 
 /// <summary>
@@ -744,7 +744,7 @@ public class HPSTestData
 /// </summary>
 public class HPSWrapper
 {
-  public HPS Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HalfPoints Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
 
 

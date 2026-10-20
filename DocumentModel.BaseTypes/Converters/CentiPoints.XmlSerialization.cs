@@ -1,14 +1,14 @@
 ﻿namespace DocumentModel;
 
 /// <summary>
-/// Provides XML serialization support for the <see cref="HPS"/> structure.
+/// Provides XML serialization support for the <see cref="CentiPoints"/> structure.
 /// </summary>
-public partial class HPS : IXmlSerializableObject
+public partial class CentiPoints : IXmlSerializableObject
 {
   /// <summary>
   /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+  bool IXmlSerializableObject.ShouldSerialize() => true;
 
   /// <summary>
   /// Gets the XML schema for the object. This method is not implemented and returns null.
@@ -16,7 +16,7 @@ public partial class HPS : IXmlSerializableObject
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>
-  /// Deserializes the <see cref="HPS"/> value from XML.
+  /// Deserializes the <see cref="CentiPoints"/> value from XML.
   /// Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
   /// </summary>
   /// <param name="reader">The <see cref="XmlReader"/> to read from.</param>
@@ -48,7 +48,7 @@ public partial class HPS : IXmlSerializableObject
 
       if (!string.IsNullOrEmpty(halfPointsString))
       {
-        HPS parsedValue = new HPS(halfPointsString);
+        CentiPoints parsedValue = new CentiPoints(halfPointsString);
 
         System.Runtime.CompilerServices.Unsafe.AsRef(in value) = parsedValue.value;
         System.Runtime.CompilerServices.Unsafe.AsRef(in unit) = parsedValue.Unit;
@@ -64,7 +64,7 @@ public partial class HPS : IXmlSerializableObject
   }
 
   /// <summary>
-  /// Serializes the <see cref="HPS"/> value to XML.
+  /// Serializes the <see cref="CentiPoints"/> value to XML.
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to write to.</param>
   /// <remarks>

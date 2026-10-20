@@ -408,7 +408,7 @@ public static class TestHelper
         }
         prop.SetValue(instance, new EMU(val));
       }
-      else if (propType == typeof(CPS))
+      else if (propType == typeof(CentiPoints))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
         var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
@@ -416,9 +416,9 @@ public static class TestHelper
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
         }
-        prop.SetValue(instance, new CPS(val));
+        prop.SetValue(instance, new CentiPoints(val));
       }
-      else if (propType == typeof(HPS))
+      else if (propType == typeof(HalfPoints))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
         var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
@@ -426,9 +426,9 @@ public static class TestHelper
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
         }
-        prop.SetValue(instance, new HPS(val));
+        prop.SetValue(instance, new HalfPoints(val));
       }
-      else if (propType == typeof(PTS))
+      else if (propType == typeof(Points))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
         var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
@@ -436,7 +436,7 @@ public static class TestHelper
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
         }
-        prop.SetValue(instance, new PTS(val));
+        prop.SetValue(instance, new Points(val));
       }
       else if (propType == typeof(Variant))
       {

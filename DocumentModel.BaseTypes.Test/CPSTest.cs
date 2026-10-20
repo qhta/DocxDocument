@@ -39,7 +39,7 @@ public static class CPSTest
     // Test string to CPS conversion (plain number)
     long eps1Val = 7315200;
     var eps1Str = eps1Val.ToString();
-    CPS eps1 = eps1Str;
+    CentiPoints eps1 = eps1Str;
     var longCPS = (long)eps1;
     Console.WriteLine($"\n✓ String to CPS: {eps1} = {longCPS} CPS");
     if (longCPS != 7315200)
@@ -48,7 +48,7 @@ public static class CPSTest
       return false;
     }
     // Test string to CPS conversion (with unit)
-    CPS eps2 = "1in";
+    CentiPoints eps2 = "1in";
     var inchCPS = eps2.ToInch();
     Console.WriteLine($"\n✓ String with unit to CPS: {eps2} ({inchCPS}in)");
     if (inchCPS != 1.0m)
@@ -58,7 +58,7 @@ public static class CPSTest
     }
 
     // Test integer to CPS conversion
-    CPS eps3 = eps1Val;
+    CentiPoints eps3 = eps1Val;
     var intCPS = (int)eps3;
     Console.WriteLine($"\n✓ Int to CPS: {intCPS}");
     if (intCPS != eps1Val)
@@ -88,7 +88,7 @@ public static class CPSTest
     }
 
     // Test comparison
-    CPS eps4 = eps1Val * 2; // 2 inches
+    CentiPoints eps4 = eps1Val * 2; // 2 inches
     Console.WriteLine($"\n✓ CompareTo ({eps1Val} vs {eps4}): {eps1.CompareTo(eps4)} (expected < 0)");
 
     Console.WriteLine("\n✓ All basic operations passed");
@@ -116,7 +116,7 @@ public static class CPSTest
     Console.WriteLine("--- Testing CPS Unit Conversions ---");
     // Test inch conversions
     Console.WriteLine("Testing inch conversions:");
-    CPS oneInch = "1in";
+    CentiPoints oneInch = "1in";
     Console.WriteLine($"  1in = {oneInch} CPS (expected {cps1Inch})");
     Console.WriteLine($"  {cps1Inch} CPS = {oneInch.ToInch()}in");
     if (!oneInch.Equals(cps1Inch))
@@ -127,7 +127,7 @@ public static class CPSTest
 
     // Test millimeter conversions
     Console.WriteLine("\nTesting millimeter conversions:");
-    CPS oneMM = "1mm";
+    CentiPoints oneMM = "1mm";
     Console.WriteLine($"  1mm = {oneMM} CPS (expected {cps1MM})");
     Console.WriteLine($"  {cps1MM} CPS = {oneMM.ToMillimeters()}mm");
     if (!oneMM.Equals(cps1MM))
@@ -138,7 +138,7 @@ public static class CPSTest
 
     // Test centimeter conversions
     Console.WriteLine("\nTesting centimeter conversions:");
-    CPS oneCM = "1cm";
+    CentiPoints oneCM = "1cm";
     Console.WriteLine($"  1cm = {oneCM} CPS (expected ~{cps1CM})");
     Console.WriteLine($"  {cps1CM} CPS = {oneCM.ToCentimeters()}cm");
     if (!oneCM.Equals(cps1CM))
@@ -149,7 +149,7 @@ public static class CPSTest
 
     // Test point conversions
     Console.WriteLine("\nTesting point conversions:");
-    CPS twelvePoints = "12pt";
+    CentiPoints twelvePoints = "12pt";
     Console.WriteLine($"  12pt = {twelvePoints} CPS (expected {cps12PT})");
     Console.WriteLine($"  {cps12PT} CPS = {twelvePoints.ToPoints()}pt");
     if (!twelvePoints.Equals(cps12PT))
@@ -160,7 +160,7 @@ public static class CPSTest
 
     // Test twips conversions
     Console.WriteLine("\nTesting twips conversions:");
-    CPS tenTwips = "10tw";
+    CentiPoints tenTwips = "10tw";
     Console.WriteLine($"  10tw = {tenTwips} CPS (expected {cps10Twips})");
     Console.WriteLine($"  {cps10Twips} CPS = {tenTwips.ToTwips()}tw");
     if (!tenTwips.Equals(cps10Twips))
@@ -171,9 +171,9 @@ public static class CPSTest
 
     // Test conversion accuracy
     Console.WriteLine("\nTesting round-trip conversion accuracy:");
-    CPS original = cps1Inch; // 1 inch
+    CentiPoints original = cps1Inch; // 1 inch
     decimal inches = original.ToInch();
-    CPS roundTrip = new CPS($"{inches:F6}in");
+    CentiPoints roundTrip = new CentiPoints($"{inches:F6}in");
     Console.WriteLine($"  Original: {(long)original} CPS");
     Console.WriteLine($"  To inches: {inches:F6}in");
     Console.WriteLine($"  Back to CPS: {(long)roundTrip} CPS");
@@ -384,17 +384,17 @@ public static class CPSTest
   {
     return new CPSTestData
     {
-      FontSize = new CPS(1200),         // 12 points
-      LineHeight = new CPS(1800),      // 18 points
-      MicroKerning = new CPS(125),      // 0.125 points
-      LetterSpacing = new CPS(250),     // 0.25 points
-      WordSpacing = new CPS(1000),       // 1 point
-      SuperscriptOffset = new CPS(500),// 5 points
-      SubscriptOffset = new CPS(300),  // 3 points
-      BorderWidth = new CPS(200),      // 2 points
-      ZeroValue = new CPS(0),
-      SmallValue = new CPS(1),        // 0.100 points
-      LargeValue = new CPS(80 * 1200)      // 80 inches
+      FontSize = new CentiPoints(1200),         // 12 points
+      LineHeight = new CentiPoints(1800),      // 18 points
+      MicroKerning = new CentiPoints(125),      // 0.125 points
+      LetterSpacing = new CentiPoints(250),     // 0.25 points
+      WordSpacing = new CentiPoints(1000),       // 1 point
+      SuperscriptOffset = new CentiPoints(500),// 5 points
+      SubscriptOffset = new CentiPoints(300),  // 3 points
+      BorderWidth = new CentiPoints(200),      // 2 points
+      ZeroValue = new CentiPoints(0),
+      SmallValue = new CentiPoints(1),        // 0.100 points
+      LargeValue = new CentiPoints(80 * 1200)      // 80 inches
     };
   }
 
@@ -411,22 +411,22 @@ public static class CPSTest
   {
     Console.WriteLine("--- Testing CPS Edge Cases ---");      // Test zero value
     Console.WriteLine("Testing zero value:");
-    CPS zero = 0;
+    CentiPoints zero = 0;
     Console.WriteLine($"  Zero: '{zero}' ({(Int64)zero} CPS)");
 
     // Test boundary values
     Console.WriteLine("\nTesting boundary values:");
-    CPS minInt32 = Int32.MinValue;
-    CPS maxInt32 = Int32.MaxValue;
+    CentiPoints minInt32 = Int32.MinValue;
+    CentiPoints maxInt32 = Int32.MaxValue;
     Console.WriteLine($"  Int32.MinValue: {minInt32} ({minInt32.ToInch()}in)");
     Console.WriteLine($"  Int32.MaxValue: {maxInt32} ({maxInt32.ToInch()}in)");
 
     // Test centi-point precision (unique to CPS - finest granularity)
     Console.WriteLine("\nTesting centi-point precision (finest granularity):");
-    CPS oneCentiPoint = 1;
-    CPS twoCentiPoints = 2;
-    CPS fourCentiPoints = 4;
-    CPS eightCentiPoints = 8;
+    CentiPoints oneCentiPoint = 1;
+    CentiPoints twoCentiPoints = 2;
+    CentiPoints fourCentiPoints = 4;
+    CentiPoints eightCentiPoints = 8;
     Console.WriteLine($"  1 centi-point = {oneCentiPoint.ToPoints():F3}pt (0.001pt)");
     Console.WriteLine($"  2 CPS = {twoCentiPoints.ToPoints():F3}pt (0.002pt)");
     Console.WriteLine($"  4 CPS = {fourCentiPoints.ToPoints():F3}pt (0.004pt)");
@@ -434,28 +434,28 @@ public static class CPSTest
 
     // Test micro-adjustments (use case for CPS)
     Console.WriteLine("\nTesting micro-typography adjustments:");
-    CPS microKerning = new CPS(125);     // 0.125pt
-    CPS fineTracking = new CPS(375);     // 0.375pt
-    CPS preciseSpacing = new CPS(625);   // 0.625pt
+    CentiPoints microKerning = new CentiPoints(125);     // 0.125pt
+    CentiPoints fineTracking = new CentiPoints(375);     // 0.375pt
+    CentiPoints preciseSpacing = new CentiPoints(625);   // 0.625pt
     Console.WriteLine($"  Micro-kerning (125 centi-point): {microKerning.ToPoints():F3}pt");
     Console.WriteLine($"  Fine tracking (375 CPS): {fineTracking.ToPoints():F3}pt");
     Console.WriteLine($"  Precise spacing (625 CPS): {preciseSpacing.ToPoints():F3}pt");
 
     // Test common font sizes in CPS
     Console.WriteLine("\nTesting common font sizes:");
-    CPS font10pt = new CPS(1000);    // 10pt
-    CPS font12pt = new CPS(1200);    // 12pt
-    CPS font14pt = new CPS(1400);   // 14pt
+    CentiPoints font10pt = new CentiPoints(1000);    // 10pt
+    CentiPoints font12pt = new CentiPoints(1200);    // 12pt
+    CentiPoints font14pt = new CentiPoints(1400);   // 14pt
     Console.WriteLine($"  10pt = {(Int64)font10pt} CPS");
     Console.WriteLine($"  12pt = {(Int64)font12pt} CPS");
     Console.WriteLine($"  14pt = {(Int64)font14pt} CPS");
 
     // Test string parsing variations
     Console.WriteLine("\nTesting string parsing variations:");
-    CPS fromPlainNumber = "576";
-    CPS fromInches = "1in";
-    CPS fromPoints = "12pt";
-    CPS fromFraction = "0.125pt";
+    CentiPoints fromPlainNumber = "576";
+    CentiPoints fromInches = "1in";
+    CentiPoints fromPoints = "12pt";
+    CentiPoints fromFraction = "0.125pt";
     Console.WriteLine($"  \"576\" → {(Int64)fromPlainNumber} CPS");
     Console.WriteLine($"  \"1in\" → {(Int64)fromInches} CPS");
     Console.WriteLine($"  \"12pt\" → {(Int64)fromPoints} CPS");
@@ -463,14 +463,14 @@ public static class CPSTest
 
     // Test decimal values with units
     Console.WriteLine("\nTesting decimal values with units:");
-    CPS halfInch = new CPS("0.5in");
-    CPS quarterInch = new CPS("0.25in");
+    CentiPoints halfInch = new CentiPoints("0.5in");
+    CentiPoints quarterInch = new CentiPoints("0.25in");
     Console.WriteLine($"  0.5in = {(Int64)halfInch} CPS (expected 288)");
     Console.WriteLine($"  0.25in = {(Int64)quarterInch} CPS (expected 144)");
 
     // Test comma decimal separator
     Console.WriteLine("\nTesting comma decimal separator:");
-    CPS commaDecimal = new CPS("2,54cm");
+    CentiPoints commaDecimal = new CentiPoints("2,54cm");
     Console.WriteLine($"  \"2,54cm\" → {(Int64)commaDecimal} CPS");
 
     // Test Deserialization from different formats
@@ -498,7 +498,7 @@ public static class CPSTest
 
     // Test output with units
     Console.WriteLine("\nTesting output format with different units:");
-    CPS measurement = 576;
+    CentiPoints measurement = 576;
     Console.WriteLine($"  As CPS: {measurement}");
     Console.WriteLine($"  As inches (no precision): {measurement.ToString(MeasureUnit.Inches)}");
     Console.WriteLine($"  As inches (3 decimal): {measurement.ToString("F3", MeasureUnit.Inches)}");
@@ -507,15 +507,15 @@ public static class CPSTest
     Console.WriteLine($"  As cm (2 decimal): {measurement.ToString("F2", MeasureUnit.Centimeters)}");
     // Test comparison
     Console.WriteLine("\nTesting comparison:");
-    CPS small = 288;  // 0.5 inch
-    CPS large = 576;  // 1 inch
+    CentiPoints small = 288;  // 0.5 inch
+    CentiPoints large = 576;  // 1 inch
     Console.WriteLine($"  288 < 576: {small.CompareTo(large) < 0}");
     Console.WriteLine($"  576 > 288: {large.CompareTo(small) > 0}");
-    Console.WriteLine($"  576 == 576: {large.CompareTo(new CPS(576)) == 0}");
+    Console.WriteLine($"  576 == 576: {large.CompareTo(new CentiPoints(576)) == 0}");
 
     // Test implicit conversions
     Console.WriteLine("\nTesting implicit conversions:");
-    CPS fromInt64 = 576L;
+    CentiPoints fromInt64 = 576L;
     Int64 toInt64 = fromInt64;
     Console.WriteLine($"  From Int64: {fromInt64}");
     Console.WriteLine($"  To Int64: {toInt64}");
@@ -538,7 +538,7 @@ public static class CPSTest
     var sw = System.Diagnostics.Stopwatch.StartNew();
     for (int i = 0; i < iterations; i++)
     {
-      CPS ep = "1in";
+      CentiPoints ep = "1in";
     }
     sw.Stop();
     Console.WriteLine($"Construction from string with unit x {iterations}: {sw.ElapsedMilliseconds}ms");
@@ -547,7 +547,7 @@ public static class CPSTest
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
-      CPS ep = "576";
+      CentiPoints ep = "576";
     }
     sw.Stop();
     Console.WriteLine($"Construction from plain string x {iterations}: {sw.ElapsedMilliseconds}ms");
@@ -556,13 +556,13 @@ public static class CPSTest
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
-      CPS ep = 576;
+      CentiPoints ep = 576;
     }
     sw.Stop();
     Console.WriteLine($"Construction from integer x {iterations}: {sw.ElapsedMilliseconds}ms");
 
     // Test ToString performance
-    CPS testEp = 576;
+    CentiPoints testEp = 576;
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
@@ -608,17 +608,17 @@ public static class CPSTest
     // Test JSON serialization performance
     var testObj = new CPSTestData
     {
-      FontSize = new CPS(96),
-      LineHeight = new CPS(144),
-      MicroKerning = new CPS(1),
-      LetterSpacing = new CPS(2),
-      WordSpacing = new CPS(8),
-      SuperscriptOffset = new CPS(40),
-      SubscriptOffset = new CPS(24),
-      BorderWidth = new CPS(16),
-      ZeroValue = new CPS(0),
-      SmallValue = new CPS(1),
-      LargeValue = new CPS(8000)
+      FontSize = new CentiPoints(96),
+      LineHeight = new CentiPoints(144),
+      MicroKerning = new CentiPoints(1),
+      LetterSpacing = new CentiPoints(2),
+      WordSpacing = new CentiPoints(8),
+      SuperscriptOffset = new CentiPoints(40),
+      SubscriptOffset = new CentiPoints(24),
+      BorderWidth = new CentiPoints(16),
+      ZeroValue = new CentiPoints(0),
+      SmallValue = new CentiPoints(1),
+      LargeValue = new CentiPoints(8000)
     };
 
     sw.Restart();
@@ -640,8 +640,8 @@ public static class CPSTest
     Console.WriteLine($"Deserialization x {iterations / 10}: {sw.ElapsedMilliseconds}ms");
 
     // Test comparison performance
-    CPS ep1 = 576;
-    CPS ep2 = 576;
+    CentiPoints ep1 = 576;
+    CentiPoints ep2 = 576;
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
@@ -685,37 +685,37 @@ public class CPSTestData
   [XmlElement("FontSize")]
 #pragma warning disable CS1591 // Missing XML comment for publicly visible type or member
 #pragma warning disable CS8618 // Non-nullable field must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring as nullable.
-  public CPS FontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints FontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LineHeight")]
-  public CPS LineHeight { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints LineHeight { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("MicroKerning")]
-  public CPS MicroKerning { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints MicroKerning { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LetterSpacing")]
-  public CPS LetterSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints LetterSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("WordSpacing")]
-  public CPS WordSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints WordSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SuperscriptOffset")]
-  public CPS SuperscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints SuperscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SubscriptOffset")]
-  public CPS SubscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints SubscriptOffset { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("BorderWidth")]
-  public CPS BorderWidth { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints BorderWidth { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("ZeroValue")]
-  public CPS ZeroValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints ZeroValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SmallValue")]
-  public CPS SmallValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints SmallValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LargeValue")]
-  public CPS LargeValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints LargeValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
 
 /// <summary>
@@ -723,7 +723,7 @@ public class CPSTestData
 /// </summary>
 public class CPSWrapper
 {
-  public CPS Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public CentiPoints Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
 
 

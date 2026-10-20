@@ -1146,6 +1146,203 @@
             The value is written using the default string representation of the <see cref="T:DocumentModel.BytePercent"/> structure.
             </remarks>
         </member>
+        <member name="T:DocumentModel.CentiPoints">
+            <summary>
+            Represents a measure values in hundredths of a point (CentiPoints).
+            A hundredth of a point is defined as 1/7200 of an inch, commonly used for fine-grained typography adjustments.
+            Supports conversions to/from millimeters, centimeters, inches, and points.
+            </summary>
+            <remarks>
+            Hundredths of a point provide finer precision than points for typographic measurements in desktop publishing and word processing.
+            This supports implicit conversions to/from various integer types and string representations with unit suffixes.
+            Note: 1 hundredth-point = 0.01 points = 1/7200 inch.
+            </remarks>
+            <summary>
+            Provides XML serialization support for the <see cref="T:DocumentModel.CentiPoints"/> structure.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.CentiPoints.Scale">
+            <summary>
+            Override the scale factor for the CentiPoints measurement. A scale of 100 means that the value is in hundredths of a point.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.#ctor">
+            <summary>
+            Default constructor. Creates an empty instance.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.CentiPoints"/> from a string value.
+            </summary>
+            <param name="str">The string value to parse. Can include optional unit suffixes: "mm" (millimeters), "cm" (centimeters), "pt" (points), or "in" (inches).</param>
+            <remarks>
+            <para>Supported formats:</para>
+            <list type="bullet">
+            <item><description>"100" - interpreted as hundredths of a point</description></item>
+            <item><description>"10mm" - millimeters</description></item>
+            <item><description>"1cm" - centimeters</description></item>
+            <item><description>"12pt" - points</description></item>
+            <item><description>"1in" - inches</description></item>
+            </list>
+            <para>Commas in the input string are replaced with periods before parsing to ensure decimal separator consistency.</para>
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.#ctor(System.Int64)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.CentiPoints"/> from an Int64 value.
+            </summary>
+            <param name="value">The value in CentiPoints.</param>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.#ctor(System.UInt64)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.CentiPoints"/> from a UInt64 value.
+            </summary>
+            <param name="value">The value in CentiPoints.</param>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.#ctor(System.Double)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.CentiPoints"/> from a 64-bit floating-point value.
+            </summary>
+            <param name="value">The value in half-points.</param>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.#ctor(System.Decimal)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.CentiPoints"/> from a 128-bit decimal value.
+            </summary>
+            <param name="value">The value in half-points.</param>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.FromTwips(System.Double)">
+            <summary>
+            Creates an instance of an <see cref="T:DocumentModel.CentiPoints"/> that represents the specified value in twips.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.FromPT(System.Double)">
+            <summary>
+            Creates an instance of an <see cref="T:DocumentModel.CentiPoints"/> that represents the specified value in points.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.FromMM(System.Double)">
+            <summary>
+            Creates a new instance of an object that represents a length specified in millimeters.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.FromCM(System.Double)">
+            <summary>
+            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in
+            centimeters.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.FromInch(System.Double)">
+            <summary>
+            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in inches.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.Parse(System.String)">
+            <summary>
+            Parses a string representation of a length measure and returns the corresponding ILengthMeasure instance.
+            </summary>
+            <remarks>If the input string does not conform to a valid length measure format, an exception may be
+            thrown.</remarks>
+            <param name="str">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
+            <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.ConvertFrom(System.Double,DocumentModel.MeasureUnit)">
+            <summary>
+            Converts a length value from the specified unit to an equivalent length measure.
+            </summary>
+            <remarks>Use this method to create an ILengthMeasure instance from a raw numeric value and its associated
+            unit. Ensure that the provided unit is valid to avoid conversion errors.</remarks>
+            <param name="value">The numeric value representing the length to convert.</param>
+            <param name="unit">The unit of the input length value, specified as a member of the MeasureUnit enumeration.</param>
+            <returns>An object that represents the converted length value as an ILengthMeasure.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.TryParse(System.String,DocumentModel.CentiPoints@)">
+            <summary>
+            Attempts to parse the specified string representation of a length measure and returns a value that indicates
+            whether the parsing succeeded.
+            </summary>
+            <remarks>This method does not throw an exception if parsing fails. Instead, it returns <see
+            langword="false"/> and sets <paramref name="result"/> to <see langword="null"/>.</remarks>
+            <param name="str">The string representation of the length measure to parse.</param>
+            <param name="result">When this method returns, contains the parsed length measure if the parsing succeeded; otherwise, <see
+            langword="null"/>.</param>
+            <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.op_Implicit(System.String)~DocumentModel.CentiPoints">
+            <summary>
+            Implicitly converts a string to a <see cref="T:DocumentModel.CentiPoints"/> value.
+            </summary>
+            <param name="value">The string to convert.</param>
+            <returns>A <see cref="T:DocumentModel.CentiPoints"/> value parsed from the string.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.op_Implicit(DocumentModel.CentiPoints)~System.String">
+            <summary>
+            Implicitly converts a <see cref="T:DocumentModel.CentiPoints"/> value to a string.
+            </summary>
+            <param name="value">The <see cref="T:DocumentModel.CentiPoints"/> value to convert.</param>
+            <returns>A string representation of the CentiPoints value.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.op_Implicit(System.Int32)~DocumentModel.CentiPoints">
+            <summary>
+            Implicitly converts a 32-bit signed integer to a <see cref="T:DocumentModel.CentiPoints"/> value.
+            </summary>
+            <param name="value">The 32-bit signed integer to convert.</param>
+            <returns>A <see cref="T:DocumentModel.CentiPoints"/> value representing the integer.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.op_Implicit(System.Int64)~DocumentModel.CentiPoints">
+            <summary>
+            Implicitly converts a 64-bit signed integer to a <see cref="T:DocumentModel.CentiPoints"/> value.
+            </summary>
+            <param name="value">The 64-bit signed integer to convert.</param>
+            <returns>A <see cref="T:DocumentModel.CentiPoints"/> value representing the integer.</returns>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.op_Implicit(System.Double)~DocumentModel.CentiPoints">
+            <summary>
+            Implicitly converts a double-precision floating-point number to a CentiPoints instance.
+            </summary>
+            <remarks>This conversion allows for seamless integration of double values into contexts where CentiPoints are
+            required, facilitating operations that involve measurements in CentiPoints.</remarks>
+            <param name="value">The value to convert, representing a measurement in CentiPoints.</param>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.System#Xml#Serialization#IXmlSerializable#GetSchema">
+            <summary>
+            Gets the XML schema for the object. This method is not implemented and returns null.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
+            <summary>
+            Deserializes the <see cref="T:DocumentModel.CentiPoints"/> value from XML.
+            Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
+            </summary>
+            <param name="reader">The <see cref="T:System.Xml.XmlReader"/> to read from.</param>
+            <remarks>
+            The method handles the following formats:
+            <list type="bullet">
+            <item><description>Plain numeric values (e.g., "144" representing half-points directly)</description></item>
+            <item><description>Values with millimeter suffix (e.g., "25.4mm")</description></item>
+            <item><description>Values with centimeter suffix (e.g., "2.54cm")</description></item>
+            <item><description>Values with point suffix (e.g., "12pt" will be converted to 24 half-points)</description></item>
+            <item><description>Values with inch suffix (e.g., "1in" will be converted to 144 half-points)</description></item>
+            <item><description>Empty elements</description></item>
+            </list>
+            Commas in the input are automatically replaced with periods for decimal separator consistency.
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.CentiPoints.System#Xml#Serialization#IXmlSerializable#WriteXml(System.Xml.XmlWriter)">
+            <summary>
+            Serializes the <see cref="T:DocumentModel.CentiPoints"/> value to XML.
+            </summary>
+            <param name="writer">The <see cref="T:System.Xml.XmlWriter"/> to write to.</param>
+            <remarks>
+            The value is written as a plain numeric string representing half-points without unit suffix.
+            </remarks>
+        </member>
         <member name="T:DocumentModel.ArrayVariantJsonConverter">
             <summary>
             Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.ArrayVariant"/> class.
@@ -1443,220 +1640,23 @@
             </para>
             </remarks>
         </member>
-        <member name="T:DocumentModel.CPS">
+        <member name="T:DocumentModel.CentiPointsJsonConverter">
             <summary>
-            Provides XML serialization support for the <see cref="T:DocumentModel.CPS"/> structure.
-            </summary>
-            <summary>
-            Represents a measure values in hundreths of a point (CPS).
-            A hundredth of a point is defined as 1/7200 of an inch, commonly used for fine-grained typography adjustments.
-            Supports conversions to/from millimeters, centimeters, inches, and points.
-            </summary>
-            <remarks>
-            Hundredths of a point provide finer precision than points for typographic measurements in desktop publishing and word processing.
-            This supports implicit conversions to/from various integer types and string representations with unit suffixes.
-            Note: 1 hundredth-point = 0.01 points = 1/7200 inch.
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.CPS.DocumentModel#IXmlSerializableObject#ShouldSerialize">
-            <summary>
-            Checks if the instance is empty and should be serialized.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.System#Xml#Serialization#IXmlSerializable#GetSchema">
-            <summary>
-            Gets the XML schema for the object. This method is not implemented and returns null.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
-            <summary>
-            Deserializes the <see cref="T:DocumentModel.CPS"/> value from XML.
-            Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
-            </summary>
-            <param name="reader">The <see cref="T:System.Xml.XmlReader"/> to read from.</param>
-            <remarks>
-            The method handles the following formats:
-            <list type="bullet">
-            <item><description>Plain numeric values (e.g., "144" representing half-points directly)</description></item>
-            <item><description>Values with millimeter suffix (e.g., "25.4mm")</description></item>
-            <item><description>Values with centimeter suffix (e.g., "2.54cm")</description></item>
-            <item><description>Values with point suffix (e.g., "12pt" will be converted to 24 half-points)</description></item>
-            <item><description>Values with inch suffix (e.g., "1in" will be converted to 144 half-points)</description></item>
-            <item><description>Empty elements</description></item>
-            </list>
-            Commas in the input are automatically replaced with periods for decimal separator consistency.
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.CPS.System#Xml#Serialization#IXmlSerializable#WriteXml(System.Xml.XmlWriter)">
-            <summary>
-            Serializes the <see cref="T:DocumentModel.CPS"/> value to XML.
-            </summary>
-            <param name="writer">The <see cref="T:System.Xml.XmlWriter"/> to write to.</param>
-            <remarks>
-            The value is written as a plain numeric string representing half-points without unit suffix.
-            </remarks>
-        </member>
-        <member name="P:DocumentModel.CPS.Scale">
-            <summary>
-            Override the scale factor for the CPS measurement. A scale of 100 means that the value is in hundredths of a point.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.#ctor">
-            <summary>
-            Default constructor. Creates an empty instance.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.#ctor(System.String)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.CPS"/> from a string value.
-            </summary>
-            <param name="str">The string value to parse. Can include optional unit suffixes: "mm" (millimeters), "cm" (centimeters), "pt" (points), or "in" (inches).</param>
-            <remarks>
-            <para>Supported formats:</para>
-            <list type="bullet">
-            <item><description>"100" - interpreted as hundredths of a point</description></item>
-            <item><description>"10mm" - millimeters</description></item>
-            <item><description>"1cm" - centimeters</description></item>
-            <item><description>"12pt" - points</description></item>
-            <item><description>"1in" - inches</description></item>
-            </list>
-            <para>Commas in the input string are replaced with periods before parsing to ensure decimal separator consistency.</para>
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.CPS.#ctor(System.Int64)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.CPS"/> from an Int64 value.
-            </summary>
-            <param name="value">The value in CPS.</param>
-        </member>
-        <member name="M:DocumentModel.CPS.#ctor(System.UInt64)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.CPS"/> from a UInt64 value.
-            </summary>
-            <param name="value">The value in CPS.</param>
-        </member>
-        <member name="M:DocumentModel.CPS.#ctor(System.Double)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.CPS"/> from a 64-bit floating-point value.
-            </summary>
-            <param name="value">The value in half-points.</param>
-        </member>
-        <member name="M:DocumentModel.CPS.#ctor(System.Decimal)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.CPS"/> from a 128-bit decimal value.
-            </summary>
-            <param name="value">The value in half-points.</param>
-        </member>
-        <member name="M:DocumentModel.CPS.FromTwips(System.Double)">
-            <summary>
-            Creates an instance of an <see cref="T:DocumentModel.CPS"/> that represents the specified value in twips.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.FromPT(System.Double)">
-            <summary>
-            Creates an instance of an <see cref="T:DocumentModel.CPS"/> that represents the specified value in points.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.FromMM(System.Double)">
-            <summary>
-            Creates a new instance of an object that represents a length specified in millimeters.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.FromCM(System.Double)">
-            <summary>
-            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in
-            centimeters.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.FromInch(System.Double)">
-            <summary>
-            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in inches.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.CPS.Parse(System.String)">
-            <summary>
-            Parses a string representation of a length measure and returns the corresponding ILengthMeasure instance.
-            </summary>
-            <remarks>If the input string does not conform to a valid length measure format, an exception may be
-            thrown.</remarks>
-            <param name="str">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
-            <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.ConvertFrom(System.Double,DocumentModel.MeasureUnit)">
-            <summary>
-            Converts a length value from the specified unit to an equivalent length measure.
-            </summary>
-            <remarks>Use this method to create an ILengthMeasure instance from a raw numeric value and its associated
-            unit. Ensure that the provided unit is valid to avoid conversion errors.</remarks>
-            <param name="value">The numeric value representing the length to convert.</param>
-            <param name="unit">The unit of the input length value, specified as a member of the MeasureUnit enumeration.</param>
-            <returns>An object that represents the converted length value as an ILengthMeasure.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.TryParse(System.String,DocumentModel.CPS@)">
-            <summary>
-            Attempts to parse the specified string representation of a length measure and returns a value that indicates
-            whether the parsing succeeded.
-            </summary>
-            <remarks>This method does not throw an exception if parsing fails. Instead, it returns <see
-            langword="false"/> and sets <paramref name="result"/> to <see langword="null"/>.</remarks>
-            <param name="str">The string representation of the length measure to parse.</param>
-            <param name="result">When this method returns, contains the parsed length measure if the parsing succeeded; otherwise, <see
-            langword="null"/>.</param>
-            <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.op_Implicit(System.String)~DocumentModel.CPS">
-            <summary>
-            Implicitly converts a string to a <see cref="T:DocumentModel.CPS"/> value.
-            </summary>
-            <param name="value">The string to convert.</param>
-            <returns>A <see cref="T:DocumentModel.CPS"/> value parsed from the string.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.op_Implicit(DocumentModel.CPS)~System.String">
-            <summary>
-            Implicitly converts a <see cref="T:DocumentModel.CPS"/> value to a string.
-            </summary>
-            <param name="value">The <see cref="T:DocumentModel.CPS"/> value to convert.</param>
-            <returns>A string representation of the CPS value.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.op_Implicit(System.Int32)~DocumentModel.CPS">
-            <summary>
-            Implicitly converts a 32-bit signed integer to a <see cref="T:DocumentModel.CPS"/> value.
-            </summary>
-            <param name="value">The 32-bit signed integer to convert.</param>
-            <returns>A <see cref="T:DocumentModel.CPS"/> value representing the integer.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.op_Implicit(System.Int64)~DocumentModel.CPS">
-            <summary>
-            Implicitly converts a 64-bit signed integer to a <see cref="T:DocumentModel.CPS"/> value.
-            </summary>
-            <param name="value">The 64-bit signed integer to convert.</param>
-            <returns>A <see cref="T:DocumentModel.CPS"/> value representing the integer.</returns>
-        </member>
-        <member name="M:DocumentModel.CPS.op_Implicit(System.Double)~DocumentModel.CPS">
-            <summary>
-            Implicitly converts a double-precision floating-point number to a CPS instance.
-            </summary>
-            <remarks>This conversion allows for seamless integration of double values into contexts where CPS are
-            required, facilitating operations that involve measurements in CPS.</remarks>
-            <param name="value">The value to convert, representing a measurement in CPS.</param>
-        </member>
-        <member name="T:DocumentModel.CPSJsonConverter">
-            <summary>
-            Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.CPS"/> structure.
+            Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.CentiPoints"/> structure.
             </summary>
             <remarks>
             This converter handles both string and numeric JSON tokens for deserialization,
             and writes hundredths of a point values as strings for compatibility with Office Open XML conventions.
             </remarks>
         </member>
-        <member name="M:DocumentModel.CPSJsonConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
+        <member name="M:DocumentModel.CentiPointsJsonConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
             <summary>
-            Reads and converts JSON to a <see cref="T:DocumentModel.CPS"/> value.
+            Reads and converts JSON to a <see cref="T:DocumentModel.CentiPoints"/> value.
             </summary>
             <param name="reader">The <see cref="T:System.Text.Json.Utf8JsonReader"/> to read from.</param>
             <param name="typeToConvert">The type to convert.</param>
             <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
-            <returns>A <see cref="T:DocumentModel.CPS"/> value parsed from the JSON input.</returns>
+            <returns>A <see cref="T:DocumentModel.CentiPoints"/> value parsed from the JSON input.</returns>
             <exception cref="T:System.Text.Json.JsonException">
             Thrown when:
             <list type="bullet">
@@ -1675,12 +1675,12 @@
             Note: When using "pt" suffix, the value is multiplied by 100 (e.g., "12pt" becomes 1200 hundredths of a point).
             </remarks>
         </member>
-        <member name="M:DocumentModel.CPSJsonConverter.Write(System.Text.Json.Utf8JsonWriter,DocumentModel.CPS,System.Text.Json.JsonSerializerOptions)">
+        <member name="M:DocumentModel.CentiPointsJsonConverter.Write(System.Text.Json.Utf8JsonWriter,DocumentModel.CentiPoints,System.Text.Json.JsonSerializerOptions)">
             <summary>
-            Writes a <see cref="T:DocumentModel.CPS"/> value as JSON.
+            Writes a <see cref="T:DocumentModel.CentiPoints"/> value as JSON.
             </summary>
             <param name="writer">The <see cref="T:System.Text.Json.Utf8JsonWriter"/> to write to.</param>
-            <param name="value">The <see cref="T:DocumentModel.CPS"/> value to serialize.</param>
+            <param name="value">The <see cref="T:DocumentModel.CentiPoints"/> value to serialize.</param>
             <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
             <remarks>
             Writes the hundredths of a point value as a numeric string without unit suffix.
@@ -2369,6 +2369,250 @@
             <remarks>
             Writes the EMU value as a numeric string without unit suffix.
             For example, a value of 1440 EMU is written as "1440".
+            </remarks>
+        </member>
+        <member name="T:DocumentModel.HalfPoints">
+            <summary>
+            Provides XML serialization support for the <see cref="T:DocumentModel.HalfPoints"/> structure.
+            </summary>
+            <summary>
+            Represents a measure values in half-points (half of a typographic point).
+            A half-point is defined as 1/144 of an inch, commonly used for fine-grained typography adjustments.
+            Supports conversions to/from millimeters, centimeters, inches, and points.
+            </summary>
+            <remarks>
+            Half-points provide finer precision than points for typographic measurements in desktop publishing and word processing.
+            This supports implicit conversions to/from various integer types and string representations with unit suffixes.
+            Note: 1 half-point = 0.5 points = 1/144 inch.
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.System#Xml#Serialization#IXmlSerializable#GetSchema">
+            <summary>
+            Gets the XML schema for the object. This method is not implemented and returns null.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
+            <summary>
+            Deserializes the <see cref="T:DocumentModel.HalfPoints"/> value from XML.
+            Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
+            </summary>
+            <param name="reader">The <see cref="T:System.Xml.XmlReader"/> to read from.</param>
+            <remarks>
+            The method handles the following formats:
+            <list type="bullet">
+            <item><description>Plain numeric values (e.g., "144" representing half-points directly)</description></item>
+            <item><description>Values with millimeter suffix (e.g., "25.4mm")</description></item>
+            <item><description>Values with centimeter suffix (e.g., "2.54cm")</description></item>
+            <item><description>Values with point suffix (e.g., "12pt" will be converted to 24 half-points)</description></item>
+            <item><description>Values with inch suffix (e.g., "1in" will be converted to 144 half-points)</description></item>
+            <item><description>Empty elements</description></item>
+            </list>
+            Commas in the input are automatically replaced with periods for decimal separator consistency.
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.System#Xml#Serialization#IXmlSerializable#WriteXml(System.Xml.XmlWriter)">
+            <summary>
+            Serializes the <see cref="T:DocumentModel.HalfPoints"/> value to XML.
+            </summary>
+            <param name="writer">The <see cref="T:System.Xml.XmlWriter"/> to write to.</param>
+            <remarks>
+            The value is written as a plain numeric string representing half-points without unit suffix.
+            </remarks>
+        </member>
+        <member name="P:DocumentModel.HalfPoints.Scale">
+            <summary>
+            Override the scale factor for the HPS measurement. A scale of 2 means that the value is in half-points.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.#ctor">
+            <summary>
+            Default constructor. Creates an empty instance.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.HalfPoints"/> from a string value.
+            </summary>
+            <param name="str">The string value to parse. Can include optional unit suffixes: "mm" (millimeters), "cm" (centimeters), "pt" (points), or "in" (inches).</param>
+            <remarks>
+            <para>Supported formats:</para>
+            <list type="bullet">
+            <item><description>"100" - interpreted as half-points</description></item>
+            <item><description>"10mm" - millimeters</description></item>
+            <item><description>"1cm" - centimeters</description></item>
+            <item><description>"12pt" - points</description></item>
+            <item><description>"1in" - inches</description></item>
+            </list>
+            <para>Commas in the input string are replaced with periods before parsing to ensure decimal separator consistency.</para>
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.#ctor(System.Int64)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.HalfPoints"/> from an Int64 value.
+            </summary>
+            <param name="value">The value in HPS.</param>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.#ctor(System.UInt64)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.HalfPoints"/> from a UInt64 value.
+            </summary>
+            <param name="value">The value in HPS.</param>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.#ctor(System.Double)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.HalfPoints"/> from a 64-bit floating-point value.
+            </summary>
+            <param name="value">The value in half-points.</param>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.#ctor(System.Decimal)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.HalfPoints"/> from a 128-bit decimal value.
+            </summary>
+            <param name="value">The value in half-points.</param>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.FromTwips(System.Double)">
+            <summary>
+            Creates an instance of an <see cref="T:DocumentModel.HalfPoints"/> that represents the specified value in twips.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.FromPT(System.Double)">
+            <summary>
+            Creates an instance of an <see cref="T:DocumentModel.HalfPoints"/> that represents the specified value in points.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.FromMM(System.Double)">
+            <summary>
+            Creates a new instance of an object that represents a length specified in millimeters.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.FromCM(System.Double)">
+            <summary>
+            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in
+            centimeters.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.FromInch(System.Double)">
+            <summary>
+            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in inches.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.Parse(System.String)">
+            <summary>
+            Parses a string representation of a length measure and returns the corresponding ILengthMeasure instance.
+            </summary>
+            <remarks>If the input string does not conform to a valid length measure format, an exception may be
+            thrown.</remarks>
+            <param name="str">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
+            <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.ConvertFrom(System.Double,DocumentModel.MeasureUnit)">
+            <summary>
+            Converts a length value from the specified unit to an equivalent length measure.
+            </summary>
+            <remarks>Use this method to create an ILengthMeasure instance from a raw numeric value and its associated
+            unit. Ensure that the provided unit is valid to avoid conversion errors.</remarks>
+            <param name="value">The numeric value representing the length to convert.</param>
+            <param name="unit">The unit of the input length value, specified as a member of the MeasureUnit enumeration.</param>
+            <returns>An object that represents the converted length value as an ILengthMeasure.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.TryParse(System.String,DocumentModel.HalfPoints@)">
+            <summary>
+            Attempts to parse the specified string representation of a length measure and returns a value that indicates
+            whether the parsing succeeded.
+            </summary>
+            <remarks>This method does not throw an exception if parsing fails. Instead, it returns <see
+            langword="false"/> and sets <paramref name="result"/> to <see langword="null"/>.</remarks>
+            <param name="str">The string representation of the length measure to parse.</param>
+            <param name="result">When this method returns, contains the parsed length measure if the parsing succeeded; otherwise, <see
+            langword="null"/>.</param>
+            <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.op_Implicit(System.String)~DocumentModel.HalfPoints">
+            <summary>
+            Implicitly converts a string to a <see cref="T:DocumentModel.HalfPoints"/> value.
+            </summary>
+            <param name="value">The string to convert.</param>
+            <returns>A <see cref="T:DocumentModel.HalfPoints"/> value parsed from the string.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.op_Implicit(DocumentModel.HalfPoints)~System.String">
+            <summary>
+            Implicitly converts a <see cref="T:DocumentModel.HalfPoints"/> value to a string.
+            </summary>
+            <param name="value">The <see cref="T:DocumentModel.HalfPoints"/> value to convert.</param>
+            <returns>A string representation of the HPS value.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.op_Implicit(System.Int32)~DocumentModel.HalfPoints">
+            <summary>
+            Implicitly converts a 32-bit signed integer to a <see cref="T:DocumentModel.HalfPoints"/> value.
+            </summary>
+            <param name="value">The 32-bit signed integer to convert.</param>
+            <returns>A <see cref="T:DocumentModel.HalfPoints"/> value representing the integer.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.op_Implicit(System.Int64)~DocumentModel.HalfPoints">
+            <summary>
+            Implicitly converts a 64-bit signed integer to a <see cref="T:DocumentModel.HalfPoints"/> value.
+            </summary>
+            <param name="value">The 64-bit signed integer to convert.</param>
+            <returns>A <see cref="T:DocumentModel.HalfPoints"/> value representing the integer.</returns>
+        </member>
+        <member name="M:DocumentModel.HalfPoints.op_Implicit(System.Double)~DocumentModel.HalfPoints">
+            <summary>
+            Implicitly converts a double-precision floating-point number to a HPS instance.
+            </summary>
+            <remarks>This conversion allows for seamless integration of double values into contexts where HPS are
+            required, facilitating operations that involve measurements in HPS.</remarks>
+            <param name="value">The value to convert, representing a measurement in HPS.</param>
+        </member>
+        <member name="T:DocumentModel.HalfPointsJsonConverter">
+            <summary>
+            Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.HalfPoints"/> structure.
+            </summary>
+            <remarks>
+            This converter handles both string and numeric JSON tokens for deserialization,
+            and writes half-points values as strings for compatibility with Office Open XML conventions.
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.HalfPointsJsonConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
+            <summary>
+            Reads and converts JSON to a <see cref="T:DocumentModel.HalfPoints"/> value.
+            </summary>
+            <param name="reader">The <see cref="T:System.Text.Json.Utf8JsonReader"/> to read from.</param>
+            <param name="typeToConvert">The type to convert.</param>
+            <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
+            <returns>A <see cref="T:DocumentModel.HalfPoints"/> value parsed from the JSON input.</returns>
+            <exception cref="T:System.Text.Json.JsonException">
+            Thrown when:
+            <list type="bullet">
+            <item><description>The JSON token is a string but contains a null value.</description></item>
+            <item><description>The string value cannot be parsed as a valid half-points measurement (must be a number optionally followed by unit suffix: mm, cm, pt, or in).</description></item>
+            <item><description>The JSON token is a number but cannot be converted to a 64-bit integer.</description></item>
+            <item><description>The JSON token is neither a string nor a number.</description></item>
+            </list>
+            </exception>
+            <remarks>
+            Accepts the following input formats:
+            <list type="bullet">
+            <item><description>String tokens with numeric values and optional unit suffixes (e.g., "144", "1in", "12pt", "25.4mm", "2.54cm")</description></item>
+            <item><description>Numeric tokens as integer values representing half-points directly</description></item>
+            </list>
+            Note: When using "pt" suffix, the value is multiplied by 2 (e.g., "12pt" becomes 24 half-points).
+            </remarks>
+        </member>
+        <member name="M:DocumentModel.HalfPointsJsonConverter.Write(System.Text.Json.Utf8JsonWriter,DocumentModel.HalfPoints,System.Text.Json.JsonSerializerOptions)">
+            <summary>
+            Writes a <see cref="T:DocumentModel.HalfPoints"/> value as JSON.
+            </summary>
+            <param name="writer">The <see cref="T:System.Text.Json.Utf8JsonWriter"/> to write to.</param>
+            <param name="value">The <see cref="T:DocumentModel.HalfPoints"/> value to serialize.</param>
+            <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
+            <remarks>
+            Writes the half-points value as a numeric string without unit suffix.
+            For example, a value of 144 half-points (1 inch) is written as "144".
             </remarks>
         </member>
         <member name="T:DocumentModel.HexBinary">
@@ -5481,250 +5725,6 @@
             <param name="value">The HexPercent value to write.</param>
             <param name="options">The JSON serializer options.</param>
         </member>
-        <member name="T:DocumentModel.HPS">
-            <summary>
-            Provides XML serialization support for the <see cref="T:DocumentModel.HPS"/> structure.
-            </summary>
-            <summary>
-            Represents a measure values in half-points (half of a typographic point).
-            A half-point is defined as 1/144 of an inch, commonly used for fine-grained typography adjustments.
-            Supports conversions to/from millimeters, centimeters, inches, and points.
-            </summary>
-            <remarks>
-            Half-points provide finer precision than points for typographic measurements in desktop publishing and word processing.
-            This supports implicit conversions to/from various integer types and string representations with unit suffixes.
-            Note: 1 half-point = 0.5 points = 1/144 inch.
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.HPS.DocumentModel#IXmlSerializableObject#ShouldSerialize">
-            <summary>
-            Checks if the instance is empty and should be serialized.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.System#Xml#Serialization#IXmlSerializable#GetSchema">
-            <summary>
-            Gets the XML schema for the object. This method is not implemented and returns null.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
-            <summary>
-            Deserializes the <see cref="T:DocumentModel.HPS"/> value from XML.
-            Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
-            </summary>
-            <param name="reader">The <see cref="T:System.Xml.XmlReader"/> to read from.</param>
-            <remarks>
-            The method handles the following formats:
-            <list type="bullet">
-            <item><description>Plain numeric values (e.g., "144" representing half-points directly)</description></item>
-            <item><description>Values with millimeter suffix (e.g., "25.4mm")</description></item>
-            <item><description>Values with centimeter suffix (e.g., "2.54cm")</description></item>
-            <item><description>Values with point suffix (e.g., "12pt" will be converted to 24 half-points)</description></item>
-            <item><description>Values with inch suffix (e.g., "1in" will be converted to 144 half-points)</description></item>
-            <item><description>Empty elements</description></item>
-            </list>
-            Commas in the input are automatically replaced with periods for decimal separator consistency.
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.HPS.System#Xml#Serialization#IXmlSerializable#WriteXml(System.Xml.XmlWriter)">
-            <summary>
-            Serializes the <see cref="T:DocumentModel.HPS"/> value to XML.
-            </summary>
-            <param name="writer">The <see cref="T:System.Xml.XmlWriter"/> to write to.</param>
-            <remarks>
-            The value is written as a plain numeric string representing half-points without unit suffix.
-            </remarks>
-        </member>
-        <member name="P:DocumentModel.HPS.Scale">
-            <summary>
-            Override the scale factor for the HPS measurement. A scale of 2 means that the value is in half-points.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.#ctor">
-            <summary>
-            Default constructor. Creates an empty instance.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.#ctor(System.String)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.HPS"/> from a string value.
-            </summary>
-            <param name="str">The string value to parse. Can include optional unit suffixes: "mm" (millimeters), "cm" (centimeters), "pt" (points), or "in" (inches).</param>
-            <remarks>
-            <para>Supported formats:</para>
-            <list type="bullet">
-            <item><description>"100" - interpreted as half-points</description></item>
-            <item><description>"10mm" - millimeters</description></item>
-            <item><description>"1cm" - centimeters</description></item>
-            <item><description>"12pt" - points</description></item>
-            <item><description>"1in" - inches</description></item>
-            </list>
-            <para>Commas in the input string are replaced with periods before parsing to ensure decimal separator consistency.</para>
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.HPS.#ctor(System.Int64)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.HPS"/> from an Int64 value.
-            </summary>
-            <param name="value">The value in HPS.</param>
-        </member>
-        <member name="M:DocumentModel.HPS.#ctor(System.UInt64)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.HPS"/> from a UInt64 value.
-            </summary>
-            <param name="value">The value in HPS.</param>
-        </member>
-        <member name="M:DocumentModel.HPS.#ctor(System.Double)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.HPS"/> from a 64-bit floating-point value.
-            </summary>
-            <param name="value">The value in half-points.</param>
-        </member>
-        <member name="M:DocumentModel.HPS.#ctor(System.Decimal)">
-            <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.HPS"/> from a 128-bit decimal value.
-            </summary>
-            <param name="value">The value in half-points.</param>
-        </member>
-        <member name="M:DocumentModel.HPS.FromTwips(System.Double)">
-            <summary>
-            Creates an instance of an <see cref="T:DocumentModel.HPS"/> that represents the specified value in twips.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.FromPT(System.Double)">
-            <summary>
-            Creates an instance of an <see cref="T:DocumentModel.HPS"/> that represents the specified value in points.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.FromMM(System.Double)">
-            <summary>
-            Creates a new instance of an object that represents a length specified in millimeters.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.FromCM(System.Double)">
-            <summary>
-            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in
-            centimeters.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.FromInch(System.Double)">
-            <summary>
-            Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in inches.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.HPS.Parse(System.String)">
-            <summary>
-            Parses a string representation of a length measure and returns the corresponding ILengthMeasure instance.
-            </summary>
-            <remarks>If the input string does not conform to a valid length measure format, an exception may be
-            thrown.</remarks>
-            <param name="str">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
-            <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.ConvertFrom(System.Double,DocumentModel.MeasureUnit)">
-            <summary>
-            Converts a length value from the specified unit to an equivalent length measure.
-            </summary>
-            <remarks>Use this method to create an ILengthMeasure instance from a raw numeric value and its associated
-            unit. Ensure that the provided unit is valid to avoid conversion errors.</remarks>
-            <param name="value">The numeric value representing the length to convert.</param>
-            <param name="unit">The unit of the input length value, specified as a member of the MeasureUnit enumeration.</param>
-            <returns>An object that represents the converted length value as an ILengthMeasure.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.TryParse(System.String,DocumentModel.HPS@)">
-            <summary>
-            Attempts to parse the specified string representation of a length measure and returns a value that indicates
-            whether the parsing succeeded.
-            </summary>
-            <remarks>This method does not throw an exception if parsing fails. Instead, it returns <see
-            langword="false"/> and sets <paramref name="result"/> to <see langword="null"/>.</remarks>
-            <param name="str">The string representation of the length measure to parse.</param>
-            <param name="result">When this method returns, contains the parsed length measure if the parsing succeeded; otherwise, <see
-            langword="null"/>.</param>
-            <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.op_Implicit(System.String)~DocumentModel.HPS">
-            <summary>
-            Implicitly converts a string to a <see cref="T:DocumentModel.HPS"/> value.
-            </summary>
-            <param name="value">The string to convert.</param>
-            <returns>A <see cref="T:DocumentModel.HPS"/> value parsed from the string.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.op_Implicit(DocumentModel.HPS)~System.String">
-            <summary>
-            Implicitly converts a <see cref="T:DocumentModel.HPS"/> value to a string.
-            </summary>
-            <param name="value">The <see cref="T:DocumentModel.HPS"/> value to convert.</param>
-            <returns>A string representation of the HPS value.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.op_Implicit(System.Int32)~DocumentModel.HPS">
-            <summary>
-            Implicitly converts a 32-bit signed integer to a <see cref="T:DocumentModel.HPS"/> value.
-            </summary>
-            <param name="value">The 32-bit signed integer to convert.</param>
-            <returns>A <see cref="T:DocumentModel.HPS"/> value representing the integer.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.op_Implicit(System.Int64)~DocumentModel.HPS">
-            <summary>
-            Implicitly converts a 64-bit signed integer to a <see cref="T:DocumentModel.HPS"/> value.
-            </summary>
-            <param name="value">The 64-bit signed integer to convert.</param>
-            <returns>A <see cref="T:DocumentModel.HPS"/> value representing the integer.</returns>
-        </member>
-        <member name="M:DocumentModel.HPS.op_Implicit(System.Double)~DocumentModel.HPS">
-            <summary>
-            Implicitly converts a double-precision floating-point number to a HPS instance.
-            </summary>
-            <remarks>This conversion allows for seamless integration of double values into contexts where HPS are
-            required, facilitating operations that involve measurements in HPS.</remarks>
-            <param name="value">The value to convert, representing a measurement in HPS.</param>
-        </member>
-        <member name="T:DocumentModel.HPSJsonConverter">
-            <summary>
-            Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.HPS"/> structure.
-            </summary>
-            <remarks>
-            This converter handles both string and numeric JSON tokens for deserialization,
-            and writes half-points values as strings for compatibility with Office Open XML conventions.
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.HPSJsonConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
-            <summary>
-            Reads and converts JSON to a <see cref="T:DocumentModel.HPS"/> value.
-            </summary>
-            <param name="reader">The <see cref="T:System.Text.Json.Utf8JsonReader"/> to read from.</param>
-            <param name="typeToConvert">The type to convert.</param>
-            <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
-            <returns>A <see cref="T:DocumentModel.HPS"/> value parsed from the JSON input.</returns>
-            <exception cref="T:System.Text.Json.JsonException">
-            Thrown when:
-            <list type="bullet">
-            <item><description>The JSON token is a string but contains a null value.</description></item>
-            <item><description>The string value cannot be parsed as a valid half-points measurement (must be a number optionally followed by unit suffix: mm, cm, pt, or in).</description></item>
-            <item><description>The JSON token is a number but cannot be converted to a 64-bit integer.</description></item>
-            <item><description>The JSON token is neither a string nor a number.</description></item>
-            </list>
-            </exception>
-            <remarks>
-            Accepts the following input formats:
-            <list type="bullet">
-            <item><description>String tokens with numeric values and optional unit suffixes (e.g., "144", "1in", "12pt", "25.4mm", "2.54cm")</description></item>
-            <item><description>Numeric tokens as integer values representing half-points directly</description></item>
-            </list>
-            Note: When using "pt" suffix, the value is multiplied by 2 (e.g., "12pt" becomes 24 half-points).
-            </remarks>
-        </member>
-        <member name="M:DocumentModel.HPSJsonConverter.Write(System.Text.Json.Utf8JsonWriter,DocumentModel.HPS,System.Text.Json.JsonSerializerOptions)">
-            <summary>
-            Writes a <see cref="T:DocumentModel.HPS"/> value as JSON.
-            </summary>
-            <param name="writer">The <see cref="T:System.Text.Json.Utf8JsonWriter"/> to write to.</param>
-            <param name="value">The <see cref="T:DocumentModel.HPS"/> value to serialize.</param>
-            <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
-            <remarks>
-            Writes the half-points value as a numeric string without unit suffix.
-            For example, a value of 144 half-points (1 inch) is written as "144".
-            </remarks>
-        </member>
         <member name="T:DocumentModel.IUniversalMeasureToStringConverter">
             <summary>
             Interface for converting specific types to and from their string representations, with support for specifying measure units.
@@ -6965,9 +6965,9 @@
             For example, a value of 50 is written as "50%".
             </remarks>
         </member>
-        <member name="T:DocumentModel.PTS">
+        <member name="T:DocumentModel.Points">
             <summary>
-            Provides XML serialization support for the <see cref="T:DocumentModel.PTS"/> structure.
+            Provides XML serialization support for the <see cref="T:DocumentModel.Points"/> structure.
             </summary>
             <summary>
             Represents a measure values in typographic points.
@@ -6980,19 +6980,19 @@
             Note: 1 point = 1/72 inch.
             </remarks>
         </member>
-        <member name="M:DocumentModel.PTS.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+        <member name="M:DocumentModel.Points.DocumentModel#IXmlSerializableObject#ShouldSerialize">
             <summary>
             Checks if the instance is empty and should be serialized.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.System#Xml#Serialization#IXmlSerializable#GetSchema">
+        <member name="M:DocumentModel.Points.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
             Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
+        <member name="M:DocumentModel.Points.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
-            Deserializes the <see cref="T:DocumentModel.PTS"/> value from XML.
+            Deserializes the <see cref="T:DocumentModel.Points"/> value from XML.
             Accepts numeric values and values with unit suffixes (mm, cm, pt, in).
             </summary>
             <param name="reader">The <see cref="T:System.Xml.XmlReader"/> to read from.</param>
@@ -7009,33 +7009,33 @@
             Commas in the input are automatically replaced with periods for decimal separator consistency.
             </remarks>
         </member>
-        <member name="M:DocumentModel.PTS.System#Xml#Serialization#IXmlSerializable#WriteXml(System.Xml.XmlWriter)">
+        <member name="M:DocumentModel.Points.System#Xml#Serialization#IXmlSerializable#WriteXml(System.Xml.XmlWriter)">
             <summary>
-            Serializes the <see cref="T:DocumentModel.PTS"/> value to XML.
+            Serializes the <see cref="T:DocumentModel.Points"/> value to XML.
             </summary>
             <param name="writer">The <see cref="T:System.Xml.XmlWriter"/> to write to.</param>
             <remarks>
             The value is written as a plain numeric string representing points without unit suffix.
             </remarks>
         </member>
-        <member name="P:DocumentModel.PTS.Scale">
+        <member name="P:DocumentModel.Points.Scale">
             <summary>
             The scale factor for the PTS measurement. A scale of 1 means that the value is in points, while a scale of 2 would mean that the value is in half-points, and so on.
             </summary>
         </member>
-        <member name="P:DocumentModel.PTS.UnitsPerInch">
+        <member name="P:DocumentModel.Points.UnitsPerInch">
             <summary>
             Defines the number of points in one inch.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.#ctor">
+        <member name="M:DocumentModel.Points.#ctor">
             <summary>
             Default constructor. Creates an empty instance.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.#ctor(System.String)">
+        <member name="M:DocumentModel.Points.#ctor(System.String)">
             <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.PTS"/> from a string value.
+            Initializes a new instance of the <see cref="T:DocumentModel.Points"/> from a string value.
             </summary>
             <param name="str">The string value to parse. Can include optional unit suffixes: "mm" (millimeters), "cm" (centimeters), "pt" (points), or "in" (inches).</param>
             <remarks>
@@ -7050,57 +7050,57 @@
             <para>Commas in the input string are replaced with periods before parsing to ensure decimal separator consistency.</para>
             </remarks>
         </member>
-        <member name="M:DocumentModel.PTS.#ctor(System.Int64)">
+        <member name="M:DocumentModel.Points.#ctor(System.Int64)">
             <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.PTS"/> from an Int64 value.
+            Initializes a new instance of the <see cref="T:DocumentModel.Points"/> from an Int64 value.
             </summary>
             <param name="value">The value in PTS.</param>
         </member>
-        <member name="M:DocumentModel.PTS.#ctor(System.UInt64)">
+        <member name="M:DocumentModel.Points.#ctor(System.UInt64)">
             <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.PTS"/> from a UInt64 value.
+            Initializes a new instance of the <see cref="T:DocumentModel.Points"/> from a UInt64 value.
             </summary>
             <param name="value">The value in PTS.</param>
         </member>
-        <member name="M:DocumentModel.PTS.#ctor(System.Double)">
+        <member name="M:DocumentModel.Points.#ctor(System.Double)">
             <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.PTS"/> from a 64-bit floating-point value.
+            Initializes a new instance of the <see cref="T:DocumentModel.Points"/> from a 64-bit floating-point value.
             </summary>
             <param name="value">The value in half-points.</param>
         </member>
-        <member name="M:DocumentModel.PTS.#ctor(System.Decimal)">
+        <member name="M:DocumentModel.Points.#ctor(System.Decimal)">
             <summary>
-            Initializes a new instance of the <see cref="T:DocumentModel.PTS"/> from a 128-bit decimal value.
+            Initializes a new instance of the <see cref="T:DocumentModel.Points"/> from a 128-bit decimal value.
             </summary>
             <param name="value">The value in half-points.</param>
         </member>
-        <member name="M:DocumentModel.PTS.FromTwips(System.Double)">
+        <member name="M:DocumentModel.Points.FromTwips(System.Double)">
             <summary>
-            Creates an instance of an <see cref="T:DocumentModel.PTS"/> that represents the specified value in twips.
+            Creates an instance of an <see cref="T:DocumentModel.Points"/> that represents the specified value in twips.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.FromPT(System.Double)">
+        <member name="M:DocumentModel.Points.FromPT(System.Double)">
             <summary>
-            Creates an instance of an <see cref="T:DocumentModel.PTS"/> that represents the specified value in points.
+            Creates an instance of an <see cref="T:DocumentModel.Points"/> that represents the specified value in points.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.FromMM(System.Double)">
+        <member name="M:DocumentModel.Points.FromMM(System.Double)">
             <summary>
             Creates a new instance of an object that represents a length specified in millimeters.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.FromCM(System.Double)">
+        <member name="M:DocumentModel.Points.FromCM(System.Double)">
             <summary>
             Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in
             centimeters.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.FromInch(System.Double)">
+        <member name="M:DocumentModel.Points.FromInch(System.Double)">
             <summary>
             Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in inches.
             </summary>
         </member>
-        <member name="M:DocumentModel.PTS.Parse(System.String)">
+        <member name="M:DocumentModel.Points.Parse(System.String)">
             <summary>
             Parses a string representation of a length measure and returns the corresponding ILengthMeasure instance.
             </summary>
@@ -7109,7 +7109,7 @@
             <param name="str">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
             <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.ConvertFrom(System.Double,DocumentModel.MeasureUnit)">
+        <member name="M:DocumentModel.Points.ConvertFrom(System.Double,DocumentModel.MeasureUnit)">
             <summary>
             Converts a length value from the specified unit to an equivalent length measure.
             </summary>
@@ -7119,7 +7119,7 @@
             <param name="unit">The unit of the input length value, specified as a member of the MeasureUnit enumeration.</param>
             <returns>An object that represents the converted length value as an ILengthMeasure.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.TryParse(System.String,DocumentModel.PTS@)">
+        <member name="M:DocumentModel.Points.TryParse(System.String,DocumentModel.Points@)">
             <summary>
             Attempts to parse the specified string representation of a length measure and returns a value that indicates
             whether the parsing succeeded.
@@ -7131,35 +7131,35 @@
             langword="null"/>.</param>
             <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.op_Implicit(System.String)~DocumentModel.PTS">
+        <member name="M:DocumentModel.Points.op_Implicit(System.String)~DocumentModel.Points">
             <summary>
-            Implicitly converts a string to a <see cref="T:DocumentModel.PTS"/> value.
+            Implicitly converts a string to a <see cref="T:DocumentModel.Points"/> value.
             </summary>
             <param name="value">The string to convert.</param>
-            <returns>A <see cref="T:DocumentModel.PTS"/> value parsed from the string.</returns>
+            <returns>A <see cref="T:DocumentModel.Points"/> value parsed from the string.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.op_Implicit(DocumentModel.PTS)~System.String">
+        <member name="M:DocumentModel.Points.op_Implicit(DocumentModel.Points)~System.String">
             <summary>
-            Implicitly converts a <see cref="T:DocumentModel.PTS"/> value to a string.
+            Implicitly converts a <see cref="T:DocumentModel.Points"/> value to a string.
             </summary>
-            <param name="value">The <see cref="T:DocumentModel.PTS"/> value to convert.</param>
+            <param name="value">The <see cref="T:DocumentModel.Points"/> value to convert.</param>
             <returns>A string representation of the PTS value.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.op_Implicit(System.Int32)~DocumentModel.PTS">
+        <member name="M:DocumentModel.Points.op_Implicit(System.Int32)~DocumentModel.Points">
             <summary>
-            Implicitly converts a 32-bit signed integer to a <see cref="T:DocumentModel.PTS"/> value.
+            Implicitly converts a 32-bit signed integer to a <see cref="T:DocumentModel.Points"/> value.
             </summary>
             <param name="value">The 32-bit signed integer to convert.</param>
-            <returns>A <see cref="T:DocumentModel.PTS"/> value representing the integer.</returns>
+            <returns>A <see cref="T:DocumentModel.Points"/> value representing the integer.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.op_Implicit(System.Int64)~DocumentModel.PTS">
+        <member name="M:DocumentModel.Points.op_Implicit(System.Int64)~DocumentModel.Points">
             <summary>
-            Implicitly converts a 64-bit signed integer to a <see cref="T:DocumentModel.PTS"/> value.
+            Implicitly converts a 64-bit signed integer to a <see cref="T:DocumentModel.Points"/> value.
             </summary>
             <param name="value">The 64-bit signed integer to convert.</param>
-            <returns>A <see cref="T:DocumentModel.PTS"/> value representing the integer.</returns>
+            <returns>A <see cref="T:DocumentModel.Points"/> value representing the integer.</returns>
         </member>
-        <member name="M:DocumentModel.PTS.op_Implicit(System.Double)~DocumentModel.PTS">
+        <member name="M:DocumentModel.Points.op_Implicit(System.Double)~DocumentModel.Points">
             <summary>
             Implicitly converts a double-precision floating-point number to a PTS instance.
             </summary>
@@ -7167,23 +7167,23 @@
             required, facilitating operations that involve measurements in PTS.</remarks>
             <param name="value">The value to convert, representing a measurement in PTS.</param>
         </member>
-        <member name="T:DocumentModel.PTSJsonConverter">
+        <member name="T:DocumentModel.PointsJsonConverter">
             <summary>
-            Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.PTS"/> structure.
+            Provides JSON serialization and deserialization support for the <see cref="T:DocumentModel.Points"/> structure.
             </summary>
             <remarks>
             This converter handles both string and numeric JSON tokens for deserialization,
             and writes points values as strings for compatibility with Office Open XML conventions.
             </remarks>
         </member>
-        <member name="M:DocumentModel.PTSJsonConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
+        <member name="M:DocumentModel.PointsJsonConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
             <summary>
-            Reads and converts JSON to a <see cref="T:DocumentModel.PTS"/> value.
+            Reads and converts JSON to a <see cref="T:DocumentModel.Points"/> value.
             </summary>
             <param name="reader">The <see cref="T:System.Text.Json.Utf8JsonReader"/> to read from.</param>
             <param name="typeToConvert">The type to convert.</param>
             <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
-            <returns>A <see cref="T:DocumentModel.PTS"/> value parsed from the JSON input.</returns>
+            <returns>A <see cref="T:DocumentModel.Points"/> value parsed from the JSON input.</returns>
             <exception cref="T:System.Text.Json.JsonException">
             Thrown when:
             <list type="bullet">
@@ -7201,12 +7201,12 @@
             </list>
             </remarks>
         </member>
-        <member name="M:DocumentModel.PTSJsonConverter.Write(System.Text.Json.Utf8JsonWriter,DocumentModel.PTS,System.Text.Json.JsonSerializerOptions)">
+        <member name="M:DocumentModel.PointsJsonConverter.Write(System.Text.Json.Utf8JsonWriter,DocumentModel.Points,System.Text.Json.JsonSerializerOptions)">
             <summary>
-            Writes a <see cref="T:DocumentModel.PTS"/> value as JSON.
+            Writes a <see cref="T:DocumentModel.Points"/> value as JSON.
             </summary>
             <param name="writer">The <see cref="T:System.Text.Json.Utf8JsonWriter"/> to write to.</param>
-            <param name="value">The <see cref="T:DocumentModel.PTS"/> value to serialize.</param>
+            <param name="value">The <see cref="T:DocumentModel.Points"/> value to serialize.</param>
             <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
             <remarks>
             Writes the points value as a numeric string without unit suffix.

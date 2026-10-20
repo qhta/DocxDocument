@@ -125,14 +125,15 @@ public static class BaseOpenXmlTypesTest
 /// </summary>
 public class ListValueWrapper
 {
-  public ListValue<StringValue> StringListValue { get; set; }
-  public ListValue<BooleanValue> BooleanListValue { get; set; }
-  public ListValue<Int32Value> Int32ListValue { get; set; }
-  public ListValue<UInt32Value> UInt32ListValue { get; set; }
-  public ListValue<DecimalValue> DecimalListValue { get; set; }
-  public ListValue<EnumValue<DocumentFormat.OpenXml.Drawing.Diagrams.AxisValues>> AxisListValue { get; set; }
-  public ListValue<EnumValue<DocumentFormat.OpenXml.Drawing.Diagrams.ElementValues>> ElementListValue { get; set; }
-  public ListValue<EnumValue<DocumentFormat.OpenXml.EMMA.MediumValues>> MediumListValue { get; set; }
+#pragma warning disable CS1591 // Missing XML comment for publicly visible type or member
+  public ListValue<StringValue> StringListValue { get; set; } = null!;
+  public ListValue<BooleanValue> BooleanListValue { get; set; } = null!;
+  public ListValue<Int32Value> Int32ListValue { get; set; } = null!;
+  public ListValue<UInt32Value> UInt32ListValue { get; set; } = null!;
+  public ListValue<DecimalValue> DecimalListValue { get; set; } = null!;
+  public ListValue<EnumValue<DocumentFormat.OpenXml.Drawing.Diagrams.AxisValues>> AxisListValue { get; set; } = null!;
+  public ListValue<EnumValue<DocumentFormat.OpenXml.Drawing.Diagrams.ElementValues>> ElementListValue { get; set; } = null!;
+  public ListValue<EnumValue<DocumentFormat.OpenXml.EMMA.MediumValues>> MediumListValue { get; set; } = null!;
 
 }
 

@@ -38,7 +38,7 @@ public static class PTSTest
     // Test string to PTS conversion (plain number)
     long pts1Val = 7315200;
     var pts1Str = pts1Val.ToString();
-    PTS pts1 = pts1Str;
+    Points pts1 = pts1Str;
     var longPTS = (long)pts1;
     Console.WriteLine($"\n✓ String to PTS: {pts1} = {longPTS} PTS");
     if (longPTS != 7315200)
@@ -47,7 +47,7 @@ public static class PTSTest
       return false;
     }
     // Test string to PTS conversion (with unit)
-    PTS pts2 = "1in";
+    Points pts2 = "1in";
     var inchPTS = pts2.ToInch();
     Console.WriteLine($"\n✓ String with unit to PTS: {pts2} ({inchPTS}in)");
     if (inchPTS != 1.0m)
@@ -57,7 +57,7 @@ public static class PTSTest
     }
 
     // Test integer to PTS conversion
-    PTS pts3 = pts1Val;
+    Points pts3 = pts1Val;
     var intPTS = (int)pts3;
     Console.WriteLine($"\n✓ Int to PTS: {intPTS}");
     if (intPTS != pts1Val)
@@ -87,7 +87,7 @@ public static class PTSTest
     }
 
     // Test comparison
-    PTS pts4 = pts1Val * 2; // 2 inches
+    Points pts4 = pts1Val * 2; // 2 inches
     Console.WriteLine($"\n✓ CompareTo ({pts1Val} vs {pts4}): {pts1.CompareTo(pts4)} (expected < 0)");
 
     Console.WriteLine("\n✓ All basic operations passed");
@@ -116,7 +116,7 @@ public static class PTSTest
     Console.WriteLine("--- Testing PTS Unit Conversions ---");
     // Test inch conversions
     Console.WriteLine("Testing inch conversions:");
-    PTS oneInch = "1in";
+    Points oneInch = "1in";
     Console.WriteLine($"  1in = {oneInch} PTS (expected {pts1Inch})");
     Console.WriteLine($"  {pts1Inch} PTS = {oneInch.ToInch()}in");
     if (!oneInch.Equals(pts1Inch))
@@ -127,7 +127,7 @@ public static class PTSTest
 
     // Test millimeter conversions
     Console.WriteLine("\nTesting millimeter conversions:");
-    PTS oneMM = "1mm";
+    Points oneMM = "1mm";
     Console.WriteLine($"  1mm = {oneMM} PTS (expected {pts1MM})");
     Console.WriteLine($"  {pts1MM} PTS = {oneMM.ToMillimeters()}mm");
     if (!oneMM.Equals(pts1MM))
@@ -138,7 +138,7 @@ public static class PTSTest
 
     // Test centimeter conversions
     Console.WriteLine("\nTesting centimeter conversions:");
-    PTS oneCM = "1cm";
+    Points oneCM = "1cm";
     Console.WriteLine($"  1cm = {oneCM} PTS (expected ~{pts1CM})");
     Console.WriteLine($"  {pts1CM} PTS = {oneCM.ToCentimeters()}cm");
     if (!oneCM.Equals(pts1CM))
@@ -149,7 +149,7 @@ public static class PTSTest
 
     // Test point conversions
     Console.WriteLine("\nTesting point conversions:");
-    PTS twelvePTS = "12pt";
+    Points twelvePTS = "12pt";
     Console.WriteLine($"  12pt = {twelvePTS} PTS (expected {pts12PT})");
     Console.WriteLine($"  {pts12PT} PTS = {twelvePTS.ToPoints()}pt");
     if (!twelvePTS.Equals(pts12PT))
@@ -160,7 +160,7 @@ public static class PTSTest
 
     // Test twips conversions
     Console.WriteLine("\nTesting twips conversions:");
-    PTS tenTwips = "10tw";
+    Points tenTwips = "10tw";
     Console.WriteLine($"  10tw = {tenTwips} PTS (expected {pts10Twips})");
     Console.WriteLine($"  {pts10Twips} PTS = {tenTwips.ToTwips()}tw");
     if (!tenTwips.Equals(pts10Twips))
@@ -171,9 +171,9 @@ public static class PTSTest
 
     // Test conversion accuracy
     Console.WriteLine("\nTesting round-trip conversion accuracy:");
-    PTS original = pts1Inch; // 1 inch
+    Points original = pts1Inch; // 1 inch
     decimal inches = original.ToInch();
-    PTS roundTrip = new PTS($"{inches:F6}in");
+    Points roundTrip = new Points($"{inches:F6}in");
     Console.WriteLine($"  Original: {(long)original} PTS");
     Console.WriteLine($"  To inches: {inches:F6}in");
     Console.WriteLine($"  Back to PTS: {(long)roundTrip} PTS");
@@ -355,15 +355,15 @@ public static class PTSTest
   {
     return new PTSTestData
     {
-      FontSize = new PTS(12),       // 12 pts
-      LineHeight = new PTS(18),     // 18 pts
-      ParagraphSpacing = new PTS(6),// 6 pts
-      Indent = new PTS(36),         // 36 pts (0.5 inch)
-      BodyFontSize = new PTS(10),   // 10 pts
-      HeadingFontSize = new PTS(24),// 24 pts
-      ZeroValue = new PTS(0),
-      SmallValue = new PTS(1),      // 1 point
-      LargeValue = new PTS(1000)    // ~13.9 inches
+      FontSize = new Points(12),       // 12 pts
+      LineHeight = new Points(18),     // 18 pts
+      ParagraphSpacing = new Points(6),// 6 pts
+      Indent = new Points(36),         // 36 pts (0.5 inch)
+      BodyFontSize = new Points(10),   // 10 pts
+      HeadingFontSize = new Points(24),// 24 pts
+      ZeroValue = new Points(0),
+      SmallValue = new Points(1),      // 1 point
+      LargeValue = new Points(1000)    // ~13.9 inches
     };
   }
 
@@ -398,24 +398,24 @@ public static class PTSTest
   {
     Console.WriteLine("--- Testing PTS Edge Cases ---");      // Test zero value
     Console.WriteLine("Testing zero value:");
-    PTS zero = 0;
+    Points zero = 0;
     Console.WriteLine($"  Zero: '{zero}' ({(Int64)zero} pts)");
 
     // Test boundary values
     Console.WriteLine("\nTesting boundary values:");
-    PTS minInt32 = Int32.MinValue;
-    PTS maxInt32 = Int32.MaxValue;
+    Points minInt32 = Int32.MinValue;
+    Points maxInt32 = Int32.MaxValue;
     Console.WriteLine($"  Int32.MinValue: {minInt32} ({minInt32.ToInch()}in)");
     Console.WriteLine($"  Int32.MaxValue: {maxInt32} ({maxInt32.ToInch()}in)");
 
     // Test common font sizes
     Console.WriteLine("\nTesting common font sizes:");
-    PTS font8pt = new PTS("8pt");
-    PTS font10pt = new PTS("10pt");
-    PTS font12pt = new PTS("12pt");
-    PTS font14pt = new PTS("14pt");
-    PTS font18pt = new PTS("18pt");
-    PTS font24pt = new PTS("24pt");
+    Points font8pt = new Points("8pt");
+    Points font10pt = new Points("10pt");
+    Points font12pt = new Points("12pt");
+    Points font14pt = new Points("14pt");
+    Points font18pt = new Points("18pt");
+    Points font24pt = new Points("24pt");
     Console.WriteLine($"  8pt = {(Int64)font8pt} pts");
     Console.WriteLine($"  10pt = {(Int64)font10pt} pts");
     Console.WriteLine($"  12pt = {(Int64)font12pt} pts");
@@ -425,32 +425,32 @@ public static class PTSTest
 
     // Test common measurements in typography
     Console.WriteLine("\nTesting common typography measurements:");
-    PTS pica = new PTS("12pt");  // 1 pica = 12 pts
-    PTS halfInch = new PTS("0.5in");
-    PTS quarterInch = new PTS("0.25in");
+    Points pica = new Points("12pt");  // 1 pica = 12 pts
+    Points halfInch = new Points("0.5in");
+    Points quarterInch = new Points("0.25in");
     Console.WriteLine($"  1 pica (12pt): {(Int64)pica} pts");
     Console.WriteLine($"  0.5in: {(Int64)halfInch} pts (expected 36)");
     Console.WriteLine($"  0.25in: {(Int64)quarterInch} pts (expected 18)");
 
     // Test string parsing variations
     Console.WriteLine("\nTesting string parsing variations:");
-    PTS fromPlainNumber = "72";
-    PTS fromInches = "1in";
-    PTS fromPTS = "72pt";
+    Points fromPlainNumber = "72";
+    Points fromInches = "1in";
+    Points fromPTS = "72pt";
     Console.WriteLine($"  \"72\" → {(Int64)fromPlainNumber} pts");
     Console.WriteLine($"  \"1in\" → {(Int64)fromInches} pts");
     Console.WriteLine($"  \"72pt\" → {(Int64)fromPTS} pts");
 
     // Test decimal values with units
     Console.WriteLine("\nTesting decimal values with units:");
-    PTS halfPoint = new PTS("0.5pt");
-    PTS quarterPoint = new PTS("0.25pt");
+    Points halfPoint = new Points("0.5pt");
+    Points quarterPoint = new Points("0.25pt");
     Console.WriteLine($"  0.5pt = {(Int64)halfPoint} pts (expected 0)");
     Console.WriteLine($"  0.25pt = {(Int64)quarterPoint} pts (expected 0)");
 
     // Test comma decimal separator
     Console.WriteLine("\nTesting comma decimal separator:");
-    PTS commaDecimal = new PTS("2,54cm");
+    Points commaDecimal = new Points("2,54cm");
     Console.WriteLine($"  \"2,54cm\" → {(Int64)commaDecimal} pts");
 
     // Test Deserialization from different formats
@@ -473,7 +473,7 @@ public static class PTSTest
 
     // Test output with units match input
     Console.WriteLine("\nTesting output format with different units:");
-    PTS measurement = 72;
+    Points measurement = 72;
     Console.WriteLine($"  As pts: {measurement}");
     Console.WriteLine($"  As inches (no precision): {measurement.ToString(MeasureUnit.Inches)}");
     Console.WriteLine($"  As inches (2 decimal): {measurement.ToString("F2", MeasureUnit.Inches)}");
@@ -483,15 +483,15 @@ public static class PTSTest
 
     // Test comparison
     Console.WriteLine("\nTesting comparison:");
-    PTS small = 36;  // 0.5 inch
-    PTS large = 72;  // 1 inch
+    Points small = 36;  // 0.5 inch
+    Points large = 72;  // 1 inch
     Console.WriteLine($"  36 < 72: {small.CompareTo(large) < 0}");
     Console.WriteLine($"  72 > 36: {large.CompareTo(small) > 0}");
-    Console.WriteLine($"  72 == 72: {large.CompareTo(new PTS(72)) == 0}");
+    Console.WriteLine($"  72 == 72: {large.CompareTo(new Points(72)) == 0}");
 
     // Test implicit conversions
     Console.WriteLine("\nTesting implicit conversions:");
-    PTS fromInt64 = 72L;
+    Points fromInt64 = 72L;
     Int64 toInt64 = fromInt64;
     Console.WriteLine($"  From Int64: {fromInt64}");
     Console.WriteLine($"  To Int64: {toInt64}");
@@ -519,7 +519,7 @@ public static class PTSTest
     var sw = System.Diagnostics.Stopwatch.StartNew();
     for (int i = 0; i < iterations; i++)
     {
-      PTS pts = "1in";
+      Points pts = "1in";
     }
     sw.Stop();
     Console.WriteLine($"Construction from string with unit x {iterations}: {sw.ElapsedMilliseconds}ms");
@@ -528,7 +528,7 @@ public static class PTSTest
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
-      PTS pts = "72";
+      Points pts = "72";
     }
     sw.Stop();
     Console.WriteLine($"Construction from plain string x {iterations}: {sw.ElapsedMilliseconds}ms");
@@ -537,13 +537,13 @@ public static class PTSTest
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
-      PTS pts = 72;
+      Points pts = 72;
     }
     sw.Stop();
     Console.WriteLine($"Construction from integer x {iterations}: {sw.ElapsedMilliseconds}ms");
 
     // Test ToString performance
-    PTS testPTS = 72;
+    Points testPTS = 72;
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
@@ -589,15 +589,15 @@ public static class PTSTest
     // Test JSON serialization performance
     var testObj = new PTSTestData
     {
-      FontSize = new PTS(12),
-      LineHeight = new PTS(18),
-      ParagraphSpacing = new PTS(6),
-      Indent = new PTS(36),
-      BodyFontSize = new PTS(10),
-      HeadingFontSize = new PTS(24),
-      ZeroValue = new PTS(0),
-      SmallValue = new PTS(1),
-      LargeValue = new PTS(1000)
+      FontSize = new Points(12),
+      LineHeight = new Points(18),
+      ParagraphSpacing = new Points(6),
+      Indent = new Points(36),
+      BodyFontSize = new Points(10),
+      HeadingFontSize = new Points(24),
+      ZeroValue = new Points(0),
+      SmallValue = new Points(1),
+      LargeValue = new Points(1000)
     };
 
     sw.Restart();
@@ -619,8 +619,8 @@ public static class PTSTest
     Console.WriteLine($"Deserialization x {iterations / 10}: {sw.ElapsedMilliseconds}ms");
 
     // Test comparison performance
-    PTS pts1 = 72;
-    PTS pts2 = 72;
+    Points pts1 = 72;
+    Points pts2 = 72;
     sw.Restart();
     for (int i = 0; i < iterations; i++)
     {
@@ -664,31 +664,31 @@ public class PTSTestData
   [XmlElement("FontSize")]
 #pragma warning disable CS1591 // Missing XML comment for publicly visible type or member
 #pragma warning disable CS8618 // Non-nullable field must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring as nullable.
-  public PTS FontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points FontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LineHeight")]
-  public PTS LineHeight { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points LineHeight { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("ParagraphSpacing")]
-  public PTS ParagraphSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points ParagraphSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("ParagraphIndent")]
-  public PTS Indent { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points Indent { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("BodyFontSize")]
-  public PTS BodyFontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points BodyFontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("HeadingFontSize")]
-  public PTS HeadingFontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points HeadingFontSize { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("ZeroValue")]
-  public PTS ZeroValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points ZeroValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("SmallValue")]
-  public PTS SmallValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points SmallValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("LargeValue")]
-  public PTS LargeValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points LargeValue { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
 
 /// <summary>
@@ -696,7 +696,7 @@ public class PTSTestData
 /// </summary>
 public class PTSWrapper
 {
-  public PTS Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public Points Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
 
 

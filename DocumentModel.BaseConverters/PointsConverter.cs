@@ -3,7 +3,7 @@
 /// <summary>
 /// Provides conversion methods for PTS value to/from Open XML.
 /// </summary>
-public static class PTSConverter
+public static class PointsConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
@@ -24,9 +24,9 @@ public static class PTSConverter
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int32Converter"/>.
   /// </summary>
-  static PTSConverter()
+  static PointsConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(PTSConverter), typeof(PTS), supportedConversions, ConversionToMap, ConversionFromMap);
+    ConverterBase.RegisterConversionMethods(typeof(PointsConverter), typeof(Points), supportedConversions, ConversionToMap, ConversionFromMap);
   }
   #region Int32Value conversion.
 
@@ -35,7 +35,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="Int32Value">The Int32Value to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromInt32Value(DX.Int32Value? Int32Value)
+  private static Points? ConvertFromInt32Value(DX.Int32Value? Int32Value)
   {
     if (Int32Value == null) return null;
 
@@ -47,7 +47,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="value">The PTS value to convert.</param>
   /// <returns>A new Int32Value, or null if the input is null.</returns>
-  private static DX.Int32Value? ConvertToInt32Value(PTS? value)
+  private static DX.Int32Value? ConvertToInt32Value(Points? value)
   {
     if (value is null) return null;
     if ((double)value < (double)Int32.MinValue || (double)value > (double)Int32.MaxValue)
@@ -65,11 +65,11 @@ public static class PTSConverter
   /// </summary>
   /// <param name="Int64Value">The Int64Value to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromInt64Value(DX.Int64Value? Int64Value)
+  private static Points? ConvertFromInt64Value(DX.Int64Value? Int64Value)
   {
     if (Int64Value == null) return null;
 
-    return (PTS)Int64Value.Value;
+    return (Points)Int64Value.Value;
   }
 
   /// <summary>
@@ -77,7 +77,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="value">The PTS value to convert.</param>
   /// <returns>A new Int64Value, or null if the input is null.</returns>
-  private static DX.Int64Value? ConvertToInt64Value(PTS? value)
+  private static DX.Int64Value? ConvertToInt64Value(Points? value)
   {
     if (value is null) return null;
 
@@ -96,11 +96,11 @@ public static class PTSConverter
   /// </summary>
   /// <param name="IntegerValue">The IntegerValue to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromIntegerValue(DX.IntegerValue? IntegerValue)
+  private static Points? ConvertFromIntegerValue(DX.IntegerValue? IntegerValue)
   {
     if (IntegerValue == null) return null;
 
-    return (PTS)IntegerValue.Value;
+    return (Points)IntegerValue.Value;
   }
 
   /// <summary>
@@ -108,7 +108,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="value">The PTS value to convert.</param>
   /// <returns>A new IntegerValue, or null if the input is null.</returns>
-  private static DX.IntegerValue? ConvertToIntegerValue(PTS? value)
+  private static DX.IntegerValue? ConvertToIntegerValue(Points? value)
   {
     if (value is null) return null;
     if ((double)value < Int64.MinValue || (double)value > Int64.MaxValue)
@@ -126,7 +126,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="UInt32Value">The UInt32Value to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromUInt32Value(DX.UInt32Value? UInt32Value)
+  private static Points? ConvertFromUInt32Value(DX.UInt32Value? UInt32Value)
   {
     if (UInt32Value == null) return null;
 
@@ -138,7 +138,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="value">The PTS value to convert.</param>
   /// <returns>A new UInt32Value, or null if the input is null.</returns>
-  private static DX.UInt32Value? ConvertToUInt32Value(PTS? value)
+  private static DX.UInt32Value? ConvertToUInt32Value(Points? value)
   {
     if (value is null) return null;
     if ((double)value < (double)UInt32.MinValue || (double)value > (double)UInt32.MaxValue)
@@ -156,11 +156,11 @@ public static class PTSConverter
   /// </summary>
   /// <param name="UInt64Value">The UInt64Value to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromUInt64Value(DX.UInt64Value? UInt64Value)
+  private static Points? ConvertFromUInt64Value(DX.UInt64Value? UInt64Value)
   {
     if (UInt64Value == null) return null;
 
-    return (PTS)UInt64Value.Value;
+    return (Points)UInt64Value.Value;
   }
 
   /// <summary>
@@ -168,7 +168,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="value">The PTS value to convert.</param>
   /// <returns>A new UInt64Value, or null if the input is null.</returns>
-  private static DX.UInt64Value? ConvertToUInt64Value(PTS? value)
+  private static DX.UInt64Value? ConvertToUInt64Value(Points? value)
   {
     if (value is null) return null;
 
@@ -187,7 +187,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="StringValue">The StringValue to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromStringValue(DX.StringValue? StringValue)
+  private static Points? ConvertFromStringValue(DX.StringValue? StringValue)
   {
     if (StringValue == null) return null;
 
@@ -195,7 +195,7 @@ public static class PTSConverter
     if (text == null)
       throw new InvalidOperationException("StringValue has no content.");
 
-    return PTS.Parse(text);
+    return Points.Parse(text);
   }
 
   /// <summary>
@@ -204,7 +204,7 @@ public static class PTSConverter
   /// <param name="value">The PTS value to convert.</param>
   /// <param name="targetType">The target type for the created StringValue instance. Must be a subclass of StringValue.</param>
   /// <returns>A new StringValue, or null if the input is null.</returns>
-  private static DX.StringValue? ConvertToStringValue(PTS? value, Type targetType)
+  private static DX.StringValue? ConvertToStringValue(Points? value, Type targetType)
   {
     if (value is null) return null;
 
@@ -224,10 +224,10 @@ public static class PTSConverter
   /// <param name="value">The string to convert. The string may be null or contain a valid integer representation.</param>
   /// <returns>A 32-bit signed integer equivalent to the number contained in the input string, or null if the input is null or
   /// not a valid integer.</returns>
-  private static PTS? ConvertFromString(string? value)
+  private static Points? ConvertFromString(string? value)
   {
     if (value is null) return null;
-    if (!PTS.TryParse(value, out var result))
+    if (!Points.TryParse(value, out var result))
       return null;
 
     return result;
@@ -238,7 +238,7 @@ public static class PTSConverter
   /// </summary>
   /// <param name="value">The nullable 32-bit integer value to convert. If null, the method returns null.</param>
   /// <returns>A string representation of the specified value, or null if the value is null.</returns>
-  private static String? ConvertToString(PTS? value)
+  private static String? ConvertToString(Points? value)
   {
     if (value is null) return null;
 
@@ -255,12 +255,12 @@ public static class PTSConverter
   /// </summary>
   /// <param name="OpenXmlLeafTextElement">The OpenXmlLeafTextElement to convert.</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromOpenXmlLeafTextElement(DX.OpenXmlLeafTextElement? OpenXmlLeafTextElement)
+  private static Points? ConvertFromOpenXmlLeafTextElement(DX.OpenXmlLeafTextElement? OpenXmlLeafTextElement)
   {
     if (OpenXmlLeafTextElement == null) return null;
 
     var text = OpenXmlLeafTextElement.Text;
-    if (!PTS.TryParse(text, out var result))
+    if (!Points.TryParse(text, out var result))
       return null;
 
     return result;
@@ -272,7 +272,7 @@ public static class PTSConverter
   /// <param name="value">The PTS value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafTextElement instance. Must be a subclass of OpenXmlLeafTextElement.</param>
   /// <returns>A new OpenXmlLeafTextElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafTextElement? ConvertToOpenXmlLeafTextElement(PTS? value, Type targetType)
+  private static DX.OpenXmlLeafTextElement? ConvertToOpenXmlLeafTextElement(Points? value, Type targetType)
   {
     if (value is null) return null;
 
@@ -292,7 +292,7 @@ public static class PTSConverter
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The PTS value, or null if the element has no content.</returns>
-  private static PTS? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  private static Points? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -308,7 +308,7 @@ public static class PTSConverter
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
     var convertedValue = ConvertFrom(value, openXmlDefaultValue);
-    return (PTS)convertedValue!;
+    return (Points)convertedValue!;
   }
 
   /// <summary>
@@ -318,7 +318,7 @@ public static class PTSConverter
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(PTS? value, Type targetType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Points? value, Type targetType, string? openXmlDefaultValue)
   {
     if (value is null) return null;
 
@@ -348,7 +348,7 @@ public static class PTSConverter
   /// <param name="targetType">The target type to convert to.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(PTS? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(Points? value, Type targetType, string? openXmlDefaultValue)
   {
     return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
@@ -356,13 +356,13 @@ public static class PTSConverter
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
-  /// <param name="value">The value to convert to an <see cref="PTS"/>. Can be <see langword="null"/>.</param>
+  /// <param name="value">The value to convert to an <see cref="Points"/>. Can be <see langword="null"/>.</param>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static PTS? ConvertFrom(object? value, string? openXmlDefaultValue)
+  public static Points? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (PTS?)ConverterBase.ConvertFrom(value, typeof(PTS), ConversionFromMap, openXmlDefaultValue);
+    return (Points?)ConverterBase.ConvertFrom(value, typeof(Points), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

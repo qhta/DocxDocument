@@ -14,12 +14,12 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.FormFieldSize))]
-  public HPS? FormFieldSize 
+  public HalfPoints? FormFieldSize 
   {
     get => GetProperty(ref _FormFieldSize);
     set => SetProperty(ref _FormFieldSize, value);
   }
-  private HPS? _FormFieldSize;
+  private HalfPoints? _FormFieldSize;
 
   /// <summary>
   /// Indicates whether the checkbox form field should be automatically sized.

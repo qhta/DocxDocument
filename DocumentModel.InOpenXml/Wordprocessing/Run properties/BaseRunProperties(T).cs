@@ -246,12 +246,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.FontSize))]
   [MultiCategory("Fonts and attributes")]
-  public HPS? FontSize
+  public HalfPoints? FontSize
   {
     get => GetProperty(ref _FontSize);
     set => SetProperty(ref _FontSize, value);
   }
-  private HPS? _FontSize;
+  private HalfPoints? _FontSize;
 
   /// <summary>
   /// Separate font size for characters in complex script, measured in half points.
@@ -259,12 +259,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.FontSizeComplexScript))]
   [MultiCategory("Fonts and attributes")]
-  public HPS? FontSizeCS
+  public HalfPoints? FontSizeCS
   {
     get => GetProperty(ref _FontSizeCS);
     set => SetProperty(ref _FontSizeCS, value);
   }
-  private HPS? _FontSizeCS;
+  private HalfPoints? _FontSizeCS;
 
   /// <summary>
   /// Formats lowercase characters as capital letters for display only.
@@ -376,12 +376,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Kern))]
   [MultiCategory("Positioning and alignment")]
-  public HPS? Kern
+  public HalfPoints? Kern
   {
     get => GetProperty(ref _Kern);
     set => SetProperty(ref _Kern, value);
   }
-  private HPS? _Kern;
+  private HalfPoints? _Kern;
 
   /// <summary>
   /// Determines if the run uses the document grid characters per line settings.

@@ -1,41 +1,41 @@
 ﻿namespace DocumentModel;
 
 /// <summary>
-/// Represents a measure values in half-points (half of a typographic point).
-/// A half-point is defined as 1/144 of an inch, commonly used for fine-grained typography adjustments.
+/// Represents a measure values in hundredths of a point (CentiPoints).
+/// A hundredth of a point is defined as 1/7200 of an inch, commonly used for fine-grained typography adjustments.
 /// Supports conversions to/from millimeters, centimeters, inches, and points.
 /// </summary>
 /// <remarks>
-/// Half-points provide finer precision than points for typographic measurements in desktop publishing and word processing.
+/// Hundredths of a point provide finer precision than points for typographic measurements in desktop publishing and word processing.
 /// This supports implicit conversions to/from various integer types and string representations with unit suffixes.
-/// Note: 1 half-point = 0.5 points = 1/144 inch.
+/// Note: 1 hundredth-point = 0.01 points = 1/7200 inch.
 /// </remarks>
 [DataContract]
-[JsonConverter(typeof(HPSJsonConverter))]
-public partial class HPS : PTS
+[JsonConverter(typeof(CentiPointsJsonConverter))]
+public partial class CentiPoints : Points
 {
   /// <summary>
-  /// Override the scale factor for the HPS measurement. A scale of 2 means that the value is in half-points.
+  /// Override the scale factor for the CentiPoints measurement. A scale of 100 means that the value is in hundredths of a point.
   /// </summary>
-  protected override int Scale => 2;
+  protected override int Scale => 100;
 
   #region Constructors
 
   /// <summary>
   /// Default constructor. Creates an empty instance.
   /// </summary>
-  public HPS()
+  public CentiPoints()
   {
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref="HPS"/> from a string value.
+  /// Initializes a new instance of the <see cref="CentiPoints"/> from a string value.
   /// </summary>
   /// <param name="str">The string value to parse. Can include optional unit suffixes: "mm" (millimeters), "cm" (centimeters), "pt" (points), or "in" (inches).</param>
   /// <remarks>
   /// <para>Supported formats:</para>
   /// <list type="bullet">
-  /// <item><description>"100" - interpreted as half-points</description></item>
+  /// <item><description>"100" - interpreted as hundredths of a point</description></item>
   /// <item><description>"10mm" - millimeters</description></item>
   /// <item><description>"1cm" - centimeters</description></item>
   /// <item><description>"12pt" - points</description></item>
@@ -43,42 +43,42 @@ public partial class HPS : PTS
   /// </list>
   /// <para>Commas in the input string are replaced with periods before parsing to ensure decimal separator consistency.</para>
   /// </remarks>
-  public HPS(string str)
+  public CentiPoints(string str)
   {
     Init(str);
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref="HPS"/> from an Int64 value.
+  /// Initializes a new instance of the <see cref="CentiPoints"/> from an Int64 value.
   /// </summary>
-  /// <param name="value">The value in HPS.</param>
-  public HPS(Int64 value)
+  /// <param name="value">The value in CentiPoints.</param>
+  public CentiPoints(Int64 value)
   {
     Init(value);
   }
   /// <summary>
-  /// Initializes a new instance of the <see cref="HPS"/> from a UInt64 value.
+  /// Initializes a new instance of the <see cref="CentiPoints"/> from a UInt64 value.
   /// </summary>
-  /// <param name="value">The value in HPS.</param>
-  public HPS(UInt64 value)
-  {
-    Init(value);
-  }
-
-  /// <summary>
-  /// Initializes a new instance of the <see cref="HPS"/> from a 64-bit floating-point value.
-  /// </summary>
-  /// <param name="value">The value in half-points.</param>
-  public HPS(Double value)
+  /// <param name="value">The value in CentiPoints.</param>
+  public CentiPoints(UInt64 value)
   {
     Init(value);
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref="HPS"/> from a 128-bit decimal value.
+  /// Initializes a new instance of the <see cref="CentiPoints"/> from a 64-bit floating-point value.
   /// </summary>
   /// <param name="value">The value in half-points.</param>
-  public HPS(Decimal value)
+  public CentiPoints(Double value)
+  {
+    Init(value);
+  }
+
+  /// <summary>
+  /// Initializes a new instance of the <see cref="CentiPoints"/> from a 128-bit decimal value.
+  /// </summary>
+  /// <param name="value">The value in half-points.</param>
+  public CentiPoints(Decimal value)
   {
     Init(value);
   }
@@ -87,30 +87,30 @@ public partial class HPS : PTS
   #region Static Factory Methods
 
   /// <summary>
-  /// Creates an instance of an <see cref="HPS"/> that represents the specified value in twips.
+  /// Creates an instance of an <see cref="CentiPoints"/> that represents the specified value in twips.
   /// </summary>
-  public new static HPS FromTwips(double twips) => new HPS($"{twips}tw");
+  public new static CentiPoints FromTwips(double twips) => new CentiPoints($"{twips}tw");
 
   /// <summary>
-  /// Creates an instance of an <see cref="HPS"/> that represents the specified value in points.
+  /// Creates an instance of an <see cref="CentiPoints"/> that represents the specified value in points.
   /// </summary>
-  public new static HPS FromPT(double points) => new HPS($"{points}pt");
+  public new static CentiPoints FromPT(double points) => new CentiPoints($"{points}pt");
 
   /// <summary>
   /// Creates a new instance of an object that represents a length specified in millimeters.
   /// </summary>
-  public new static HPS FromMM(double millimeters) => new HPS($"{millimeters}mm");
+  public new static CentiPoints FromMM(double millimeters) => new CentiPoints($"{millimeters}mm");
 
   /// <summary>
   /// Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in
   /// centimeters.
   /// </summary>
-  public new static HPS FromCM(double centimeters) => new HPS($"{centimeters}cm");
+  public new static CentiPoints FromCM(double centimeters) => new CentiPoints($"{centimeters}cm");
 
   /// <summary>
   /// Creates a new instance of an object that implements the ILengthMeasure interface from a specified length in inches.
   /// </summary>
-  public new static HPS FromInch(double inches) => new HPS($"{inches}in");
+  public new static CentiPoints FromInch(double inches) => new CentiPoints($"{inches}in");
 
   /// <summary>
   /// Parses a string representation of a length measure and returns the corresponding ILengthMeasure instance.
@@ -119,7 +119,7 @@ public partial class HPS : PTS
   /// thrown.</remarks>
   /// <param name="str">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
   /// <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
-  public new static HPS Parse(string str) => new HPS(str);
+  public new static CentiPoints Parse(string str) => new CentiPoints(str);
 
   /// <summary>
   /// Converts a length value from the specified unit to an equivalent length measure.
@@ -129,7 +129,7 @@ public partial class HPS : PTS
   /// <param name="value">The numeric value representing the length to convert.</param>
   /// <param name="unit">The unit of the input length value, specified as a member of the MeasureUnit enumeration.</param>
   /// <returns>An object that represents the converted length value as an ILengthMeasure.</returns>
-  public new static HPS ConvertFrom(double value, MeasureUnit unit) => unit switch
+  public new static CentiPoints ConvertFrom(double value, MeasureUnit unit) => unit switch
   {
     MeasureUnit.Twips => FromTwips(value),
     MeasureUnit.Points => FromPT(value),
@@ -153,9 +153,9 @@ public partial class HPS : PTS
   /// <param name="result">When this method returns, contains the parsed length measure if the parsing succeeded; otherwise, <see
   /// langword="null"/>.</param>
   /// <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
-  public static bool TryParse(string str, out HPS? result)
+  public static bool TryParse(string str, out CentiPoints? result)
   {
-    result = new HPS();
+    result = new CentiPoints();
     return result.TryInit(str);
   }
 
@@ -164,54 +164,54 @@ public partial class HPS : PTS
   #region Implicit Conversions
 
   /// <summary>
-  /// Implicitly converts a string to a <see cref="HPS"/> value.
+  /// Implicitly converts a string to a <see cref="CentiPoints"/> value.
   /// </summary>
   /// <param name="value">The string to convert.</param>
-  /// <returns>A <see cref="HPS"/> value parsed from the string.</returns>
-  public static implicit operator HPS(string value)
+  /// <returns>A <see cref="CentiPoints"/> value parsed from the string.</returns>
+  public static implicit operator CentiPoints(string value)
   {
-    return new HPS(value);
+    return new CentiPoints(value);
   }
 
   /// <summary>
-  /// Implicitly converts a <see cref="HPS"/> value to a string.
+  /// Implicitly converts a <see cref="CentiPoints"/> value to a string.
   /// </summary>
-  /// <param name="value">The <see cref="HPS"/> value to convert.</param>
-  /// <returns>A string representation of the HPS value.</returns>
-  public static implicit operator string?(HPS value)
+  /// <param name="value">The <see cref="CentiPoints"/> value to convert.</param>
+  /// <returns>A string representation of the CentiPoints value.</returns>
+  public static implicit operator string?(CentiPoints value)
   {
     return value.ToString();
   }
 
   /// <summary>
-  /// Implicitly converts a 32-bit signed integer to a <see cref="HPS"/> value.
+  /// Implicitly converts a 32-bit signed integer to a <see cref="CentiPoints"/> value.
   /// </summary>
   /// <param name="value">The 32-bit signed integer to convert.</param>
-  /// <returns>A <see cref="HPS"/> value representing the integer.</returns>
-  public static implicit operator HPS(Int32 value)
+  /// <returns>A <see cref="CentiPoints"/> value representing the integer.</returns>
+  public static implicit operator CentiPoints(Int32 value)
   {
-    return new HPS(value);
+    return new CentiPoints(value);
   }
 
   /// <summary>
-  /// Implicitly converts a 64-bit signed integer to a <see cref="HPS"/> value.
+  /// Implicitly converts a 64-bit signed integer to a <see cref="CentiPoints"/> value.
   /// </summary>
   /// <param name="value">The 64-bit signed integer to convert.</param>
-  /// <returns>A <see cref="HPS"/> value representing the integer.</returns>
-  public static implicit operator HPS(Int64 value)
+  /// <returns>A <see cref="CentiPoints"/> value representing the integer.</returns>
+  public static implicit operator CentiPoints(Int64 value)
   {
-    return new HPS(value);
+    return new CentiPoints(value);
   }
 
   /// <summary>
-  /// Implicitly converts a double-precision floating-point number to a HPS instance.
+  /// Implicitly converts a double-precision floating-point number to a CentiPoints instance.
   /// </summary>
-  /// <remarks>This conversion allows for seamless integration of double values into contexts where HPS are
-  /// required, facilitating operations that involve measurements in HPS.</remarks>
-  /// <param name="value">The value to convert, representing a measurement in HPS.</param>
-  public static implicit operator HPS(Double value)
+  /// <remarks>This conversion allows for seamless integration of double values into contexts where CentiPoints are
+  /// required, facilitating operations that involve measurements in CentiPoints.</remarks>
+  /// <param name="value">The value to convert, representing a measurement in CentiPoints.</param>
+  public static implicit operator CentiPoints(Double value)
   {
-    return new HPS(value);
+    return new CentiPoints(value);
   }
 
   #endregion
