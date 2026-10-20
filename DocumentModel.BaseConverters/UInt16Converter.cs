@@ -7,20 +7,20 @@ public static class UInt16Converter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.SByteValue), nameof(ConvertFromSByteValue), nameof(ConvertToSByteValue)),
-    new(typeof(DX.Int16Value), nameof(ConvertFromInt16Value), nameof(ConvertToInt16Value)),
-    new(typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
-    new(typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
-    new(typeof(DX.IntegerValue), nameof(ConvertFromIntegerValue), nameof(ConvertToIntegerValue)),
-    new(typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
-    new(typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
-    new(typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
-    new(typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.HexBinaryValue), nameof(ConvertFromHexBinaryValue), nameof(ConvertToHexBinaryValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(UInt16), typeof(DX.SByteValue), nameof(ConvertFromSByteValue), nameof(ConvertToSByteValue)),
+    new(typeof(UInt16), typeof(DX.Int16Value), nameof(ConvertFromInt16Value), nameof(ConvertToInt16Value)),
+    new(typeof(UInt16), typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
+    new(typeof(UInt16), typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
+    new(typeof(UInt16), typeof(DX.IntegerValue), nameof(ConvertFromIntegerValue), nameof(ConvertToIntegerValue)),
+    new(typeof(UInt16), typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
+    new(typeof(UInt16), typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
+    new(typeof(UInt16), typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
+    new(typeof(UInt16), typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
+    new(typeof(UInt16), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(UInt16), typeof(DX.HexBinaryValue), nameof(ConvertFromHexBinaryValue), nameof(ConvertToHexBinaryValue)),
+    new(typeof(UInt16), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(UInt16), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(UInt16), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -31,7 +31,7 @@ public static class UInt16Converter
   /// </summary>
   static UInt16Converter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(UInt16Converter), typeof(UInt16), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(UInt16Converter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region SByteValue conversion.
@@ -516,7 +516,7 @@ public static class UInt16Converter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(UInt16? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -530,7 +530,7 @@ public static class UInt16Converter
   /// <returns>An UInt16 representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static UInt16? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (UInt16?)ConverterBase.ConvertFrom(value, typeof(UInt16), ConversionFromMap, openXmlDefaultValue);
+    return (UInt16?)BaseConverter.ConvertFrom(value, typeof(UInt16), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

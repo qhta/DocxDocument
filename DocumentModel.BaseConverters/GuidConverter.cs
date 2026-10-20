@@ -8,10 +8,10 @@ public static class GuidConverter
 
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(Guid), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(Guid), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Guid), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Guid), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -22,7 +22,7 @@ public static class GuidConverter
   /// </summary>
   static GuidConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(GuidConverter), typeof(Guid), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(GuidConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region StringValue conversion.
@@ -196,7 +196,7 @@ public static class GuidConverter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(Guid? value, Type targetType, string? openXmlDefaultValue)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -210,7 +210,7 @@ public static class GuidConverter
   /// <returns>A Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static Guid? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (Guid?)ConverterBase.ConvertFrom(value, typeof(Guid), ConversionFromMap, openXmlDefaultValue);
+    return (Guid?)BaseConverter.ConvertFrom(value, typeof(Guid), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

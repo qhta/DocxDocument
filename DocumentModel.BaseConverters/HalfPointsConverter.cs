@@ -7,15 +7,15 @@ public static class HalfPointsConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
-    new(typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
-    new(typeof(DX.IntegerValue), nameof(ConvertFromIntegerValue), nameof(ConvertToIntegerValue)),
-    new(typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
-    new(typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
+    new(typeof(HalfPoints), typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
+    new(typeof(HalfPoints), typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
+    new(typeof(HalfPoints), typeof(DX.IntegerValue), nameof(ConvertFromIntegerValue), nameof(ConvertToIntegerValue)),
+    new(typeof(HalfPoints), typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
+    new(typeof(HalfPoints), typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
+    new(typeof(HalfPoints), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(HalfPoints), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(HalfPoints), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(HalfPoints), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -26,7 +26,7 @@ public static class HalfPointsConverter
   /// </summary>
   static HalfPointsConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(HalfPointsConverter), typeof(HalfPoints), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HalfPointsConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
   #region Int32Value conversion.
 
@@ -350,7 +350,7 @@ public static class HalfPointsConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HalfPoints? value, Type targetType, string? openXmlDefaultValue)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -362,7 +362,7 @@ public static class HalfPointsConverter
   /// is <see langword="null"/>.</returns>
   public static HalfPoints? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (HalfPoints?)ConverterBase.ConvertFrom(value, typeof(HalfPoints), ConversionFromMap, openXmlDefaultValue);
+    return (HalfPoints?)BaseConverter.ConvertFrom(value, typeof(HalfPoints), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

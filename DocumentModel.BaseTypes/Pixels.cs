@@ -1,16 +1,14 @@
 // ReSharper disable SpecifyACultureInStringConversionExplicitly
 
-namespace DocumentModel.Wordprocessing;
+namespace DocumentModel;
 /// <summary>
 /// Defines the PixelsType class. Its Value can be Exactly (in Pixels) or relative (in fiftieth of percent), or "auto" or "nil".
 /// The type of the Value is determined with the Type property.
 /// This class is used in multiple measures according to table horizontal dimension.
 /// </summary>
-[JsonConverter(typeof(PixelsMeasureJsonConverter))]
+[JsonConverter(typeof(PixelsJsonConverter))]
 [SimpleType]
-[DataContract]
-[XmlRoot("Pixels", Namespace = "DocumentModel.Wordprocessing")]
-public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<PixelsMeasure>
+public partial class Pixels : IComparable<Pixels>, IEquatable<Pixels>
 {
   /// <summary>
   /// Defines a converter class for converting between PixelsMeasure objects and their string representations.
@@ -29,14 +27,13 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
     /// </summary>
     /// <param name="str">The string to convert to a PixelsMeasure object.</param>
     /// <returns>The PixelsMeasure object represented by the string, or null if the string is null.</returns>
-    public override object? ConvertFromString(string? str) => str != null ? new PixelsMeasure(str) : null;
+    public override object? ConvertFromString(string? str) => str != null ? new Pixels(str) : null;
 
   }
 
-  static PixelsMeasure()
+  static Pixels()
   {
-    PixelsMeasureOpenXmlConverter.RegisterOpenXmlConversion();
-    ObjectToStringConverter.RegisterConverter(typeof(PixelsMeasure), new PixelsTypeToStringConverter());
+    ObjectToStringConverter.RegisterConverter(typeof(Pixels), new PixelsTypeToStringConverter());
   }
 
   /// <summary>
@@ -51,52 +48,61 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   /// <summary>
   /// Default constructor. Creates an empty instance.
   /// </summary>
-  public PixelsMeasure()
+  public Pixels()
   {
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref = "PixelsMeasure"/> from a string value.
+  /// Initializes a new instance of the <see cref = "Pixels"/> from a string value.
   /// </summary>
   /// <param name = "str">The string value to parse.
   /// </param>
-  public PixelsMeasure(string str)
+  public Pixels(string str)
   {
     Value = UInt32.Parse(str);
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref = "PixelsMeasure"/> from a 64-bit signed integer value.
+  /// Initializes a new instance of the <see cref = "Pixels"/> from a 64-bit signed integer value.
   /// </summary>
   /// <param name = "value">The value in Pixels.</param>
-  public PixelsMeasure(Int64 value)
+  public Pixels(Int64 value)
   {
     Value = (UInt32)System.Math.Max(value, 0); // Ensure non-negative value
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref = "PixelsMeasure"/> from a UInt64 value.
+  /// Initializes a new instance of the <see cref = "Pixels"/> from a UInt32 value.
   /// </summary>
   /// <param name = "value">The value in Pixels.</param>
-  public PixelsMeasure(UInt64 value)
+  public Pixels(UInt32 value)
+  {
+    Value = value;
+  }
+
+
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "Pixels"/> from a UInt64 value.
+  /// </summary>
+  /// <param name = "value">The value in Pixels.</param>
+  public Pixels(UInt64 value)
+  {
+    Value = (UInt32)Math.Min(value, UInt32.MaxValue);
+  }
+  /// <summary>
+  /// Initializes a new instance of the <see cref = "Pixels"/> from a Decimal value.
+  /// </summary>
+  /// <param name = "value">The value in Pixels.</param>
+  public Pixels(Decimal value)
   {
     Value = (UInt32)value;
   }
 
   /// <summary>
-  /// Initializes a new instance of the <see cref = "PixelsMeasure"/> from a Decimal value.
+  /// Initializes a new instance of the <see cref = "Pixels"/> from a Double value.
   /// </summary>
   /// <param name = "value">The value in Pixels.</param>
-  public PixelsMeasure(Decimal value)
-  {
-    Value = (UInt32)value;
-  }
-
-  /// <summary>
-  /// Initializes a new instance of the <see cref = "PixelsMeasure"/> from a Double value.
-  /// </summary>
-  /// <param name = "value">The value in Pixels.</param>
-  public PixelsMeasure(Double value)
+  public Pixels(Double value)
   {
     Value = (UInt32)value;
   }
@@ -166,7 +172,7 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   /// thrown.</remarks>
   /// <param name = "value">The string that represents the length measure to parse. The value must be in a format recognized by the parser.</param>
   /// <returns>An instance of ILengthMeasure that represents the parsed length measure.</returns>
-  public static PixelsMeasure Parse(string value) => new PixelsMeasure(value);
+  public static Pixels Parse(string value) => new Pixels(value);
   /// <summary>
   /// Attempts to parse the specified string representation of a length measure and returns a value that indicates
   /// whether the parsing succeeded.
@@ -177,11 +183,11 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   /// <param name = "result">When this method returns, contains the parsed length measure if the parsing succeeded; otherwise, <see 
   ///langword="null"/>.</param>
   /// <returns><see langword="true"/> if the string was parsed successfully; otherwise, <see langword="false"/>.</returns>
-  public static bool TryParse(string value, out PixelsMeasure? result)
+  public static bool TryParse(string value, out Pixels? result)
   {
     if (UInt32.TryParse(value, out var parsedValue))
     {
-      result = new PixelsMeasure(parsedValue);
+      result = new Pixels(parsedValue);
       return true;
     }
     result = null;
@@ -192,43 +198,80 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
 
   #region Implicit Conversions
   /// <summary>
-  /// Implicitly converts a string to a <see cref = "PixelsMeasure"/> value.
+  /// Implicitly converts a string to a <see cref = "Pixels"/> value.
   /// </summary>
   /// <param name = "value">The string to convert.</param>
-  /// <returns>A <see cref = "PixelsMeasure"/> value parsed from the string.</returns>
-  public static implicit operator PixelsMeasure(string value)
+  /// <returns>A <see cref = "Pixels"/> value parsed from the string.</returns>
+  public static implicit operator Pixels(string value)
   {
-    return new PixelsMeasure(value);
+    return new Pixels(value);
   }
 
   /// <summary>
-  /// Implicitly converts a <see cref = "PixelsMeasure"/> value to a string.
+  /// Implicitly converts a <see cref = "Pixels"/> value to a string.
   /// </summary>
-  /// <param name = "value">The <see cref = "PixelsMeasure"/> value to convert.</param>
+  /// <param name = "value">The <see cref = "Pixels"/> value to convert.</param>
   /// <returns>A string representation of the Pixels value.</returns>
-  public static implicit operator string(PixelsMeasure value)
+  public static implicit operator string(Pixels value)
   {
     return value.ToString();
   }
 
   /// <summary>
-  /// Implicitly converts a 32-bit signed integer to a <see cref = "PixelsMeasure"/> value.
+  /// Implicitly converts a 32-bit signed integer to a <see cref = "Pixels"/> value.
   /// </summary>
   /// <param name = "value">The 32-bit signed integer to convert.</param>
-  /// <returns>A <see cref = "PixelsMeasure"/> value representing the integer.</returns>
-  public static implicit operator PixelsMeasure(Int32 value)
+  /// <returns>A <see cref = "Pixels"/> value representing the integer.</returns>
+  public static implicit operator Pixels(Int32 value)
   {
-    return new PixelsMeasure(value);
+    return new Pixels(value);
   }
 
   /// <summary>
-  /// Implicitly converts a 64-bit signed integer to a <see cref = "PixelsMeasure"/> value.
+  /// Implicitly converts a Pixels value to 32-bit nsigned value
+  /// </summary>
+  /// <param name="value">The Pixels value to convert.</param>
+  public static implicit operator Int32(Pixels value)
+  {
+    return Convert.ToInt32(value.Value);
+  }
+
+  /// <summary>
+  /// Implicitly converts a 32-bit unsigned integer to a <see cref = "Pixels"/> value.
+  /// </summary>
+  /// <param name = "value">The 32-bit unsigned integer to convert.</param>
+  /// <returns>A <see cref = "Pixels"/> value representing the integer.</returns>
+  public static implicit operator Pixels(UInt32 value)
+  {
+    return new Pixels(value);
+  }
+
+  /// <summary>
+  /// Implicitly converts a Pixels value to 32-bit unsigned value
+  /// </summary>
+  /// <param name="value">The Pixels value to convert.</param>
+  public static implicit operator UInt32(Pixels value)
+  {
+    return value.Value;
+  }
+
+  /// <summary>
+  /// Implicitly converts a 64-bit signed integer to a <see cref = "Pixels"/> value.
   /// </summary>
   /// <param name = "value">The 64-bit signed integer to convert.</param>
-  /// <returns>A <see cref = "PixelsMeasure"/> value representing the integer.</returns>
-  public static implicit operator PixelsMeasure(Int64 value)
+  /// <returns>A <see cref = "Pixels"/> value representing the integer.</returns>
+  public static implicit operator Pixels(Int64 value)
   {
-    return new PixelsMeasure(value);
+    return new Pixels(value);
+  }
+
+  /// <summary>
+  /// Implicitly converts a Pixels value to 64-bit unsigned value
+  /// </summary>
+  /// <param name="value">The Pixels value to convert.</param>
+  public static implicit operator UInt64(Pixels value)
+  {
+    return value.Value;
   }
 
   /// <summary>
@@ -237,25 +280,25 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   /// <remarks>This conversion allows for seamless integration of double values into contexts where Pixels are
   /// required, facilitating operations that involve measurements in Pixels.</remarks>
   /// <param name = "value">The value to convert, representing a measurement in Pixels.</param>
-  public static implicit operator PixelsMeasure(Double value)
+  public static implicit operator Pixels(Double value)
   {
-    return new PixelsMeasure(value);
+    return new Pixels(value);
   }
 
   #endregion
 
   #region IComparable and IEquatable Implementations
   /// <summary>
-  /// Compares this instance to a specified <see cref = "PixelsMeasure"/> object and returns an indication of their relative values.
+  /// Compares this instance to a specified <see cref = "Pixels"/> object and returns an indication of their relative values.
   /// </summary>
-  /// <param name = "other">A <see cref = "PixelsMeasure"/> object to compare.</param>
+  /// <param name = "other">A <see cref = "Pixels"/> object to compare.</param>
   /// <returns>
   /// A signed number indicating the relative values of this instance and <paramref name = "other"/>.
   /// Less than zero if this instance is less than <paramref name = "other"/>;
   /// zero if this instance equals <paramref name = "other"/>;
   /// greater than zero if this instance is greater than <paramref name = "other"/>.
   /// </returns>
-  public int CompareTo(PixelsMeasure? other)
+  public int CompareTo(Pixels? other)
   {
     if (other == null)
       throw new ArgumentNullException(nameof(other), "Cannot compare to null.");
@@ -277,7 +320,7 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   /// </summary>
   /// <param name = "other">An object to compare with this object.</param>
   /// <returns><see langword="true"/> if the current object is equal to the <paramref name = "other"/> parameter; otherwise, <see langword="false"/>.</returns>
-  public bool Equals(PixelsMeasure? other)
+  public bool Equals(Pixels? other)
   {
     if (other == null)
       return false;
@@ -293,42 +336,11 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   /// <returns>true if the specified object is a Pixels instance equal to the current instance; otherwise, false.</returns>
   public override bool Equals(object? obj)
   {
-    if (obj is PixelsMeasure Pixels)
+    if (obj is Pixels Pixels)
       return Equals(Pixels);
     return false;
   }
 
   #endregion
 
-  #region OpenXml conversion methods
-  /// <summary>
-  /// Creates a new Pixels instance from an OpenXML height value and an optional height rule type.
-  /// </summary>
-  /// <param name = "val">The height value as a UInt32Value, representing the height in OpenXML units.</param>
-  /// <returns>A Pixels instance that encapsulates the specified height value and its corresponding height type.</returns>
-  public static PixelsMeasure FromOpenXml(DXW.PixelsMeasureType val)
-  {
-    return new PixelsMeasure(val.Val!.Value);
-  }
-
-  /// <summary>
-  /// Converts the current height measure instance to its OpenXML representation.
-  /// </summary>
-  /// <remarks>Use this method to obtain the OpenXML-compatible values for table or row height settings when
-  /// working with the OpenXML SDK. The returned values can be used directly with OpenXML elements that require height
-  /// specifications.</remarks>
-  /// <returns>A tuple containing the OpenXML value as a UInt32Value and an optional height type as an EnumValue of
-  /// HeightRuleValues. The height type may be null if not applicable.</returns>
-  public DXW.PixelsMeasureType ToOpenXml(Type openXmlType)
-  {
-    if (openXmlType.IsAssignableTo(typeof(DXW.PixelsMeasureType)))
-    {
-      DXW.PixelsMeasureType pixelsMeasureType = (DXW.PixelsMeasureType)Activator.CreateInstance(openXmlType)!;
-      pixelsMeasureType.Val = new DX.UInt32Value(Value);
-      return pixelsMeasureType;
-    }
-    throw new InvalidOperationException($"Unsupported OpenXML type: {openXmlType}");
-  }
-
-  #endregion
 }

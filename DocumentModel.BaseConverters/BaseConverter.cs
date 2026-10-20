@@ -3,10 +3,11 @@
 /// <summary>
 /// Single conversion method information.
 /// </summary>
-/// <param name="TargetType"></param>
-/// <param name="ConvertFromMethod"></param>
-/// <param name="ConvertToMethod"></param>
-public record ConversionMethodInfo(Type TargetType, string ConvertFromMethod, string ConvertToMethod);
+/// <param name="ModelType">Type of model element</param>
+/// <param name="OpenXmlType">Type of Open XML element</param>
+/// <param name="ConvertFromMethod">Name of the method to convert from Open XML to model type</param>
+/// <param name="ConvertToMethod">Name of the method to convert from model type to Open XML</param>
+public record ConversionMethodInfo(Type ModelType, Type OpenXmlType, string ConvertFromMethod, string ConvertToMethod);
 
 /// <summary>
 /// Represents a collection of conversion functions that map a source type to a target type, enabling dynamic type
@@ -59,7 +60,7 @@ public class ConversionFromMap : Dictionary<(Type ISource, Type Target), Func<ob
 /// <summary>
 /// Represents base functionality for specific converters.
 /// </summary>
-public static class ConverterBase
+public static class BaseConverter
 {
 
   /// <summary>
@@ -95,14 +96,13 @@ public static class ConverterBase
   /// conversion method is not found, it is skipped. If a conversion method throws an exception, the original exception
   /// is propagated.</remarks>
   /// <param name="converterType">The type that contains the static conversion methods to be registered.</param>
-  /// <param name="modelType">The model type for which conversion methods are being registered.</param>
   /// <param name="supportedConversions">An array of supported conversion method information, specifying the target types and corresponding method names.</param>
   /// <param name="conversionToMap">A dictionary that maps a pair of source and target types to a delegate used for converting from the model type to
   /// the target type. This dictionary will be updated with the registered conversion methods.</param>
   /// <param name="conversionFromMap">A dictionary that maps a pair of target and source types to a delegate used for converting from the target type to
   /// the model type. This dictionary will be updated with the registered conversion methods.</param>
   public static void RegisterConversionMethods
-  (Type converterType, Type modelType, ConversionMethodInfo[] supportedConversions, ConversionToMap conversionToMap,
+  (Type converterType, ConversionMethodInfo[] supportedConversions, ConversionToMap conversionToMap,
     ConversionFromMap conversionFromMap)
   {
     lock (syncObject)
@@ -117,7 +117,7 @@ public static class ConverterBase
         {
           if (fromMethod != null)
           {
-            conversionFromMap[(item.TargetType, modelType)] = (value, targetType, openXmlDefaultValue) =>
+            conversionFromMap[(item.OpenXmlType, item.ModelType)] = (value, targetType, openXmlDefaultValue) =>
             {
               var parameters = fromMethod.GetParameters();
               if (parameters.Length == 1)
@@ -139,7 +139,7 @@ public static class ConverterBase
           }
           if (toMethod != null)
           {
-            conversionToMap[(modelType, item.TargetType)] = (value, targetType, openXmlDefaultValue) =>
+            conversionToMap[(item.ModelType, item.OpenXmlType)] = (value, targetType, openXmlDefaultValue) =>
             {
               var parameters = toMethod.GetParameters();
               if (parameters.Length == 1)
@@ -332,6 +332,8 @@ public static class ConverterBase
       {
         try
         {
+          if (targetType.Name == "RowSpacingRule")
+            Debug.Assert(true);
           result = conversionFunc(value, targetType, openXmlDefaultValue);
           return true;
         }

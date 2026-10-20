@@ -7,11 +7,11 @@ public static class DecimalConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.DecimalValue), nameof(ConvertFromDecimalValue), nameof(ConvertToDecimalValue)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
+    new(typeof(Decimal), typeof(DX.DecimalValue), nameof(ConvertFromDecimalValue), nameof(ConvertToDecimalValue)),
+    new(typeof(Decimal), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(Decimal), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Decimal), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Decimal), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -22,7 +22,7 @@ public static class DecimalConverter
   /// </summary>
   static DecimalConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(DecimalConverter), typeof(Decimal), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(DecimalConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region DecimalValue conversion.
@@ -223,7 +223,7 @@ public static class DecimalConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Decimal? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -235,7 +235,7 @@ public static class DecimalConverter
   /// is <see langword="null"/>.</returns>
   public static Decimal? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Decimal?)ConverterBase.ConvertFrom(value, typeof(Decimal), ConversionFromMap, openXmlDefaultValue);
+    return (Decimal?)BaseConverter.ConvertFrom(value, typeof(Decimal), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

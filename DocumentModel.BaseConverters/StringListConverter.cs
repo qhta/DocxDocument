@@ -7,11 +7,11 @@ public static class StringListConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DXW.StringType), nameof(ConvertFromStringType), nameof(ConvertToStringType)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(StringList), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(StringList), typeof(DXW.StringType), nameof(ConvertFromStringType), nameof(ConvertToStringType)),
+    new(typeof(StringList), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(StringList), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(StringList), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -22,7 +22,7 @@ public static class StringListConverter
   /// </summary>
   static StringListConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(StringListConverter), typeof(StringList), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(StringListConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
 
@@ -237,7 +237,7 @@ public static class StringListConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(StringList? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -249,7 +249,7 @@ public static class StringListConverter
   /// is <see langword="null"/>.</returns>
   public static StringList? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (StringList?)ConverterBase.ConvertFrom(value, typeof(StringList), ConversionFromMap, openXmlDefaultValue);
+    return (StringList?)BaseConverter.ConvertFrom(value, typeof(StringList), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

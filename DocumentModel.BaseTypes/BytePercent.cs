@@ -420,6 +420,10 @@ public readonly partial struct BytePercent : IEquatable<BytePercent>, IComparabl
   /// <returns>A signed number indicating the relative values of this instance and <paramref name="other"/>.</returns>
   public int CompareTo(SByte other)
   {
+    if (other<0)
+      return 1;
+    if (Value>127)
+      return 1;
     return Value.CompareTo(other);
   }
 
@@ -430,7 +434,7 @@ public readonly partial struct BytePercent : IEquatable<BytePercent>, IComparabl
   /// <returns>A signed number indicating the relative values of this instance and <paramref name="other"/>.</returns>
   public int CompareTo(Int16 other)
   {
-    return Value.CompareTo(other);
+    return -other.CompareTo(Value);
   }
 
   /// <summary>
@@ -440,7 +444,7 @@ public readonly partial struct BytePercent : IEquatable<BytePercent>, IComparabl
   /// <returns>A signed number indicating the relative values of this instance and <paramref name="other"/>.</returns>
   public int CompareTo(Int32 other)
   {
-    return Value.CompareTo(other);
+    return -other.CompareTo(Value);
   }
 
   /// <summary>
@@ -450,7 +454,7 @@ public readonly partial struct BytePercent : IEquatable<BytePercent>, IComparabl
   /// <returns>A signed number indicating the relative values of this instance and <paramref name="other"/>.</returns>
   public int CompareTo(Int64 other)
   {
-    return Value.CompareTo(other);
+    return -other.CompareTo(Value);
   }
 
   /// <summary>

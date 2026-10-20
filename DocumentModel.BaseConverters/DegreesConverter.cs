@@ -7,11 +7,11 @@ public static class DegreesConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
+    new(typeof(Degrees), typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
+    new(typeof(Degrees), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(Degrees), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Degrees), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Degrees), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -22,7 +22,7 @@ public static class DegreesConverter
   /// </summary>
   static DegreesConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(DegreesConverter), typeof(Degrees), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(DegreesConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region Int32Value conversion.
@@ -227,7 +227,7 @@ public static class DegreesConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Degrees? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -239,7 +239,7 @@ public static class DegreesConverter
   /// is <see langword="null"/>.</returns>
   public static Degrees? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Degrees?)ConverterBase.ConvertFrom(value, typeof(Degrees), ConversionFromMap, openXmlDefaultValue);
+    return (Degrees?)BaseConverter.ConvertFrom(value, typeof(Degrees), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

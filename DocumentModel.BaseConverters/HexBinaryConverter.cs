@@ -7,12 +7,12 @@ public static class HexBinaryConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.HexBinaryValue), nameof(ConvertFromHexBinaryValue), nameof(ConvertToHexBinaryValue)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(DXW.FontSignature), nameof(ConvertFromFontSignature), nameof(ConvertToFontSignature)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(HexBinary), typeof(DX.HexBinaryValue), nameof(ConvertFromHexBinaryValue), nameof(ConvertToHexBinaryValue)),
+    new(typeof(HexBinary), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(HexBinary), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(HexBinary), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(HexBinary), typeof(DXW.FontSignature), nameof(ConvertFromFontSignature), nameof(ConvertToFontSignature)),
+    new(typeof(HexBinary), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -23,7 +23,7 @@ public static class HexBinaryConverter
   /// </summary>
   static HexBinaryConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(HexBinaryConverter), typeof(HexBinary), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexBinaryConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region HexBinaryValue conversion.
@@ -279,7 +279,7 @@ public static class HexBinaryConverter
   /// <returns>The converted value, or null if the element has no content.</returns>
   public static object? ConvertTo(HexBinary? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -293,7 +293,7 @@ public static class HexBinaryConverter
   /// <returns>An HexBinary representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static HexBinary? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexBinary?)ConverterBase.ConvertFrom(value, typeof(HexBinary), ConversionFromMap, openXmlDefaultValue);
+    return (HexBinary?)BaseConverter.ConvertFrom(value, typeof(HexBinary), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

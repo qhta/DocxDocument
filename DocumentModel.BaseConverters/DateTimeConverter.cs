@@ -8,10 +8,10 @@ public static class DateTimeConverter
 
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(DateTime), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(DateTime), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(DateTime), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(DateTime), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -22,7 +22,7 @@ public static class DateTimeConverter
   /// </summary>
   static DateTimeConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(DateTimeConverter), typeof(DateTime), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(DateTimeConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region StringValue conversion.
@@ -196,7 +196,7 @@ public static class DateTimeConverter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(DateTime? value, Type targetType, string? openXmlDefaultValue)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -210,7 +210,7 @@ public static class DateTimeConverter
   /// <returns>An DateTime representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static DateTime? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (DateTime?)ConverterBase.ConvertFrom(value, typeof(DateTime), ConversionFromMap, openXmlDefaultValue);
+    return (DateTime?)BaseConverter.ConvertFrom(value, typeof(DateTime), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

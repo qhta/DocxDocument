@@ -7,25 +7,26 @@ public static partial class EnumTypeConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(ValueType), nameof(ConvertFromValueType), nameof(ConvertToValueType)),
-    new(typeof(DX.EnumValue<>), nameof(ConvertFromEnumValue), nameof(ConvertToEnumValue)),
-    new(typeof(DX.IEnumValue), nameof(ConvertFromIEnumValue), nameof(ConvertToIEnumValue)),
-    new(typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
-    new(typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
-    new(typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
-    new(typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
-    new(typeof(DX.SByteValue), nameof(ConvertFromSByteValue), nameof(ConvertToSByteValue)),
-    new(typeof(DX.Int16Value), nameof(ConvertFromInt16Value), nameof(ConvertToInt16Value)),
-    new(typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
-    new(typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Enum), typeof(ValueType), nameof(ConvertFromValueType), nameof(ConvertToValueType)),
+    new(typeof(Enum), typeof(DX.EnumValue<>), nameof(ConvertFromEnumValue), nameof(ConvertToEnumValue)),
+    new(typeof(Enum), typeof(DX.IEnumValue), nameof(ConvertFromIEnumValue), nameof(ConvertToIEnumValue)),
+    new(typeof(Enum), typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
+    new(typeof(Enum), typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
+    new(typeof(Enum), typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
+    new(typeof(Enum), typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
+    new(typeof(Enum), typeof(DX.SByteValue), nameof(ConvertFromSByteValue), nameof(ConvertToSByteValue)),
+    new(typeof(Enum), typeof(DX.Int16Value), nameof(ConvertFromInt16Value), nameof(ConvertToInt16Value)),
+    new(typeof(Enum), typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
+    new(typeof(Enum), typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
+    new(typeof(Enum), typeof(DX.IntegerValue), nameof(ConvertFromIntegerValue), nameof(ConvertToIntegerValue)),
+    new(typeof(Enum), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(Enum), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Enum), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
   ];
 
   private static readonly ConversionMethodInfo[] stringConversions =
   [
-    new(typeof(DX.EnumValue<>), nameof(ConvertFromOpenXmlEnumValueToString), nameof(ConvertToOpenXmlEnumValueFromString)),
+    new(typeof(string), typeof(DX.EnumValue<>), nameof(ConvertFromOpenXmlEnumValueToString), nameof(ConvertToOpenXmlEnumValueFromString)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -36,9 +37,9 @@ public static partial class EnumTypeConverter
   /// </summary>
   static EnumTypeConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(EnumTypeConverter), typeof(Enum), supportedConversions, ConversionToMap,
+    BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions, ConversionToMap,
       ConversionFromMap);
-    ConverterBase.RegisterConversionMethods(typeof(EnumTypeConverter), typeof(String), stringConversions, ConversionToMap,
+    BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), stringConversions, ConversionToMap,
       ConversionFromMap);
   }
 
@@ -637,6 +638,41 @@ public static partial class EnumTypeConverter
 
   #endregion
 
+  #region IntegerValue conversion.
+
+  /// <summary>
+  /// Converts an OpenXml Integer to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromIntegerValue(DX.IntegerValue? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml IntegerValue from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new Int64Value, or null if the input is null.</returns>
+  private static DX.IntegerValue? ConvertToIntegerValue(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.IntegerValue(Convert.ToInt64(value));
+    return result;
+  }
+
+  #endregion
+
   #region ValueType conversion.
 
   /// <summary>
@@ -958,7 +994,7 @@ public static partial class EnumTypeConverter
   /// <returns>True if the conversion was successful; otherwise, false.</returns>
   public static bool TryConvertTo(object? value, Type targetType, out object? result, string? openXmlDefaultValue)
   {
-    return ConverterBase.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result);
+    return BaseConverter.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result);
   }
 
   /// <summary>
@@ -977,7 +1013,7 @@ public static partial class EnumTypeConverter
   {
     try
     {
-      return ConverterBase.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out result);
+      return BaseConverter.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out result);
     }
     catch
     {
@@ -995,7 +1031,7 @@ public static partial class EnumTypeConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(object? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -1008,7 +1044,7 @@ public static partial class EnumTypeConverter
   /// is <see langword="null"/>.</returns>
   public static object? ConvertFrom(object? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue);
+    return BaseConverter.ConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

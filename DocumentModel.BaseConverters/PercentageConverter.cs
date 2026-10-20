@@ -8,11 +8,11 @@ public static class PercentageConverter
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
 
-    new(typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
+    new(typeof(Percentage), typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
+    new(typeof(Percentage), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(Percentage), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Percentage), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Percentage), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -23,7 +23,7 @@ public static class PercentageConverter
   /// </summary>
   static PercentageConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(PercentageConverter), typeof(Percentage), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(PercentageConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
   #region Int32Value conversion.
 
@@ -228,7 +228,7 @@ public static class PercentageConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Percentage? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -240,7 +240,7 @@ public static class PercentageConverter
   /// is <see langword="null"/>.</returns>
   public static Percentage? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Percentage?)ConverterBase.ConvertFrom(value, typeof(Percentage), ConversionFromMap, openXmlDefaultValue);
+    return (Percentage?)BaseConverter.ConvertFrom(value, typeof(Percentage), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

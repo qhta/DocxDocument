@@ -27,24 +27,24 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.Width))]
-  public PixelsMeasure? Width
+  public Pixels? Width
   {
     get => GetProperty(ref _Width);
     set => SetProperty(ref _Width, value);
   }
-  private PixelsMeasure? _Width;
+  private Pixels? _Width;
 
   /// <summary>
   /// The height of the virtual page, specified in units relevant to the document, used for layout calculations in read mode.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.Height))]
-  public PixelsMeasure? Height
+  public Pixels? Height
   {
     get => GetProperty(ref _Height);
     set => SetProperty(ref _Height, value);
   }
-  private PixelsMeasure? _Height;
+  private Pixels? _Height;
 
   /// <summary>
   /// The scaling factor for font size, specified as a string, used to adjust text size for consistent appearance in read mode.

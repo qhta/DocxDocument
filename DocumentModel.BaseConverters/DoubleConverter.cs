@@ -7,10 +7,10 @@ public static class DoubleConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.DoubleValue), nameof(ConvertFromDoubleValue), nameof(ConvertToDoubleValue)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Double), typeof(DX.DoubleValue), nameof(ConvertFromDoubleValue), nameof(ConvertToDoubleValue)),
+    new(typeof(Double), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(Double), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Double), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -18,7 +18,7 @@ public static class DoubleConverter
 
   static DoubleConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(DoubleConverter), typeof(Double), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(DoubleConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region DoubleValue conversion methods
@@ -166,7 +166,7 @@ public static class DoubleConverter
   /// <returns>The converted object instance.</returns>
   public static object? ConvertTo(Double? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -177,7 +177,7 @@ public static class DoubleConverter
   /// <returns>The extracted Double representation.</returns>
   public static Double? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Double?)ConverterBase.ConvertFrom(value, typeof(Double), ConversionFromMap, openXmlDefaultValue);
+    return (Double?)BaseConverter.ConvertFrom(value, typeof(Double), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

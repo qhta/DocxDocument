@@ -7,14 +7,11 @@ public static class UriStringConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DXW.StringType), nameof(ConvertFromStringType), nameof(ConvertToStringType)),
-    new(typeof(DXW.String255Type), nameof(ConvertFromString255Type), nameof(ConvertToString255Type)),
-    new(typeof(DXW.String253Type), nameof(ConvertFromString253Type), nameof(ConvertToString253Type)),
-    //new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    //new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    //new(typeof(DX.OpenXmlSimpleType), nameof(ConvertFromOpenXmlSimpleType), nameof(ConvertToOpenXmlSimpleType)),
-    new(typeof(Uri), nameof(ConvertFromUri), nameof(ConvertToUri))
+    new(typeof(UriString), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(UriString), typeof(DXW.StringType), nameof(ConvertFromStringType), nameof(ConvertToStringType)),
+    new(typeof(UriString), typeof(DXW.String255Type), nameof(ConvertFromString255Type), nameof(ConvertToString255Type)),
+    new(typeof(UriString), typeof(DXW.String253Type), nameof(ConvertFromString253Type), nameof(ConvertToString253Type)),
+    new(typeof(UriString), typeof(Uri), nameof(ConvertFromUri), nameof(ConvertToUri))
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -22,7 +19,7 @@ public static class UriStringConverter
 
   static UriStringConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(UriStringConverter), typeof(UriString), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(UriStringConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region StringValue conversion methods
@@ -290,7 +287,7 @@ public static class UriStringConverter
   /// <returns>The converted object instance.</returns>
   public static object? ConvertTo(string? value, Type targetType, string? openXmlDefaultValue)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -301,7 +298,7 @@ public static class UriStringConverter
   /// <returns>The extracted string representation.</returns>
   public static string? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (string?)ConverterBase.ConvertFrom(value, typeof(string), ConversionFromMap, openXmlDefaultValue);
+    return (string?)BaseConverter.ConvertFrom(value, typeof(string), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

@@ -112,7 +112,7 @@ public static partial class EnumTypeConverter
     if (value == null)
       return null;
 
-    if (ConverterBase.TryConvertBinaryStringToUInt64(value, out var binaryResult))
+    if (BaseConverter.TryConvertBinaryStringToUInt64(value, out var binaryResult))
     {
       return (ModelEnumType)Enum.ToObject(typeof(ModelEnumType), binaryResult);
     }
@@ -133,7 +133,7 @@ public static partial class EnumTypeConverter
       return null;
     
     UInt64 binaryResult = (UInt64)Convert.ChangeType(value, typeof(UInt64));
-    return ConverterBase.ConvertUInt64ToBinaryString(binaryResult, length);
+    return BaseConverter.ConvertUInt64ToBinaryString(binaryResult, length);
   }
   #endregion
 

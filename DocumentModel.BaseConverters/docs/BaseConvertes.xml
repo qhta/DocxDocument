@@ -109,6 +109,200 @@
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An Base64Binary representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
+        <member name="T:DocumentModel.OpenXml.ConversionMethodInfo">
+            <summary>
+            Single conversion method information.
+            </summary>
+            <param name="ModelType">Type of model element</param>
+            <param name="OpenXmlType">Type of Open XML element</param>
+            <param name="ConvertFromMethod">Name of the method to convert from Open XML to model type</param>
+            <param name="ConvertToMethod">Name of the method to convert from model type to Open XML</param>
+        </member>
+        <member name="M:DocumentModel.OpenXml.ConversionMethodInfo.#ctor(System.Type,System.Type,System.String,System.String)">
+            <summary>
+            Single conversion method information.
+            </summary>
+            <param name="ModelType">Type of model element</param>
+            <param name="OpenXmlType">Type of Open XML element</param>
+            <param name="ConvertFromMethod">Name of the method to convert from Open XML to model type</param>
+            <param name="ConvertToMethod">Name of the method to convert from model type to Open XML</param>
+        </member>
+        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.ModelType">
+            <summary>Type of model element</summary>
+        </member>
+        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.OpenXmlType">
+            <summary>Type of Open XML element</summary>
+        </member>
+        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.ConvertFromMethod">
+            <summary>Name of the method to convert from Open XML to model type</summary>
+        </member>
+        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.ConvertToMethod">
+            <summary>Name of the method to convert from model type to Open XML</summary>
+        </member>
+        <member name="T:DocumentModel.OpenXml.ConversionToMap">
+            <summary>
+            Represents a collection of conversion functions that map a source type to a target type, enabling dynamic type
+            conversions at runtime.
+            </summary>
+            <remarks>This class extends the generic IDictionary, using a tuple of source and target types as the key and a
+            delegate that performs the conversion as the value. It is useful for scenarios where type conversions need to be
+            registered and resolved dynamically, such as in serialization frameworks or custom mapping utilities. The Append
+            method allows merging conversion mappings from another ConversionToMap instance, facilitating
+            extensibility.</remarks>
+        </member>
+        <member name="M:DocumentModel.OpenXml.ConversionToMap.Append(DocumentModel.OpenXml.ConversionToMap)">
+            <summary>
+            Appends map from other source.
+            </summary>
+            <param name="source"></param>
+        </member>
+        <member name="T:DocumentModel.OpenXml.ConversionFromMap">
+            <summary>
+            Represents a collection of type conversion functions that map source types to target types, enabling dynamic
+            conversion between types at runtime.
+            </summary>
+            <remarks>This class extends the generic IDictionary, using a tuple of source and target types as the key and a
+            conversion function as the value. It is useful for scenarios where type conversions need to be registered and
+            retrieved dynamically, such as in serialization frameworks or custom type mappers. The Append method allows merging
+            conversion mappings from another ConversionFromMap instance, overwriting existing mappings for the same type
+            pairs.</remarks>
+        </member>
+        <member name="M:DocumentModel.OpenXml.ConversionFromMap.Append(DocumentModel.OpenXml.ConversionFromMap)">
+            <summary>
+            Appends map from other source.
+            </summary>
+            <param name="source"></param>
+        </member>
+        <member name="T:DocumentModel.OpenXml.BaseConverter">
+            <summary>
+            Represents base functionality for specific converters.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.GetValProperty(System.Type)">
+            <summary>
+            Retrieves the public instance property named "Val" from the specified type, or returns the single declared public
+            instance property if only one exists.
+            </summary>
+            <remarks>If the specified type does not declare a property named "Val", and declares exactly one public
+            instance property, that property is returned. If there are no public instance properties or more than one (other
+            than "Val"), the method returns <see langword="null"/>.</remarks>
+            <param name="type">The type to search for a public instance property named "Val" or a single declared public instance property.</param>
+            <returns>A <see cref="T:System.Reflection.PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
+            only one exists; otherwise, <see langword="null"/>.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.RegisterConversionMethods(System.Type,DocumentModel.OpenXml.ConversionMethodInfo[],DocumentModel.OpenXml.ConversionToMap,DocumentModel.OpenXml.ConversionFromMap)">
+            <summary>
+            Registers conversion methods for the specified model type using the provided converter type and supported
+            conversions.
+            </summary>
+            <remarks>This method locates and registers static conversion methods defined on the specified converter
+            type, updating the provided conversion maps to enable type conversions for the model type. If a specified
+            conversion method is not found, it is skipped. If a conversion method throws an exception, the original exception
+            is propagated.</remarks>
+            <param name="converterType">The type that contains the static conversion methods to be registered.</param>
+            <param name="supportedConversions">An array of supported conversion method information, specifying the target types and corresponding method names.</param>
+            <param name="conversionToMap">A dictionary that maps a pair of source and target types to a delegate used for converting from the model type to
+            the target type. This dictionary will be updated with the registered conversion methods.</param>
+            <param name="conversionFromMap">A dictionary that maps a pair of target and source types to a delegate used for converting from the target type to
+            the model type. This dictionary will be updated with the registered conversion methods.</param>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.String)">
+            <summary>
+            Converts a value to the specified target type using standard type conversion.
+            </summary>
+            <param name="value">The value to convert.</param>
+            <param name="targetType">The type to convert the value to.</param>
+            <param name="conversionToMap">Conversion map for forward conversions.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <returns>The converted value, or null if the input is null.</returns>
+            <exception cref="T:System.NotSupportedException">Thrown when the conversion is not supported.</exception>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.String,System.Object@)">
+            <summary>
+            Attempts to convert the specified value to the given target type using the provided conversion map.
+            </summary>
+            <remarks>If the value is null, the method returns true and sets the result to null. The method first
+            attempts to use the provided conversion map for custom conversions, then falls back to implicit conversions or
+            specific handling for OpenXml types. If no suitable conversion is found, the method returns false and the result
+            is undefined.</remarks>
+            <param name="value">The value to convert. Can be null.</param>
+            <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
+            <param name="conversionToMap">A map of source and target type pairs to conversion functions used to perform custom conversions.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
+            was null or no conversion was necessary. This parameter is passed uninitialized.</param>
+            <returns>true if the value was successfully converted to the target type or was already of the target type; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertFrom(System.Object,System.Type,DocumentModel.OpenXml.ConversionFromMap,System.String)">
+            <summary>
+            Converts a value to the specified target type using standard type conversion.
+            </summary>
+            <param name="value">The value to convert.</param>
+            <param name="targetType">The type to convert the value to.</param>
+            <param name="conversionFromMap">Conversion map for reverse conversions.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided.</param>
+            <returns>The converted value, or null if the input is null.</returns>
+            <exception cref="T:System.NotSupportedException">Thrown if a required conversion is not supported or if a necessary property for conversion cannot be found on the
+            source type.</exception>
+            <returns>true if the conversion was successful or not required; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertFrom(System.Object,System.Type,DocumentModel.OpenXml.ConversionFromMap,System.String,System.Object@)">
+            <summary>
+            Attempts to convert the specified value to the given target type using the provided conversion map.
+            </summary>
+            <remarks>If the value is null or already of the target type, no conversion is performed. The method uses
+            the provided conversion map and built-in conversion logic to attempt the conversion. If the conversion cannot be
+            performed, a NotSupportedException is thrown.</remarks>
+            <param name="value">The value to convert. May be null.</param>
+            <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
+            <param name="conversionFromMap">A map that defines custom conversion functions from source types to target types. Cannot be null.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used, when no value is provided</param>
+            <param name="result"></param>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryImplicitConvertTo(System.Object,System.Type,System.Object@)">
+            <summary>
+            Attempts to convert a value to the specified target type using an implicit conversion operator, if available.
+            </summary>
+            <param name="source">The source value to convert.</param>
+            <param name="targetType">The type to convert the value to.</param>
+            <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
+            <returns>True if an implicit conversion was performed; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryImplicitConvertFrom(System.Object,System.Type,System.String,System.Object@)">
+            <summary>
+            Attempts to convert a value from the specified target type using an implicit conversion operator, if available.
+            </summary>
+            <param name="source">The source value to convert.</param>
+            <param name="targetType">The type to convert the value From.</param>
+            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+            <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
+            <returns>True if an implicit conversion was performed; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertBinaryStringToUInt64(System.String,System.UInt64@)">
+            <summary>
+            Converts a binary string representation (composed of '0's and '1's) to its corresponding UInt64 value.
+            </summary>
+            <param name="source">The binary string to convert.</param>
+            <param name="result">The resulting UInt64 value if the conversion is successful.</param>
+            <returns>True if the conversion is successful; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertUInt64ToBinaryString(System.UInt64,System.Int32)">
+            <summary>
+            Converts a UInt64 value to its binary string representation, padded to the specified length with leading zeros.
+            </summary>
+            <param name="source">The UInt64 value to convert.</param>
+            <param name="length">The length to which the binary string should be padded with leading zeros.</param>
+            <returns>The binary string representation of the UInt64 value.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryUseIConvertibleInterface(System.Object,System.Type,System.Object@)">
+            <summary>
+            Attempts to use IConvertible to convert the source object to the target type.
+            </summary>
+            <param name="source">ISource object to convert.</param>
+            <param name="targetType">Target type to convert.</param>
+            <param name="result">Converted result.</param>
+            <returns></returns>
+        </member>
         <member name="T:DocumentModel.OpenXml.BooleanConverter">
             <summary>
             Provides conversion methods for boolean values to/from Open XML.
@@ -1056,196 +1250,6 @@
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
-        <member name="T:DocumentModel.OpenXml.ConversionMethodInfo">
-            <summary>
-            Single conversion method information.
-            </summary>
-            <param name="TargetType"></param>
-            <param name="ConvertFromMethod"></param>
-            <param name="ConvertToMethod"></param>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConversionMethodInfo.#ctor(System.Type,System.String,System.String)">
-            <summary>
-            Single conversion method information.
-            </summary>
-            <param name="TargetType"></param>
-            <param name="ConvertFromMethod"></param>
-            <param name="ConvertToMethod"></param>
-        </member>
-        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.TargetType">
-            <summary></summary>
-        </member>
-        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.ConvertFromMethod">
-            <summary></summary>
-        </member>
-        <member name="P:DocumentModel.OpenXml.ConversionMethodInfo.ConvertToMethod">
-            <summary></summary>
-        </member>
-        <member name="T:DocumentModel.OpenXml.ConversionToMap">
-            <summary>
-            Represents a collection of conversion functions that map a source type to a target type, enabling dynamic type
-            conversions at runtime.
-            </summary>
-            <remarks>This class extends the generic IDictionary, using a tuple of source and target types as the key and a
-            delegate that performs the conversion as the value. It is useful for scenarios where type conversions need to be
-            registered and resolved dynamically, such as in serialization frameworks or custom mapping utilities. The Append
-            method allows merging conversion mappings from another ConversionToMap instance, facilitating
-            extensibility.</remarks>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConversionToMap.Append(DocumentModel.OpenXml.ConversionToMap)">
-            <summary>
-            Appends map from other source.
-            </summary>
-            <param name="source"></param>
-        </member>
-        <member name="T:DocumentModel.OpenXml.ConversionFromMap">
-            <summary>
-            Represents a collection of type conversion functions that map source types to target types, enabling dynamic
-            conversion between types at runtime.
-            </summary>
-            <remarks>This class extends the generic IDictionary, using a tuple of source and target types as the key and a
-            conversion function as the value. It is useful for scenarios where type conversions need to be registered and
-            retrieved dynamically, such as in serialization frameworks or custom type mappers. The Append method allows merging
-            conversion mappings from another ConversionFromMap instance, overwriting existing mappings for the same type
-            pairs.</remarks>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConversionFromMap.Append(DocumentModel.OpenXml.ConversionFromMap)">
-            <summary>
-            Appends map from other source.
-            </summary>
-            <param name="source"></param>
-        </member>
-        <member name="T:DocumentModel.OpenXml.ConverterBase">
-            <summary>
-            Represents base functionality for specific converters.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.GetValProperty(System.Type)">
-            <summary>
-            Retrieves the public instance property named "Val" from the specified type, or returns the single declared public
-            instance property if only one exists.
-            </summary>
-            <remarks>If the specified type does not declare a property named "Val", and declares exactly one public
-            instance property, that property is returned. If there are no public instance properties or more than one (other
-            than "Val"), the method returns <see langword="null"/>.</remarks>
-            <param name="type">The type to search for a public instance property named "Val" or a single declared public instance property.</param>
-            <returns>A <see cref="T:System.Reflection.PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
-            only one exists; otherwise, <see langword="null"/>.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.RegisterConversionMethods(System.Type,System.Type,DocumentModel.OpenXml.ConversionMethodInfo[],DocumentModel.OpenXml.ConversionToMap,DocumentModel.OpenXml.ConversionFromMap)">
-            <summary>
-            Registers conversion methods for the specified model type using the provided converter type and supported
-            conversions.
-            </summary>
-            <remarks>This method locates and registers static conversion methods defined on the specified converter
-            type, updating the provided conversion maps to enable type conversions for the model type. If a specified
-            conversion method is not found, it is skipped. If a conversion method throws an exception, the original exception
-            is propagated.</remarks>
-            <param name="converterType">The type that contains the static conversion methods to be registered.</param>
-            <param name="modelType">The model type for which conversion methods are being registered.</param>
-            <param name="supportedConversions">An array of supported conversion method information, specifying the target types and corresponding method names.</param>
-            <param name="conversionToMap">A dictionary that maps a pair of source and target types to a delegate used for converting from the model type to
-            the target type. This dictionary will be updated with the registered conversion methods.</param>
-            <param name="conversionFromMap">A dictionary that maps a pair of target and source types to a delegate used for converting from the target type to
-            the model type. This dictionary will be updated with the registered conversion methods.</param>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.ConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.String)">
-            <summary>
-            Converts a value to the specified target type using standard type conversion.
-            </summary>
-            <param name="value">The value to convert.</param>
-            <param name="targetType">The type to convert the value to.</param>
-            <param name="conversionToMap">Conversion map for forward conversions.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
-            <returns>The converted value, or null if the input is null.</returns>
-            <exception cref="T:System.NotSupportedException">Thrown when the conversion is not supported.</exception>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.String,System.Object@)">
-            <summary>
-            Attempts to convert the specified value to the given target type using the provided conversion map.
-            </summary>
-            <remarks>If the value is null, the method returns true and sets the result to null. The method first
-            attempts to use the provided conversion map for custom conversions, then falls back to implicit conversions or
-            specific handling for OpenXml types. If no suitable conversion is found, the method returns false and the result
-            is undefined.</remarks>
-            <param name="value">The value to convert. Can be null.</param>
-            <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="conversionToMap">A map of source and target type pairs to conversion functions used to perform custom conversions.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
-            <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
-            was null or no conversion was necessary. This parameter is passed uninitialized.</param>
-            <returns>true if the value was successfully converted to the target type or was already of the target type; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.ConvertFrom(System.Object,System.Type,DocumentModel.OpenXml.ConversionFromMap,System.String)">
-            <summary>
-            Converts a value to the specified target type using standard type conversion.
-            </summary>
-            <param name="value">The value to convert.</param>
-            <param name="targetType">The type to convert the value to.</param>
-            <param name="conversionFromMap">Conversion map for reverse conversions.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided.</param>
-            <returns>The converted value, or null if the input is null.</returns>
-            <exception cref="T:System.NotSupportedException">Thrown if a required conversion is not supported or if a necessary property for conversion cannot be found on the
-            source type.</exception>
-            <returns>true if the conversion was successful or not required; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryConvertFrom(System.Object,System.Type,DocumentModel.OpenXml.ConversionFromMap,System.String,System.Object@)">
-            <summary>
-            Attempts to convert the specified value to the given target type using the provided conversion map.
-            </summary>
-            <remarks>If the value is null or already of the target type, no conversion is performed. The method uses
-            the provided conversion map and built-in conversion logic to attempt the conversion. If the conversion cannot be
-            performed, a NotSupportedException is thrown.</remarks>
-            <param name="value">The value to convert. May be null.</param>
-            <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="conversionFromMap">A map that defines custom conversion functions from source types to target types. Cannot be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used, when no value is provided</param>
-            <param name="result"></param>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryImplicitConvertTo(System.Object,System.Type,System.Object@)">
-            <summary>
-            Attempts to convert a value to the specified target type using an implicit conversion operator, if available.
-            </summary>
-            <param name="source">The source value to convert.</param>
-            <param name="targetType">The type to convert the value to.</param>
-            <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
-            <returns>True if an implicit conversion was performed; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryImplicitConvertFrom(System.Object,System.Type,System.String,System.Object@)">
-            <summary>
-            Attempts to convert a value from the specified target type using an implicit conversion operator, if available.
-            </summary>
-            <param name="source">The source value to convert.</param>
-            <param name="targetType">The type to convert the value From.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
-            <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
-            <returns>True if an implicit conversion was performed; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryConvertBinaryStringToUInt64(System.String,System.UInt64@)">
-            <summary>
-            Converts a binary string representation (composed of '0's and '1's) to its corresponding UInt64 value.
-            </summary>
-            <param name="source">The binary string to convert.</param>
-            <param name="result">The resulting UInt64 value if the conversion is successful.</param>
-            <returns>True if the conversion is successful; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.ConvertUInt64ToBinaryString(System.UInt64,System.Int32)">
-            <summary>
-            Converts a UInt64 value to its binary string representation, padded to the specified length with leading zeros.
-            </summary>
-            <param name="source">The UInt64 value to convert.</param>
-            <param name="length">The length to which the binary string should be padded with leading zeros.</param>
-            <returns>The binary string representation of the UInt64 value.</returns>
-        </member>
-        <member name="M:DocumentModel.OpenXml.ConverterBase.TryUseIConvertibleInterface(System.Object,System.Type,System.Object@)">
-            <summary>
-            Attempts to use IConvertible to convert the source object to the target type.
-            </summary>
-            <param name="source">ISource object to convert.</param>
-            <param name="targetType">Target type to convert.</param>
-            <param name="result">Converted result.</param>
-            <returns></returns>
-        </member>
         <member name="T:DocumentModel.OpenXml.DateTimeConverter">
             <summary>
               Defines a DateTime converter from OpenXml. 
@@ -2180,6 +2184,21 @@
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToInt64Value(System.Enum)">
             <summary>
             Creates an OpenXml Int64Value from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new Int64Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromIntegerValue(DocumentFormat.OpenXml.IntegerValue,System.Type)">
+            <summary>
+            Converts an OpenXml Integer to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToIntegerValue(System.Enum)">
+            <summary>
+            Creates an OpenXml IntegerValue from an Enum value.
             </summary>
             <param name="value">The Enum value to convert.</param>
             <returns>A new Int64Value, or null if the input is null.</returns>
@@ -5492,6 +5511,64 @@
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
+        </member>
+        <member name="T:DocumentModel.OpenXml.PixelsOpenXmlConverter">
+            <summary>
+            Converter class responsible for registering Open XML conversion delegates for table measurement properties,
+            specifically for the Pixels property in WordprocessingML documents.
+            This class ensures that the conversion logic for Pixels is properly integrated into the OpenXmlModelConverter framework,
+            allowing seamless translation between the DocumentModel representation and the Open XML SDK representation of table height properties.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.#cctor">
+            <summary>
+            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.PixelsOpenXmlConverter"/>.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.RegisterOpenXmlConversion">
+            <summary>
+            Registers the conversion delegates that enable conversion between the Pixels type and its Open XML
+            representation.
+            </summary>
+            <remarks>Call this method to ensure that Pixels objects can be correctly converted to and from their
+            Open XML equivalents when working with OpenXmlModelConverter. This registration is required before performing
+            conversions involving Pixels in Open XML documents.</remarks>
+        </member>
+        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
+            <summary>
+            Converts an OpenXml UInt32Value to Int32.
+            </summary>
+            <param name="UInt32Value">The UInt32Value to convert.</param>
+            <returns>The Int32 value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertToUInt32Value(DocumentModel.Pixels)">
+            <summary>
+            Creates an OpenXml UInt32Value from an UInt32 value.
+            </summary>
+            <param name="value">The UInt32 value to convert.</param>
+            <returns>A new UInt32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertFromOpenXmlPixelsMeasureType(DocumentFormat.OpenXml.Wordprocessing.PixelsMeasureType,System.Type)">
+            <summary>
+            Converts an Open XML PixelsMeasureType element to its corresponding domain model representation.
+            </summary>
+            <param name = "openXmlElement">The Open XML element to convert. Must be an instance of DXW.PixelsMeasureType to perform the conversion;
+            otherwise, the method returns null.</param>
+            <param name = "modelType">The target model type. Conversion is performed only if this is typeof(Pixels).</param>
+            <returns>A <see cref="T:DocumentModel.Pixels"/> object if the conversion is successful; otherwise, null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertToOpenXmlPixelsMeasureType(DocumentModel.Pixels,System.Type)">
+            <summary>
+            Converts a model object representing Pixels to an Open XML PixelsMeasureType object if the specified type
+            matches.
+            </summary>
+            <remarks>This method is intended for internal use when mapping model objects to Open XML types. If the
+            provided model object is not compatible with the specified Open XML type, the method returns null without throwing
+            an exception.</remarks>
+            <param name = "modelObject">The model object to convert. Must be an instance of DocumentModel.Pixels to perform the conversion;
+            otherwise, the method returns null.</param>
+            <param name = "openXmlType">The target Open XML type. Conversion is performed only if this is typeof(DXW.PixelsMeasureType).</param>
+            <returns>An Open XML PixelsMeasureType object if the conversion is successful; otherwise, null.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.PointsConverter">
             <summary>

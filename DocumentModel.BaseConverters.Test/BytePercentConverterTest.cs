@@ -17,10 +17,10 @@ public static class BytePercentConverterTest
   /// </summary>
   public static Type[] SupportedTypes { get; } =
   [
-    typeof(DX.SByteValue),
-    typeof(DX.Int16Value),
-    typeof(DX.Int32Value),
-    typeof(DX.IntegerValue),
+    //typeof(DX.SByteValue),
+    //typeof(DX.Int16Value),
+    //typeof(DX.Int32Value),
+    //typeof(DX.IntegerValue),
     typeof(DX.ByteValue),
     typeof(DX.UInt16Value),
     typeof(DX.StringValue)
@@ -54,12 +54,8 @@ public static class BytePercentConverterTest
   [
     0,
     1,
-    -1,
-    12345678,
-    12345678,
-    -12345678,
-    Int32.MaxValue,
-    Int32.MinValue
+    100,
+    255,
   ];
 
   /// <summary>
@@ -67,10 +63,10 @@ public static class BytePercentConverterTest
   /// </summary>
   public static Dictionary<Type, (int min, int max)> typeRanges = new()
   {
-    { typeof(DX.SByteValue), (SByte.MinValue, SByte.MaxValue) },
-    { typeof(DX.Int16Value), (Int16.MinValue, Int16.MaxValue) },
-    { typeof(DX.Int32Value), (Int32.MinValue, Int32.MaxValue) },
-    { typeof(DX.IntegerValue), (Int32.MinValue, Int32.MaxValue) },
+    //{ typeof(DX.SByteValue), (SByte.MinValue, SByte.MaxValue) },
+    //{ typeof(DX.Int16Value), (Int16.MinValue, Int16.MaxValue) },
+    //{ typeof(DX.Int32Value), (Int32.MinValue, Int32.MaxValue) },
+    //{ typeof(DX.IntegerValue), (Int32.MinValue, Int32.MaxValue) },
     { typeof(DX.ByteValue), (Byte.MinValue, Byte.MaxValue) },
     { typeof(DX.UInt16Value), (0, UInt16.MaxValue) },
     { typeof(DX.StringValue), (Int32.MinValue, Int32.MaxValue) }

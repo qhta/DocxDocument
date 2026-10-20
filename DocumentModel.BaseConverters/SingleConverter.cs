@@ -7,10 +7,10 @@ public static class SingleConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    new(typeof(DX.SingleValue), nameof(ConvertFromSingleValue), nameof(ConvertToSingleValue)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Single), typeof(DX.SingleValue), nameof(ConvertFromSingleValue), nameof(ConvertToSingleValue)),
+    new(typeof(Single), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
+    new(typeof(Single), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
+    new(typeof(Single), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -18,7 +18,7 @@ public static class SingleConverter
 
   static SingleConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(SingleConverter), typeof(Single), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(SingleConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region SingleValue conversion methods
@@ -166,7 +166,7 @@ public static class SingleConverter
   /// <returns>The converted object instance.</returns>
   public static object? ConvertTo(Single? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -177,7 +177,7 @@ public static class SingleConverter
   /// <returns>The extracted Single representation.</returns>
   public static Single? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Single?)ConverterBase.ConvertFrom(value, typeof(Single), ConversionFromMap, openXmlDefaultValue);
+    return (Single?)BaseConverter.ConvertFrom(value, typeof(Single), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

@@ -7,12 +7,7 @@ public static class HexPercentConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
-    //new(typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
-    new(typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
-    //new(typeof(DX.HexBinaryValue), nameof(ConvertFromHexBinaryValue), nameof(ConvertToHexBinaryValue)),
-    //new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
-    //new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
-    //new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(HexPercent), typeof(DX.StringValue), nameof(ConvertFromStringValue), nameof(ConvertToStringValue)),
   ];
 
   internal static readonly ConversionToMap ConversionToMap = new();
@@ -23,7 +18,7 @@ public static class HexPercentConverter
   /// </summary>
   static HexPercentConverter()
   {
-    ConverterBase.RegisterConversionMethods(typeof(HexPercentConverter), typeof(HexPercent), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexPercentConverter), supportedConversions, ConversionToMap, ConversionFromMap);
   }
 
   #region ByteValue conversion.
@@ -260,7 +255,7 @@ public static class HexPercentConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HexPercent? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -272,7 +267,7 @@ public static class HexPercentConverter
   /// is <see langword="null"/>.</returns>
   public static HexPercent? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexPercent?)ConverterBase.ConvertFrom(value, typeof(HexPercent), ConversionFromMap, openXmlDefaultValue);
+    return (HexPercent?)BaseConverter.ConvertFrom(value, typeof(HexPercent), ConversionFromMap, openXmlDefaultValue);
   }
 
   #endregion

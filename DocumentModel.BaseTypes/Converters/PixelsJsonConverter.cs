@@ -1,22 +1,20 @@
-namespace DocumentModel.Wordprocessing;
+namespace DocumentModel;
 /// <summary>
-/// Provides JSON serialization and deserialization support for the <see cref = "PixelsMeasure"/> structure.
+/// Provides JSON serialization and deserialization support for the <see cref = "Pixels"/> structure.
 /// </summary>
 /// <remarks>
 /// This converter handles both string and numeric JSON tokens for deserialization,
 /// and writes PixelsMeasure values as strings for compatibility with Office Open XML conventions.
 /// </remarks>
-[DataContract]
-[XmlRoot("PixelsMeasureJsonConverter", Namespace = "DocumentModel.Wordprocessing")]
-public class PixelsMeasureJsonConverter : JsonConverter<DMW.PixelsMeasure>
+public class PixelsJsonConverter : JsonConverter<Pixels>
 {
   /// <summary>
-  /// Reads and converts JSON to a <see cref = "PixelsMeasure"/> value.
+  /// Reads and converts JSON to a <see cref = "Pixels"/> value.
   /// </summary>
   /// <param name = "reader">The <see cref = "Utf8JsonReader"/> to read from.</param>
   /// <param name = "typeToConvert">The type to convert.</param>
   /// <param name = "options">The <see cref = "JsonSerializerOptions"/> to use.</param>
-  /// <returns>A <see cref = "PixelsMeasure"/> value parsed from the JSON input.</returns>
+  /// <returns>A <see cref = "Pixels"/> value parsed from the JSON input.</returns>
   /// <exception cref = "JsonException">
   /// Thrown when:
   /// <list type="bullet">
@@ -26,7 +24,7 @@ public class PixelsMeasureJsonConverter : JsonConverter<DMW.PixelsMeasure>
   /// <item><description>The JSON token is neither a string nor a number.</description></item>
   /// </list>
   /// </exception>
-  public override DMW.PixelsMeasure Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+  public override Pixels Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
   {
     if (reader.TokenType == JsonTokenType.String)
     {
@@ -35,7 +33,7 @@ public class PixelsMeasureJsonConverter : JsonConverter<DMW.PixelsMeasure>
         throw new JsonException($"Expected string value for PixelsMeasure, but got null");
       try
       {
-        return new DMW.PixelsMeasure(value);
+        return new Pixels(value);
       }
       catch (FormatException ex)
       {
@@ -49,22 +47,22 @@ public class PixelsMeasureJsonConverter : JsonConverter<DMW.PixelsMeasure>
       {
         if (reader.TryGetInt64(out long longValue))
         {
-          return new PixelsMeasure(longValue);
+          return new Pixels(longValue);
         }
 
         if (reader.TryGetUInt64(out ulong ulongValue))
         {
-          return new PixelsMeasure(ulongValue);
+          return new Pixels(ulongValue);
         }
 
         if (reader.TryGetDecimal(out decimal decimalValue))
         {
-          return new PixelsMeasure(decimalValue);
+          return new Pixels(decimalValue);
         }
 
         if (reader.TryGetDouble(out double doubleValue))
         {
-          return new PixelsMeasure(doubleValue);
+          return new Pixels(doubleValue);
         }
 
         throw new JsonException($"Invalid numeric value for PixelsMeasure");
@@ -79,12 +77,12 @@ public class PixelsMeasureJsonConverter : JsonConverter<DMW.PixelsMeasure>
   }
 
   /// <summary>
-  /// Writes a <see cref = "PixelsMeasure"/> value as JSON.
+  /// Writes a <see cref = "Pixels"/> value as JSON.
   /// </summary>
   /// <param name = "writer">The <see cref = "Utf8JsonWriter"/> to write to.</param>
-  /// <param name = "value">The <see cref = "PixelsMeasure"/> value to serialize.</param>
+  /// <param name = "value">The <see cref = "Pixels"/> value to serialize.</param>
   /// <param name = "options">The <see cref = "JsonSerializerOptions"/> to use.</param>
-  public override void Write(Utf8JsonWriter writer, DMW.PixelsMeasure value, JsonSerializerOptions options)
+  public override void Write(Utf8JsonWriter writer, Pixels value, JsonSerializerOptions options)
   {
     writer.WriteStringValue(value.ToString());
   }

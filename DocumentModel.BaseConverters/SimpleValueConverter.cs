@@ -161,13 +161,13 @@ public static class SimpleValueConverter
 
     if (BaseTypeMappings.TryGetValue(sourceType, out var newTargetType))
     {
-      if (ConverterBase.TryImplicitConvertTo(value, newTargetType, out var newValue))
+      if (BaseConverter.TryImplicitConvertTo(value, newTargetType, out var newValue))
       {
         value = newValue;
         targetType = newTargetType;
       }
     }
-    return ConverterBase.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -191,16 +191,16 @@ public static class SimpleValueConverter
     var sourceType = value.GetType();
     if (sourceType == targetType)
       return true;
-    if (ConverterBase.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result))
+    if (BaseConverter.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result))
       return true;
 
     if (BaseTypeMappings.TryGetValue(sourceType, out var newTargetType))
     {
-      if (ConverterBase.TryImplicitConvertTo(value, newTargetType, out var newValue))
+      if (BaseConverter.TryImplicitConvertTo(value, newTargetType, out var newValue))
       {
         value = newValue;
         targetType = newTargetType;
-        if (ConverterBase.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result))
+        if (BaseConverter.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result))
           return true;
       }
     }
@@ -226,12 +226,12 @@ public static class SimpleValueConverter
 
     if (BaseTypeMappings.TryGetValue(targetType, out var newSourceType))
     {
-      if (ConverterBase.TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out var newValue))
+      if (BaseConverter.TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out var newValue))
       {
         return newValue;
       }
     }
-    return ConverterBase.ConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue);
+    return BaseConverter.ConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -261,12 +261,12 @@ public static class SimpleValueConverter
       result = value;
       return true;
     }
-    if (ConverterBase.TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out var newValue))
+    if (BaseConverter.TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out var newValue))
     {
       result = newValue;
       return true;
     }
-    return ConverterBase.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out result);
+    return BaseConverter.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out result);
   }
 
   /// <summary>
@@ -292,14 +292,14 @@ public static class SimpleValueConverter
 
     if (BaseTypeMappings.TryGetValue(targetType, out var newSourceType))
     {
-      if (ConverterBase.TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out var newValue))
+      if (BaseConverter.TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out var newValue))
       {
         result = (ModelElementType?)newValue;
         return true;
       }
     }
 
-    if (ConverterBase.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out var anyResult))
+    if (BaseConverter.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out var anyResult))
     {
       result = (ModelElementType?)anyResult;
       return true;
