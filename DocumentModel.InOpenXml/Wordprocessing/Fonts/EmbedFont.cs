@@ -67,19 +67,19 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   private Base64Binary? _FontData;
 
   /// <summary>
-  /// Loads the embedded font data from the associated part in the WordprocessingDocument, applying de-obfuscation using the FontKey if necessary. This method retrieves the font data as a Base64-encoded binary string, allowing for the proper rendering of the embedded font in the document. If the Id or FontKey properties are not set, an ApplicationException is thrown to indicate that the necessary information for loading the font data is missing.
+  /// Loads the embedded font data from the associated part in the WordprocessingDocument, applying de-obfuscation using the FontKey if necessary. This method retrieves the font data as a Base64-encoded binary string, allowing for the proper rendering of the embedded font in the document. If the Id or FontKey properties are not set, an InvalidOperationException is thrown to indicate that the necessary information for loading the font data is missing.
   /// </summary>
   /// <returns>The Base64-encoded font data.</returns>
-  /// <exception cref="ApplicationException">Thrown when the Id or FontKey properties are null.</exception>
+  /// <exception cref="InvalidOperationException">Thrown when the Id or FontKey properties are null.</exception>
   public Base64Binary? LoadFontData()
   {
     if (WordprocessingDocument == null)
       return null;
 
     if (Id == null)
-      throw new ApplicationException("The Id property is null in LoadFontData.");
+      throw new InvalidOperationException("The Id property is null in LoadFontData.");
     if (FontKey == null)
-      throw new ApplicationException("The FontKey property is null in LoadFontData.");
+      throw new InvalidOperationException("The FontKey property is null in LoadFontData.");
 
     var mainPart = WordprocessingDocument.MainDocumentPart;
     var fontTablePart = mainPart?.FontTablePart;

@@ -126,11 +126,13 @@ public static partial class OpenXmlModelConverter
     if (currentModelType == null)
       throw new InvalidOperationException($"Cannot find a concrete model type for {modelType} and OpenXml type {openXmlType}");
 
-    object? modelObject = Activator.CreateInstance(currentModelType);
+    object modelObject = Activator.CreateInstance(currentModelType);
+
+    if (modelObject.GetType().Name == "CustomProperties")
+      Debug.Assert(true);
 
     if (modelObject is ILoadable loadable)
     {
-      loadable.SetBackstageObject(openXmlObject);
       if (loadable.HasDirectAccess || loadable.IsLazyLoadEnabled)
         loadable.SetBackstageObject(openXmlObject);
       else
@@ -1189,20 +1191,25 @@ public static partial class OpenXmlModelConverter
     if (loadPropertyMethod != null)
     {
 
+      object? propertyValue = null;
       if (loadPropertyMethod.GetParameters().Length == 1)
       {
-        var propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [openXmlObject]);
-        if (loadPropertyMethod.ReturnType != typeof(void) && propertyValue != null)
-          modelProperty.SetValue(modelObject, propertyValue);
-        return true;
+        propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [openXmlObject]);
+      }
+      else if (loadPropertyMethod.GetParameters().Length == 2)
+      {
+        propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [modelProperty, openXmlObject]);
       }
       else
-        if (loadPropertyMethod.GetParameters().Length == 2)
-        {
-          var propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [modelProperty, openXmlObject]);
-          modelProperty.SetValue(modelObject, propertyValue);
-          return true;
-        }
+        throw new InvalidOperationException($"Load method {loadPropertyMethod} has an unsupported number of parameters");
+
+      if (loadPropertyMethod.ReturnType != typeof(void) && propertyValue != null)
+      {
+        if (!modelProperty.PropertyType.IsInstanceOfType(propertyValue))
+          propertyValue = ConvertValue(propertyValue, modelProperty.PropertyType);
+        modelProperty.SetValue(modelObject, propertyValue);
+      }
+      return true;
     }
     return false;
   }
@@ -1443,6 +1450,8 @@ public static partial class OpenXmlModelConverter
         return VariantConverter.CreateOpenXmlElement(variant);
       if (value is DX.OpenXmlElement openXmlVariant && targetType == typeof(Variant))
         return VariantConverter.CreateVariant(openXmlVariant);
+      if (targetType == typeof(Variant))
+        return new Variant(value);
       if (value is string uriString && targetType == typeof(Uri))
         return new Uri(uriString);
       if (value is Uri uri && targetType == typeof(string))

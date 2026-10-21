@@ -152,7 +152,7 @@ public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.Open
         else if (color is SchemeColor)
           updatableElement = new DXD.SchemeColor();
         else
-          throw new ApplicationException($"Unsupported color model: {color.GetType()}");
+          throw new InvalidOperationException($"Unsupported color model: {color.GetType()}");
         openXmlElement.Append(updatableElement!);
         OpenXmlModelConverter.TryUpdateModelProperties(color, updatableElement, updatableElement.GetType(), color.GetType());
       }

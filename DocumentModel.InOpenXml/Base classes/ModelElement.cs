@@ -24,7 +24,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   protected ModelElement()
   {
     var instanceType = this.GetType();
-    IsLazyLoadEnabled = ModelTypeMapping.IsLazyLoad(instanceType);
+    _IsLazyLoadEnabled = ModelTypeMapping.IsLazyLoad(instanceType);
     HasDirectAccess = ModelTypeMapping.HasDirectAccess(instanceType);
     PropertyChanged += ModelElement_PropertyChanged;
   }
@@ -35,7 +35,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public bool IsLazyLoadEnabled { [DebuggerStepThrough] get; set; }
+  public bool IsLazyLoadEnabled => _IsLazyLoadEnabled && BackstageObject != null;
+
+  private readonly bool _IsLazyLoadEnabled;
 
   /// <summary>
   /// Checks if the current model element has direct access to its underlying OpenXmlElement, based on the presence of the DirectAccessAttribute and the non-null state of the _openXmlElement field.
@@ -404,7 +406,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// Sets the parent object that contains this item. This method is used to establish a parent-child relationship between model elements. The parent can be any object, and it is typically another model element or a collection that contains this item.
   /// </summary>
   /// <param name="parent"></param>
-  public void SetParent(object? parent) => Parent = parent;
+  public virtual void SetParent(object? parent) => Parent = parent;
 
   /// <summary>
   /// Optional collection that contains this item.

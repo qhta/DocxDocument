@@ -1,3 +1,5 @@
+using DocumentFormat.OpenXml.Features;
+
 using Qhta.OpenXmlTools;
 
 namespace DocumentModel.Wordprocessing;
@@ -61,8 +63,21 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   {
     [DebuggerStepThrough]
     get => _WordprocessingDocument;
-    protected set => _WordprocessingDocument = value;
+    protected set
+    {
+      _WordprocessingDocument = value;
+      if (_WordprocessingDocument != null)
+      {
+        var disposableFeature = _WordprocessingDocument.Features.Get<IDisposableFeature>();
+        if (disposableFeature != null)
+        {
+          disposableFeature.Register(() => Detach());
+        }
+
+      }
+    }
   }
+
   private DXPP.WordprocessingDocument? _WordprocessingDocument;
 
   /// <summary>
@@ -104,12 +119,13 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   /// </summary>
   public override void Detach()
   {
-    _WordprocessingDocument = null;
+    //Console.WriteLine($"Detaching {this}");
     _CoreProperties?.Detach();
     _ContentProperties?.Detach();
     _StatisticProperties?.Detach();
     _CustomProperties?.Detach();
     _DocumentSettings?.Detach();
+    _WordprocessingDocument = null;
   }
 
   /// <summary>

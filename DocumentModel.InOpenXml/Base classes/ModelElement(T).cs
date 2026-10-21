@@ -117,7 +117,7 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   public override bool TryLoadData(object openXmlElement, object? context)
   {
     //if (openXmlElement is not OpenXmlType typedElement)
-    // throw new ApplicationException("The provided object is not of the expected OpenXmlType.");
+    // throw new InvalidOperationException("The provided object is not of the expected OpenXmlType.");
     if (HasDirectAccess)
     {
       SetBackstageObject(openXmlElement);

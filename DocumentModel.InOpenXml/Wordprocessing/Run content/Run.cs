@@ -250,7 +250,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   public void SetText(string? value)
   {
     if (GetBackstageObject() is null)
-      throw new ApplicationException("The run element can't set textas it has no updatable element.");
+      throw new InvalidOperationException("The run element can't set textas it has no updatable element.");
 
     value ??= string.Empty;
     var sourceElements = SourceElements.ToList();

@@ -336,7 +336,7 @@ public abstract partial class ModelElement
         oldWordprocessingDocument = (this as IWordprocessingDocumentAware)?.WordprocessingDocument;
 
       field = (FieldType?)newValue;
-      if (field is IChildItem newChild && newChild.Parent == null)
+      if (field is ModelElement newChild && newChild.Parent == null)
         newChild.SetParent(this);
       if (!IsLoading && newValue is IWordprocessingDocumentAware newWDAValue && oldWordprocessingDocument != null)
         newWDAValue.AttachAndUpdate(oldWordprocessingDocument);
@@ -599,6 +599,7 @@ public abstract partial class ModelElement
   /// </summary>
   public virtual void Detach()
   {
+    //Console.WriteLine($"Detaching {this}");
     WordprocessingDocument = null;
     SetBackstageObject(null, "Detach");
   }

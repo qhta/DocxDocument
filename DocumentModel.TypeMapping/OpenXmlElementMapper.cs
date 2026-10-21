@@ -52,12 +52,12 @@ public static class OpenXmlElementMapper
   }
 
   /// <summary>
-  /// Gets the corresponding model element type for the specified OpenXml type. If no mapping is found, an ApplicationException is thrown.
+  /// Gets the corresponding model element type for the specified OpenXml type. If no mapping is found, an InvalidOperationException is thrown.
   /// </summary>
   /// <param name="openXmlType">The OpenXml type to get the corresponding model element type for.</param>
   /// <param name="throwIfMultiple">Indicates whether to throw an exception if multiple model element types are found for the specified OpenXml type.</param>
   /// <returns>The corresponding model element type, or null if multiple types are found and throwIfMultiple is false.</returns>
-  /// <exception cref="ApplicationException"></exception>
+  /// <exception cref="InvalidOperationException"></exception>
   public static Type? GetModelElementType(Type openXmlType, bool throwIfMultiple = true)
   {
     if (OpenXml2ModelElementTypeMapping.TryGetValue(openXmlType, out var modelTypes))
@@ -65,18 +65,18 @@ public static class OpenXmlElementMapper
       if (modelTypes.Length == 1)
         return modelTypes[0];
       if (throwIfMultiple)
-        throw new ApplicationException($"Multiple model element types found for OpenXml type {openXmlType.FullName}: {string.Join(", ", modelTypes.Select(t => t.FullName))}");
+        throw new InvalidOperationException($"Multiple model element types found for OpenXml type {openXmlType.FullName}: {string.Join(", ", modelTypes.Select(t => t.FullName))}");
       return modelTypes.First();
     }
     return null;
   }
   
   /// <summary>
-  /// Gets the corresponding OpenXml element types for the specified model type. If no mapping is found, an ApplicationException is thrown.
+  /// Gets the corresponding OpenXml element types for the specified model type. If no mapping is found, an InvalidOperationException is thrown.
   /// </summary>
   /// <param name="modelType">The model type to get the corresponding OpenXml element types for.</param>
   /// <returns>The corresponding OpenXml element types.</returns>
-  /// <exception cref="ApplicationException"></exception>
+  /// <exception cref="InvalidOperationException"></exception>
   public static Type[] GetOpenXmlElementTypes(Type modelType)
   {
     if (ModelType2OpenXmlElementMapping.TryGetValue(modelType, out var openXmlTypes))

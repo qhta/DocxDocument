@@ -17,7 +17,7 @@ public class DocumentPropertyJsonConverter<T> : JsonConverter<T> where T : Docum
   /// <param name="typeToConvert">The type to convert.</param>
   /// <param name="options">The JSON serializer options.</param>
   /// <returns>The deserialized DocumentProperty object of type T.</returns>
-  /// <exception cref="ApplicationException"></exception>
+  /// <exception cref="InvalidOperationException"></exception>
   public override T? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
   {
     using var doc = JsonDocument.ParseValue(ref reader);
@@ -68,7 +68,7 @@ public class DocumentPropertyJsonConverter<T> : JsonConverter<T> where T : Docum
     if (root.TryGetProperty("Value", out var valueEl) && valueEl.ValueKind != JsonValueKind.Null)
     {
       if (valueType == null)
-        throw new ApplicationException("Target type could not be determined in BuiltInPropertyJsonConverter.");
+        throw new InvalidOperationException("Target type could not be determined in BuiltInPropertyJsonConverter.");
 
       var str = valueEl.GetString();
       if (str != null)

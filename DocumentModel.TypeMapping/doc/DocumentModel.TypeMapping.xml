@@ -614,20 +614,20 @@
         </member>
         <member name="M:DocumentModel.OpenXmlElementMapper.GetModelElementType(System.Type,System.Boolean)">
             <summary>
-            Gets the corresponding model element type for the specified OpenXml type. If no mapping is found, an ApplicationException is thrown.
+            Gets the corresponding model element type for the specified OpenXml type. If no mapping is found, an InvalidOperationException is thrown.
             </summary>
             <param name="openXmlType">The OpenXml type to get the corresponding model element type for.</param>
             <param name="throwIfMultiple">Indicates whether to throw an exception if multiple model element types are found for the specified OpenXml type.</param>
             <returns>The corresponding model element type, or null if multiple types are found and throwIfMultiple is false.</returns>
-            <exception cref="T:System.ApplicationException"></exception>
+            <exception cref="T:System.InvalidOperationException"></exception>
         </member>
         <member name="M:DocumentModel.OpenXmlElementMapper.GetOpenXmlElementTypes(System.Type)">
             <summary>
-            Gets the corresponding OpenXml element types for the specified model type. If no mapping is found, an ApplicationException is thrown.
+            Gets the corresponding OpenXml element types for the specified model type. If no mapping is found, an InvalidOperationException is thrown.
             </summary>
             <param name="modelType">The model type to get the corresponding OpenXml element types for.</param>
             <returns>The corresponding OpenXml element types.</returns>
-            <exception cref="T:System.ApplicationException"></exception>
+            <exception cref="T:System.InvalidOperationException"></exception>
         </member>
         <member name="F:DocumentModel.OpenXmlElementMapper.OpenXml2ModelElementTypeMapping">
             <summary>

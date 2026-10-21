@@ -6,52 +6,52 @@ internal class Program
   {
     // Ensure Unicode characters display correctly
     Console.OutputEncoding = System.Text.Encoding.UTF8;
-
+    bool verbose = true;
     Console.WriteLine("╔═════════════════════════════════════════════╗");
     Console.WriteLine("║   DocumentModel InOpenXml Test Suite        ║");
     Console.WriteLine("╚═════════════════════════════════════════════╝");
     Console.WriteLine();
-    //if (!Exec(new ElementCollectionTest())) return;
-    //if (!Exec(new CorePropertiesTest())) return;
-    //if (!Exec(new ContentPropertiesTest())) return;
-    //if (!Exec(new StatisticPropertiesTest())) return;
-    //if (!Exec(new BuiltInPropertiesTest())) return;
-    //if (!Exec(new CustomPropertiesTest())) return;
-    //if (!Exec(new DocumentPropertiesTest())) return;
+    if (!Exec(new ElementCollectionTest(), verbose)) return;
+    if (!Exec(new CorePropertiesTest(), verbose)) return;
+    if (!Exec(new ContentPropertiesTest(), verbose)) return;
+    if (!Exec(new StatisticPropertiesTest(), verbose)) return;
+    if (!Exec(new BuiltInPropertiesTest(), verbose)) return;
+    if (!Exec(new CustomPropertiesTest(), verbose)) return;
+    if (!Exec(new DocumentPropertiesTest(), verbose)) return;
 
-    //if (!Exec(new RsidsTest())) return;
-    //if (!Exec(new DocumentVariablesTestClass())) return;
-    //if (!Exec(new DocumentSettingsTest())) return;
+    //if (!Exec(new RsidsTest(), verbose)) return;
+    //if (!Exec(new DocumentVariablesTestClass(), verbose)) return;
+    //if (!Exec(new DocumentSettingsTest(), verbose)) return;
 
-    //if (!Exec(new FontTableTestClass())) return;
-    //if (!Exec(new FontEmbeddingTestClass())) return;
+    //if (!Exec(new FontTableTestClass(), verbose)) return;
+    //if (!Exec(new FontEmbeddingTestClass(), verbose)) return;
 
-    //if (!Exec(new ColorTypesTest())) return;
-    //if (!Exec(new ColorTransformationsTest())) return;
+    //if (!Exec(new ColorTypesTest(), verbose)) return;
+    //if (!Exec(new ColorTransformationsTest(), verbose)) return;
 
-    //if (!Exec(new ThemeTest())) return;
+    //if (!Exec(new ThemeTest(), verbose)) return;
 
 
-    //if (!Exec(new BaseRunPropertiesTest())) return;
-    //if (!Exec(new BaseParagraphPropertiesTest())) return;
-    //if (!Exec(new BaseSectionPropertiesTest())) return;
-    //if (!Exec(new BaseTableCellPropertiesTest())) return;
-    //if (!Exec(new BaseTableRowPropertiesTest())) return;
-    //if (!Exec(new BaseTablePropertiesTest())) return;
+    //if (!Exec(new BaseRunPropertiesTest(), verbose)) return;
+    //if (!Exec(new BaseParagraphPropertiesTest(), verbose)) return;
+    ////if (!Exec(new BaseSectionPropertiesTest(), verbose)) return;
+    //if (!Exec(new BaseTableCellPropertiesTest(), verbose)) return;
+    //if (!Exec(new BaseTableRowPropertiesTest(), verbose)) return;
+    //if (!Exec(new BaseTablePropertiesTest(), verbose)) return;
 
-    //if (!Exec(new LatentStylesTest())) return;
-    //if (!Exec(new StyleDefinitionsTest())) return;
-    //if (!Exec(new StyleDocDefaultsRunPropertiesTest())) return;
-    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest())) return;
-    //if (!Exec(new AbstractNumberingsTest())) return;
-    //if (!Exec(new NumberingInstancesTest())) return;
-    //if (!Exec(new BodyItemsEnumerationTest())) return;
-    //if (!Exec(new BodyParagraphsEnumerationTest())) return;
-    //if (!Exec(new BodySectionsEnumerationTest())) return;
-    //if (!Exec(new BodyParagraphsItemsEnumerationTest())) return;
-    //if (!Exec(new BodyRunItemsEnumerationTest())) return;
-    //if (!Exec(new BodyRunTextModificationTest())) return;
-    if (!Exec(new BodySerializationTest())) return;
+    //if (!Exec(new LatentStylesTest(), verbose)) return;
+    //if (!Exec(new StyleDefinitionsTest(), verbose)) return;
+    //if (!Exec(new StyleDocDefaultsRunPropertiesTest(), verbose)) return;
+    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), verbose)) return;
+    //if (!Exec(new AbstractNumberingsTest(), verbose)) return;
+    //if (!Exec(new NumberingInstancesTest(), verbose)) return;
+    //if (!Exec(new BodyItemsEnumerationTest(), verbose)) return;
+    //if (!Exec(new BodyParagraphsEnumerationTest(), verbose)) return;
+    //if (!Exec(new BodySectionsEnumerationTest(), verbose)) return;
+    //if (!Exec(new BodyParagraphsItemsEnumerationTest(), verbose)) return;
+    //if (!Exec(new BodyRunItemsEnumerationTest(), verbose)) return;
+    //if (!Exec(new BodyRunTextModificationTest(), verbose)) return;
+    //if (!Exec(new BodySerializationTest(), verbose)) return;
 
     Console.WriteLine("All tests passed.");
     Console.WriteLine();
@@ -84,13 +84,14 @@ internal class Program
   }
 
   /// <summary>
-  ///new ()s the specified test method and reports the result to the console.
+  /// Runs the specified test method and reports the result to the console.
   /// </summary>
-  /// <param name="test"></param>
-  /// <returns></returns>
-  private static bool Exec(_AbstractTestClass test)
+  /// <param name="test">Test to run</param>
+  /// <param name="verbose">Whether to run the test in verbose mode</param>
+  /// <returns>True if the test passed; otherwise, false.</returns>
+  private static bool Exec(_AbstractTestClass test, bool verbose = false)
   {
-    if (!test.Run())
+    if (!test.Execute(verbose))
     {
       Console.WriteLine("\nSome tests failed.");
       return false;

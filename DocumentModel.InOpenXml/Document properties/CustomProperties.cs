@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.DocumentProperties;
+﻿using DocumentModel.Generated;
+
+namespace DocumentModel.DocumentProperties;
 
 /// <summary>
 /// Custom properties enable users to define custom metadata properties through a set of well-defined data types.
@@ -12,6 +14,7 @@
 [DataContract]
 [XmlRoot("CustomProperties")]
 [OpenXmlType(typeof(DXCP.Properties))]
+[DirectAccess(false)]
 public sealed partial class CustomProperties : ModelElementCollection<CustomProperty, DXCP.Properties, DXCP.CustomDocumentProperty>
 {
   /// <summary>
@@ -36,7 +39,8 @@ public sealed partial class CustomProperties : ModelElementCollection<CustomProp
   {
     if (item.PropertyId == null)
     {
-      item.PropertyId = Count == 0 ? 2 : this.Max<CustomProperty, int?>(p => p.PropertyId)!.Value + 1;
+      var maxPropertyId = this.Max<CustomProperty, int?>(p => p.PropertyId);
+      item.PropertyId = maxPropertyId.HasValue ? maxPropertyId.Value + 1 : 2;
     }
     base.Add(item);
   }

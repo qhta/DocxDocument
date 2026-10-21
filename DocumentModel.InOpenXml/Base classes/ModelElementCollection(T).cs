@@ -1,6 +1,6 @@
 using DocumentModel;
 
-using Microsoft.Office.Interop.Word;
+//using Microsoft.Office.Interop.Word;
 
 namespace DocumentModel;
 /// <summary>
@@ -8,6 +8,7 @@ namespace DocumentModel;
 ///   Supports initialization from an existing collection and advanced collection management for WordprocessingML or other OpenXml-based elements.
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
+[LazyLoad]
 public abstract partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>
 
   where ItemType : ModelElement
@@ -97,7 +98,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
     get
     {
       if (HasDirectAccess)
-        throw new ApplicationException("Cannot access item by integer index when HasDirectAccess is true.");
+        throw new InvalidOperationException("Cannot access item by integer index when HasDirectAccess is true.");
 
       if (IsLazyLoadEnabled)
         TryLazyLoad(index);
@@ -107,7 +108,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
     set
     {
       if (HasDirectAccess)
-        throw new ApplicationException("Cannot access item by integer index when HasDirectAccess is true.");
+        throw new InvalidOperationException("Cannot access item by integer index when HasDirectAccess is true.");
 
       if (IsLazyLoadEnabled)
         TryLazyLoad(index);
@@ -183,7 +184,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         continue;
       var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
       if (modelItem is not ItemType item)
-        throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {typeof(ItemType).Name}");
+        throw new InvalidOperationException($"Failed to convert OpenXmlElement {openXmlItem} to {typeof(ItemType).Name}");
       item.SetParent(this);
       yield return item;
     }
@@ -205,9 +206,10 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
       //Debug.WriteLine($"TryEnumerateLazy ({alreadyLoaded}) begin");
       SetIsLoading(true);
       OpenXmlModelConverter.Init();
-
+      if (this is DMDPR.CustomProperties)
+        Debug.Assert(true);
       var sourceCollection = SourceCollection ??
-                             throw new ApplicationException(
+                             throw new InvalidOperationException(
                                "Can't lazy load data because the source collection is null.");
 
       var sourceArray = GetSourceElements().Where(AcceptSourceItem).Skip(alreadyLoaded).ToArray();
@@ -220,7 +222,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         Debug.Assert(modelItemType != null, "modelItemType should not be null");
         var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
         if (modelItem is not ItemType item)
-          throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
+          throw new InvalidOperationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
 
         Add(item);
         yield return item;
@@ -275,7 +277,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
       OpenXmlModelConverter.Init();
       var sourceCollection = SourceCollection;
       if (sourceCollection is null)
-        throw new ApplicationException("Can't lazy load data because the source collection is null.");
+        throw new InvalidOperationException("Can't lazy load data because the source collection is null.");
       //Debug.WriteLine($"Lazy loading data for {GetType().Name}");
 
       int alreadyLoaded = base.Items.Count;
@@ -290,7 +292,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         var openXmlItem = sourceArray[i];
         var modelItemType = GetTargetModelItemType(openXmlItem);
         if (modelItemType == null)
-          throw new ApplicationException($"Model item type unknown when converting from {openXmlItem}");
+          throw new InvalidOperationException($"Model item type unknown when converting from {openXmlItem}");
         //Debug.WriteLine($"TryLazyLoad {openXmlItem.LocalName}, {modelItemType}, {justLoading}");
         var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
         if (modelItem is ItemType item)
@@ -299,7 +301,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         }
         else
         {
-          throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
+          throw new InvalidOperationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
 
         }
       }

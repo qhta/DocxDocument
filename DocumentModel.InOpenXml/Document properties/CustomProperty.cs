@@ -75,6 +75,18 @@ public sealed partial class CustomProperty : DocumentProperty
   }
 
   /// <summary>
+  ///   Property identifier. Should be unique within the document properties.
+  ///   In OpenXml property identifiers start from 2.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.Name))]
+  public override string? Name
+  {
+    get => base.Name;
+    set => base.Name = value;
+  }
+
+  /// <summary>
   /// Format identifier (FormatId) for the custom document property in OpenXml.
   /// </summary>
   [DataMember]
@@ -115,6 +127,7 @@ public sealed partial class CustomProperty : DocumentProperty
   /// <summary>
   ///   Value of the property
   /// </summary>
+  [NotMapped]
   public override object? Value
   {
     get
@@ -193,8 +206,6 @@ public sealed partial class CustomProperty : DocumentProperty
   [DataMember]
   [OpenXmlUpdateData(nameof(UpdateValueInOpenXml))]
   [OpenXmlLoadData(nameof(LoadValueFromOpenXml))]
-  [XmlIgnore]
-  [JsonIgnore]
   public Variant? VariantValue
   {
     get

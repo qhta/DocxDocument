@@ -135,7 +135,6 @@ public static class WordprocessingHelper
   public static DXPP.IPackageProperties GetPackageProperties(this DXPP.WordprocessingDocument wordDocument)
   {
     var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
     var properties = mainPart.OpenXmlPackage.PackageProperties;
     return properties;
   }

@@ -8,14 +8,6 @@ public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : Mode
 {
 
   /// <summary>
-  /// Default constructor needed for XML serialization. Initializes a new instance of the StoryItemsCollection class.
-  /// </summary>
-  protected ContentItemsCollection()
-  {
-    IsLazyLoadEnabled = true;
-  }
-
-  /// <summary>
   /// Checks if the specified item is acceptable for this collection.
   /// </summary>
   /// <param name="item">The item to check.</param>
@@ -27,7 +19,7 @@ public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : Mode
       var modelElementType = OpenXmlElementMapper.GetModelElementType(item.GetType());
       return true;
     }
-    catch (ApplicationException)
+    catch (InvalidOperationException)
     {
       return false;
     }

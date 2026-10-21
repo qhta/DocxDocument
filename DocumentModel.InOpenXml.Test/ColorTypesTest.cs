@@ -573,12 +573,12 @@ public class ColorTypesTest : BaseThemeTest
           run.Text = "BLUE";
           var runProperties = run.RunProperties;
           if (runProperties == null)
-            throw new ApplicationException("Run properties not found.");
+            throw new InvalidOperationException("Run properties not found.");
           var color = runProperties.Color;
           if (color == null)
-            throw new ApplicationException("Color not found.");
+            throw new InvalidOperationException("Color not found.");
           if (color.Value != "FF0000")
-            throw new ApplicationException($"Unexpected color value for RED run: {color.Value}");
+            throw new InvalidOperationException($"Unexpected color value for RED run: {color.Value}");
           color.Value = "0000FF";
           color.ThemeColor = null;
           color.Tint = null;
@@ -590,12 +590,12 @@ public class ColorTypesTest : BaseThemeTest
           run.Text = "ACCENT2";
           var runProperties = run.RunProperties;
           if (runProperties == null)
-            throw new ApplicationException("Run properties not found.");
+            throw new InvalidOperationException("Run properties not found.");
           var color = runProperties.Color;
           if (color == null)
-            throw new ApplicationException("Color not found.");
+            throw new InvalidOperationException("Color not found.");
           if (color.ThemeColor != DMD.SchemeColors.Accent1)
-            throw new ApplicationException($"Unexpected color value for ACCENT1 run: {color.ThemeColor}");
+            throw new InvalidOperationException($"Unexpected color value for ACCENT1 run: {color.ThemeColor}");
 
           color.Value = null;
           color.ThemeColor = DMD.SchemeColors.Accent2;

@@ -9,14 +9,17 @@ public class HyperlinkInfo : ModelElement
   /// <summary>
   /// Application specific data associated with the hyperlink.
   /// </summary>
+  [DataMember]
   public Int32 N1 { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   /// Application specific data associated with the hyperlink.
   /// </summary>
+  [DataMember]
   public Int32 N2 { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   /// Application specific data associated with the hyperlink.
   /// </summary>
+  [DataMember]
   public Int32 N3 { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   ///  The lower 16 bits specify hyperlink type with one of the possible values:
@@ -28,6 +31,7 @@ public class HyperlinkInfo : ModelElement
   ///  5 - IHyperlink attached to a WordprocessingML  field
   ///  6 - IHyperlink attached to a SpreadsheetML  range
   /// </summary>
+  [DataMember]
   public HyperlinkAttachment Attachment { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   ///  The high 16 bits store hyperlink action with one of the possible values:
@@ -35,13 +39,16 @@ public class HyperlinkInfo : ModelElement
   ///  1 - Change the link to new hyperlink value
   ///  2 - Remove hyperlink from object
   /// </summary>
+  [DataMember]
   public HyperlinkAction Action { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   /// Specifies the hyperlink target. It can't be empty because of Open XML specifications.
   /// </summary>
+  [DataMember]
   public String Target { [DebuggerStepThrough] get; [DebuggerStepThrough] set; } = string.Empty;
   /// <summary>
   /// Specifies the location of the hyperlink. It can't be empty because of Open XML specifications.
   /// </summary>
+  [DataMember]
   public String Location { [DebuggerStepThrough] get; [DebuggerStepThrough] set; } = string.Empty;
 }

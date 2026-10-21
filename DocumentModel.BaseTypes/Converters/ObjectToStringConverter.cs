@@ -12,20 +12,13 @@ public static class ObjectToStringConverter
 
   static ObjectToStringConverter()
   {
-    RegisterConverter(typeof(string), new ObjToStringConverter());
     RegisterConverter(typeof(Boolean), new BooleanToStringConverter());
-    RegisterConverter(typeof(SByte), new SByteToStringConverter());
-    RegisterConverter(typeof(Int16), new Int16TypeToStringConverter());
-    RegisterConverter(typeof(Int32), new Int32TypeToStringConverter());
-    RegisterConverter(typeof(Int64), new Int64TypeToStringConverter());
     RegisterConverter(typeof(Byte), new ByteToStringConverter());
-    RegisterConverter(typeof(UInt16), new UInt16TypeToStringConverter());
-    RegisterConverter(typeof(UInt32), new UInt32TypeToStringConverter());
-    RegisterConverter(typeof(UInt64), new UInt64TypeToStringConverter());
-    RegisterConverter(typeof(Single), new SingleToStringConverter());
-    RegisterConverter(typeof(Double), new DoubleToStringConverter());
-    RegisterConverter(typeof(Decimal), new DecimalToStringConverter());
+    RegisterConverter(typeof(BytePercent), new BytePercentToStringConverter());
     RegisterConverter(typeof(DateTime), new DateTimeToStringConverter());
+    RegisterConverter(typeof(Decimal), new DecimalToStringConverter());
+    RegisterConverter(typeof(Degrees), new DegreesToStringConverter());
+    RegisterConverter(typeof(Double), new DoubleToStringConverter());
     RegisterConverter(typeof(HexBinary), new HexBinaryToStringConverter());
     RegisterConverter(typeof(HexByte), new HexByteToStringConverter());
     RegisterConverter(typeof(HexChar), new HexCharToStringConverter());
@@ -33,10 +26,17 @@ public static class ObjectToStringConverter
     RegisterConverter(typeof(HexInt), new HexIntToStringConverter());
     RegisterConverter(typeof(HexLong), new HexLongToStringConverter());
     RegisterConverter(typeof(HexPercent), new HexPercentToStringConverter());
-    RegisterConverter(typeof(BytePercent), new BytePercentToStringConverter());
+    RegisterConverter(typeof(Int16), new Int16TypeToStringConverter());
+    RegisterConverter(typeof(Int32), new Int32TypeToStringConverter());
+    RegisterConverter(typeof(Int64), new Int64TypeToStringConverter());
     RegisterConverter(typeof(Percentage), new PercentageToStringConverter());
-    RegisterConverter(typeof(Degrees), new DegreesToStringConverter());
+    RegisterConverter(typeof(SByte), new SByteToStringConverter());
+    RegisterConverter(typeof(Single), new SingleToStringConverter());
+    RegisterConverter(typeof(String), new ObjToStringConverter());
     RegisterConverter(typeof(StringList), new StringListToStringConverter());
+    RegisterConverter(typeof(UInt16), new UInt16TypeToStringConverter());
+    RegisterConverter(typeof(UInt32), new UInt32TypeToStringConverter());
+    RegisterConverter(typeof(UInt64), new UInt64TypeToStringConverter());
   }
 
   /// <summary>

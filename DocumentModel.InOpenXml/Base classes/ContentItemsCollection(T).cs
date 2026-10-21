@@ -36,7 +36,7 @@ public abstract partial class ContentItemsCollection<ItemType> : ContentItemsCol
       OpenXmlElementMapper.GetModelElementType(item.GetType());
       return true;
     }
-    catch (ApplicationException)
+    catch (InvalidOperationException)
     {
       return false;
     }

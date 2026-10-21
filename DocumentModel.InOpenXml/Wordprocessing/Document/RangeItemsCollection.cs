@@ -46,14 +46,14 @@ public class RangeItemsCollections : ContentItemsCollection
     var startObject = Range.Start.GetBackstageObject("GetRange");
     var startElement = startObject as DX.OpenXmlElement;
     if (startElement is null)
-      throw new ApplicationException("Can't get source elements because the start element is null.");
+      throw new InvalidOperationException("Can't get source elements because the start element is null.");
     var endElement = Range.End.GetBackstageObject("GetRange")! as DX.OpenXmlElement;
     var element = startElement;
     //int elementIndex = 0;
     do
     {
       if (element is null)
-        throw new ApplicationException("Can't get source elements because the current element is null.");
+        throw new InvalidOperationException("Can't get source elements because the current element is null.");
 
       //var str = $"Yielding element[{elementIndex++}]: {element.GetType().Name}";
       //if (element.GetType().Name == "Paragraph")

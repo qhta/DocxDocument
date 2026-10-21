@@ -17,7 +17,7 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   /// <summary>
   ///   The name or label of the heading group (e.g., "Chapter", "Section").
   /// </summary>
-  [OpenXmlNotMapped]
+  [DataMember]
   public string? Name
   {
     get => _Name;
@@ -28,7 +28,7 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   /// <summary>
   ///   The number of parts or sections associated with the heading group.
   /// </summary>
-  [OpenXmlNotMapped]
+  [DataMember]
   public int? Number
   {
     get => _Number;

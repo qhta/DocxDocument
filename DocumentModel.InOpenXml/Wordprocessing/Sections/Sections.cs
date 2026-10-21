@@ -16,7 +16,6 @@ public class Sections : ModelElementCollection<Section>
     if (parent is not IStory)
       throw new ArgumentException("Parent must implement IStory interface.", nameof(parent));
     SetParent(parent);
-    IsLazyLoadEnabled = true;
   }
 
 
@@ -29,7 +28,7 @@ public class Sections : ModelElementCollection<Section>
   /// Enumerates the sections in the collection lazily, loading them from the parent IStory element as needed.
   /// </summary>
   /// <returns>yield return each Section in the collection.</returns>
-  /// <exception cref="ApplicationException">Thrown when the parent does not implement IStory interface.</exception>
+  /// <exception cref="InvalidOperationException">Thrown when the parent does not implement IStory interface.</exception>
   protected override IEnumerable<Section> EnumerateLazy()
   {
     if (IsLazyLoadEnabled && !IsLoading && !IsLoaded)
@@ -58,7 +57,7 @@ public class Sections : ModelElementCollection<Section>
         SetIsLoaded(true);
         yield break;
       }
-      throw new ApplicationException("Parent must implement IStory interface.");
+      throw new InvalidOperationException("Parent must implement IStory interface.");
     }
     foreach (var section in base.Items)
     {
@@ -82,7 +81,7 @@ public class Sections : ModelElementCollection<Section>
       OpenXmlModelConverter.Init();
       var sourceCollection = SourceCollection;
       if (sourceCollection is null)
-        throw new ApplicationException("Can't lazy load data because the source collection is null.");
+        throw new InvalidOperationException("Can't lazy load data because the source collection is null.");
       //Debug.WriteLine($"Lazy loading data for {GetType().Name}");
 
       int alreadyLoaded = base.Items.Count;
@@ -105,7 +104,7 @@ public class Sections : ModelElementCollection<Section>
         }
         else
         {
-          throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
+          throw new InvalidOperationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
         }
       }
       SetIsLoading(false);

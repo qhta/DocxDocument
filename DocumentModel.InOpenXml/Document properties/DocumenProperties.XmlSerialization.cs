@@ -24,6 +24,8 @@ public partial class DocumentProperties : IXmlSerializableObject
     reader.Read();
     while (reader.NodeType != XmlNodeType.EndElement)
     {
+      if (reader.NodeType == XmlNodeType.None)
+        return;
       if (reader.NodeType == XmlNodeType.Element && reader.LocalName == "DocumentProperty")
       {
         DocumentProperty property;

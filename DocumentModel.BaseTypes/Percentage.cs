@@ -79,7 +79,7 @@ public readonly partial struct Percentage : IEquatable<Percentage>, IComparable<
   {
     if (str.EndsWith("%"))
     {
-      throw new ApplicationException("Hexadecimal string representation should not contain a '%' suffix.");
+      throw new InvalidOperationException("Hexadecimal string representation should not contain a '%' suffix.");
     }
     if (str.StartsWith("#"))
     {

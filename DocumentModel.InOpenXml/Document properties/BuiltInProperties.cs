@@ -46,13 +46,28 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
     foreach (var property in StatisticProperties.KnownProperties.Values)
       Attach(StatisticProperties, property);
   }
+  ///// <summary>
+  ///// Gets the associated WordprocessingDocument.
+  ///// </summary>
+  //[XmlIgnore]
+  //[JsonIgnore]
+  //[NotMapped]
+  //public override DXPP.WordprocessingDocument? WordprocessingDocument { [DebuggerStepThrough] get; [DebuggerStepThrough] protected set; }
+
   /// <summary>
-  /// Gets the associated WordprocessingDocument.
+  /// When a document is set as parent, core, content and statistic properties are assigned this document.
   /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [NotMapped]
-  public override DXPP.WordprocessingDocument? WordprocessingDocument { [DebuggerStepThrough] get; [DebuggerStepThrough] protected set; }
+  /// <param name="parent"></param>
+  public override void SetParent(object? parent)
+  {
+    base.SetParent(parent);
+    if (parent is DMW.Document document)
+    {
+      document.CoreProperties = CoreProperties;
+      document.ContentProperties = ContentProperties; 
+      document.StatisticProperties = StatisticProperties;
+    }
+  }
 
   /// <summary>
   /// Attaches the collection of built-in properties to the provided WordprocessingDocument. This method sets the WordprocessingDocument property of the collection to the provided document, allowing the collection to interact with the document's properties. It does not load or update any property values; it simply establishes the association between the collection and the document. To load or update property values, use the AttachAndLoad or AttachAndUpdate methods, respectively.

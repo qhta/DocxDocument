@@ -1,4 +1,5 @@
-﻿using System.Runtime.Serialization;
+﻿using System.Diagnostics;
+using System.Runtime.Serialization;
 
 using TestHelp;
 
@@ -286,6 +287,8 @@ public static class TestHelper
   {
     if (instance == null)
       throw new ArgumentNullException(nameof(instance));
+    if (instance.GetType().Name == "HyperlinkList")
+      Debug.Assert(true);
     //Debug.WriteLine($"Populating test data for instance of type {instance.GetType().Name}");
     var properties = instance.GetType().GetModelPropertiesInfo().Properties
       .Where(prop => prop.IsDataMember
@@ -293,6 +296,9 @@ public static class TestHelper
       .Select(prop => prop.PropertyInfo);
     foreach (var prop in properties)
     {
+      if (prop.Name == "HyperlinkList")
+        Debug.Assert(true);
+      
       var propType = prop.PropertyType.GetNotNullableType();
       //Debug.WriteLine($"Populating property: {prop.Name} of type {propType}");
       // Set each property with new test data

@@ -65,11 +65,11 @@ public abstract class _AbstractTestClass
   /// Runs a test and returns its result.
   /// </summary>
   /// <returns>True if test passed, false otherwise</returns>
-  public virtual bool Run()
+  public virtual bool Execute(bool verbose = false)
   {
     var testName = TestName;
     Console.WriteLine($"=== {TestName} test ===\n");
-    var result = Run(false);
+    var result = Run(verbose);
     Console.WriteLine($"=== {TestName} test {(result ? "passed" : "failed")} ===\n");
     return result;
   }
@@ -123,11 +123,19 @@ public abstract class _AbstractTestClass
   /// </summary>
   /// <remarks>The returned XML is indented for readability. The object's type must be compatible with the
   /// XmlSerializer; otherwise, an exception may be thrown.</remarks>
-  /// <param name="data">The object to serialize. The object must be serializable and not null.</param>
+  /// <param name="testData">The object to serialize. The object must be serializable and not null.</param>
   /// <returns>A string containing the XML representation of the specified object.</returns>
-  protected string SerializeToXml(object data)
+  protected string SerializeToXml(object testData)
   {
-    return SerializeObjectToXml(data);
+    var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(testData);
+    string xmlString;
+    using (var stringWriter = new StringWriter())
+    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
+    {
+      xmlSerializer.Serialize(xmlWriter, testData, XmlSerializationHelper.Namespaces);
+      xmlString = stringWriter.ToString();
+    }
+    return xmlString;
   }
 
   /// <summary>

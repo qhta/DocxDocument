@@ -60,7 +60,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
       var accepted = true;
       return accepted;
     }
-    catch (ApplicationException)
+    catch (InvalidOperationException)
     {
       return false;
     }
@@ -213,14 +213,14 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   {
     var backstageElement = GetBackstageObject();
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
-      throw new ApplicationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
+      throw new InvalidOperationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
 
     var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject() as DX.OpenXmlElement;
     if (openXmlElement is null)
     {
       openXmlElement = modelItem.GetBackstageObject() as DX.OpenXmlElement;
       if (openXmlElement is null)
-        throw new ApplicationException("Backstage element of modelItem must be a OpenXmlElement");
+        throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
       //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");
     }
     //if (openXmlElement is not DXW.TextType)

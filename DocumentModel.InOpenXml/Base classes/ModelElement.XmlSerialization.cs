@@ -56,6 +56,10 @@ public partial class ModelElement : IXmlSerializableObject
     // Read remaining child elements serialized as collection items.
     if (reader.NodeType != XmlNodeType.EndElement)
       ReadItems(reader);
+
+    if (reader.NodeType == XmlNodeType.None)
+      return;
+
     if (isElement && !isEmptyElement)
     {
       if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
@@ -121,7 +125,7 @@ public partial class ModelElement : IXmlSerializableObject
           var ns = reader.LookupNamespace(prefix);
           var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
           if (elementType == null)
-            throw new ApplicationException(
+            throw new InvalidOperationException(
               $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
           var value = Activator.CreateInstance(elementType)!;
           if (value is IXmlSerializable xmlSerializable)
@@ -165,7 +169,7 @@ public partial class ModelElement : IXmlSerializableObject
   /// Reads the child elements of the current XML element and adds them to the current instance using the appropriate "Add" method.
   /// </summary>
   /// <param name="reader">The <see cref="XmlReader"/> from which the XML representation of the items will be read.</param>
-  /// <exception cref="ApplicationException">Thrown when no suitable Add method is found for a given type.</exception>
+  /// <exception cref="InvalidOperationException">Thrown when no suitable Add method is found for a given type.</exception>
   protected virtual void ReadItems(XmlReader reader)
   {
     var thisType = this.GetType();
@@ -179,7 +183,7 @@ public partial class ModelElement : IXmlSerializableObject
       var ns = reader.LookupNamespace(prefix);
       var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
       if (elementType == null)
-        throw new ApplicationException(
+        throw new InvalidOperationException(
           $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
 
       if (!AcceptsXmlItem(elementType))
@@ -199,7 +203,7 @@ public partial class ModelElement : IXmlSerializableObject
               list.Add(item);
           else
           {
-            throw new ApplicationException(
+            throw new InvalidOperationException(
               $"Content property '{contentPropertyInfo.Name}' in {thisType.FullName} is not a collection type.");
           }
         }
@@ -235,7 +239,7 @@ public partial class ModelElement : IXmlSerializableObject
           {
 
             {
-              throw new ApplicationException(
+              throw new InvalidOperationException(
                 $"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
             }
           }
@@ -243,7 +247,7 @@ public partial class ModelElement : IXmlSerializableObject
       }
       else
       {
-        throw new ApplicationException($"Item of type {elementType.FullName} does not implement IXmlSerializable");
+        throw new InvalidOperationException($"Item of type {elementType.FullName} does not implement IXmlSerializable");
       }
     }
   }

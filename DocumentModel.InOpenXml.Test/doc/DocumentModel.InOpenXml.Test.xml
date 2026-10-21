@@ -1118,12 +1118,13 @@
             <param name="json">The JSON string to deserialize.</param>
             <returns>The deserialized Numbering object, or null if deserialization fails.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.Program.Exec(DocumentModel.InOpenXml.Test._AbstractTestClass)">
-             <summary>
-            new ()s the specified test method and reports the result to the console.
-             </summary>
-             <param name="test"></param>
-             <returns></returns>
+        <member name="M:DocumentModel.InOpenXml.Test.Program.Exec(DocumentModel.InOpenXml.Test._AbstractTestClass,System.Boolean)">
+            <summary>
+            Runs the specified test method and reports the result to the console.
+            </summary>
+            <param name="test">Test to run</param>
+            <param name="verbose">Whether to run the test in verbose mode</param>
+            <returns>True if the test passed; otherwise, false.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.RsidsTest">
             <summary>
@@ -1677,7 +1678,7 @@
             Total number of edge cases encountered during tests across all instances of this test class.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Run">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Execute(System.Boolean)">
             <summary>
             Runs a test and returns its result.
             </summary>
@@ -1711,7 +1712,7 @@
             </summary>
             <remarks>The returned XML is indented for readability. The object's type must be compatible with the
             XmlSerializer; otherwise, an exception may be thrown.</remarks>
-            <param name="data">The object to serialize. The object must be serializable and not null.</param>
+            <param name="testData">The object to serialize. The object must be serializable and not null.</param>
             <returns>A string containing the XML representation of the specified object.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.DeserializeFromXml``1(System.String)">

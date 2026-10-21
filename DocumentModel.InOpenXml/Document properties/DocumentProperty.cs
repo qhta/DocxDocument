@@ -17,7 +17,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// Setting this property will raise the NameChanged event if the name changes.
   /// </summary>
   [OpenXmlNotMapped]
-  public string? Name
+  public virtual string? Name
   {
     get => _name;
     set => SetProperty(ref _name, value);

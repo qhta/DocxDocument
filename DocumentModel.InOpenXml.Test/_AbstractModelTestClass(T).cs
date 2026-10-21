@@ -208,6 +208,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     {
       SetDataToDocument(document, testData);
     }
+    testData.Detach();
 
     using (var document = Document.Open(TestFileName))
     {
