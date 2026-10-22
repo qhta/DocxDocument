@@ -14,6 +14,7 @@
 [ChildOf(typeof(RunProperties))]
 [ChildOf(typeof(StyleRunProperties))]
 [ChildOf(typeof(TableStyleRunProperties))]
+[DirectAccess(false)]
 public partial class Languages: ModelElement<DXW.Languages>
 {
   /// <summary>

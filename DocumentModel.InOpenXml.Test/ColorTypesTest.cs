@@ -18,26 +18,13 @@ public class ColorTypesTest : BaseThemeTest
   public override bool Run(bool verbose)
   {
     if (!TestColorTypeDiscovery(verbose)) return false;
-    var t0 = DateTime.Now;
     if (!TestXmlSerialization(verbose)) return false;
-    var t1 = DateTime.Now;
-    TotalXmlSerialization += (t1 - t0).TotalMilliseconds;
     if (!TestJsonSerialization(verbose)) return false;
-    var t2 = DateTime.Now;
-    TotalJsonSerialization += (t2 - t1).TotalMilliseconds;
     if (!TestColorAccessors(verbose)) return false;
-    var t3 = DateTime.Now;
     if (!TestEdgeCases(verbose)) return false;
-    TotalEdgeCases += (t3 - t2).TotalMilliseconds;
     if (!TestColorModelsConversion(verbose)) return false;
-    var t5 = DateTime.Now;
     if (!TestStoreThemeInDocument(verbose)) return false;
-    var t6 = DateTime.Now;
-    TotalStoreInOpenXml += (t6 - t5).TotalMilliseconds;
     if (!TestChangeColorsInDocument(verbose)) return false;
-    var t7 = DateTime.Now;
-    TotalUpdateInOpenXml = (t7 - t6).TotalMilliseconds;
-
     return true;
   }
 

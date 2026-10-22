@@ -86,7 +86,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   [OpenXmlUpdateData(nameof(UpdateUriInOpenXml))]
   public string? Uri
   {
-    get => _Uri;
+    get => GetProperty(ref _Uri);
     set => SetProperty(ref _Uri, value);
   }
   private string? _Uri;

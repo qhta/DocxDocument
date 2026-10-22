@@ -9,6 +9,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("AttachedSchemas", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public class AttachedSchemas : ModelElementCollection<AttachedSchema, DXW.Settings, DXW.AttachedSchema>
 {
   /// <summary>

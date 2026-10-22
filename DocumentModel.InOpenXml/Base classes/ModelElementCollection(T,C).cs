@@ -166,8 +166,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
       var openXmlItemTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelItemType);
       if (openXmlItemTypes.Length > 1)
         throw new InvalidOperationException($"Multiple OpenXml element types found for model element type {modelItemType}.");
-      var openXmlItemType = openXmlItemTypes.First();
-      if (openXmlItemType.IsAbstract)
+      var openXmlItemType = openXmlItemTypes.FirstOrDefault();
+      if (openXmlItemType == null || openXmlItemType.IsAbstract)
         return null;
       openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlCollectionType;
       base.SetBackstageObject(openXmlElement);

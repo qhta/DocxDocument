@@ -84,8 +84,11 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
   /// <param name="context">An optional context object for the update operation.</param>
   protected override bool UpdateDataCollection(OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
+    bool done = false;
     SetBackstageObject(openXmlCompositeElement);
-
+    string? contextStr = (context as NotifyCollectionChangedEventArgs)?.Action.ToString() ?? context?.ToString();
+    //if (this is DMCX.SchemaLibrary)
+    //  Debug.WriteLine($"Start {this}.UpdateDataCollection({openXmlCompositeElement.ChildElements.Count}, {contextStr})");
     if (context is NotifyCollectionChangedEventArgs args)
     {
       if (args.Action == NotifyCollectionChangedAction.Add)
@@ -109,7 +112,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         }
         if (itemsAdded == 0)
           throw new InvalidOperationException($"No items were added to the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
-        return itemsAdded > 0;
+        done = itemsAdded > 0;
       }
       else if (args.Action == NotifyCollectionChangedAction.Remove)
       {
@@ -125,8 +128,9 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         }
         if (itemsRemoved == 0)
           throw new InvalidOperationException($"No items were removed from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
-        return itemsRemoved > 0;
+        done = itemsRemoved > 0;
       }
+      else
       if (args.Action == NotifyCollectionChangedAction.Replace)
       {
         if (args.NewItems == null || args.OldItems == null)
@@ -175,11 +179,14 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         if (itemsRemoved == 0 && itemsAdded == 0 && itemsUpdated == 0)
           throw new InvalidOperationException($"No items were replaced from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
 
+        done = true;
       }
+      else
       if (args.Action == NotifyCollectionChangedAction.Move)
       {
         throw new NotSupportedException($"The Move action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
       }
+      else
       if (args.Action == NotifyCollectionChangedAction.Reset)
       {
         throw new NotSupportedException($"The Reset action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
@@ -190,29 +197,30 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
       if (context is string contextString)
       {
         //Debug.WriteLine($"Context is \"{contextString}\"");
-        if (contextString == "Init")
-          return true;
-      }
-      //else if (context is not null)
-      //  Debug.WriteLine($"ModelElementCollection<{typeof(ItemType)},{typeof(OpenXmlCompositeElement)},{typeof(OpenXmlItemType)}>.UpdateDataCollection context is of type {context?.GetType().Name}");
-      // else
-      //  Debug.WriteLine("Context is null");
+        if (contextString != "Init")
+        {
 
-      var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
-      foreach (var child in children)
-      {
-        child.Remove();
-      }
+          var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
+          foreach (var child in children)
+          {
+            child.Remove();
+          }
 
-      foreach (var item in this)
-      {
-        OpenXmlItemType openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
-        openXmlCompositeElement.AppendChild(openXmlElement);
-        item.UpdateData(openXmlElement, context);
+          foreach (var item in this)
+          {
+            OpenXmlItemType openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
+            openXmlCompositeElement.Append(openXmlElement);
+            item.UpdateData(openXmlElement, context);
+          }
+
+          done = true;
+        }
       }
-      return true;
     }
-    return false;
+    //if (this is DMCX.SchemaLibrary)
+    //  Debug.WriteLine(
+    //    $"End {this}.UpdateDataCollection({openXmlCompositeElement.ChildElements.Count}, {contextStr}) done={done}");
+    return done;
   }
 
   /// <summary>

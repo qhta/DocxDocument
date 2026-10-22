@@ -126,7 +126,7 @@ public static partial class OpenXmlModelConverter
     if (currentModelType == null)
       throw new InvalidOperationException($"Cannot find a concrete model type for {modelType} and OpenXml type {openXmlType}");
 
-    object modelObject = Activator.CreateInstance(currentModelType);
+    object modelObject = Activator.CreateInstance(currentModelType)!;
 
     if (modelObject.GetType().Name == "CustomProperties")
       Debug.Assert(true);

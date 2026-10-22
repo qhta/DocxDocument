@@ -18,6 +18,7 @@ public class PrecomputedModelTypeInfo
     string? updateMethodName,
     bool hasDirectAccess,
     bool isLazyLoad,
+    bool hasProperties,
     int openXmlItemAttributeCount,
     Type? openXmlItemType,
     Type? openXmlType)
@@ -29,6 +30,7 @@ public class PrecomputedModelTypeInfo
     UpdateMethodName = updateMethodName;
     HasDirectAccess = hasDirectAccess;
     IsLazyLoad = isLazyLoad;
+    HasProperties = hasProperties;
     OpenXmlItemAttributeCount = openXmlItemAttributeCount;
     OpenXmlItemType = openXmlItemType;
     OpenXmlType = openXmlType;
@@ -70,6 +72,11 @@ public class PrecomputedModelTypeInfo
   public bool IsLazyLoad { get; }
 
   /// <summary>
+  /// Gets a value indicating whether the model type exposes any mapped model properties.
+  /// </summary>
+  public bool HasProperties { get; }
+
+  /// <summary>
   /// Gets the number of <see cref="OpenXmlItemAttribute"/> instances on the model type.
   /// </summary>
   public int OpenXmlItemAttributeCount { get; }
@@ -92,8 +99,39 @@ public static class ModelTypeRegistry
 {
   private static readonly Dictionary<Type, PrecomputedModelTypeInfo> PropertiesMap = new Dictionary<Type, PrecomputedModelTypeInfo>();
 
+  private static bool InferHasPropertiesFromDataMembers(ModelPropertyInfo[] modelProperties)
+  {
+    foreach (var modelProperty in modelProperties)
+      if (modelProperty.IsDataMember)
+        return true;
+    return false;
+  }
+
   /// <summary>
   /// Registers precomputed serializable metadata for a model type.
+  /// </summary>
+  public static void Register(
+    Type type,
+    ModelPropertyInfo[] modelProperties,
+    string? xmlRootName,
+    string? xmlRootNamespace,
+    string? loadMethodName,
+    string? updateMethodName,
+    bool hasDirectAccess,
+    bool isLazyLoad,
+    bool hasProperties,
+    int openXmlItemAttributeCount,
+    Type? openXmlItemType,
+    Type? openXmlType)
+  {
+    PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
+      loadMethodName, updateMethodName,
+      hasDirectAccess, isLazyLoad, hasProperties,
+      openXmlItemAttributeCount, openXmlItemType, openXmlType);
+  }
+
+  /// <summary>
+  /// Backward-compatible registration overload used by older generated registrars.
   /// </summary>
   public static void Register(
     Type type,
@@ -108,9 +146,8 @@ public static class ModelTypeRegistry
     Type? openXmlItemType,
     Type? openXmlType)
   {
-    PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
-      loadMethodName, updateMethodName,
-      hasDirectAccess, isLazyLoad,
+    Register(type, modelProperties, xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName,
+      hasDirectAccess, isLazyLoad, InferHasPropertiesFromDataMembers(modelProperties),
       openXmlItemAttributeCount, openXmlItemType, openXmlType);
   }
 

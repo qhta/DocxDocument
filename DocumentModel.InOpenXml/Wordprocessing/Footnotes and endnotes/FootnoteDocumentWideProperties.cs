@@ -16,6 +16,7 @@
 [DataContract]
 [XmlRoot("FootnoteDocumentWideProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDocumentWideProperties>
 {
   /// <summary>
@@ -70,12 +71,12 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   /// Special references for footnotes, such as separators and continuation notices.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.FootnoteSpecialReference))]
-  public FootnoteSeparators FootnoteSeparators
+  [OpenXmlElement(typeof(DXW.FootnoteSpecialReference))]
+  public FootnoteSeparator? FootnoteSeparators
   {
-    get => _FootnoteSeparators ??= new FootnoteSeparators(this);
-    set => SetProperty(ref _FootnoteSeparators, value);
+    get => GetProperty(ref _FootnoteSeparator);
+    set => SetProperty(ref _FootnoteSeparator, value);
   }
-  private FootnoteSeparators? _FootnoteSeparators;
+  private FootnoteSeparator? _FootnoteSeparator;
 }
 

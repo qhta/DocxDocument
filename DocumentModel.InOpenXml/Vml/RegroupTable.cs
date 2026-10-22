@@ -13,7 +13,8 @@
 [DataContract]
 [XmlRoot("RegroupTable", Namespace = "DocumentModel.Vml")]
 [ChildOf(typeof(ShapeLayout))]
-public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
+[DirectAccess(false)]
+public partial class RegroupTable: ModelElementCollection<Entry, DXVO.RegroupTable, DXVO.Entry>
 {
   /// <summary>
   ///   Specifies how VML extension elements are handled during processing.
@@ -27,16 +28,5 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   }
   private ExtensionHandlingBehavior? _Extension;
 
-  /// <summary>
-  ///   Contains the collection of regrouping history entries for shape groups.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElementCollection(typeof(DXVO.Entry))]
-  public Entries? Entries
-  {
-    get => _Entries;
-    set => SetProperty(ref _Entries, value);
-  }
-  private Entries? _Entries;
 }
 

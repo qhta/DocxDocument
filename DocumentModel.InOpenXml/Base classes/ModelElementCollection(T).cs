@@ -185,7 +185,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
       var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
       if (modelItem is not ItemType item)
         throw new InvalidOperationException($"Failed to convert OpenXmlElement {openXmlItem} to {typeof(ItemType).Name}");
-      item.SetParent(this);
+      item.SetParentInternal(this);
       yield return item;
     }
   }

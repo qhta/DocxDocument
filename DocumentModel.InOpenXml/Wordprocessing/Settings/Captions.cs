@@ -12,6 +12,7 @@
 [DataContract]
 [XmlRoot("Captions", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public partial class Captions : ModelElement<DXW.Captions>
 {
   /// <summary>

@@ -116,6 +116,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
 
     if (otherInstance is IEnumerable otherEnumerable)
     {
+      (this as IList)?.Clear();
       foreach (var otherInstanceItem in otherEnumerable)
       {
         if (otherInstanceItem is ModelElement otherElementItem)
@@ -123,7 +124,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
           var newElementItem = (ModelElement)Activator.CreateInstance(otherElementItem.GetType())!;
           newElementItem.CopyFrom(otherElementItem);
           if (this is IList thisList)
+          {
             thisList.Add(newElementItem);
+          }
         }
       }
     }
@@ -392,7 +395,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="context">The context in which to retrieve the updatable element.</param>
   /// <returns>The underlying Open XML element or other object that represents the data source for this model, or null if no updatable element is associated.</returns>
-  public virtual object? GetBackstageObject([CallerMemberName] string context = "") =>  _BackstageObject;
+  public virtual object? GetBackstageObject([CallerMemberName] string context = "") => _BackstageObject;
 
   /// <summary>
   /// Parent object that contains this item.
@@ -400,13 +403,21 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public object? Parent { [DebuggerStepThrough] get; private set; }
+  public object? Parent { [DebuggerStepThrough] get => _Parent; private set => _Parent = value; }
+
+  private object? _Parent;
 
   /// <summary>
   /// Sets the parent object that contains this item. This method is used to establish a parent-child relationship between model elements. The parent can be any object, and it is typically another model element or a collection that contains this item.
   /// </summary>
   /// <param name="parent"></param>
   public virtual void SetParent(object? parent) => Parent = parent;
+
+  /// <summary>
+  /// Sets the parent and does nothing more.
+  /// </summary>
+  /// <param name="parent"></param>
+  public void SetParentInternal(object? parent) => Parent = parent;
 
   /// <summary>
   /// Optional collection that contains this item.
@@ -565,13 +576,13 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   public virtual ModelElement? GetNext()
   {
-      if (Collection is IList list)
-      {
-        int index = list.IndexOf(this);
-        if (index >= 0 && index < list.Count - 1)
-          return list[index + 1] as ModelElement;
-      }
-      return null;
+    if (Collection is IList list)
+    {
+      int index = list.IndexOf(this);
+      if (index >= 0 && index < list.Count - 1)
+        return list[index + 1] as ModelElement;
+    }
+    return null;
   }
 
   /// <summary>

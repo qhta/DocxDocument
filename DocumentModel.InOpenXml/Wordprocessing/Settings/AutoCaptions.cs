@@ -2,8 +2,11 @@ namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a collection of automatic caption definitions for Wordprocessing documents.
 /// </summary>
+[OpenXmlType(typeof(DXW.AutoCaptions))]
 [DataContract]
 [XmlRoot("AutoCaptions", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public class AutoCaptions : ModelElementCollection<AutoCaption, DXW.AutoCaptions, DXW.AutoCaption>
 {
   /// <summary>

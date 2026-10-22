@@ -1643,6 +1643,11 @@
             Total time spent on JSON serialization tests across all instances of this test class.
             </summary>
         </member>
+        <member name="F:DocumentModel.InOpenXml.Test._AbstractTestClass.TotalJsonDeserialization">
+            <summary>
+            Total time spent on JSON deserialization tests across all instances of this test class.
+            </summary>
+        </member>
         <member name="F:DocumentModel.InOpenXml.Test._AbstractTestClass.TotalXmlSerialization">
             <summary>
             Total time spent on XML serialization tests across all instances of this test class.
@@ -1671,11 +1676,6 @@
         <member name="F:DocumentModel.InOpenXml.Test._AbstractTestClass.TotalValidateInOpenXml">
             <summary>
             Total time spent on validating data in OpenXml document tests across all instances of this test class.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.InOpenXml.Test._AbstractTestClass.TotalEdgeCases">
-            <summary>
-            Total number of edge cases encountered during tests across all instances of this test class.
             </summary>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Execute(System.Boolean)">

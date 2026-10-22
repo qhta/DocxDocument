@@ -64,32 +64,18 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// <returns>true if all specified tests pass; otherwise, false.</returns>
   public virtual bool Run(WhichTest whichTests, bool verbose)
   {
-    var t0 = DateTime.Now;
     if (whichTests.HasFlag(WhichTest.JsonSerialization))
       if (!TestJsonSerialization(verbose)) return false;
-    var t1 = DateTime.Now;
-    TotalJsonSerialization += (t1 - t0).TotalMilliseconds;
     if (whichTests.HasFlag(WhichTest.XmlSerialization))
       if (!TestXmlSerialization(verbose)) return false;
-    var t2 = DateTime.Now;
-    TotalXmlSerialization += (t2 - t1).TotalMilliseconds;
     if (whichTests.HasFlag(WhichTest.EdgeCases))
       if (!TestEdgeCases(verbose)) return false;
-    var t3 = DateTime.Now;
-    TotalEdgeCases += (t3 - t2).TotalMilliseconds;
     if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
       if (!TestStoreDataInOpenXmlDocument(verbose)) return false;
-    var t4 = DateTime.Now;
-    if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
-      TotalStoreInOpenXml += (t4 - t3).TotalMilliseconds;
     if (whichTests.HasFlag(WhichTest.UpdateInOpenXml))
       if (!TestUpdateDataInOpenXmlDocument(verbose)) return false;
-    var t5 = DateTime.Now;
-    TotalUpdateInOpenXml += (t5 - t4).TotalMilliseconds;
     if (whichTests.HasFlag(WhichTest.ValidateInOpenXml))
       if (!TestValidateOpenXml(verbose)) return false;
-    var t6 = DateTime.Now;
-    TotalValidateInOpenXml += (t6 - t5).TotalMilliseconds;
     return true;
   }
 
@@ -102,6 +88,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var testData = CreateSampleData();
+    var t0 = DateTime.Now;
     var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(testData);
     string xmlString;
     using (var stringWriter = new StringWriter())
@@ -110,14 +97,16 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, testData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
+    TotalXmlSerialization += (DateTime.Now - t0).TotalMilliseconds;
     if (verbose)
       Console.WriteLine($"{TestName} Serialized XML:\n" + xmlString);
-
+    var t1 = DateTime.Now;
     ModelDataType? deserialized;
     using (var stringReader = new StringReader(xmlString))
     {
       deserialized = (ModelDataType?)xmlSerializer.Deserialize(stringReader);
     }
+    TotalXmlDeserialization += (DateTime.Now - t1).TotalMilliseconds;
     if (deserialized == null)
     {
       Console.WriteLine($"✗ {TestName} XML Deserialization returned null");
@@ -141,15 +130,20 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var testData = CreateSampleData();
+    var t0 = DateTime.Now;
     string jsonString = SerializeToJson(testData);
+    TotalJsonSerialization += (DateTime.Now - t0).TotalMilliseconds;
     if (verbose)
       Console.WriteLine($"{TestName} Serialized JSON:\n" + jsonString);
+    var t1 = DateTime.Now;
     var deserialized = DeserializeFromJson<ModelDataType>(jsonString);
+    TotalJsonDeserialization += (DateTime.Now - t1).TotalMilliseconds;
     if (deserialized == null)
     {
       Console.WriteLine($"✗ {TestName} JSON Deserialization returned null");
       return false;
     }
+
     if (!CompareTestData(typeof(ModelDataType), testData, deserialized, "testData", "deserialized", out var message))
     {
       Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
@@ -168,19 +162,27 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var empty = new ModelDataType();
+    var t0 = DateTime.Now;
     string xml = SerializeToXml(empty);
+    TotalXmlSerialization += (DateTime.Now - t0).TotalMilliseconds;
     if (verbose)
       Console.WriteLine($"{TestName} Serialized XML of empty object:\n" + xml);
+    var t1 = DateTime.Now;
     var xmlDeserialized = DeserializeFromXml<ModelDataType>(xml);
+    TotalXmlDeserialization += (DateTime.Now - t1).TotalMilliseconds;
     if (xmlDeserialized == null)
     {
       Console.WriteLine($"✗ {TestName} {testMethodName}: XML deserialization of empty object failed");
       return false;
     }
+    var t2 = DateTime.Now;
     string json = SerializeToJson(empty);
+    TotalJsonSerialization += (DateTime.Now - t2).TotalMilliseconds;
     if (verbose)
       Console.WriteLine($"{TestName} Serialized JSON of empty object:\n" + json);
+    var t3 = DateTime.Now;
     var jsonDeserialized = DeserializeFromJson<ModelDataType>(json);
+    TotalJsonDeserialization += (DateTime.Now - t3).TotalMilliseconds;
     if (jsonDeserialized == null)
     {
       Console.WriteLine($"✗ {TestName} {testMethodName}: JSON deserialization of empty object failed");
@@ -204,15 +206,19 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     ModelDataType testData = CreateSampleData();
+    var t0 = DateTime.Now;
     using (var document = Document.Open(TestFileName, FileMode.CreateNew))
     {
       SetDataToDocument(document, testData);
     }
+    TotalStoreInOpenXml += (DateTime.Now - t0).TotalMilliseconds;
     testData.Detach();
 
     using (var document = Document.Open(TestFileName))
     {
+      var t1 = DateTime.Now;
       var openXml = GetOpenXmlFromDocument(document);
+      TotalLoadFromOpenXml += (DateTime.Now - t1).TotalMilliseconds;
       if (openXml != null)
       {
         var formattedOpenXml = openXml.FormatXml(true);
@@ -234,6 +240,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       storedData = GetDataFromDocument(document) ?? throw new InvalidOperationException($"{typeof(ModelDataType).Name} not found.");
     }
 
+    var t2 = DateTime.Now;
     var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(typeof(ModelDataType));
     string xmlString;
     using (var stringWriter = new StringWriter())
@@ -242,6 +249,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, storedData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
+    TotalXmlSerialization += (DateTime.Now - t2).TotalMilliseconds;
     if (verbose)
       Console.WriteLine($"{TestName} {testMethodName} reloaded data is:\n" + xmlString);
 
@@ -270,17 +278,18 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     ModelDataType updatedData;
     using (var document = Document.Open(TestFileName, FileMode.CreateNew))
     {
+      var t0 = DateTime.Now;
       var storedData = SetDataToDocument(document, testData);
+      TotalStoreInOpenXml += (DateTime.Now - t0).TotalMilliseconds;
+      var t1 = DateTime.Now;
       updatedData = UpdateDataInDocument(document, storedData);
-      //if (CompareTestData(testData, updatedData, "storedData", "updatedData", out _))
-      //{
-      //  Console.WriteLine($"✗ {TestName} {testMethodName} failed: updated data was not changed.");
-      //  return false;
-      //}
+      TotalUpdateInOpenXml += (DateTime.Now - t1).TotalMilliseconds;
     }
     using (var document = Document.Open(TestFileName))
     {
+      var t2 = DateTime.Now;
       var openXml = GetOpenXmlFromDocument(document);
+      TotalLoadFromOpenXml += (DateTime.Now - t2).TotalMilliseconds;
       if (openXml != null)
       {
         var formattedOpenXml = openXml.FormatXml(true);
@@ -299,8 +308,12 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     ModelDataType restoredData;
     using (var document = Document.Open(TestFileName))
     {
-      restoredData = GetDataFromDocument(document) ?? throw new InvalidOperationException($"{typeof(ModelDataType).Name} not found."); ;
+      var t2 = DateTime.Now;
+      restoredData = GetDataFromDocument(document) ?? throw new InvalidOperationException($"{typeof(ModelDataType).Name} not found."); 
+      TotalLoadFromOpenXml += (DateTime.Now - t2).TotalMilliseconds;
     }
+
+    var t3 = DateTime.Now;
 
     var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(typeof(ModelDataType));
     string xmlString;
@@ -310,6 +323,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, restoredData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
+    TotalXmlSerialization += (DateTime.Now - t3).TotalMilliseconds;
+
     if (verbose)
       Console.WriteLine($"{TestName} {testMethodName} updated data is:\n" + xmlString);
 

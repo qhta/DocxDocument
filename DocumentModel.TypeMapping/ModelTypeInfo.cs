@@ -26,6 +26,11 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public bool IsLazyLoad { get; set; }
 
   /// <summary>
+  /// Gets or sets a value indicating whether the model type exposes any mapped model properties.
+  /// </summary>
+  public bool HasProperties { get; set; }
+
+  /// <summary>
   /// Gets or sets the <see cref="MethodInfo"/> for the load method associated with the model type.
   /// </summary>
   public MethodInfo? LoadMethod { get; set; }

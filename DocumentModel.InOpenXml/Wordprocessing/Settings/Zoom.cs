@@ -10,18 +10,18 @@
 [ChildOf(typeof(DocumentSettings))]
 public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
 {
-  private object? InternalValue;
 
   /// <summary>
   /// Zoom type, specifying the preset magnification mode.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Distance")]
+  [OpenXmlProperty(nameof(DXW.Zoom.Val))]
   public PresetZoom? Preset
   {
-    get => InternalValue as PresetZoom?;
-    set => SetProperty(ref InternalValue, value);
+    get => GetProperty(ref _PresetZoom);
+    set => SetProperty(ref _PresetZoom, value);
   }
+  private PresetZoom? _PresetZoom;
 
   /// <summary>
   /// Zoom percentage, specifying the magnification level as a percentage.
@@ -30,9 +30,10 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   [OpenXmlProperty(nameof(DXW.Zoom.Percent))]
   public BytePercent? Percent
   {
-    get => InternalValue as BytePercent?;
-    set => SetProperty(ref InternalValue, value);
+    get => GetProperty(ref _Percent);
+    set => SetProperty(ref _Percent, value);
   }
+  private BytePercent? _Percent;
 
   /// <summary>
   /// Converts an integer percentage value to a Zoom instance.
@@ -96,7 +97,7 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   /// <returns>String representation of the Zoom instance.</returns>
   public override string? ToString()
   {
-    return Preset?.ToString() ?? Percent?.ToString() ?? base.ToString();
+    return Preset?.ToString() ?? Percent?.ToString() ?? "";
   }
 
   /// <summary>
@@ -159,6 +160,6 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
       return false;
     if (ReferenceEquals(this, other))
       return true;
-    return Percent.Equals(other.Percent) && Preset == other.Preset;
+    return Preset == other.Preset || Percent.Equals(other.Percent);
   }
 }

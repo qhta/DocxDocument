@@ -33,6 +33,10 @@ public abstract class _AbstractTestClass
   /// </summary>
   public static double TotalJsonSerialization = 0;
   /// <summary>
+  /// Total time spent on JSON deserialization tests across all instances of this test class.
+  /// </summary>
+  public static double TotalJsonDeserialization = 0;
+  /// <summary>
   /// Total time spent on XML serialization tests across all instances of this test class.
   /// </summary>
   public static double TotalXmlSerialization = 0;
@@ -56,10 +60,7 @@ public abstract class _AbstractTestClass
   /// Total time spent on validating data in OpenXml document tests across all instances of this test class.
   /// </summary>
   public static double TotalValidateInOpenXml = 0;
-  /// <summary>
-  /// Total number of edge cases encountered during tests across all instances of this test class.
-  /// </summary>
-  public static double TotalEdgeCases = 0;
+
 
   /// <summary>
   /// Runs a test and returns its result.

@@ -368,7 +368,7 @@ public abstract partial class ModelElement
             var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
             if (modelPropertyInfo == null)
               return;
-            DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
+            //DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
             OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
               backstageObject.GetType(), newValue);
           }
@@ -407,7 +407,7 @@ public abstract partial class ModelElement
           var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
           if (modelPropertyInfo == null)
             return;
-          DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
+          //DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
           OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
             backstageObject.GetType(), newValue);
         }
@@ -500,7 +500,7 @@ public abstract partial class ModelElement
   {
     var openXmlType = openXmlObject.GetType();
     var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
-    DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {openXmlType.Name}");
+    //DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {openXmlType.Name}");
     return result;
   }
 

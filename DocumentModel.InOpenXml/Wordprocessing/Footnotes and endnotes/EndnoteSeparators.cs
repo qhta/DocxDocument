@@ -7,9 +7,10 @@
 [DataContract]
 [XmlRoot("EndnoteSeparators", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(EndnoteDocumentWideProperties))]
+[DirectAccess(false)]
 public class EndnoteSeparators : 
-  ModelElementCollection<EndnoteSeparator, DXW.EndnoteDocumentWideProperties, DXW.EndnoteSpecialReference>, 
-  ILimitedCollection
+  ModelElementCollection<EndnoteSeparator, DXW.EndnoteDocumentWideProperties, DXW.EndnoteSpecialReference> 
+  //,ILimitedCollection
 {
   /// <summary>
   /// Default constructor for the <see cref = "EndnoteSeparators"/> class, initializing a new instance of the collection without a parent element.
@@ -29,9 +30,9 @@ public class EndnoteSeparators :
 
   }
 
-  /// <summary>
-  /// Gets the maximum number of footnote separators allowed in the collection, which is 3.
-  /// </summary>
-  public int MaxCount => 3;
+  ///// <summary>
+  ///// Gets the maximum number of footnote separators allowed in the collection, which is 3.
+  ///// </summary>
+  //public int MaxCount => 3;
 
 }

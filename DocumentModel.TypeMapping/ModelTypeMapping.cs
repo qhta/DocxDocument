@@ -8,6 +8,7 @@ namespace DocumentModel;
 /// </summary>
 /// <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
 /// <param name="modelType">Model object type to convert to.</param>
+/// <param name="openXmlDefaultValue">The default value to use if the OpenXml value is null or cannot be converted.</param>
 /// <returns>Converted model object of the specified type.</returns>
 public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type modelType, string? openXmlDefaultValue);
 
@@ -16,6 +17,7 @@ public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type mo
 /// </summary>
 /// <param name="modelValue">Model object to convert from.</param>
 /// <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
+/// <param name="openXmlDefaultValue">The default value to use if the model value is null or cannot be converted.</param>
 /// <returns>Converted OpenXml object of the specified type.</returns>
 
 public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXmlType, string? openXmlDefaultValue);
@@ -454,6 +456,7 @@ public static class ModelTypeMapping
         modelTypeInfo.XmlRootNamespace = precomputed.XmlRootNamespace;
         modelTypeInfo.HasDirectAccess = precomputed.HasDirectAccess;
         modelTypeInfo.IsLazyLoad = precomputed.IsLazyLoad;
+        modelTypeInfo.HasProperties = precomputed.HasProperties;
         modelTypeInfo.LoadMethod = !string.IsNullOrEmpty(precomputed.LoadMethodName)
           ? modelType.GetMethod(precomputed.LoadMethodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
           : null;
@@ -484,6 +487,7 @@ public static class ModelTypeMapping
         }
         modelTypeInfo.OpenXmlType = GetTypeOpenXmlType(modelType);
         modelTypeInfo.ModelPropertiesInfo = InternalGetModelPropertiesInfo(modelType);
+        modelTypeInfo.HasProperties = modelTypeInfo.ModelPropertiesInfo.Properties.Any(p => p.IsDataMember);
 
       }
       _modelTypeInfoCache[modelType] = modelTypeInfo;
@@ -545,6 +549,17 @@ public static class ModelTypeMapping
   {
     var info = GetOrCreateModelTypeInfo(modelType);
     return info.IsLazyLoad;
+  }
+
+  /// <summary>
+  /// Gets a value indicating whether a model type has DataMember properties
+  /// </summary>
+  /// <param name="modelType"></param>
+  /// <returns></returns>
+  public static bool HasProperties(Type modelType)
+  {
+    var info = GetOrCreateModelTypeInfo(modelType);
+    return info.HasProperties;
   }
 
   /// <summary>

@@ -25,6 +25,25 @@ public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
   }
 
   /// <summary>
+  /// Retrieves the Open XML element that represents the updatable content properties for the current instance.
+  /// </summary>
+  /// <returns>An object representing the updatable Open XML content properties, or <see langword="null"/> if no properties are
+  /// available.</returns>
+  public override object? GetBackstageObject([CallerMemberName] string context = "")
+  {
+    var backstageObject = base.GetBackstageObject(context);
+    if (backstageObject == null)
+    {
+      if (WordprocessingDocument != null)
+      {
+        backstageObject = WordprocessingDocument.GetRsids(true);
+        SetBackstageObject(backstageObject, context);
+      }
+    }
+    return backstageObject;
+  }
+
+  /// <summary>
   /// Populates the data collection with the root revision save ID from the specified Rsids object, if it is not already
   /// present.
   /// </summary>

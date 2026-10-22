@@ -94,9 +94,9 @@ public partial class VmlColor : ModelElement
   protected void Init(String colorString)
   {
     if (string.IsNullOrEmpty(colorString))
-      throw new ArgumentException("Color string cannot be null or empty.", nameof(colorString));
-
-    Value = colorString;
+      Value = "";
+    else
+      Value = colorString;
 
     //if (HexColor.TryParse(colorString, out var hexColor))
     //  Value = hexColor;

@@ -46,7 +46,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public override object? GetBackstageObject([CallerMemberName] string context = "")
   {
     var backstageObject = base.GetBackstageObject(context);
-    if (backstageObject != null)
+    if (backstageObject == null)
     {
       if (WordprocessingDocument != null)
       {

@@ -257,6 +257,11 @@
             Gets or sets a value indicating whether the model type has <see cref="T:DocumentModel.LazyLoadAttribute"/> specified
             </summary>  
         </member>
+        <member name="P:DocumentModel.ModelTypeInfo.HasProperties">
+            <summary>
+            Gets or sets a value indicating whether the model type exposes any mapped model properties.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelTypeInfo.LoadMethod">
             <summary>
             Gets or sets the <see cref="T:System.Reflection.MethodInfo"/> for the load method associated with the model type.
@@ -309,6 +314,7 @@
             </summary>
             <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
             <param name="modelType">Model object type to convert to.</param>
+            <param name="openXmlDefaultValue">The default value to use if the OpenXml value is null or cannot be converted.</param>
             <returns>Converted model object of the specified type.</returns>
         </member>
         <member name="T:DocumentModel.ConvertToOpenXmlDelegate">
@@ -317,6 +323,7 @@
             </summary>
             <param name="modelValue">Model object to convert from.</param>
             <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
+            <param name="openXmlDefaultValue">The default value to use if the model value is null or cannot be converted.</param>
             <returns>Converted OpenXml object of the specified type.</returns>
         </member>
         <member name="T:DocumentModel.ModelTypeMapping">
@@ -477,6 +484,13 @@
             <param name="modelType">Model type to inspect.</param>
             <returns>true when LazyLoad is enabled; otherwise false.</returns>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.HasProperties(System.Type)">
+            <summary>
+            Gets a value indicating whether a model type has DataMember properties
+            </summary>
+            <param name="modelType"></param>
+            <returns></returns>
+        </member>
         <member name="M:DocumentModel.ModelTypeMapping.GetXmlRoot(System.Type)">
             <summary>
             Gets XML root metadata for the specified model type.
@@ -521,7 +535,7 @@
             Contains precomputed serializable property names for a model type.
             </summary>
         </member>
-        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
+        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
             <summary>
             Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedModelTypeInfo"/> class.
             </summary>
@@ -561,6 +575,11 @@
             Gets a value indicating whether the model type has LazyLoad enabled.
             </summary>
         </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.HasProperties">
+            <summary>
+            Gets a value indicating whether the model type exposes any mapped model properties.
+            </summary>
+        </member>
         <member name="P:DocumentModel.PrecomputedModelTypeInfo.OpenXmlItemAttributeCount">
             <summary>
             Gets the number of <see cref="T:DocumentModel.OpenXmlItemAttribute"/> instances on the model type.
@@ -581,9 +600,14 @@
             Registry for precomputed serializable metadata generated at build time.
             </summary>
         </member>
-        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
             <summary>
             Registers precomputed serializable metadata for a model type.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
+            <summary>
+            Backward-compatible registration overload used by older generated registrars.
             </summary>
         </member>
         <member name="M:DocumentModel.ModelTypeRegistry.TryGet(System.Type,DocumentModel.PrecomputedModelTypeInfo@)">

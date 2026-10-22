@@ -6,6 +6,7 @@
 [DataContract]
 [XmlRoot("ActiveWritingStyles", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public class ActiveWritingStyles : ModelElementCollection<ActiveWritingStyle, DXW.Settings, DXW.ActiveWritingStyle>
 {
   /// <summary>

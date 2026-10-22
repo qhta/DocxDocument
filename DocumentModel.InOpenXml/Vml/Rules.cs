@@ -14,6 +14,7 @@
 [DataContract]
 [XmlRoot("Rules", Namespace = "DocumentModel.Vml")]
 [ChildOf(typeof(ShapeLayout))]
+[DirectAccess(false)]
 public partial class Rules : ModelElementCollection<Rule, DXVO.Rules, DXVO.Rule>
 {
   /// <summary>
@@ -28,5 +29,6 @@ public partial class Rules : ModelElementCollection<Rule, DXVO.Rules, DXVO.Rule>
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
+
 }
 

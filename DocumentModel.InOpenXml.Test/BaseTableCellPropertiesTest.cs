@@ -12,17 +12,10 @@ namespace DocumentModel.InOpenXml.Test
     /// <returns>True if all tests pass; otherwise, false.</returns>
     public override bool Run(bool verbose)
     {
-      var t0 = DateTime.Now;
-      if (!TestXmlSerialization()) return false;
-      var t1 = DateTime.Now;
-      TotalXmlSerialization += (t1 - t0).TotalMilliseconds;
-      if (!TestJsonSerialization()) return false;
-      var t2 = DateTime.Now;
-      TotalJsonSerialization += (t2 - t1).TotalMilliseconds;
-      if (!TestEdgeCases()) return false;
-      var t3 = DateTime.Now;
-      TotalEdgeCases += (t3 - t2).TotalMilliseconds;
 
+      if (!TestXmlSerialization()) return false;
+      if (!TestJsonSerialization()) return false;
+      if (!TestEdgeCases()) return false;
       return true;
     }
 

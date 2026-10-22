@@ -64,15 +64,15 @@ public partial class Rule: ModelElement<DXVO.Rule>
   private string? _ShapeReference;
 
   /// <summary>
-  /// Proxies collection associated with this rule.
+  /// Proxy associated with this rule.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXVO.Proxy))]
-  public Proxies? Proxies
+  [OpenXmlElement(typeof(DXVO.Proxy))]
+  public Proxy? Proxy
   {
-    get => _Proxies;
-    set => SetProperty(ref _Proxies, value);
+    get => _Proxy;
+    set => SetProperty(ref _Proxy, value);
   }
-  private Proxies? _Proxies;
+  private Proxy? _Proxy;
 }
 

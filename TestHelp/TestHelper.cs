@@ -287,7 +287,7 @@ public static class TestHelper
   {
     if (instance == null)
       throw new ArgumentNullException(nameof(instance));
-    if (instance.GetType().Name == "HyperlinkList")
+    if (instance.GetType().Name == "EndnoteSeparator")
       Debug.Assert(true);
     //Debug.WriteLine($"Populating test data for instance of type {instance.GetType().Name}");
     var properties = instance.GetType().GetModelPropertiesInfo().Properties
@@ -491,11 +491,15 @@ public static class TestHelper
         throw new NotSupportedException($"Property type {propType} is not supported for PopulateTestData.");
       }
     }
-
-    if (instance.GetType().IsEnumerable(out var elementType)
+    var instanceType = instance.GetType();
+    if (instanceType.IsEnumerable(out var elementType)
         && !elementType.IsAbstract)
     {
       var n = Random.Shared.Next(2, 5); // Random number of elements to add
+      if (instanceType.GetCustomAttribute<MaxCountAttribute>() is MaxCountAttribute maxCountAttr)
+      {
+        n = maxCountAttr.Count;
+      }
       if (instance is ILimitedCollection collection)
       {
         n = System.Math.Min(n, collection.MaxCount);

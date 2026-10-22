@@ -1,3 +1,5 @@
+using System.Linq.Expressions;
+
 /// <summary>
 /// A factory for creating JSON converters that handle collections with extra properties.
 /// </summary>
@@ -30,9 +32,13 @@ public sealed class CollectionWithExtraPropsConverterFactory : JsonConverterFact
     //  Debug.WriteLine($"  Interface: {@interface}");
     //}
 
-    var converterType = typeof(CollectionWithExtraPropsConverter<,>)
+    Type converterType = null!;
+    if (DM.ModelTypeMapping.HasProperties(typeToConvert))
+      converterType = typeof(CollectionWithExtraPropsConverter<,>)
           .MakeGenericType(typeToConvert, itemType);
-
+    else
+        converterType = typeof(CollectionConverter<,>)
+          .MakeGenericType(typeToConvert, itemType);
     var result = (JsonConverter)Activator.CreateInstance(converterType)!;
     return result;
   }
@@ -57,7 +63,7 @@ public sealed class CollectionWithExtraPropsConverterFactory : JsonConverterFact
 /// <typeparam name="TCollection">The type of the collection.</typeparam>
 /// <typeparam name="TItem">The type of the items in the collection.</typeparam>
 public sealed class CollectionWithExtraPropsConverter<TCollection, TItem> : JsonConverter<TCollection>
-  where TCollection : class, ICollection<TItem>, new()
+  where TCollection : class, ICollection<TItem>
 {
   private static readonly PropertyInfo[] ExtraProps = typeof(TCollection)
     .GetProperties(BindingFlags.Public | BindingFlags.Instance)
@@ -78,7 +84,7 @@ public sealed class CollectionWithExtraPropsConverter<TCollection, TItem> : Json
   {
     if (reader.TokenType == JsonTokenType.Null) return null;
 
-    var result = new TCollection();
+    var result = Activator.CreateInstance<TCollection>();
     // var AddMethod = typeof(TCollection).GetMethod("Add", [typeof(TItem)]);
     if (reader.TokenType == JsonTokenType.StartArray)
     {
@@ -134,5 +140,60 @@ public sealed class CollectionWithExtraPropsConverter<TCollection, TItem> : Json
     }
 
     writer.WriteEndObject();
+  }
+}
+
+/// <summary>
+/// Created JSON converter for collections that have extra properties.
+/// This converter handles serialization and deserialization of collections that implement ICollection{TItem} and have additional public properties.
+/// It serializes the collection as a JSON object with the extra properties and an "Items" property containing the collection items.
+/// </summary>
+/// <typeparam name="TCollection">The type of the collection.</typeparam>
+/// <typeparam name="TItem">The type of the items in the collection.</typeparam>
+public sealed class CollectionConverter<TCollection, TItem>: JsonConverter<TCollection>
+  where TCollection: class, ICollection<TItem>
+{
+
+  /// <summary>
+  /// Reads and deserializes a JSON object into an instance of TCollection.
+  /// It handles both array and object representations of the collection, populating the extra properties and the collection items accordingly.
+  /// </summary>
+  /// <param name="reader">The Utf8JsonReader to read from.</param>
+  /// <param name="typeToConvert">The type of the object to convert.</param>
+  /// <param name="options">The serializer options to use.</param>
+  /// <returns>An instance of TCollection populated with the deserialized data.</returns>
+  /// <exception cref="InvalidOperationException"></exception>
+  public override TCollection? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+  {
+    if (reader.TokenType == JsonTokenType.Null) return null;
+
+    var result = Activator.CreateInstance<TCollection>();
+
+    // var AddMethod = typeof(TCollection).GetMethod("Add", [typeof(TItem)]);
+    if (reader.TokenType == JsonTokenType.StartArray)
+    {
+      var items = JsonSerializer.Deserialize<List<TItem>>(ref reader, options);
+      if (items != null)
+        foreach (var item in items)
+          if (item != null)
+            result.Add(item);
+      return result;
+    }
+
+    return result;
+  }
+
+  /// <summary>
+  /// Writes an instance of TCollection to JSON, including its extra properties and the collection items.
+  /// </summary>
+  /// <param name="writer">The Utf8JsonWriter to write to.</param>
+  /// <param name="value">The instance of TCollection to serialize.</param>
+  /// <param name="options">The serializer options to use.</param>
+  public override void Write(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options)
+  {
+      writer.WriteStartArray();
+      foreach (var item in value)
+         JsonSerializer.Serialize(writer, item, options);
+      writer.WriteEndArray();
   }
 }

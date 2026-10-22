@@ -7,6 +7,7 @@
 [XmlRoot("AttachedTemplate", Namespace = "DocumentModel.Wordprocessing")]
 //[OpenXmlUpdateData(nameof(TryUpdateModelProperty))]
 [ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public class AttachedTemplate : ExternalFile<DXW.AttachedTemplate>
 {
   /// <summary>

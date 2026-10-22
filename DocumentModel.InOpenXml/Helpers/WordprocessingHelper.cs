@@ -145,16 +145,15 @@ public static class WordprocessingHelper
   /// <param name = "wordDocument">The Document instance.</param>
   /// <param name = "createIfNotExist">Indicates whether to create the core file properties if they do not exist.</param>
   /// <returns>The core file properties class.</returns>
-  public static DXPP.IPackageProperties? GetCoreProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExist)
+  public static DXPP.IPackageProperties? GetCoreProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExist = false)
   {
-    var coreFilePropertiesPart = wordDocument.CoreFilePropertiesPart;// ?? (createIfNotExist ? wordDocument.AddCoreFilePropertiesPart() : null);
-    var properties = coreFilePropertiesPart?.CoreFileProperties;
-    if (properties == null && createIfNotExist)
+    var coreFilePropertiesPart = wordDocument.CoreFilePropertiesPart ?? (createIfNotExist ? wordDocument.AddCoreFilePropertiesPart() : null);
+    if (coreFilePropertiesPart == null) return null;
+
+    PackageProperties? properties = coreFilePropertiesPart.CoreFileProperties;
+    if (properties is null && createIfNotExist)
     {
-      if (coreFilePropertiesPart == null)
-      {
-        coreFilePropertiesPart = wordDocument.AddCoreFilePropertiesPart();
-      }
+      coreFilePropertiesPart = wordDocument.AddCoreFilePropertiesPart();
       using var stream = coreFilePropertiesPart.GetStream(FileMode.Create, FileAccess.Write);
       using var writer = new StreamWriter(stream, System.Text.Encoding.UTF8);
       writer.Write("<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" " + "xmlns:dc=\"http://purl.org/dc/elements/1.1/\" " + "xmlns:dcterms=\"http://purl.org/dc/terms/\" " + "xmlns:dcmitype=\"http://purl.org/dc/dcmitype/\" " + "xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">" + "</cp:coreProperties>");
@@ -171,12 +170,13 @@ public static class WordprocessingHelper
   /// <param name = "wordDocument">The Document instance.</param>
   /// <param name = "createIfNotExist">Indicates whether to create the extended file properties if they do not exist.</param>
   /// <returns>The extended file properties element.</returns>
-  public static DXEP.Properties? GetExtendedFileProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExist)
+  public static DXEP.Properties? GetExtendedFileProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExist = false)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
+    var mainPart = wordDocument.MainDocumentPart ?? (createIfNotExist ? wordDocument.AddMainDocumentPart() : null);
+    if (mainPart == null) return null;
     var part = wordDocument.ExtendedFilePropertiesPart ?? (createIfNotExist ? wordDocument.AddExtendedFilePropertiesPart() : null);
-    var properties = part?.Properties ?? (createIfNotExist ? (part!.Properties = new DXEP.Properties()) : null);
+    if (part == null) return null;
+    var properties = part.Properties ?? (createIfNotExist ? (part.Properties = new DXEP.Properties()) : null);
     return properties;
   }
 
@@ -230,14 +230,18 @@ public static class WordprocessingHelper
   /// Retrieves the document revision save identifiers (Rsids) for the specified Wordprocessing document, creating it if necessary.
   /// </summary>
   /// <param name = "wordDocument">The Document instance.</param>
+  /// <param name="createIfNotExist">A boolean value indicating whether to create the Rsids element if it does not exist.</param>
   /// <returns>The document Rsids element.</returns>
-  public static DXW.Rsids GetRsids(this DXPP.WordprocessingDocument wordDocument)
+  public static DXW.Rsids? GetRsids(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExist = false)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    DXPP.DocumentSettingsPart part = mainPart.DocumentSettingsPart ?? mainPart.AddNewPart<DXPP.DocumentSettingsPart>();
-    var settings = part.Settings ?? (part.Settings = new DXW.Settings());
+    var mainPart = wordDocument.MainDocumentPart ?? (createIfNotExist ? wordDocument.AddMainDocumentPart() : null);
+    if (mainPart == null) return null;
+    DXPP.DocumentSettingsPart? part = mainPart.DocumentSettingsPart ?? (createIfNotExist ? mainPart.AddNewPart<DXPP.DocumentSettingsPart>() : null);
+    if (part == null) return null;
+    var settings = part.Settings ?? (createIfNotExist ? part.Settings = new DXW.Settings() : null);
+    if (settings == null) return null;
     var rsids = settings.Elements<DXW.Rsids>().FirstOrDefault();
-    if (rsids == null)
+    if (rsids == null && createIfNotExist)
     {
       rsids = new DXW.Rsids();
       settings.AddChildUsingSchemaOrder(rsids);

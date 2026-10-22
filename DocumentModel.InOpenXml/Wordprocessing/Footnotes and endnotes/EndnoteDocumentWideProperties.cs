@@ -16,6 +16,7 @@
 [DataContract]
 [XmlRoot("EndnoteDocumentWideProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
+[DirectAccess(false)]
 public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocumentWideProperties>
 {
   /// <summary>
@@ -67,15 +68,15 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   private RestartNumber? _NumberingRestart;
 
   /// <summary>
-  /// Special references for endnotes, such as separators and continuation notices.
+  /// Special reference for endnotes, such as separators and continuation notices.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.EndnoteSpecialReference))]
-  public EndnoteSeparators EndnoteSeparators
+  [OpenXmlElement(typeof(DXW.EndnoteSpecialReference))]
+  public EndnoteSeparator? EndnoteSeparator
   {
-    get => _EndnoteSeparators ??= new EndnoteSeparators(this);
-    set => SetProperty(ref _EndnoteSeparators, value);
+    get => GetProperty(ref _EndnoteSeparator);
+    set => SetProperty(ref _EndnoteSeparator, value);
   }
-  private EndnoteSeparators? _EndnoteSeparators;
+  private EndnoteSeparator? _EndnoteSeparator;
 }
 

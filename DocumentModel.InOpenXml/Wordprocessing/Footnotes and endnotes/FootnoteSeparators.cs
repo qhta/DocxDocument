@@ -7,9 +7,10 @@
 [DataContract]
 [XmlRoot("FootnoteSeparators", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(FootnoteDocumentWideProperties))]
+[DirectAccess(false)]
 public class FootnoteSeparators : 
-  ModelElementCollection<FootnoteSeparator, DXW.FootnoteDocumentWideProperties, DXW.FootnoteSpecialReference>, 
-  ILimitedCollection
+  ModelElementCollection<FootnoteSeparator, DXW.FootnoteDocumentWideProperties, DXW.FootnoteSpecialReference> 
+  //,ILimitedCollection
 {
   /// <summary>
   /// Default constructor for the <see cref = "FootnoteSeparators"/> class, initializing a new instance of the collection without a parent element.
@@ -29,8 +30,8 @@ public class FootnoteSeparators :
 
   }
 
-  /// <summary>
-  /// Gets the maximum number of footnote separators allowed in the collection, which is 3.
-  /// </summary>
-  public int MaxCount => 3;
+  ///// <summary>
+  ///// Gets the maximum number of footnote separators allowed in the collection, which is 3.
+  ///// </summary>
+  //public int MaxCount => 3;
 }
