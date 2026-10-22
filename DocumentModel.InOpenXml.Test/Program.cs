@@ -24,8 +24,8 @@ internal class Program
     if (!Exec(new DocumentVariablesTestClass(), whichTests, verbose)) return;
     if (!Exec(new DocumentSettingsTest(), whichTests, verbose)) return;
 
-    //if (!Exec(new FontTableTestClass(), whichTests, verbose)) return;
-    //if (!Exec(new FontEmbeddingTestClass(), whichTests, verbose)) return;
+    if (!Exec(new FontTableTestClass(), whichTests, verbose)) return;
+    if (!Exec(new FontEmbeddingTestClass(), whichTests, verbose)) return;
 
     //if (!Exec(new ColorTypesTest(), whichTests, verbose)) return;
     //if (!Exec(new ColorTransformationsTest(), whichTests, verbose)) return;

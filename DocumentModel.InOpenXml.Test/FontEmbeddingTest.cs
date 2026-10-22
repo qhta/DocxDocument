@@ -11,10 +11,8 @@ public class FontEmbeddingTestClass : _AbstractTestClass
   /// <returns></returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    var t0 = DateTime.Now;
-    if (!TestEmbedFontsFull(verbose)) return false;
-    var t1 = DateTime.Now;
-    TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
+    if (whichTests.HasFlag(WhichTest.LoadFromInOpenXml))
+      if (!TestEmbedFontsFull(verbose)) return false;
     return true;
   }
 
@@ -31,7 +29,9 @@ public class FontEmbeddingTestClass : _AbstractTestClass
 
     using (var document = Document.Open(testFileName, FileMode.OpenOrCreate, FileAccess.Read))
     {
+      var t0 = DateTime.Now;
       var openXml = GetOpenXmlFromDocument(document);
+      TotalLoadFromOpenXml += (DateTime.Now - t0).TotalMilliseconds;
       if (openXml != null)
       {
         if (verbose)

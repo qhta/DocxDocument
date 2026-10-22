@@ -13,6 +13,7 @@
 [DataContract]
 [XmlRoot("FontTable")]
 [ChildOf(typeof(DMD.GraphicData))]
+[DirectAccess(false)]
 public  sealed class FontTable : ModelElementCollection<Font, DXW.Fonts, DXW.Font>, IWordprocessingDocumentAware
 {
   /// <summary>

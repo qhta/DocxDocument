@@ -19,17 +19,22 @@ public enum WhichTest
   /// </summary>
   EdgeCases = 1 << 2,
   /// <summary>
+  /// Test for validating the model collection data in an OpenXml document.
+  /// </summary>
+  LoadFromInOpenXml = 1 << 3,
+  /// <summary>
   /// Test for storing the model collection data in an OpenXml document and verifying its correctness.
   /// </summary>
-  StoreInOpenXml = 1 << 3,
+  StoreInOpenXml = 1 << 4,
   /// <summary>
   /// Test for updating the model collection data in an OpenXml document and verifying its correctness.
   /// </summary>
-  UpdateInOpenXml = 1 << 4,
+  UpdateInOpenXml = 1 << 5,
   /// <summary>
   /// Test for validating the model collection data in an OpenXml document.
   /// </summary>
-  ValidateInOpenXml = 1 << 5,
+  ValidateInOpenXml = 1 << 6,
+
   /// <summary>
   /// Test for all aspects of the model collection, including serialization, edge cases, and OpenXml document interactions.
   /// </summary>
