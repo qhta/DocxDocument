@@ -9,7 +9,7 @@ namespace DocumentModel.InOpenXml.Test
     /// Paragraphs all Styles BaseSectionProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run(bool verbose)
+    public override bool Run(WhichTest whichTests, bool verbose)
     {
       return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, verbose);
     }

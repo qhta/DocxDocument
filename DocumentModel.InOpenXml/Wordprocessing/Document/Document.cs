@@ -280,7 +280,11 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   {
     [DebuggerStepThrough]
     get => _CoreProperties ??= new DMDPR.CoreProperties(this);
-    set => CoreProperties.CopyFrom(value);
+    set
+    {
+      CoreProperties.Attach(WordprocessingDocument!);
+      CoreProperties.CopyFrom(value);
+    }
   }
   private DMDPR.CoreProperties? _CoreProperties;
 

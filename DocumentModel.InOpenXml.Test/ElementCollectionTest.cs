@@ -11,9 +11,8 @@ public class ElementCollectionTest : _AbstractTestClass
   /// <summary>
   /// Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
   /// </summary>
-  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
   /// <returns>true if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     if (!TestIModelCollectionIndexerGetByInt()) return false;
     if (!TestIndexerGetString()) return false;

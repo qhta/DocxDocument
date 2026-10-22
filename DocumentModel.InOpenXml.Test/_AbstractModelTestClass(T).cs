@@ -1,40 +1,6 @@
 ﻿namespace DocumentModel.InOpenXml.Test;
 
-/// <summary>
-/// Specifies the types of tests that can be run in the test suite. Each flag represents a specific test category, allowing for flexible test execution by combining multiple flags as needed.
-/// </summary>
-[Flags]
-public enum WhichTest
-{
-  /// <summary>
-  /// Test for JSON serialization and deserialization of the model collection.
-  /// </summary>
-  JsonSerialization = 1 << 0,
-  /// <summary>
-  /// Test for XML serialization and deserialization of the model collection.
-  /// </summary>
-  XmlSerialization = 1 << 1,
-  /// <summary>
-  /// Test for edge cases, such as empty model collections or other special scenarios that may arise during testing.
-  /// </summary>
-  EdgeCases = 1 << 2,
-  /// <summary>
-  /// Test for storing the model collection data in an OpenXml document and verifying its correctness.
-  /// </summary>
-  StoreInOpenXml = 1 << 3,
-  /// <summary>
-  /// Test for updating the model collection data in an OpenXml document and verifying its correctness.
-  /// </summary>
-  UpdateInOpenXml = 1 << 4,
-  /// <summary>
-  /// Test for validating the model collection data in an OpenXml document.
-  /// </summary>
-  ValidateInOpenXml = 1 << 5,
-  /// <summary>
-  /// Test for all aspects of the model collection, including serialization, edge cases, and OpenXml document interactions.
-  /// </summary>
-  All = 0xFF,
-}
+
 
 /// <summary>
 /// Comprehensive test for DocumentModel.Numbering.
@@ -50,19 +16,12 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   protected string TestFileName => Path.Combine(TestFileDir, $"{TestName}Test.docx");
 
   /// <summary>
-  /// Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
-  /// </summary>
-  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
-  /// <returns>true if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose) => Run(WhichTest.All, verbose);
-
-  /// <summary>
   /// Runs the specified tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
   /// </summary>
   /// <param name="whichTests">A bitwise combination of WhichTest values indicating which tests to run.</param>
   /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
   /// <returns>true if all specified tests pass; otherwise, false.</returns>
-  public virtual bool Run(WhichTest whichTests, bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     if (whichTests.HasFlag(WhichTest.JsonSerialization))
       if (!TestJsonSerialization(verbose)) return false;
@@ -224,7 +183,9 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
         var formattedOpenXml = openXml.FormatXml(true);
         if (verbose)
           Console.WriteLine(formattedOpenXml);
+        var t2 = DateTime.Now;
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
+        TotalValidateInOpenXml += (DateTime.Now - t2).TotalMilliseconds;
         if (!validationResult.IsValid)
         {
           Console.WriteLine($"✗ {TestName} {testMethodName} OpenXml schema validation FAILED - issues found:");
@@ -240,7 +201,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       storedData = GetDataFromDocument(document) ?? throw new InvalidOperationException($"{typeof(ModelDataType).Name} not found.");
     }
 
-    var t2 = DateTime.Now;
+    var t3 = DateTime.Now;
     var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(typeof(ModelDataType));
     string xmlString;
     using (var stringWriter = new StringWriter())
@@ -249,7 +210,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, storedData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    TotalXmlSerialization += (DateTime.Now - t2).TotalMilliseconds;
+    TotalXmlSerialization += (DateTime.Now - t3).TotalMilliseconds;
     if (verbose)
       Console.WriteLine($"{TestName} {testMethodName} reloaded data is:\n" + xmlString);
 
@@ -295,7 +256,9 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
         var formattedOpenXml = openXml.FormatXml(true);
         if (verbose)
           Console.WriteLine(formattedOpenXml);
+        var t3 = DateTime.Now;
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
+        TotalValidateInOpenXml += (DateTime.Now - t3).TotalMilliseconds;
         if (!validationResult.IsValid)
         {
           Console.WriteLine($"✗ {TestName} {testMethodName} OpenXml schema validation FAILED - issues found:");
@@ -308,13 +271,12 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     ModelDataType restoredData;
     using (var document = Document.Open(TestFileName))
     {
-      var t2 = DateTime.Now;
+      var t3 = DateTime.Now;
       restoredData = GetDataFromDocument(document) ?? throw new InvalidOperationException($"{typeof(ModelDataType).Name} not found."); 
-      TotalLoadFromOpenXml += (DateTime.Now - t2).TotalMilliseconds;
+      TotalLoadFromOpenXml += (DateTime.Now - t3).TotalMilliseconds;
     }
 
-    var t3 = DateTime.Now;
-
+    var t4 = DateTime.Now;
     var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(typeof(ModelDataType));
     string xmlString;
     using (var stringWriter = new StringWriter())
@@ -323,7 +285,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, restoredData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    TotalXmlSerialization += (DateTime.Now - t3).TotalMilliseconds;
+    TotalXmlSerialization += (DateTime.Now - t4).TotalMilliseconds;
 
     if (verbose)
       Console.WriteLine($"{TestName} {testMethodName} updated data is:\n" + xmlString);

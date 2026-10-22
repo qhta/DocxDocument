@@ -10,9 +10,10 @@ namespace DocumentModel.InOpenXml.Test
     /// Run all BaseParagraphProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run(bool verbose)
+    public override bool Run(WhichTest whichTests, bool verbose)
     {
-      return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, verbose);
+      whichTests &= WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases;
+      return base.Run(whichTests, verbose);
     }
 
     /// <summary>

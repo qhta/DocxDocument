@@ -11,7 +11,7 @@ public class StyleDocDefaultsParagraphPropertiesTest : _AbstractModelTestClass<S
   /// Paragraphs all Styles DocDefaults DefaultParagraphProperties tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     return base.Run(WhichTest.StoreInOpenXml | WhichTest.UpdateInOpenXml | WhichTest.ValidateInOpenXml, verbose);
   }

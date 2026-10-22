@@ -11,7 +11,7 @@ public class RunTest : _AbstractTestClass
   /// Runs all Run read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTest, bool verbose)
   {
     //if (!TestReadOpenXmlRunFromSampleFile()) return false;
     if (!TestGetRunFromSampleFile()) return false;

@@ -9,7 +9,7 @@ public class FontEmbeddingTestClass : _AbstractTestClass
   /// Executes the test including EmbedFont tests, 
   /// </summary>
   /// <returns></returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     var t0 = DateTime.Now;
     if (!TestEmbedFontsFull(verbose)) return false;

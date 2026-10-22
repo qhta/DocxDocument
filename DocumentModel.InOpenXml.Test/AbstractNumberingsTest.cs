@@ -10,9 +10,10 @@
     /// Runs all tests and reports the results.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run(bool verbose)
+    public override bool Run(WhichTest whichTests, bool verbose)
     {
-      return base.Run(WhichTest.StoreInOpenXml | WhichTest.UpdateInOpenXml | WhichTest.ValidateInOpenXml, verbose);
+      whichTests &= WhichTest.StoreInOpenXml | WhichTest.UpdateInOpenXml | WhichTest.ValidateInOpenXml;
+      return base.Run(whichTests, verbose);
     }
 
     /// <summary>

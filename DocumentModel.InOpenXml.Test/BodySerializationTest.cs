@@ -16,7 +16,7 @@ public class BodySerializationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     var t1 = DateTime.Now; 
     if (!TestBodyItemsSerialization(false)) return false;

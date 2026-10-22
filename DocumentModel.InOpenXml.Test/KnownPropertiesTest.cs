@@ -13,7 +13,7 @@ public class KnownPropertiesTest : _AbstractTestClass
   /// Writes the progress and results to the standard output. Use this method to verify that <see cref="KnownProperties"/> serialization behaves as expected.
   /// </remarks>
   /// <returns>True if all serialization tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     if (!TestKnownPropertiesList()) return false;
     return true;

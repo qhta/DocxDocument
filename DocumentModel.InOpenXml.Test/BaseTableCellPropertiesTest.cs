@@ -10,12 +10,14 @@ namespace DocumentModel.InOpenXml.Test
     /// Paragraphs all BaseTableCellProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run(bool verbose)
+    public override bool Run(WhichTest whichTests, bool verbose)
     {
-
-      if (!TestXmlSerialization()) return false;
-      if (!TestJsonSerialization()) return false;
-      if (!TestEdgeCases()) return false;
+      if (whichTests.HasFlag(WhichTest.XmlSerialization))
+        if (!TestXmlSerialization()) return false;
+      if (whichTests.HasFlag(WhichTest.JsonSerialization))
+        if (!TestJsonSerialization()) return false;
+      if (whichTests.HasFlag(WhichTest.EdgeCases))
+        if (!TestEdgeCases()) return false;
       return true;
     }
 

@@ -9,9 +9,10 @@ namespace DocumentModel.InOpenXml.Test
     /// Paragraphs all BaseTableRowProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run(bool verbose)
+    public override bool Run(WhichTest whichTests, bool verbose)
     {
-      return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, false);
+      whichTests &= WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases;
+      return base.Run(whichTests, verbose);
     }
 
     /// <summary>

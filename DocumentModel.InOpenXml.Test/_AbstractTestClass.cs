@@ -65,12 +65,14 @@ public abstract class _AbstractTestClass
   /// <summary>
   /// Runs a test and returns its result.
   /// </summary>
+  /// <param name="whichTest">A bitwise combination of WhichTest values indicating which tests to run.</param>
+  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
   /// <returns>True if test passed, false otherwise</returns>
-  public virtual bool Execute(bool verbose = false)
+  public virtual bool Execute(WhichTest whichTest, bool verbose = false)
   {
     var testName = TestName;
     Console.WriteLine($"=== {TestName} test ===\n");
-    var result = Run(verbose);
+    var result = Run(whichTest, verbose);
     Console.WriteLine($"=== {TestName} test {(result ? "passed" : "failed")} ===\n");
     return result;
   }
@@ -78,8 +80,10 @@ public abstract class _AbstractTestClass
   /// <summary>
   /// Runs a test and returns its result.
   /// </summary>
+  /// <param name="whichTest">A bitwise combination of WhichTest values indicating which tests to run.</param>
+  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
   /// <returns>True if test passed, false otherwise</returns>
-  public abstract bool Run(bool verbose);
+  public abstract bool Run(WhichTest whichTest, bool verbose);
 
   /// <summary>
   /// Returns the XML representation of the given data object.

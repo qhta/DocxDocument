@@ -6,52 +6,53 @@ internal class Program
   {
     // Ensure Unicode characters display correctly
     Console.OutputEncoding = System.Text.Encoding.UTF8;
+    WhichTest whichTests = WhichTest.All;
     bool verbose = true;
     Console.WriteLine("╔═════════════════════════════════════════════╗");
     Console.WriteLine("║   DocumentModel InOpenXml Test Suite        ║");
     Console.WriteLine("╚═════════════════════════════════════════════╝");
-    Console.WriteLine();
-    //if (!Exec(new ElementCollectionTest(), verbose)) return;
-    //if (!Exec(new CorePropertiesTest(), verbose)) return;
-    //if (!Exec(new ContentPropertiesTest(), verbose)) return;
-    //if (!Exec(new StatisticPropertiesTest(), verbose)) return;
-    //if (!Exec(new BuiltInPropertiesTest(), verbose)) return;
-    //if (!Exec(new CustomPropertiesTest(), verbose)) return;
-    //if (!Exec(new DocumentPropertiesTest(), verbose)) return;
+    Console.WriteLine(); 
+    if (!Exec(new ElementCollectionTest(), whichTests, verbose)) return;
+    if (!Exec(new CorePropertiesTest(), whichTests, verbose)) return;
+    if (!Exec(new ContentPropertiesTest(), whichTests, verbose)) return;
+    if (!Exec(new StatisticPropertiesTest(), whichTests, verbose)) return;
+    if (!Exec(new BuiltInPropertiesTest(), whichTests, verbose)) return;
+    if (!Exec(new CustomPropertiesTest(), whichTests, verbose)) return;
+    if (!Exec(new DocumentPropertiesTest(), whichTests, verbose)) return;
 
-    //if (!Exec(new RsidsTest(), verbose)) return;
-    //if (!Exec(new DocumentVariablesTestClass(), verbose)) return;
-    if (!Exec(new DocumentSettingsTest(), verbose)) return;
+    if (!Exec(new RsidsTest(), whichTests, verbose)) return;
+    if (!Exec(new DocumentVariablesTestClass(), whichTests, verbose)) return;
+    if (!Exec(new DocumentSettingsTest(), whichTests, verbose)) return;
 
-    //if (!Exec(new FontTableTestClass(), verbose)) return;
-    //if (!Exec(new FontEmbeddingTestClass(), verbose)) return;
+    //if (!Exec(new FontTableTestClass(), whichTests, verbose)) return;
+    //if (!Exec(new FontEmbeddingTestClass(), whichTests, verbose)) return;
 
-    //if (!Exec(new ColorTypesTest(), verbose)) return;
-    //if (!Exec(new ColorTransformationsTest(), verbose)) return;
+    //if (!Exec(new ColorTypesTest(), whichTests, verbose)) return;
+    //if (!Exec(new ColorTransformationsTest(), whichTests, verbose)) return;
 
-    //if (!Exec(new ThemeTest(), verbose)) return;
+    //if (!Exec(new ThemeTest(), whichTests, verbose)) return;
 
 
-    //if (!Exec(new BaseRunPropertiesTest(), verbose)) return;
-    //if (!Exec(new BaseParagraphPropertiesTest(), verbose)) return;
-    ////if (!Exec(new BaseSectionPropertiesTest(), verbose)) return;
-    //if (!Exec(new BaseTableCellPropertiesTest(), verbose)) return;
-    //if (!Exec(new BaseTableRowPropertiesTest(), verbose)) return;
-    //if (!Exec(new BaseTablePropertiesTest(), verbose)) return;
+    //if (!Exec(new BaseRunPropertiesTest(), whichTests, verbose)) return;
+    //if (!Exec(new BaseParagraphPropertiesTest(), whichTests, verbose)) return;
+    ////if (!Exec(new BaseSectionPropertiesTest(), whichTests, verbose)) return;
+    //if (!Exec(new BaseTableCellPropertiesTest(), whichTests, verbose)) return;
+    //if (!Exec(new BaseTableRowPropertiesTest(), whichTests, verbose)) return;
+    //if (!Exec(new BaseTablePropertiesTest(), whichTests, verbose)) return;
 
-    //if (!Exec(new LatentStylesTest(), verbose)) return;
-    //if (!Exec(new StyleDefinitionsTest(), verbose)) return;
-    //if (!Exec(new StyleDocDefaultsRunPropertiesTest(), verbose)) return;
-    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), verbose)) return;
-    //if (!Exec(new AbstractNumberingsTest(), verbose)) return;
-    //if (!Exec(new NumberingInstancesTest(), verbose)) return;
-    //if (!Exec(new BodyItemsEnumerationTest(), verbose)) return;
-    //if (!Exec(new BodyParagraphsEnumerationTest(), verbose)) return;
-    //if (!Exec(new BodySectionsEnumerationTest(), verbose)) return;
-    //if (!Exec(new BodyParagraphsItemsEnumerationTest(), verbose)) return;
-    //if (!Exec(new BodyRunItemsEnumerationTest(), verbose)) return;
-    //if (!Exec(new BodyRunTextModificationTest(), verbose)) return;
-    //if (!Exec(new BodySerializationTest(), verbose)) return;
+    //if (!Exec(new LatentStylesTest(), whichTests, verbose)) return;
+    //if (!Exec(new StyleDefinitionsTest(), whichTests, verbose)) return;
+    //if (!Exec(new StyleDocDefaultsRunPropertiesTest(), whichTests, verbose)) return;
+    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), whichTests, verbose)) return;
+    //if (!Exec(new AbstractNumberingsTest(), whichTests, verbose)) return;
+    //if (!Exec(new NumberingInstancesTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodyItemsEnumerationTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodyParagraphsEnumerationTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodySectionsEnumerationTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodyParagraphsItemsEnumerationTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodyRunItemsEnumerationTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodyRunTextModificationTest(), whichTests, verbose)) return;
+    //if (!Exec(new BodySerializationTest(), whichTests, verbose)) return;
 
     Console.WriteLine("All tests passed.");
     Console.WriteLine();
@@ -87,11 +88,12 @@ internal class Program
   /// Runs the specified test method and reports the result to the console.
   /// </summary>
   /// <param name="test">Test to run</param>
+  /// <param name="whichTests"></param>
   /// <param name="verbose">Whether to run the test in verbose mode</param>
   /// <returns>True if the test passed; otherwise, false.</returns>
-  private static bool Exec(_AbstractTestClass test, bool verbose = false)
+  private static bool Exec(_AbstractTestClass test, WhichTest whichTests, bool verbose = false)
   {
-    if (!test.Execute(verbose))
+    if (!test.Execute(whichTests, verbose))
     {
       Console.WriteLine("\nSome tests failed.");
       return false;

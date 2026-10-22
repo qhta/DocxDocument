@@ -11,7 +11,7 @@ public class BodyParagraphsItemsEnumerationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     var t0 = DateTime.Now;
 

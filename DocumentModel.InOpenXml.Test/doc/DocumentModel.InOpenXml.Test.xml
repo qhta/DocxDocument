@@ -9,7 +9,7 @@
             Comprehensive test for DocumentModel.Numbering.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all tests and reports the results.
             </summary>
@@ -52,7 +52,7 @@
             Comprehensive test for BaseParagraphProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Run all BaseParagraphProperties tests.
             </summary>
@@ -104,7 +104,7 @@
             Comprehensive test for BaseRunProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all BaseRUnProperties tests.
             </summary>
@@ -128,7 +128,7 @@
             Comprehensive test for BaseTableCellProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableCellPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTableCellPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Paragraphs all BaseTableCellProperties tests.
             </summary>
@@ -199,7 +199,7 @@
             Comprehensive test for BaseTableProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Paragraphs all BaseTableProperties tests.
             </summary>
@@ -252,7 +252,7 @@
             Comprehensive test for BaseTableRowProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Paragraphs all BaseTableRowProperties tests.
             </summary>
@@ -328,7 +328,7 @@
             Tests enumerating the document body items;
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -357,7 +357,7 @@
             Tests enumerating the document body Paragraphs.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -380,7 +380,7 @@
             Tests enumerating the document body Paragraph items.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsItemsEnumerationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsItemsEnumerationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -397,7 +397,7 @@
             Tests enumerating the document body Run items.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunItemsEnumerationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunItemsEnumerationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -414,7 +414,7 @@
             Tests modifying the document body Run items.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -442,7 +442,7 @@
             Tests reading document sections from a sample file.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -465,7 +465,7 @@
             Tests reading document sections from a sample file.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -560,7 +560,7 @@
             Comprehensive tests for all DocumentModel types implementing IColor.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all IColor implementation tests.
             </summary>
@@ -602,7 +602,7 @@
             Comprehensive tests for all DocumentModel types implementing IColor.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all IColor implementation tests.
             </summary>
@@ -678,13 +678,6 @@
             <summary>
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties.ContentProperties"/>.
             </summary>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.Run(System.Boolean)">
-            <summary>
-            Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
-            </summary>
-            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
-            <returns>true if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
@@ -778,11 +771,10 @@
             Provides comprehensive serialization tests for <see cref="N:DocumentModel.DocumentProperties"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Now runs only selected tests for <see cref="N:DocumentModel.DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
             </summary>
-            <param name="verbose"></param>
             <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.CreateSampleData">
@@ -885,11 +877,10 @@
             Comprehensive test for DocumentModel.BaseInterfaces implementation.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ElementCollectionTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.ElementCollectionTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
             </summary>
-            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
             <returns>true if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.ElementCollectionTest.TestIModelCollectionIndexerGetByInt">
@@ -947,7 +938,7 @@
             Test of font embedding functionality in DocumentModel, including reading and serializing the font table from a Word document.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.FontEmbeddingTestClass.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.FontEmbeddingTestClass.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Executes the test including EmbedFont tests, 
             </summary>
@@ -997,7 +988,7 @@
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.KnownProperties"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.KnownPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.KnownPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all serialization tests for the <see cref="T:DocumentModel.KnownProperties"/> class and reports the results to the console.
             </summary>
@@ -1061,12 +1052,6 @@
             Comprehensive test for DocumentModel.Numbering.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.Run(System.Boolean)">
-            <summary>
-            Runs all Numbering serialization tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
-        </member>
         <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests updating the Numbering of a document and outputs the result to the console.
@@ -1118,11 +1103,12 @@
             <param name="json">The JSON string to deserialize.</param>
             <returns>The deserialized Numbering object, or null if deserialization fails.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.Program.Exec(DocumentModel.InOpenXml.Test._AbstractTestClass,System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.Program.Exec(DocumentModel.InOpenXml.Test._AbstractTestClass,DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs the specified test method and reports the result to the console.
             </summary>
             <param name="test">Test to run</param>
+            <param name="whichTests"></param>
             <param name="verbose">Whether to run the test in verbose mode</param>
             <returns>True if the test passed; otherwise, false.</returns>
         </member>
@@ -1159,7 +1145,7 @@
             Tests reading document Run from a sample file and serializing created DocumentModel elements.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.RunTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.RunTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all Run read tests.
             </summary>
@@ -1205,7 +1191,7 @@
             Comprehensive test for Styles BaseSectionProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Paragraphs all Styles BaseSectionProperties tests.
             </summary>
@@ -1314,7 +1300,7 @@
             Comprehensive test for Styles DocDefaults DefaultParagraphProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Paragraphs all Styles DocDefaults DefaultParagraphProperties tests.
             </summary>
@@ -1377,7 +1363,7 @@
             Comprehensive test for Styles DocDefaults DefaultRunProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all Styles DocDefaults DefaultRunProperties tests.
             </summary>
@@ -1431,7 +1417,7 @@
             Comprehensive tests for all DocumentModel types implementing IColor.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs all IColor implementation tests.
             </summary>
@@ -1498,13 +1484,6 @@
             <summary>
             Test file name for storing the document during tests.
             </summary>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.Run(System.Boolean)">
-            <summary>
-            Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
-            </summary>
-            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
-            <returns>true if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
@@ -1678,16 +1657,20 @@
             Total time spent on validating data in OpenXml document tests across all instances of this test class.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Execute(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Execute(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs a test and returns its result.
             </summary>
+            <param name="whichTest">A bitwise combination of WhichTest values indicating which tests to run.</param>
+            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
             <returns>True if test passed, false otherwise</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Run(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs a test and returns its result.
             </summary>
+            <param name="whichTest">A bitwise combination of WhichTest values indicating which tests to run.</param>
+            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
             <returns>True if test passed, false otherwise</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.GetDataXml(System.Object)">

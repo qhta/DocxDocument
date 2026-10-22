@@ -61,12 +61,26 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// Data is loaded from the wordprocessingDocument's CoreProperties part.
   /// </summary>
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
+  public sealed override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  {
+    var packageProperties = wordprocessingDocument.GetCoreProperties(true);
+    if (packageProperties != null)
+    {
+      SetBackstageObject(packageProperties);
+    }
+  }
+
+  /// <summary>
+  /// Attach this instance to the specified wordprocessingDocument.
+  /// Data is loaded from the wordprocessingDocument's CoreProperties part.
+  /// </summary>
+  /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public sealed override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     var packageProperties = wordprocessingDocument.GetCoreProperties(true);
     if (packageProperties != null)
     {
-      SetBackstageObject(packageProperties, "AttachAndLoad");
+      SetBackstageObject(packageProperties);
       LoadBackstageData("AttachAndLoad");
     }
   }

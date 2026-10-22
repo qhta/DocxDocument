@@ -11,10 +11,11 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractModelTestClass<Styles>
   /// Runs all Styles DocDefaults DefaultRunProperties tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
-    return base.Run(WhichTest.XmlSerialization | WhichTest.JsonSerialization 
-                                               | WhichTest.StoreInOpenXml | WhichTest.ValidateInOpenXml, verbose);
+    whichTests &= WhichTest.XmlSerialization | WhichTest.JsonSerialization | WhichTest.StoreInOpenXml |
+                  WhichTest.ValidateInOpenXml;
+    return base.Run(whichTests, verbose);
   }
 
   /// <summary>

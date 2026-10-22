@@ -5,14 +5,6 @@
 /// </summary>
 public class NumberingInstancesTest : _AbstractModelTestClass<Numbering>
 {
-  /// <summary>
-  /// Runs all Numbering serialization tests.
-  /// </summary>
-  /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
-  {
-    return base.Run(WhichTest.StoreInOpenXml | WhichTest.UpdateInOpenXml | WhichTest.ValidateInOpenXml, verbose);
-  }
   
   /// <summary>
   /// Tests updating the Numbering of a document and outputs the result to the console.

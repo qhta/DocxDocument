@@ -285,7 +285,7 @@ public abstract partial class ModelElement
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  private ModelType? GetValue<ModelType>(ref ModelType? field, object? openXmlValue)
+  protected ModelType? GetValue<ModelType>(ref ModelType? field, object? openXmlValue)
   {
     if (field != null)
       return field;

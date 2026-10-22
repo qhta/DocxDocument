@@ -11,9 +11,8 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
-    var t0 = DateTime.Now;
     if (!TestCountBodyItems(verbose)) return false;
 
     if (!TestCheckBodyEmpty(verbose)) return false;
@@ -21,8 +20,6 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
     if (!TestEnumerateBodyItems(false)) return false;
 
 
-    var t1 = DateTime.Now;
-    TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
 
     return true;
   }

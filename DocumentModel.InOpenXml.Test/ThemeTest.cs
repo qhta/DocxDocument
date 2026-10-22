@@ -14,7 +14,7 @@ public class ThemeTest : _AbstractTestClass
   /// Runs all IColor implementation tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     var t0 = DateTime.Now;
     if (!StoreThemeInDocument(verbose)) return false;

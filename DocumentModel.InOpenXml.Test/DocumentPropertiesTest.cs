@@ -10,9 +10,8 @@ public class DocumentPropertiesTest : _AbstractModelTestClass<DMDPR.DocumentProp
   /// <summary>
   /// Now runs only selected tests for <see cref="DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
   /// </summary>
-  /// <param name="verbose"></param>
   /// <returns></returns>
-  public override bool Run(bool verbose)
+  public override bool Run(WhichTest whichTests, bool verbose)
   {
     return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, verbose);
   }
