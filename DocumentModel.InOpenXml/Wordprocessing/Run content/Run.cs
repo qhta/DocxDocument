@@ -139,7 +139,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   /// excluding any elements that are not accepted by the AcceptSourceItem method.
   /// </summary>
   private IEnumerable<DX.OpenXmlElement> SourceElements =>
-    GetBackstageObject()!.Elements().Where(AcceptSourceItem);
+    GetBackstageObject(true)!.Elements().Where(AcceptSourceItem);
 
   /// <summary>
   /// Mapping of specific OpenXml element types to their corresponding character representations.
@@ -249,7 +249,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   /// <param name="value">The text content to set</param>
   public void SetText(string? value)
   {
-    if (GetBackstageObject() is null)
+    if (GetBackstageObject(true) is null)
       throw new InvalidOperationException("The run element can't set textas it has no updatable element.");
 
     value ??= string.Empty;
@@ -398,7 +398,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
     }
     else
     {
-      var updatableElement = GetBackstageObject()!;
+      var updatableElement = GetBackstageObject(true)!;
       foreach (var element in textElement)
       {
         // Assuming there's a method to append elements at the end of the parent

@@ -11,7 +11,7 @@ public abstract class ModelElementWithItems : ModelElement
   /// <summary>
   ///  Collection of Content items, which can include various mathematical elements.
   /// </summary>
-  public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageObject() as DX.OpenXmlCompositeElement);
+  public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageObject(true) as DX.OpenXmlCompositeElement);
   /// <summary>
   /// Backing field for the Items property, representing the collection of content items within the model element.
   /// </summary>

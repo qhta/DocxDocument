@@ -11,7 +11,7 @@ internal class Program
     Console.WriteLine("╔═════════════════════════════════════════════╗");
     Console.WriteLine("║   DocumentModel InOpenXml Test Suite        ║");
     Console.WriteLine("╚═════════════════════════════════════════════╝");
-    Console.WriteLine(); 
+    Console.WriteLine();
     if (!Exec(new ElementCollectionTest(), whichTests, verbose)) return;
     if (!Exec(new CorePropertiesTest(), whichTests, verbose)) return;
     if (!Exec(new ContentPropertiesTest(), whichTests, verbose)) return;
@@ -27,7 +27,7 @@ internal class Program
     if (!Exec(new FontTableTestClass(), whichTests, verbose)) return;
     if (!Exec(new FontEmbeddingTestClass(), whichTests, verbose)) return;
 
-    //if (!Exec(new ColorTypesTest(), whichTests, verbose)) return;
+    if (!Exec(new ColorTypesTest(), whichTests, verbose)) return;
     //if (!Exec(new ColorTransformationsTest(), whichTests, verbose)) return;
 
     //if (!Exec(new ThemeTest(), whichTests, verbose)) return;

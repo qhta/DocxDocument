@@ -227,7 +227,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   ///// <param name = "document">The Document from which to load data.</param>
   //public virtual void LoadData(DX.WordprocessingDocument document)
   //{
-  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageObject();
+  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageObject(true);
   //  if (updatedElement != null)
   //  {
   //    Id = updatedElement.Id;
@@ -243,7 +243,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   ///// <param name = "document">The Document to update with new relationship data. Cannot be null.</param>
   //public virtual void TryUpdateModelProperty(DX.WordprocessingDocument document)
   //{
-  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageObject();
+  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageObject(true);
   //  if (updatedElement != null)
   //  {
   //    updatedElement.Id = Id;

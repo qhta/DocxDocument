@@ -359,7 +359,7 @@ public static class XmlSerializationHelper
           var arg = iEnumerable.GetGenericArguments()[0];
           if (arg.Name.Contains("<>"))
             continue;
-          if (arg.Namespace!.StartsWith("System") || arg.FullName == "DocumentModel.Drawings.Theme" || arg.IsInterface)
+          if (arg.Namespace!.StartsWith("System") || arg.IsInterface)
           {
             //Debug.WriteLine($"Continue known arg type: {arg.FullName}");
             continue;

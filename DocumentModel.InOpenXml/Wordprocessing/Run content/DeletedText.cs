@@ -16,7 +16,7 @@ public class DeletedText : TextualElement<DXW.DeletedText>
   /// <returns>The text content of this element.</returns>
   public override string? GetText()
   {
-    return GetBackstageObject()?.Text;
+    return GetBackstageObject(true)?.Text;
   }
 
   /// <summary>
@@ -25,7 +25,7 @@ public class DeletedText : TextualElement<DXW.DeletedText>
   /// <param name="text">The text content to set.</param>
   public override void SetText(string? text)
   {
-    var updatableElement = GetBackstageObject();
+    var updatableElement = GetBackstageObject(true);
     if (updatableElement != null)
     {
       if (text != null && text.Length > 0)

@@ -53,7 +53,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   [OpenXmlUpdateData(nameof(UpdateForegroundColor))]
   public DMW.WordColor? ForegroundColor
   {
-    get => _ForegroundColor ??= LoadForegroundColor(GetBackstageObject()!);
+    get => _ForegroundColor ??= LoadForegroundColor(GetBackstageObject(true)!);
     set => SetProperty(ref _ForegroundColor, value);
   }
   private DMW.WordColor? _ForegroundColor;
@@ -66,7 +66,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   [OpenXmlUpdateData(nameof(UpdateBackgroundColor))]
   public DMW.WordColor? BackgroundColor
   {
-    get => _BackgroundColor ?? LoadBackgroundColor(GetBackstageObject()!);
+    get => _BackgroundColor ?? LoadBackgroundColor(GetBackstageObject(true)!);
     set => SetProperty(ref _BackgroundColor, value);
   }
   private DMW.WordColor? _BackgroundColor;

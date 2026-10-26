@@ -830,6 +830,6 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Compatibility settings collection for additional options.
   /// </summary>
-  public OtherSettings OtherSettings { get => _OtherSettings ??= new OtherSettings(this, GetBackstageObject()); }
+  public OtherSettings OtherSettings { get => _OtherSettings ??= new OtherSettings(this, GetBackstageObject(true)); }
   private OtherSettings? _OtherSettings;
 }

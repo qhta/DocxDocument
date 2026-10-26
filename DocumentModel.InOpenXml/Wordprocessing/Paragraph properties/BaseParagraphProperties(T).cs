@@ -267,7 +267,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateBefore))]
   public ParagraphSpacing? SpacingBefore
   {
-    get => _SpacingBefore ??= LoadBefore(GetBackstageObject());
+    get => _SpacingBefore ??= LoadBefore(GetBackstageObject(true));
     set => SetProperty(ref _SpacingBefore, value);
   }
   private ParagraphSpacing? _SpacingBefore;
@@ -280,7 +280,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateAfter))]
   public ParagraphSpacing? SpacingAfter
   {
-    get => _SpacingAfter ??= LoadAfter(GetBackstageObject());
+    get => _SpacingAfter ??= LoadAfter(GetBackstageObject(true));
     set => SetProperty(ref _SpacingAfter, value);
   }
   private ParagraphSpacing? _SpacingAfter;
@@ -293,7 +293,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateInterlines))]
   public Interline? SpacingInterline
   {
-    get => _SpacingInterline ??= LoadInterlines(GetBackstageObject());
+    get => _SpacingInterline ??= LoadInterlines(GetBackstageObject(true));
     set => SetProperty(ref _SpacingInterline, value);
   }
   private Interline? _SpacingInterline;
@@ -318,7 +318,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateLeftIndent))]
   public ParagraphIndent? LeftIndent
   {
-    get => _LeftIndent ??= LoadLeftIndent(GetBackstageObject());
+    get => _LeftIndent ??= LoadLeftIndent(GetBackstageObject(true));
     set => SetProperty(ref _LeftIndent, value);
   }
   private ParagraphIndent? _LeftIndent;
@@ -331,7 +331,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateRightIndent))]
   public ParagraphIndent? RightIndent
   {
-    get => _RightIndent ??= LoadRightIndent(GetBackstageObject());
+    get => _RightIndent ??= LoadRightIndent(GetBackstageObject(true));
     set => SetProperty(ref _RightIndent, value);
   }
   private ParagraphIndent? _RightIndent;
@@ -344,7 +344,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateStartIndent))]
   public ParagraphIndent? StartIndent
   {
-    get => _StartIndent ??= LoadStartIndent(GetBackstageObject());
+    get => _StartIndent ??= LoadStartIndent(GetBackstageObject(true));
     set => SetProperty(ref _StartIndent, value);
   }
   private ParagraphIndent? _StartIndent;
@@ -357,7 +357,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateEndIndent))]
   public ParagraphIndent? EndIndent
   {
-    get => _EndIndent ??= LoadEndIndent(GetBackstageObject());
+    get => _EndIndent ??= LoadEndIndent(GetBackstageObject(true));
     set => SetProperty(ref _EndIndent, value);
   }
   private ParagraphIndent? _EndIndent;
@@ -370,7 +370,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateHangingIndent))]
   public ParagraphIndent? HangingIndent
   {
-    get => _HangingIndent ??= LoadHangingIndent(GetBackstageObject());
+    get => _HangingIndent ??= LoadHangingIndent(GetBackstageObject(true));
     set => SetProperty(ref _HangingIndent, value);
   }
   private ParagraphIndent? _HangingIndent;
@@ -383,7 +383,7 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   [OpenXmlUpdateData(nameof(UpdateFirstLineIndent))]
   public ParagraphIndent? FirstLineIndent
   {
-    get => _FirstLineIndent ??= LoadFirstLineIndent(GetBackstageObject());
+    get => _FirstLineIndent ??= LoadFirstLineIndent(GetBackstageObject(true));
     set => SetProperty(ref _FirstLineIndent, value);
   }
   private ParagraphIndent? _FirstLineIndent;

@@ -86,7 +86,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   [OpenXmlElementCollection(typeof(DXW.ActiveWritingStyle), Order = 22)]
   public ActiveWritingStyles ActiveWritingStyles
   {
-    get => _ActiveWritingStyles ??= new ActiveWritingStyles(this, GetBackstageObject());
+    get => _ActiveWritingStyles ??= new ActiveWritingStyles(this, GetBackstageObject(true));
     set => SetProperty(ref _ActiveWritingStyles, value);
   }
   private ActiveWritingStyles? _ActiveWritingStyles;
@@ -1570,7 +1570,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
     if (_Compatibility == null)
     {
       var openXmlCompatibility = new DXW.Compatibility();
-      var updatableElement = GetBackstageObject();
+      var updatableElement = GetBackstageObject(true);
       if (updatableElement != null)
       {
         updatableElement.AppendChild(openXmlCompatibility);

@@ -39,7 +39,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   [OpenXmlElementCollection(typeof(DXW.HeaderFooterReferenceType), Order = 1)]
   public HeaderFooterReferences? HeaderFooterReferences
   {
-    get => GetElementCollection<HeaderFooterReferences, DXW.HeaderFooterReferenceType>(ref _HeaderFooterReferences, GetBackstageObject());
+    get => GetElementCollection<HeaderFooterReferences, DXW.HeaderFooterReferenceType>(ref _HeaderFooterReferences, GetBackstageObject(true));
     set => SetProperty(ref _HeaderFooterReferences, value);
   }
 
@@ -52,7 +52,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   //[OpenXmlElementCollection(typeof(DXW.FooterReference), Order = 1)]
   //public FooterReferences? FooterReferences
   //{
-  //  get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageObject()); 
+  //  get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageObject(true)); 
   //  set => SetProperty(ref _FooterReferences, value);
   //}
   //private FooterReferences? _FooterReferences;

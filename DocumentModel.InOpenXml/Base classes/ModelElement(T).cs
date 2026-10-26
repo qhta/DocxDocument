@@ -3,14 +3,16 @@ using DocumentModel.Generated;
 using Qhta.OpenXmlTools;
 
 namespace DocumentModel;
+
 /// <summary>
 ///   Represents a model element that wraps an OpenXml element of the specified type, providing synchronization and data binding between the document model and OpenXml representation.
 ///   Supports loading, updating, and detaching data from WordprocessingML or other OpenXml-based elements.
 /// </summary>
 /// <typeparam name = "OpenXmlElementType">Specifies the type of the underlying OpenXml element being wrapped and synchronized.</typeparam>
-public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
+public abstract partial class ModelElement<OpenXmlElementType>: ModelElement
   where OpenXmlElementType: class
-  //where OpenXmlElementTypes : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
+
+//where OpenXmlElementTypes : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
 {
 
   /// <summary>
@@ -29,7 +31,7 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   /// Initializes a new instance of the ModelElement class with the specified parent element. 
   /// </summary>
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if the element has no parent.</param>
-  protected ModelElement(ModelElement parent) : base(parent)
+  protected ModelElement(ModelElement parent): base(parent)
   {
     if (!typeof(OpenXmlElementType).IsAbstract)
     {
@@ -43,9 +45,9 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   /// </summary>
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if this is a root element.</param>
   /// <param name="openXmlElement">The OpenXmlElement that provides the underlying Open XML data for this model element. Must not be null.</param>
-  protected ModelElement(ModelElement parent, OpenXmlElementType? openXmlElement) : base(parent)
+  protected ModelElement(ModelElement parent, OpenXmlElementType? openXmlElement): base(parent)
   {
-    if (openXmlElement!=null)
+    if (openXmlElement != null)
       SetBackstageObject((OpenXmlElementType?)openXmlElement);
   }
 
@@ -72,13 +74,26 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   }
 
   /// <summary>
+  /// Backstage object type is explicitly defined as a type parameter
+  /// </summary>
+  public override Type BackstageObjectType {
+    get
+    {
+      if (!typeof(OpenXmlElementType).IsAbstract)
+        return typeof(OpenXmlElementType);
+      else
+        return base.BackstageObjectType;
+    }
+  }
+
+/// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.
   /// </summary>
-  public override OpenXmlElementType? GetBackstageObject([CallerMemberName] string context = "")
+  public override OpenXmlElementType? GetBackstageObject(bool createIfNotExists,[CallerMemberName] string context = "")
   {
-    var openXmlElement = base.GetBackstageObject(context) as OpenXmlElementType;
+    var openXmlElement = base.GetBackstageObject(createIfNotExists, context) as OpenXmlElementType;
     if (openXmlElement == null)
     {
       var modelItemType = this.GetType();
@@ -99,7 +114,7 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {
-    var updatableObject = GetBackstageObject();
+    var updatableObject = GetBackstageObject(true);
     if (updatableObject != null)
     {
       LoadData(updatableObject, context);
@@ -127,20 +142,6 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
   }
 
   /// <summary>
-  /// Updates the attached OpenXmlElement with current data. 
-  /// </summary>
-  public override bool UpdateBackstageObject(object? context)
-  {
-    var updatableObject = GetBackstageObject();
-    if (updatableObject != null)
-    {
-      UpdateData(updatableObject, context);
-      return true;
-    }
-    return false;
-  }
-
-  /// <summary>
   /// Gets the next ModelElement in the collection or sequence, based on the current element's position within its parent collection or OpenXml structure. Returns null if there is no next element.
   /// </summary>
   public override ModelElement? GetNext()
@@ -151,7 +152,7 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
       if (index >= 0 && index < list.Count - 1)
         return list[index + 1] as ModelElement;
     }
-    if (GetBackstageObject() is DX.OpenXmlCompositeElement sourceCompositeElement)
+    if (GetBackstageObject(false) is DX.OpenXmlCompositeElement sourceCompositeElement)
     {
       var nextElement = sourceCompositeElement.NextElement();
       if (nextElement != null)
@@ -163,7 +164,7 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement
 
     if (Parent is ModelElement parentElement && parentElement.HasDirectAccess)
     {
-      var backstageObject = parentElement.GetBackstageObject();
+      var backstageObject = parentElement.GetBackstageObject(true);
       if (backstageObject is DX.OpenXmlCompositeElement compositeElement)
       {
         var nextElement = compositeElement.NextElement();

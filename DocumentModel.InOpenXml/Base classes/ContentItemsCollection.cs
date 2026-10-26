@@ -27,9 +27,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <summary>
   /// Gets the OpenXml composite element associated with the parent model element, which serves as the data source for this collection.
   /// </summary>
-  /// <param name="context"></param>
   /// <returns></returns>
-  public override DX.OpenXmlCompositeElement? GetBackstageObject([CallerMemberName] string context = "")
+  public override DX.OpenXmlCompositeElement? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
     var openXmlElement = BackstageObject as DX.OpenXmlCompositeElement;
     return openXmlElement;
@@ -211,14 +210,14 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <param name = "modelItem">The modelItem to add.</param>
   public virtual void AddModelElement(ModelElement modelItem)
   {
-    var backstageElement = GetBackstageObject();
+    var backstageElement = GetBackstageObject(true);
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
       throw new InvalidOperationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
 
-    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject() as DX.OpenXmlElement;
+    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject(true) as DX.OpenXmlElement;
     if (openXmlElement is null)
     {
-      openXmlElement = modelItem.GetBackstageObject() as DX.OpenXmlElement;
+      openXmlElement = modelItem.GetBackstageObject(true) as DX.OpenXmlElement;
       if (openXmlElement is null)
         throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
       //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");

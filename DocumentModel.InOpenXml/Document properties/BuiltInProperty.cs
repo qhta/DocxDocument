@@ -12,8 +12,19 @@ public partial class BuiltInProperty : DocumentProperty
   /// <summary>
   /// Default constructor needed for serialization.
   /// </summary>
-  public BuiltInProperty()
+  public BuiltInProperty() { }
+
+  /// <summary>
+  /// No backstage object type can be provided.
+  /// </summary>
+  public override Type? BackstageObjectType => null;
+
+  /// <summary>
+  /// Can't create BackstageObject here
+  /// </summary>
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
+    return base.GetBackstageObject(false);
   }
 
   /// <summary>

@@ -5,30 +5,25 @@
 /// </summary>
 public abstract class Border: ModelElement
 {
-  /// <summary>
-  ///  Gets the specific OpenXml element type associated with this border instance, enabling type-safe operations and interactions with the underlying OpenXml structure.
-  /// </summary>
-  protected abstract Type OpenXmlElementType { get; }
-
-  /// <summary>
-  /// Gets or sets the underlying Open XML element that can be updated by this model element.
-  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
-  /// If null, a new OpenXmlType element is created.
-  /// </summary>
-  public override DXW.BorderType? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    var openXmlElement = base.GetBackstageObject(context) as DXW.BorderType;
-    if (openXmlElement == null)
-    {
-      var modelItemType = this.GetType();
-      var openXmlItemType = OpenXmlElementType;
-      if (openXmlItemType.IsAbstract)
-        return null;
-      openXmlElement = Activator.CreateInstance(openXmlItemType) as DXW.BorderType;
-      base.SetBackstageObject(openXmlElement);
-    }
-    return openXmlElement;
-  }
+  ///// <summary>
+  ///// Gets or sets the underlying Open XML element that can be updated by this model element.
+  ///// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  ///// If null, a new OpenXmlType element is created.
+  ///// </summary>
+  //public override DXW.BorderType? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  //{
+  //  var openXmlElement = base.GetBackstageObject(context) as DXW.BorderType;
+  //  if (openXmlElement == null)
+  //  {
+  //    var modelItemType = this.GetType();
+  //    var openXmlItemType = OpenXmlElementType;
+  //    if (openXmlItemType.IsAbstract)
+  //      return null;
+  //    openXmlElement = Activator.CreateInstance(openXmlItemType) as DXW.BorderType;
+  //    base.SetBackstageObject(openXmlElement);
+  //  }
+  //  return openXmlElement;
+  //}
 }
 
 /// <summary>
@@ -41,27 +36,27 @@ public partial class Border<T>: Border where T: DXW.BorderType
   /// <summary>
   ///  Specifies the OpenXmlElementTypes for the GradientFill class.
   /// </summary>
-  protected override Type OpenXmlElementType => typeof(T);
+  public override Type BackstageObjectType => typeof(T);
 
-  /// <summary>
-  /// Gets or sets the underlying Open XML element that can be updated by this model element.
-  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
-  /// If null, a new OpenXmlType element is created.
-  /// </summary>
-  public override T? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    var openXmlElement = base.GetBackstageObject(context) as T;
-    if (openXmlElement == null)
-    {
-      var modelItemType = this.GetType();
-      var openXmlItemType = OpenXmlElementType;
-      if (openXmlItemType.IsAbstract)
-        return null;
-      openXmlElement = Activator.CreateInstance(openXmlItemType) as T;
-      base.SetBackstageObject(openXmlElement);
-    }
-    return openXmlElement;
-  }
+  ///// <summary>
+  ///// Gets or sets the underlying Open XML element that can be updated by this model element.
+  ///// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  ///// If null, a new OpenXmlType element is created.
+  ///// </summary>
+  //public override T? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  //{
+  //  var openXmlElement = base.GetBackstageObject(context) as T;
+  //  if (openXmlElement == null)
+  //  {
+  //    var modelItemType = this.GetType();
+  //    var openXmlItemType = OpenXmlElementType;
+  //    if (openXmlItemType.IsAbstract)
+  //      return null;
+  //    openXmlElement = Activator.CreateInstance(openXmlItemType) as T;
+  //    base.SetBackstageObject(openXmlElement);
+  //  }
+  //  return openXmlElement;
+  //}
 
 
   /// <summary>

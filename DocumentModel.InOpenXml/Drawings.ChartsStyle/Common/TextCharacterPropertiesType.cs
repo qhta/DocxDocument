@@ -381,7 +381,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? LatinFont
   {
     get => GetProperty(ref _LatinFont);
-    set => SetProperty(ref _LatinFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.LatinFont)); SetProperty(ref _LatinFont, value); }
   }
   private TextFontType? _LatinFont;
 
@@ -393,7 +393,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? EastAsianFont
   {
     get => GetProperty(ref _EastAsianFont);
-    set => SetProperty(ref _EastAsianFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.EastAsianFont)); SetProperty(ref _EastAsianFont, value); }
   }
   private TextFontType? _EastAsianFont;
 
@@ -405,7 +405,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? ComplexScriptFont
   {
     get => GetProperty(ref _ComplexScriptFont);
-    set => SetProperty(ref _ComplexScriptFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.ComplexScriptFont)); SetProperty(ref _ComplexScriptFont, value); }
   }
   private TextFontType? _ComplexScriptFont;
 
@@ -417,7 +417,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? SymbolFont
   {
     get => GetProperty(ref _SymbolFont);
-    set => SetProperty(ref _SymbolFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.SymbolFont)); SetProperty(ref _SymbolFont, value); }
   }
   private TextFontType? _SymbolFont;
 

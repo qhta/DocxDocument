@@ -35,8 +35,8 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   [NotMapped]
   public virtual IEnumerable<DX.OpenXmlElement>? SourceCollection
   {
-    get => GetBackstageObject() is DX.OpenXmlCompositeElement openXmlElement ? openXmlElement.Elements() :
-      GetBackstageObject() as IEnumerable<DX.OpenXmlElement>;
+    get => GetBackstageObject(false) is DX.OpenXmlCompositeElement openXmlElement ? openXmlElement.Elements() :
+      GetBackstageObject(false) as IEnumerable<DX.OpenXmlElement>;
     set => SetBackstageObject(value);
   }
   /// <summary>
@@ -81,11 +81,11 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
     CollectionChanged += (sender, e) =>
     {
       //Debug.WriteLine($"CollectionChanged event triggered. Action: {e.Action}, IsLoading: {IsLoading}, OpenXmlCollection: {SourceOpenXmlCompositeElement}");
-      if (IsLoading || GetBackstageObject() == null)
+      if (IsLoading || GetBackstageObject(false) == null)
         return;
       if (e.Action == NotifyCollectionChangedAction.Add || e.Action == NotifyCollectionChangedAction.Remove || e.Action == NotifyCollectionChangedAction.Replace || e.Action == NotifyCollectionChangedAction.Reset)
       {
-        var backstageObject = GetBackstageObject();
+        var backstageObject = GetBackstageObject(false);
         if (backstageObject != null)
           UpdateData(backstageObject, "Init");
       }
@@ -139,7 +139,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {
-    var backstageObject = GetBackstageObject();
+    var backstageObject = GetBackstageObject(true);
     if (backstageObject != null)
     {
       LoadData(backstageObject, context);
@@ -153,7 +153,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   public override bool UpdateBackstageObject(object? context)
   {
-    var backstageObject = GetBackstageObject();
+    var backstageObject = GetBackstageObject(true);
     if (backstageObject != null)
     {
       UpdateData(backstageObject, context);
@@ -166,11 +166,11 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Returns the wrapped OpenXml collection element instance, or null if not set.
   /// </summary>
   /// <returns>The OpenXml collection element instance, or null if not set.</returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "")
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
-    var backstageObject = base.GetBackstageObject(context);
+    var backstageObject = base.GetBackstageObject(createIfNotExists, context);
     if (backstageObject == null)
-      backstageObject = (Parent as IUpdatableElement)?.GetBackstageObject(context) as OpenXmlCollectionType;
+      backstageObject = (Parent as IUpdatableElement)?.GetBackstageObject(createIfNotExists, context) as OpenXmlCollectionType;
     return backstageObject;
   }
 

@@ -1475,6 +1475,11 @@
             Test for validating the model collection data in an OpenXml document.
             </summary>
         </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.OtherTests">
+            <summary>
+            Other tests.
+            </summary>
+        </member>
         <member name="F:DocumentModel.InOpenXml.Test.WhichTest.All">
             <summary>
             Test for all aspects of the model collection, including serialization, edge cases, and OpenXml document interactions.

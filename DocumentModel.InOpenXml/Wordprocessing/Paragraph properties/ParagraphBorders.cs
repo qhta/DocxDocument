@@ -83,13 +83,5 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   }
   private Border<DXW.BarBorder>? _BarBorder;
 
-  /// <summary>
-  /// Gets or sets the underlying Open XML element that can be updated by this model element.
-  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
-  /// If null, a new OpenXmlType element is created.
-  /// </summary>
-  public override DXW.ParagraphBorders? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    return base.GetBackstageObject(context) as DXW.ParagraphBorders;
-  }
+
 }

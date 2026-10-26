@@ -36,16 +36,16 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// <summary>
   /// Represents the underlying Open XML element associated with this instance, or null if no element is present.
   /// </summary>
-  private DXEP.Properties? OpenXmlProperties => (DXEP.Properties?)base.GetBackstageObject();
+  private DXEP.Properties? OpenXmlProperties => (DXEP.Properties?)base.GetBackstageObject(true);
 
   /// <summary>
   /// Retrieves the Open XML element that represents the updatable content properties for the current instance.
   /// </summary>
   /// <returns>An object representing the updatable Open XML content properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "")
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
-    var backstageObject = base.GetBackstageObject(context);
+    var backstageObject = base.GetBackstageObject(createIfNotExists, context);
     if (backstageObject == null)
     {
       if (WordprocessingDocument != null)
@@ -85,7 +85,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
       modelProperty.SetValue(this, value);
     }
 
-    var backstageObject = GetBackstageObject();
+    var backstageObject = GetBackstageObject(true);
     if (backstageObject != null)
       UpdateData(backstageObject, "Copy");
   }

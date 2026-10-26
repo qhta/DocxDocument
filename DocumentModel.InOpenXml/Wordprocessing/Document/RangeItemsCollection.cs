@@ -20,7 +20,7 @@ public class RangeItemsCollections : ContentItemsCollection
   /// <param name="sourceElement">The model element that serves as the data source for the collection. Can be null.</param>
   public RangeItemsCollections
     (DMW.Range parent, ModelElement? sourceElement) : base(parent,
-    sourceElement?.GetBackstageObject("GetRange") as DX.OpenXmlCompositeElement)
+    sourceElement?.GetBackstageObject(true,"GetRange") as DX.OpenXmlCompositeElement)
   {
   }
 
@@ -43,11 +43,11 @@ public class RangeItemsCollections : ContentItemsCollection
   /// </summary>
   protected override IEnumerable<DX.OpenXmlElement> GetSourceElements()
   {
-    var startObject = Range.Start.GetBackstageObject("GetRange");
+    var startObject = Range.Start.GetBackstageObject(true,"GetRange");
     var startElement = startObject as DX.OpenXmlElement;
     if (startElement is null)
       throw new InvalidOperationException("Can't get source elements because the start element is null.");
-    var endElement = Range.End.GetBackstageObject("GetRange")! as DX.OpenXmlElement;
+    var endElement = Range.End.GetBackstageObject(true,"GetRange")! as DX.OpenXmlElement;
     var element = startElement;
     //int elementIndex = 0;
     do

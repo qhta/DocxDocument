@@ -14,6 +14,7 @@
 [ChildOf(typeof(ExtraColorScheme))]
 [ChildOf(typeof(ThemeElements))]
 [ChildOf(typeof(ThemeOverride))]
+[DirectAccess(false)]
 public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExtendableElement
 {
   /// <summary>
@@ -44,8 +45,9 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Dark1Color
   {
     get => GetProperty(ref _Dark1Color);
-    set => SetProperty(ref _Dark1Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Dark1Color)); SetProperty(ref _Dark1Color, value); }
   }
+
   private SchemeColorDef? _Dark1Color;
 
   /// <summary>
@@ -61,7 +63,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Light1Color
   {
     get => GetProperty(ref _Light1Color);
-    set => SetProperty(ref _Light1Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Light1Color)); SetProperty(ref _Light1Color, value); }
   }
   private SchemeColorDef? _Light1Color;
 
@@ -78,7 +80,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Dark2Color
   {
     get => GetProperty(ref _Dark2Color);
-    set => SetProperty(ref _Dark2Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Dark2Color)); SetProperty(ref _Dark2Color, value); }
   }
   private SchemeColorDef? _Dark2Color;
 
@@ -95,7 +97,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Light2Color
   {
     get => GetProperty(ref _Light2Color);
-    set => SetProperty(ref _Light2Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Light2Color)); SetProperty(ref _Light2Color, value); }
   }
   private SchemeColorDef? _Light2Color;
 
@@ -112,7 +114,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent1Color
   {
     get => GetProperty(ref _Accent1Color);
-    set => SetProperty(ref _Accent1Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Accent1Color)); SetProperty(ref _Accent1Color, value); }
   }
   private SchemeColorDef? _Accent1Color;
 
@@ -129,7 +131,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent2Color
   {
     get => GetProperty(ref _Accent2Color);
-    set => SetProperty(ref _Accent2Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Accent2Color)); SetProperty(ref _Accent2Color, value); }
   }
   private SchemeColorDef? _Accent2Color;
 
@@ -146,7 +148,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent3Color
   {
     get => GetProperty(ref _Accent3Color);
-    set => SetProperty(ref _Accent3Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Accent3Color)); SetProperty(ref _Accent3Color, value); }
   }
   private SchemeColorDef? _Accent3Color;
 
@@ -163,7 +165,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent4Color
   {
     get => GetProperty(ref _Accent4Color);
-    set => SetProperty(ref _Accent4Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Accent4Color)); SetProperty(ref _Accent4Color, value); }
   }
   private SchemeColorDef? _Accent4Color;
 
@@ -180,7 +182,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent5Color
   {
     get => GetProperty(ref _Accent5Color);
-    set => SetProperty(ref _Accent5Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Accent5Color)); SetProperty(ref _Accent5Color, value); }
   }
   private SchemeColorDef? _Accent5Color;
 
@@ -197,7 +199,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent6Color
   {
     get => GetProperty(ref _Accent6Color);
-    set => SetProperty(ref _Accent6Color, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Accent6Color)); SetProperty(ref _Accent6Color, value); }
   }
   private SchemeColorDef? _Accent6Color;
 
@@ -214,7 +216,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Hyperlink
   {
     get => GetProperty(ref _Hyperlink);
-    set => SetProperty(ref _Hyperlink, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.Hyperlink)); SetProperty(ref _Hyperlink, value); }
   }
   private SchemeColorDef? _Hyperlink;
 
@@ -231,7 +233,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? FollowedHyperlink
   {
     get => GetProperty(ref _followedHyperlink);
-    set => SetProperty(ref _followedHyperlink, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.FollowedHyperlinkColor)); SetProperty(ref _followedHyperlink, value); }
   }
   private SchemeColorDef? _followedHyperlink;
 

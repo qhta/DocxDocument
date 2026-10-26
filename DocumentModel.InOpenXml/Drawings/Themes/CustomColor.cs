@@ -45,8 +45,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   public static implicit operator CustomColor(DMD.RgbColorModelPercentage color)
   {
     var schemeColorDef = new CustomColor();
-    schemeColorDef.Color = new ColorType();
-    schemeColorDef.Color.InternalColor = color;
+    schemeColorDef.Color = new ColorType(color);
     return schemeColorDef;
   }
 
@@ -57,8 +56,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   public static implicit operator CustomColor(DMD.RgbColorModelHex color)
   {
     var schemeColorDef = new CustomColor();
-    schemeColorDef.Color = new ColorType();
-    schemeColorDef.Color.InternalColor = color;
+    schemeColorDef.Color = new ColorType(color);
     return schemeColorDef;
   }
 
@@ -69,8 +67,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   public static implicit operator CustomColor(DMD.HslColor color)
   {
     var schemeColorDef = new CustomColor();
-    schemeColorDef.Color = new ColorType();
-    schemeColorDef.Color.InternalColor = color;
+    schemeColorDef.Color = new ColorType(color);
     return schemeColorDef;
   }
 
@@ -81,8 +78,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   public static implicit operator CustomColor(DMD.SystemColor color)
   {
     var schemeColorDef = new CustomColor();
-    schemeColorDef.Color = new ColorType();
-    schemeColorDef.Color.InternalColor = color;
+    schemeColorDef.Color = new ColorType(color);
     return schemeColorDef;
   }
 
@@ -93,8 +89,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   public static implicit operator CustomColor(DMD.PresetColor color)
   {
     var schemeColorDef = new CustomColor();
-    schemeColorDef.Color = new ColorType();
-    schemeColorDef.Color.InternalColor = color;
+    schemeColorDef.Color = new ColorType(color);
     return schemeColorDef;
   }
 

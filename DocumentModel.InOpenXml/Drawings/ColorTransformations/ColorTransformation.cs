@@ -36,30 +36,25 @@
 
 public abstract class ColorTransformation : ModelElement, IChildItem, IColorTransformation
 {
-  /// <summary>
-  ///  Gets the specific OpenXml element type associated with this fill formatting instance, enabling type-safe operations and interactions with the underlying OpenXml structure.
-  /// </summary>
-  protected abstract Type OpenXmlElementType { get; }
-
-  /// <summary>
-  /// Gets or sets the underlying Open XML element that can be updated by this model element.
-  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
-  /// If null, a new OpenXmlType element is created.
-  /// </summary>
-  public override DX.OpenXmlElement? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    var openXmlElement = base.GetBackstageObject(context) as DX.OpenXmlElement;
-    if (openXmlElement == null)
-    {
-      var modelItemType = this.GetType();
-      var openXmlItemType = OpenXmlElementType;
-      if (openXmlItemType.IsAbstract)
-        return null;
-      openXmlElement = Activator.CreateInstance(openXmlItemType) as DX.OpenXmlElement;
-      base.SetBackstageObject(openXmlElement);
-    }
-    return openXmlElement;
-  }
+  ///// <summary>
+  ///// Gets or sets the underlying Open XML element that can be updated by this model element.
+  ///// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  ///// If null, a new OpenXmlType element is created.
+  ///// </summary>
+  //public override DX.OpenXmlElement? GetBackstageObject([CallerMemberName] string context = "")
+  //{
+  //  var openXmlElement = base.GetBackstageObject(context) as DX.OpenXmlElement;
+  //  if (openXmlElement == null)
+  //  {
+  //    var modelItemType = this.GetType();
+  //    var openXmlItemType = OpenXmlElementType;
+  //    if (openXmlItemType.IsAbstract)
+  //      return null;
+  //    openXmlElement = Activator.CreateInstance(openXmlItemType) as DX.OpenXmlElement;
+  //    base.SetBackstageObject(openXmlElement);
+  //  }
+  //  return openXmlElement;
+  //}
 
   /// <summary>
   /// Abstract method to transform a given color based on the specific color transformation logic implemented in derived classes.
@@ -79,25 +74,14 @@ public abstract class ColorTransformation<T> : ColorTransformation where T : DX.
   /// <summary>
   /// Gets the specific OpenXml element type associated with this color transformation instance, enabling type-safe operations and interactions with the underlying OpenXml structure.
   /// </summary>
-  protected override Type OpenXmlElementType => typeof(T);
+  public override Type BackstageObjectType => typeof(T);
 
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// </summary>
-  /// <param name="context">The context in which the backstage object is being retrieved.</param>
   /// <returns>The underlying Open XML element of type T, or null if it cannot be created.</returns>
-  public override T? GetBackstageObject([CallerMemberName] string context = "")
+  public override T? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
-    var openXmlElement = base.GetBackstageObject(context) as T;
-    if (openXmlElement == null)
-    {
-      var modelItemType = this.GetType();
-      var openXmlItemType = OpenXmlElementType;
-      if (openXmlItemType.IsAbstract)
-        return null;
-      openXmlElement = Activator.CreateInstance(openXmlItemType) as T;
-      base.SetBackstageObject(openXmlElement);
-    }
-    return openXmlElement;
+    return base.GetBackstageObject(createIfNotExists, context) as T;
   }
 }

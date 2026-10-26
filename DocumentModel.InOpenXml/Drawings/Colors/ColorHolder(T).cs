@@ -4,16 +4,33 @@ namespace DocumentModel.Drawings;
 /// </summary>
 [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
 [OpenXmlUpdateData(nameof(UpdateColorInOpenXml))]
-public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.OpenXmlElement
+[DirectAccess(false)]
+[ContentProperty(nameof(InternalColor))]
+public partial class ColorHolder<T> : ModelElement
 {
+  /// <summary>
+  /// OpenXmlElementType can be changed in derived classes;
+  /// </summary>
+  public override Type BackstageObjectType
+	{
+    get
+    {
+      if (!typeof(T).IsAbstract)
+        return typeof(T);
+      else
+        return base.BackstageObjectType;
+    }
+  }
 
   /// <summary>
   /// Color that is held by this instance. 
   /// </summary>
-  protected IColor? InternalColor
+  [DataMember]
+  [JsonIgnore]
+  public Color? InternalColor
   {
     get => Color?.InternalColor;
-    set => Color = new ColorType { InternalColor = value };
+    set => Color = (value!=null) ? new ColorType(value) : null;
   }
 
   /// <summary>
@@ -136,7 +153,7 @@ public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.Open
 
     if (color is IUpdatableElement updatableColor)
     {
-      var updatableElement = updatableColor.GetBackstageObject() as DX.OpenXmlElement;
+      var updatableElement = updatableColor.GetBackstageObject(false) as DX.OpenXmlElement;
       if (updatableElement == null)
       {
         if (color is RgbColorModelPercentage)
@@ -153,6 +170,7 @@ public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.Open
           updatableElement = new DXD.SchemeColor();
         else
           throw new InvalidOperationException($"Unsupported color model: {color.GetType()}");
+        updatableColor.SetBackstageObject(updatableElement);
         openXmlElement.Append(updatableElement!);
         OpenXmlModelConverter.TryUpdateModelProperties(color, updatableElement, updatableElement.GetType(), color.GetType());
       }

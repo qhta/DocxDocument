@@ -364,8 +364,9 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   public StrokeChildType? LeftStroke
   {
     get => GetProperty(ref _LeftStroke);
-    set => SetProperty(ref _LeftStroke, value);
+    set { value?.SetBackstageObjectType(typeof(DXVO.LeftStroke)); SetProperty(ref _LeftStroke, value); }
   }
+
   private StrokeChildType? _LeftStroke;
 
   /// <summary>
@@ -376,7 +377,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   public StrokeChildType? TopStroke
   {
     get => GetProperty(ref _TopStroke);
-    set => SetProperty(ref _TopStroke, value);
+    set { value?.SetBackstageObjectType(typeof(DXVO.TopStroke)); SetProperty(ref _TopStroke, value); }
   }
   private StrokeChildType? _TopStroke;
 
@@ -388,7 +389,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   public StrokeChildType? RightStroke
   {
     get => GetProperty(ref _RightStroke);
-    set => SetProperty(ref _RightStroke, value);
+    set { value?.SetBackstageObjectType(typeof(DXVO.RightStroke)); SetProperty(ref _RightStroke, value); }
   }
   private StrokeChildType? _RightStroke;
 
@@ -400,7 +401,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   public StrokeChildType? BottomStroke
   {
     get => GetProperty(ref _BottomStroke);
-    set => SetProperty(ref _BottomStroke, value);
+    set { value?.SetBackstageObjectType(typeof(DXVO.BottomStroke)); SetProperty(ref _BottomStroke, value); }
   }
   private StrokeChildType? _BottomStroke;
 
@@ -412,7 +413,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   public StrokeChildType? ColumnStroke
   {
     get => GetProperty(ref _ColumnStroke);
-    set => SetProperty(ref _ColumnStroke, value);
+    set { value?.SetBackstageObjectType(typeof(DXVO.ColumnStroke)); SetProperty(ref _ColumnStroke, value); }
   }
   private StrokeChildType? _ColumnStroke;
 }

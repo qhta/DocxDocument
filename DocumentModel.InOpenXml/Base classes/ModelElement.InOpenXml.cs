@@ -194,7 +194,7 @@ public abstract partial class ModelElement
       return field;
     object? result = null;
 
-    var openXmlElement = GetBackstageObject() as DX.OpenXmlElement;
+    var openXmlElement = GetBackstageObject(false) as DX.OpenXmlElement;
     if (openXmlElement == null)
       return (ModelType?)result;
 
@@ -359,7 +359,11 @@ public abstract partial class ModelElement
             wordprocessingDocumentAware.AttachAndUpdate(wordprocessingDocument);
           }
         }
-        var backstageObject = GetBackstageObject("SetProperty");
+        if (this is DMD.ColorType)
+          Debug.Assert(true);
+        if (this is DMD.SchemeColorDef)
+          Debug.Assert(true);
+        var backstageObject = GetBackstageObject(false,"SetProperty");
         if (backstageObject != null)
         {
           var propertyInfo = this.GetType().GetProperty(propertyName);
@@ -398,7 +402,7 @@ public abstract partial class ModelElement
       fieldValue = newValue;
       if (IsNotificationEnabled)
         NotifyPropertyChanged(propertyName, oldValue, newValue);
-      var backstageObject = GetBackstageObject("SetProperty");
+      var backstageObject = GetBackstageObject(false,"SetProperty");
       if (backstageObject != null)
       {
         var propertyInfo = this.GetType().GetProperty(propertyName);
@@ -422,7 +426,7 @@ public abstract partial class ModelElement
   /// <exception cref="NotImplementedException"></exception>
   public virtual bool LoadBackstageData(object? context)
   {
-    var updatedObject = ((IUpdatableElement)this).GetBackstageObject();
+    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(true);
     if (updatedObject != null)
     {
       return LoadData(updatedObject, context);
@@ -464,6 +468,7 @@ public abstract partial class ModelElement
     if (IsLoaded)
       return false;
     SetIsLoading(true);
+    SetIsLoaded(false);
     SetBackstageObject(openXmlObject);
     OpenXmlModelConverter.LoadData(this, openXmlObject);
     SetIsLoading(false);
@@ -472,12 +477,33 @@ public abstract partial class ModelElement
   }
 
   /// <summary>
+  /// Specifies whether the element is updated now
+  /// </summary>
+  public bool IsUpdating { get; private set; }
+
+  /// <summary>
+  /// Sets IsUpdating value;
+  /// </summary>
+  public void SetIsUpdating(bool value) => IsUpdating = value;
+
+
+  /// <summary>
+  /// Specifies whether the element has been updated now
+  /// </summary>
+  public bool IsUpdated { get; private set; }
+
+  /// <summary>
+  /// Sets IsUpdated value;
+  /// </summary>
+  public void SetIsUpdated(bool value) => IsUpdated = value;
+
+  /// <summary>
   /// Updates the current model element's data in an external source. This method is intended to be overridden in derived classes to implement specific data updating logic. The base implementation throws a NotImplementedException, indicating that derived classes must provide their own implementation.
   /// </summary>
   /// <returns>True if the data was successfully updated; otherwise, false.</returns>
-  public virtual bool UpdateBackstageObject(object? context)
+  public virtual bool UpdateBackstageObject(object? context=null)
   {
-    var updatedObject = ((IUpdatableElement)this).GetBackstageObject();
+    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(true);
     if (updatedObject != null)
     {
       UpdateData(updatedObject, context);
@@ -498,9 +524,14 @@ public abstract partial class ModelElement
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual bool UpdateData(object openXmlObject, object? context)
   {
+    if (IsUpdating)
+      return false;
+    SetIsUpdating(true);
+    SetIsUpdated(false);
     var openXmlType = openXmlObject.GetType();
     var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
-    //DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {openXmlType.Name}");
+    SetIsUpdating(false);
+    SetIsUpdated(true);
     return result;
   }
 
@@ -513,7 +544,7 @@ public abstract partial class ModelElement
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual void UpdatePropertyData(string propertyName, object? context)
   {
-    var updatableObject = ((IUpdatableElement)this).GetBackstageObject();
+    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(true);
     if (updatableObject == null)
       return;
 

@@ -34,10 +34,17 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   /// <returns>An object representing the updatable Open XML package properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override DXPP.IPackageProperties? GetBackstageObject([CallerMemberName] string context = "")  
+  public override DXPP.IPackageProperties? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")  
   {
     if (WordprocessingDocument != null)
-      return WordprocessingDocument.GetPackageProperties();
+      return WordprocessingDocument.GetCoreProperties(false);
+    if (createIfNotExists)
+    {
+      var packageProperties = WordprocessingDocument?.GetCoreProperties(true);
+      if (packageProperties != null)
+        SetBackstageObject(packageProperties, context);
+      return packageProperties;
+    }
     return null;
   }
 
@@ -63,11 +70,10 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public sealed override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
   {
+    WordprocessingDocument = wordprocessingDocument;
     var packageProperties = wordprocessingDocument.GetCoreProperties(true);
     if (packageProperties != null)
-    {
       SetBackstageObject(packageProperties);
-    }
   }
 
   /// <summary>
@@ -88,9 +94,9 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// <summary>
   /// Override of TryUpdateModelProperty that updates the attached OpenXmlElement with current data. 
   /// </summary>
-  public override bool UpdateBackstageObject(object? context)
+  public override bool UpdateBackstageObject(object? context = null)
   {
-    var backstageObject = GetBackstageObject();
+    var backstageObject = GetBackstageObject(true);
     if (backstageObject != null)
     {
       UpdateData(backstageObject, context);
@@ -104,7 +110,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   /// <param name="context">An optional context object for the load operation.</param>
   /// <returns>A boolean indicating whether the data was successfully loaded.</returns>
-  public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject()!, context);
+  public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject(true)!, context);
 
   /// <summary>
   /// Populates the properties of the current instance with values from the specified Open XML element.
@@ -172,7 +178,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public override void UpdatePropertyData(string propertyName, object? context)
   {
-    var openXmlElement = GetBackstageObject();
+    var openXmlElement = GetBackstageObject(true);
     if (openXmlElement == null)
       return;
     var modelProperty = this.GetType().GetProperty(propertyName);
@@ -205,7 +211,7 @@ public partial class CoreProperties : BaseBuiltInProperties
       modelProperty.SetValue(this, value);
     }
 
-    var backstageObject = GetBackstageObject();
+    var backstageObject = GetBackstageObject(true);
     if (backstageObject != null)
       UpdateData(backstageObject, "Copy");
   }

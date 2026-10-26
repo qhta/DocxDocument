@@ -10,11 +10,22 @@ namespace DocumentModel.OpenXml;
 public interface IUpdatableElement
 {
   /// <summary>
+  /// Specifies whether the element is updating.
+  /// </summary>
+  public bool IsUpdating { get; }
+
+  /// <summary>
+  /// Specifies whether the element is updated.
+  /// </summary>
+  public bool IsUpdated { get; }
+
+  /// <summary>
   /// Gets a backstage object that can be used for updating the state of the implementing object.
   /// The returned object may be null if there is no relevant object to provide.
   /// </summary>
+  /// <param name="createIfNotExists">Specifies whether to create the backstage object if it does not exist.</param>
   /// <param name="context">The context in which to retrieve the backstage object.</param>
-  public object? GetBackstageObject([CallerMemberName] string context = "");
+  public object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "");
 
   /// <summary>
   /// Sets a backstage object that can be used for updating the state of the implementing object.
@@ -22,6 +33,12 @@ public interface IUpdatableElement
   /// <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
   /// <param name="context">The context in which to set the backstage object.</param>
   public void SetBackstageObject(object? element, [CallerMemberName] string context = "");
+
+  /// <summary>
+  /// Updates the backstage object (if exists or can be created)
+  /// </summary>
+  /// <returns></returns>
+  public bool UpdateBackstageObject(object? context = null);
 
   /// <summary>
   /// Updates the specified backstage object with new data or changes.
@@ -44,7 +61,7 @@ public static class UpdatableExtensions
   /// <param name="context">The context in which to perform the update.</param>
   public static void UpdateData(this IUpdatableElement updatable, object? context)
   {
-    var updatableObject = updatable.GetBackstageObject();
+    var updatableObject = updatable.GetBackstageObject(true);
     if (updatableObject != null)
       updatable.UpdateData(updatableObject, context);
   }

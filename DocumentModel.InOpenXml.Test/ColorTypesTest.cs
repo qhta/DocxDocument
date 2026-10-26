@@ -17,14 +17,24 @@ public class ColorTypesTest : BaseThemeTest
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    if (!TestColorTypeDiscovery(verbose)) return false;
-    if (!TestXmlSerialization(verbose)) return false;
-    if (!TestJsonSerialization(verbose)) return false;
-    if (!TestColorAccessors(verbose)) return false;
-    if (!TestEdgeCases(verbose)) return false;
-    if (!TestColorModelsConversion(verbose)) return false;
-    if (!TestStoreThemeInDocument(verbose)) return false;
-    if (!TestChangeColorsInDocument(verbose)) return false;
+
+    if (whichTests.HasFlag(WhichTest.OtherTests))
+      if (!TestColorTypeDiscovery(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.OtherTests))
+      if (!TestColorModelsConversion(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.OtherTests))
+      if (!TestColorAccessors(verbose)) return false;
+
+    if (whichTests.HasFlag(WhichTest.XmlSerialization))
+      if (!TestXmlSerialization(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.JsonSerialization))
+      if (!TestJsonSerialization(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.EdgeCases))
+      if (!TestEdgeCases(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
+      if (!TestStoreThemeInDocument(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.UpdateInOpenXml))
+      if (!TestChangeColorsInDocument(verbose)) return false;
     return true;
   }
 
@@ -102,7 +112,7 @@ public class ColorTypesTest : BaseThemeTest
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var document = CreateDocumentWithInitializedThemePart();
     var theme = document.Theme!;
-    var xmlString = SerializeObjectToXml(theme);
+    var xmlString = SerializeToXml(theme);
     if (verbose)
       Console.WriteLine($"\nSerialized XML (theme):\n{xmlString}");
     var deserializedTheme = DeserializeObjectFromXml(typeof(Theme), xmlString);
@@ -121,7 +131,7 @@ public class ColorTypesTest : BaseThemeTest
     {
       var color = CreateSampleColor(type);
       AttachToDocumentContext(color, document);
-      xmlString = SerializeObjectToXml(color);
+      xmlString = SerializeToXml(color);
       if (verbose)
         Console.WriteLine($"\nSerialized XML ({type.Name}):\n{xmlString}");
 
@@ -270,7 +280,7 @@ public class ColorTypesTest : BaseThemeTest
       }
       AttachToDocumentContext(empty, document);
 
-      var xml = SerializeObjectToXml(empty);
+      var xml = SerializeToXml(empty);
       var xmlDeserialized = DeserializeObjectFromXml(type, xml);
       if (xmlDeserialized == null)
       {
@@ -318,7 +328,7 @@ public class ColorTypesTest : BaseThemeTest
     {
       IColor baseColor = CreateSampleColor(baseType);
 
-      var xmlString = SerializeObjectToXml(baseColor);
+      var xmlString = SerializeToXml(baseColor);
       if (verbose)
         Console.WriteLine($"\nBase color model ({baseType.Name}):{xmlString}");
 
@@ -326,7 +336,7 @@ public class ColorTypesTest : BaseThemeTest
       {
         IColor otherColor = (IColor)Activator.CreateInstance(otherType)!;
         otherColor.ARGB = baseColor.ARGB;
-        xmlString = SerializeObjectToXml(otherColor);
+        xmlString = SerializeToXml(otherColor);
         if (verbose)
           Console.WriteLine($"\n  Color model conversion ({baseType.Name} -> {otherType.Name}):\n{xmlString}");
 

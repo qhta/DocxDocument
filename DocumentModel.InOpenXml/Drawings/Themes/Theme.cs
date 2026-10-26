@@ -17,6 +17,7 @@
 [DataContract]
 [XmlRoot("Theme", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(GraphicData))]
+[DirectAccess(false)]
 public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetExtendableElement
 {
   /// <summary>
@@ -34,6 +35,20 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
       AttachAndLoad(document.WordprocessingDocument);
   }
 
+
+  /// <summary>
+  /// Attach this instance to the specified wordprocessingDocument.
+  /// Data is loaded from the wordprocessingDocument's CoreProperties part.
+  /// </summary>
+  /// <param name = "wordprocessingDocument">Document to attach to.</param>
+  public sealed override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  {
+    WordprocessingDocument = wordprocessingDocument;
+    var theme = wordprocessingDocument.GetTheme(true);
+    if (theme != null)
+      SetBackstageObject(theme);
+  }
+
   /// <summary>
   /// Attach this instance to the specified wordprocessingDocument. Data is loaded from the wordprocessingDocument's FontTable.
   /// </summary>
@@ -41,7 +56,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     base.AttachAndLoad(wordprocessingDocument);
-    var theme = wordprocessingDocument.GetTheme();
+    var theme = wordprocessingDocument.GetTheme(true)!;
     SetBackstageObject(theme, "AttachAndLoad");
     LoadBackstageData("AttachAndLoad");
   }
@@ -53,7 +68,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     base.AttachAndUpdate(wordprocessingDocument);
-    var theme = wordprocessingDocument.GetTheme();
+    var theme = wordprocessingDocument.GetTheme(true)!;
     SetBackstageObject(theme, "AttachAndUpdate");
     UpdateData(theme, "AttachAndUpdate");
   }

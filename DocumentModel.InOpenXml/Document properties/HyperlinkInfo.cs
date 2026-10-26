@@ -7,6 +7,19 @@ namespace DocumentModel.DocumentProperties;
 public class HyperlinkInfo : ModelElement
 {
   /// <summary>
+  /// No backstage object type can be provided.
+  /// </summary>
+  public override Type? BackstageObjectType => null;
+
+  /// <summary>
+  /// Can't create BackstageObject here
+  /// </summary>
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  {
+    return base.GetBackstageObject(false);
+  }
+
+  /// <summary>
   /// Application specific data associated with the hyperlink.
   /// </summary>
   [DataMember]

@@ -18,7 +18,7 @@ public class DeletedFieldCode : TextualElement<DXW.FieldCode>
   /// <returns>The text content of this element.</returns>
   public override string? GetText()
   {
-    return GetBackstageObject()?.Text;
+    return GetBackstageObject(true)?.Text;
   }
 
   /// <summary>
@@ -27,7 +27,7 @@ public class DeletedFieldCode : TextualElement<DXW.FieldCode>
   /// <param name="text">The text content to set.</param>
   public override void SetText(string? text)
   {
-    var updatableElement = GetBackstageObject();
+    var updatableElement = GetBackstageObject(true);
     if (updatableElement != null)
     {
       if (text != null && text.Length > 0)

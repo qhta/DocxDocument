@@ -19,6 +19,12 @@
 public partial class ColorType : Drawings.ColorType
 {
   /// <summary>
+  /// Creates ColorType with internal color;
+  /// </summary>
+  /// <param name="internalColor"></param>
+  public ColorType(Color internalColor): base(internalColor) { }
+
+  /// <summary>
   ///   Color Application Method Type
   /// </summary>
   [DataMember]

@@ -4687,11 +4687,22 @@
             which can be used for synchronization or updating operations in the context of Open XML document manipulation.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.IUpdatableElement.GetBackstageObject(System.String)">
+        <member name="P:DocumentModel.OpenXml.IUpdatableElement.IsUpdating">
+            <summary>
+            Specifies whether the element is updating.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.OpenXml.IUpdatableElement.IsUpdated">
+            <summary>
+            Specifies whether the element is updated.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.IUpdatableElement.GetBackstageObject(System.Boolean,System.String)">
             <summary>
             Gets a backstage object that can be used for updating the state of the implementing object.
             The returned object may be null if there is no relevant object to provide.
             </summary>
+            <param name="createIfNotExists">Specifies whether to create the backstage object if it does not exist.</param>
             <param name="context">The context in which to retrieve the backstage object.</param>
         </member>
         <member name="M:DocumentModel.OpenXml.IUpdatableElement.SetBackstageObject(System.Object,System.String)">
@@ -4700,6 +4711,12 @@
             </summary>
             <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
             <param name="context">The context in which to set the backstage object.</param>
+        </member>
+        <member name="M:DocumentModel.OpenXml.IUpdatableElement.UpdateBackstageObject(System.Object)">
+            <summary>
+            Updates the backstage object (if exists or can be created)
+            </summary>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.OpenXml.IUpdatableElement.UpdateData(System.Object,System.Object)">
             <summary>

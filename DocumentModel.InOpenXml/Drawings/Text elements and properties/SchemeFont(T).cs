@@ -10,11 +10,12 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.LatinFont))]
-  public TextFontType? LatinFont 
+  public TextFontType? LatinFont
   {
     get => GetProperty(ref _LatinFont);
-    set => SetProperty(ref _LatinFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.LatinFont)); SetProperty(ref _LatinFont, value); }
   }
+
   private TextFontType? _LatinFont;
 
   /// <summary>
@@ -25,7 +26,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   public TextFontType? EastAsianFont 
   {
     get => GetProperty(ref _EastAsianFont);
-    set => SetProperty(ref _EastAsianFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.EastAsianFont)); SetProperty(ref _EastAsianFont, value); }
   }
   private TextFontType? _EastAsianFont;
 
@@ -37,7 +38,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   public TextFontType? ComplexScriptFont 
   {
     get => GetProperty(ref _ComplexScriptFont);
-    set => SetProperty(ref _ComplexScriptFont, value);
+    set { value?.SetBackstageObjectType(typeof(DXD.ComplexScriptFont)); SetProperty(ref _ComplexScriptFont, value); }
   }
   private TextFontType? _ComplexScriptFont;
 
@@ -49,7 +50,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
 
   public SupplementalFonts? SupplementalFonts
   {
-    get => _SupplementalFonts ??= new SupplementalFonts(this, GetBackstageObject());
+    get => _SupplementalFonts ??= new SupplementalFonts(this, GetBackstageObject(true));
     set => SetProperty(ref _SupplementalFonts, value);
   }
   private SupplementalFonts? _SupplementalFonts;

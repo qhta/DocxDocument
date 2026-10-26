@@ -16,8 +16,19 @@ public partial class VmlColor : ModelElement
   /// <summary>
   /// Initializes a new instance of the Color class.
   /// </summary>
-  public VmlColor() : base()
+  public VmlColor() : base() { }
+
+  /// <summary>
+  /// No backstage object type can be provided.
+  /// </summary>
+  public override Type? BackstageObjectType => null;
+
+  /// <summary>
+  /// Can't create BackstageObject here
+  /// </summary>
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
+    return base.GetBackstageObject(false);
   }
 
   /// <summary>

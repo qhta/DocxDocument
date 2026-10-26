@@ -44,7 +44,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   /// <param name = "document">The document from which to load data.</param>
   public override bool LoadData(DXPP.WordprocessingDocument document)
   {
-    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject();
+    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject(true);
     if (updatedElement != null)
     {
       Id = updatedElement.Id;
@@ -65,7 +65,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   /// <param name = "document">The document to update with new relationship data. Cannot be null.</param>
   public override bool UpdateData(DXPP.WordprocessingDocument document)
   {
-    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject();
+    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject(true);
     if (updatedElement != null)
     {
       updatedElement.Id = Id;

@@ -7,10 +7,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.HeaderFooterReferenceType))]
 public abstract partial class HeaderFooterReference : ModelElement, IChildItem<Paragraph>, ISectionPropertiesContent
 {
-  /// <summary>
-  ///  Gets the specific OpenXml element type associated with this fill formatting instance, enabling type-safe operations and interactions with the underlying OpenXml structure.
-  /// </summary>
-  protected abstract Type OpenXmlElementType { get; }
 
   /// <summary>
   /// Specifies which header or footer (even, default, first) is referred to by this reference.

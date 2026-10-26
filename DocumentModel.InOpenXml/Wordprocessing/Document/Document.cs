@@ -268,7 +268,13 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   ///   Returns the updatable Open XML element associated with this document (the underlying <see cref = "DXPP.WordprocessingDocument"/>).
   /// </summary>
   /// <returns>The updatable Open XML element for this document.</returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "") => WordprocessingDocument; 
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  {
+    if (WordprocessingDocument == null && createIfNotExists)
+      throw new InvalidOperationException("WordprocessingDocument is not available.");
+
+    return WordprocessingDocument;
+  }
 
   /// <summary>
   ///   Core document properties such as title, author, and subject.
@@ -282,7 +288,8 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
     get => _CoreProperties ??= new DMDPR.CoreProperties(this);
     set
     {
-      CoreProperties.Attach(WordprocessingDocument!);
+      if (WordprocessingDocument!=null)
+        CoreProperties.Attach(WordprocessingDocument);
       CoreProperties.CopyFrom(value);
     }
   }
@@ -448,7 +455,13 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   public DMD.Theme Theme
   {
     get => _Theme ??= new DMD.Theme(this);
-    set => Theme.CopyFrom(value);
+    set
+    {
+      if (WordprocessingDocument != null)
+        Theme.Attach(WordprocessingDocument);
+      Theme.CopyFrom(value);
+      Theme.UpdateBackstageObject();
+    }
   }
   private DMD.Theme? _Theme;
 

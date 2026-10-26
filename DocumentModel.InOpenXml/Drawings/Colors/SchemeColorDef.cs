@@ -17,12 +17,18 @@
 [OpenXmlType(typeof(DXD.Color2Type))]
 public class SchemeColorDef : ColorHolder<DXD.Color2Type>
 {
+  /// <summary>
+  /// Default constructor
+  /// </summary>
+  public SchemeColorDef(): base() { }
 
+  
   /// <summary>
   /// Implicit conversion operator that allows for converting a <see cref="DMD.RgbColorModelHex"/> color value directly to a <see cref="SchemeColorDef"/> instance. This operator enables seamless assignment of RGB color values in hexadecimal format to scheme color definitions, simplifying the process of defining colors based on RGB values within the document model. When a <see cref="DMD.RgbColorModelHex"/> value is assigned to a <see cref="SchemeColorDef"/>, it creates a new instance of <see cref="SchemeColorDef"/> with the RGB color model hex variant set to the provided color value.
   /// </summary>
   /// <param name="color">The RGB color value in hexadecimal format.</param>
   public static implicit operator SchemeColorDef(DMD.ColorType color) => new() { Color = color };
+
 
   /// <summary>
   /// Implicit conversion operator that allows for converting a <see cref="DMD.RgbColorModelPercentage"/> color value directly to a <see cref="SchemeColorDef"/> instance. This operator enables seamless assignment of RGB color values in hexadecimal format to scheme color definitions, simplifying the process of defining colors based on RGB values within the document model. When a <see cref="DMD.RgbColorModelPercentage"/> value is assigned to a <see cref="SchemeColorDef"/>, it creates a new instance of <see cref="SchemeColorDef"/> with the RGB color model hex variant set to the provided color value.

@@ -34,6 +34,10 @@ public enum WhichTest
   /// Test for validating the model collection data in an OpenXml document.
   /// </summary>
   ValidateInOpenXml = 1 << 6,
+  /// <summary>
+  /// Other tests.
+  /// </summary>
+  OtherTests = 1 << 7,
 
   /// <summary>
   /// Test for all aspects of the model collection, including serialization, edge cases, and OpenXml document interactions.

@@ -22,7 +22,7 @@ public sealed partial class CustomProperty : DocumentProperty
 
   private DXCP.CustomDocumentProperty? OpenXmlCustomProperty
   {
-    get => GetBackstageObject("OpenXmlCustomProperty") as DXCP.CustomDocumentProperty;
+    get => GetBackstageObject(true,"OpenXmlCustomProperty") as DXCP.CustomDocumentProperty;
     set => SetBackstageObject(value, "OpenXmlCustomProperty");
   }
 
@@ -211,7 +211,7 @@ public sealed partial class CustomProperty : DocumentProperty
     get
     {
       var value = new Variant(base.Value);
-      var openXmlElement = (GetBackstageObject("VariantValue") as DXCP.CustomDocumentProperty)?.FirstChild;
+      var openXmlElement = (GetBackstageObject(false,"VariantValue") as DXCP.CustomDocumentProperty)?.FirstChild;
       if (openXmlElement != null)
       {
         var vtVariant = openXmlElement.AsVTVariant();
@@ -228,7 +228,7 @@ public sealed partial class CustomProperty : DocumentProperty
       {
         base.Value = value;
         base.ValueType = value?.GetType();
-        if (GetBackstageObject("VariantValue") is DXCP.CustomDocumentProperty openXmlElement)
+        if (GetBackstageObject(false,"VariantValue") is DXCP.CustomDocumentProperty openXmlElement)
         {
           openXmlElement.RemoveAllChildren();
           if (value != null)

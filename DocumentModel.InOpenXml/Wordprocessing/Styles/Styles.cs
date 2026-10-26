@@ -86,7 +86,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   [OpenXmlProperty(nameof(DXW.Styles.LatentStyles))]
   public LatentStyles LatentStyles
   {
-    get => _LatentStyles ??= new LatentStyles(this, GetBackstageObject()?.LatentStyles);
+    get => _LatentStyles ??= new LatentStyles(this, GetBackstageObject(true)?.LatentStyles);
     set => LatentStyles.CopyFrom(value);
   }
   private LatentStyles? _LatentStyles;
@@ -98,7 +98,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   [OpenXmlElementCollection(typeof(DXW.Style))]
   public StyleDefinitions StyleDefinitions
   {
-    get => _StyleDefinitions ??= new StyleDefinitions(this, GetBackstageObject());
+    get => _StyleDefinitions ??= new StyleDefinitions(this, GetBackstageObject(true));
     set => StyleDefinitions.CopyFrom(value);
   }
   private StyleDefinitions? _StyleDefinitions;

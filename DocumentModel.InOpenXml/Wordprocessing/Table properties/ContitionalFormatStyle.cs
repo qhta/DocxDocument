@@ -187,7 +187,7 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
   {
     if (!IsLoading)
     {
-      var backstageObject = GetBackstageObject();
+      var backstageObject = GetBackstageObject(true);
       if (backstageObject != null)
       {
         var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyName);
@@ -220,7 +220,7 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
   {
     if (!IsLoading)
     {
-      var backstageObject = GetBackstageObject();
+      var backstageObject = GetBackstageObject(true);
       if (backstageObject != null)
         foreach (ConditionalFormatFlags flag in Enum.GetValues(typeof(ConditionalFormatFlags)))
         {

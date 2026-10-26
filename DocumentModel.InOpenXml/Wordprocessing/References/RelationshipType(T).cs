@@ -65,7 +65,7 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   /// <param name = "document">The Document from which to load data.</param>
   public virtual bool LoadData(DXPP.WordprocessingDocument document)
   {
-    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject();
+    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject(true);
     if (updatedElement != null)
     {
       Id = updatedElement.Id;
@@ -83,7 +83,7 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   /// <param name = "document">The Document to update with new relationship data. Cannot be null.</param>
   public virtual bool UpdateData(DXPP.WordprocessingDocument document)
   {
-    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject();
+    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageObject(true);
     if (updatedElement != null)
     {
       updatedElement.Id = Id;

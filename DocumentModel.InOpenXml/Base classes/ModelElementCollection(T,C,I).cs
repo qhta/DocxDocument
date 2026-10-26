@@ -96,10 +96,10 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         var itemsAdded = 0;
         foreach (var item in args.NewItems!.Cast<ItemType>())
         {
-          var itemBackstage = item.GetBackstageObject();
+          var itemBackstage = item.GetBackstageObject(false);
           if (itemBackstage == null)
           {
-            itemBackstage = item.GetBackstageObject();
+            itemBackstage = item.GetBackstageObject(true);
             if (itemBackstage != null)
               item.UpdateData(itemBackstage, context);
           }
@@ -119,7 +119,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         var itemsRemoved = 0;
         foreach (var item in args.OldItems!.Cast<ItemType>())
         {
-          var itemBackstage = item.GetBackstageObject();
+          var itemBackstage = item.GetBackstageObject(false);
           if (itemBackstage is DX.OpenXmlElement openXmlElement)
           {
             openXmlElement.Remove();
@@ -150,8 +150,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         {
           var newItem = newItems[i];
           var oldItem = oldItems[i];
-          var oldOpenXmlElement = oldItem.GetBackstageObject() as DX.OpenXmlElement;
-          var newOpenXmlElement = newItem.GetBackstageObject() as DX.OpenXmlElement;
+          var oldOpenXmlElement = oldItem.GetBackstageObject(false) as DX.OpenXmlElement;
+          var newOpenXmlElement = newItem.GetBackstageObject(true) as DX.OpenXmlElement;
           if (oldOpenXmlElement != newOpenXmlElement)
           {
             if (oldOpenXmlElement != null)

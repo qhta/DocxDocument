@@ -13,7 +13,7 @@ public class TableCells : ModelElementCollection<TableCell, DXW.TableRow, DXW.Ta
   /// Constructor that initializes a new instance of the <see cref="TableCells"/> class with a specified parent <see cref="TableRow"/>.
   /// </summary>
   /// <param name="parent"></param>
-  public TableCells(TableRow parent) : base(parent, parent.GetBackstageObject())
+  public TableCells(TableRow parent) : base(parent, parent.GetBackstageObject(true))
   {
 
   }

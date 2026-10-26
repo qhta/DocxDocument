@@ -153,13 +153,18 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   }
 
   /// <summary>
+  /// Returns OpenXmlCollectionType
+  /// </summary>
+  public override Type BackstageObjectType => typeof(OpenXmlCollectionType);
+
+  /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, no updates will be performed.
   /// </summary>
-  public override OpenXmlCollectionType? GetBackstageObject([CallerMemberName] string context = "")
+  public override OpenXmlCollectionType? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
-    var openXmlElement = base.GetBackstageObject(context);
+    var openXmlElement = base.GetBackstageObject(createIfNotExists, context);
     if (openXmlElement == null)
     {
       var modelItemType = this.GetType();

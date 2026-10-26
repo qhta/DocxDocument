@@ -131,7 +131,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   //[XmlArrayItem("Text", typeof(DMW.RunText))]
   //[XmlArrayItem("YearLong", typeof(DMW.YearLong))]
   //[XmlArrayItem("YearShort", typeof(DMW.YearShort))]
-  public StoryItemsCollection Items => _Items ??= new StoryItemsCollection(this, GetBackstageObject());
+  public StoryItemsCollection Items => _Items ??= new StoryItemsCollection(this, GetBackstageObject(true));
   private StoryItemsCollection? _Items;
 
   /// <summary>
@@ -169,7 +169,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   /// </summary>
   public void Clear()
   {
-    GetBackstageObject()?.RemoveAllChildren();
+    GetBackstageObject(true)?.RemoveAllChildren();
     _Items = null;
     _Paragraphs = null;
     _Sections = null;

@@ -14,7 +14,7 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   //[XmlIgnore]
   //[JsonIgnore]
   public ColorTransformations ColorTransformations =>
-  _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject());
+  _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject(true));
 
   ///// <summary>
   ///// ColorTransformations as serialized, but ignored if null or empty.
@@ -142,7 +142,7 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   {
     if (value is not null)
     {
-      _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject());
+      _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject(true));
 
       var transformation = new TTrans();
       ((IPercentageTransformation)transformation).Value = value.Value;

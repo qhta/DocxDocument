@@ -131,7 +131,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       }
     }
 
-    var updatableElement = ((IUpdatableElement)this).GetBackstageObject();
+    var updatableElement = ((IUpdatableElement)this).GetBackstageObject(false);
     if (updatableElement != null)
       UpdateData(updatableElement, "Copy");
   }
@@ -387,15 +387,68 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   private object? _BackstageObject;
 
   /// <summary>
+  /// Gets a type of backstage object to create;
+  /// </summary>
+  public virtual Type? BackstageObjectType
+  {
+    get
+    {
+      if (_BackstageObjectType != null)
+        return _BackstageObjectType;
+      var modelItemType = this.GetType();
+      var openXmlItemTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelItemType);
+      if (openXmlItemTypes.Length > 1)
+        throw new InvalidOperationException($"Multiple OpenXml element types found for model element type {modelItemType}.");
+      var openXmlItemType = openXmlItemTypes.FirstOrDefault();
+      if (openXmlItemType==null)
+        throw new InvalidOperationException($"No OpenXml element type found for model element type {modelItemType}.");
+      return openXmlItemType;
+    }
+  }
+  private Type? _BackstageObjectType;
+
+  /// <summary>
+  /// Sets a backstage object type
+  /// </summary>
+  /// <param name="type"></param>
+  public void SetBackstageObjectType(Type type)
+  {
+    _BackstageObjectType = type;
+  }
+
+  /// <summary>
   /// Gets the underlying Open XML element in the specified context.
   /// This method returns the object that represents the data source for this model,
   /// which may be an OpenXmlElement or another type of object.
   /// If no updatable element is associated with this model, the method returns null.
   /// Interpretation of the context parameter is implementation-specific and may be used to determine which updatable element to return.
   /// </summary>
+  /// <param name="createIfNotExists">Indicates whether to create the updatable element if it does not exist.</param>
   /// <param name="context">The context in which to retrieve the updatable element.</param>
   /// <returns>The underlying Open XML element or other object that represents the data source for this model, or null if no updatable element is associated.</returns>
-  public virtual object? GetBackstageObject([CallerMemberName] string context = "") => _BackstageObject;
+  /// <summary>
+  /// Gets or sets the underlying Open XML element that can be updated by this model element.
+  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  /// If null, a new OpenXmlType element is created.
+  /// </summary>
+  public virtual object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  {
+    if (_BackstageObject == null && createIfNotExists)
+    {
+      var backstageObjectType = BackstageObjectType;
+      if (backstageObjectType == null)
+        throw new InvalidOperationException($"BackstageObjectType is null " + 
+               $"when attempting to create a new backstage object for {this}.");
+
+      if (backstageObjectType.IsAbstract)
+        throw new InvalidOperationException($"BackstageObjectType ({backstageObjectType}) is abstract " +
+               $"when attempting to create a new backstage object for {this}.");
+      var backstageObject = Activator.CreateInstance(backstageObjectType);
+      SetBackstageObject(backstageObject);
+      return backstageObject;
+    }
+    return _BackstageObject;
+  }
 
   /// <summary>
   /// Parent object that contains this item.
@@ -403,9 +456,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public object? Parent { [DebuggerStepThrough] get => _Parent; private set => _Parent = value; }
-
-  private object? _Parent;
+  public object? Parent { [DebuggerStepThrough] get; private set; }
 
   /// <summary>
   /// Sets the parent object that contains this item. This method is used to establish a parent-child relationship between model elements. The parent can be any object, and it is typically another model element or a collection that contains this item.
@@ -482,8 +533,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
           }
           catch (Exception ex)
           {
-            Debug.WriteLine(
-              $"Error setting IsModified for property '{prop.Name}' of type '{this.GetType().Name}': {ex.Message}");
+            Debug.WriteLine($"Error setting IsModified for property '{prop.Name}' " +
+                            $"of type '{this.GetType().Name}': {ex.Message}");
           }
         }
       }

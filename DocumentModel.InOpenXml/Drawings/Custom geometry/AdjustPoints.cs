@@ -5,6 +5,6 @@ namespace DocumentModel.Drawings;
 [OpenXmlElementCollection(typeof(DXD.Point))]
 [DataContract]
 [XmlRoot("AdjustPoints", Namespace = "DocumentModel.Drawings")]
-public class AdjustPoints : ElementCollection<Point>
+public class AdjustPoints : ModelElementCollection<Point>
 {
 }

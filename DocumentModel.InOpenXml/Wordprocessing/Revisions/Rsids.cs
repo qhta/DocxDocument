@@ -29,9 +29,9 @@ public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
   /// </summary>
   /// <returns>An object representing the updatable Open XML content properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "")
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
   {
-    var backstageObject = base.GetBackstageObject(context);
+    var backstageObject = base.GetBackstageObject(false, context);
     if (backstageObject == null)
     {
       if (WordprocessingDocument != null)

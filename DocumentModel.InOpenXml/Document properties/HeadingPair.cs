@@ -10,9 +10,12 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   /// <summary>
   /// Default constructor. Needed to allow adding items.
   /// </summary>
-  public HeadingPair()
-  {
-  }
+  public HeadingPair() { }
+
+  /// <summary>
+  /// No backstage object type can be provided.
+  /// </summary>
+  public override Type? BackstageObjectType => null;
 
   /// <summary>
   ///   The name or label of the heading group (e.g., "Chapter", "Section").

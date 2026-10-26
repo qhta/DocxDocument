@@ -342,6 +342,18 @@ public static partial class OpenXmlModelConverter
   /// <returns>True if the property was successfully updated; otherwise, false.</returns>
   public static bool TryUpdateModelProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
+    if (modelValue is IUpdatableElement updatableElement)
+    {
+      if (updatableElement.IsUpdating)
+        return false;
+      if (updatableElement.GetBackstageObject(false)!=null)
+        updatableElement.UpdateBackstageObject();
+    }
+    else if (modelValue != null)
+    {
+      //Debug.WriteLine($"{modelObject.GetType().Name}.{modelProperty.Name}:{modelValue.GetType().Name}");
+    }
+
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
@@ -446,7 +458,7 @@ public static partial class OpenXmlModelConverter
       if (modelValue != null)
       {
         if (modelValue is IUpdatableElement updatableValue)
-          openXmlValue = updatableValue.GetBackstageObject();
+          openXmlValue = updatableValue.GetBackstageObject(true);
         if (openXmlValue == null)
           openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType, modelProperty.OpenXmlDefaultValue);
 
@@ -655,7 +667,7 @@ public static partial class OpenXmlModelConverter
       return false;
 
     if (modelValue is IUpdatableElement updatableValue)
-      openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject()!;
+      openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject(true)!;
     if (openXmlChildElement == null || openXmlChildElement.GetType() != openXmlChildType)
       openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType, modelProperty.OpenXmlDefaultValue)!;
     if (openXmlChildElement == null)
@@ -1198,7 +1210,7 @@ public static partial class OpenXmlModelConverter
       }
       else if (loadPropertyMethod.GetParameters().Length == 2)
       {
-        propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [modelProperty, openXmlObject]);
+        propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [modelProperty.PropertyInfo, openXmlObject]);
       }
       else
         throw new InvalidOperationException($"Load method {loadPropertyMethod} has an unsupported number of parameters");
