@@ -147,7 +147,7 @@
             <remarks>This class extends the generic IDictionary, using a tuple of source and target types as the key and a
             delegate that performs the conversion as the value. It is useful for scenarios where type conversions need to be
             registered and resolved dynamically, such as in serialization frameworks or custom mapping utilities. The Append
-            method allows merging conversion mappings from another ConversionToMap instance, facilitating
+            method allows merging conversion mappings from another ConverterToMap instance, facilitating
             extensibility.</remarks>
         </member>
         <member name="M:DocumentModel.OpenXml.ConversionToMap.Append(DocumentModel.OpenXml.ConversionToMap)">
@@ -190,7 +190,7 @@
             <returns>A <see cref="T:System.Reflection.PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
             only one exists; otherwise, <see langword="null"/>.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.RegisterConversionMethods(System.Type,DocumentModel.OpenXml.ConversionMethodInfo[],DocumentModel.OpenXml.ConversionToMap,DocumentModel.OpenXml.ConversionFromMap)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.RegisterConversionMethods(System.Type,DocumentModel.OpenXml.ConversionMethodInfo[])">
             <summary>
             Registers conversion methods for the specified model type using the provided converter type and supported
             conversions.
@@ -201,23 +201,18 @@
             is propagated.</remarks>
             <param name="converterType">The type that contains the static conversion methods to be registered.</param>
             <param name="supportedConversions">An array of supported conversion method information, specifying the target types and corresponding method names.</param>
-            <param name="conversionToMap">A dictionary that maps a pair of source and target types to a delegate used for converting from the model type to
-            the target type. This dictionary will be updated with the registered conversion methods.</param>
-            <param name="conversionFromMap">A dictionary that maps a pair of target and source types to a delegate used for converting from the target type to
-            the model type. This dictionary will be updated with the registered conversion methods.</param>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.String)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertTo(System.Object,System.Type,System.String)">
             <summary>
             Converts a value to the specified target type using standard type conversion.
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The type to convert the value to.</param>
-            <param name="conversionToMap">Conversion map for forward conversions.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.NotSupportedException">Thrown when the conversion is not supported.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertTo(System.Object,System.Type,DocumentModel.OpenXml.ConversionToMap,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertTo(System.Object,System.Type,System.String,System.Object@)">
             <summary>
             Attempts to convert the specified value to the given target type using the provided conversion map.
             </summary>
@@ -227,26 +222,24 @@
             is undefined.</remarks>
             <param name="value">The value to convert. Can be null.</param>
             <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="conversionToMap">A map of source and target type pairs to conversion functions used to perform custom conversions.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
             was null or no conversion was necessary. This parameter is passed uninitialized.</param>
             <returns>true if the value was successfully converted to the target type or was already of the target type; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertFrom(System.Object,System.Type,DocumentModel.OpenXml.ConversionFromMap,System.String)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertFrom(System.Object,System.Type,System.String)">
             <summary>
             Converts a value to the specified target type using standard type conversion.
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The type to convert the value to.</param>
-            <param name="conversionFromMap">Conversion map for reverse conversions.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided.</param>
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.NotSupportedException">Thrown if a required conversion is not supported or if a necessary property for conversion cannot be found on the
             source type.</exception>
             <returns>true if the conversion was successful or not required; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertFrom(System.Object,System.Type,DocumentModel.OpenXml.ConversionFromMap,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertFrom(System.Object,System.Type,System.String,System.Object@)">
             <summary>
             Attempts to convert the specified value to the given target type using the provided conversion map.
             </summary>
@@ -255,7 +248,6 @@
             performed, a NotSupportedException is thrown.</remarks>
             <param name="value">The value to convert. May be null.</param>
             <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="conversionFromMap">A map that defines custom conversion functions from source types to target types. Cannot be null.</param>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used, when no value is provided</param>
             <param name="result"></param>
         </member>
@@ -1086,8 +1078,8 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.BytePercent"/>. Can be <see langword="null"/>.</param>
-            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.CentiPointsConverter">
@@ -2584,8 +2576,8 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HalfPoints"/>. Can be <see langword="null"/>.</param>
-            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.HexBinaryConverter">
@@ -6009,8 +6001,8 @@
         <member name="M:DocumentModel.OpenXml.SimpleValueConverter.RegisterConverterType(System.Type)">
             <summary>
             Registers the conversion methods from a specific converter type into the global conversion maps.
-            It retrieves the static fields named ConversionToMap and ConversionFromMap from the converter type
-            and appends their contents to the global ConversionToMap and ConversionFromMap, respectively.
+            It retrieves the static fields named ConverterToMap and ConversionFromMap from the converter type
+            and appends their contents to the global ConverterToMap and ConversionFromMap, respectively.
             If the required fields are not found, an InvalidOperationException is thrown.
             </summary>
             <param name="converterType"></param>

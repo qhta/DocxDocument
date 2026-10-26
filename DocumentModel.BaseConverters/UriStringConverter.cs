@@ -14,12 +14,12 @@ public static class UriStringConverter
     new(typeof(UriString), typeof(Uri), nameof(ConvertFromUri), nameof(ConvertToUri))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   static UriStringConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(UriStringConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(UriStringConverter), supportedConversions);
   }
 
   #region StringValue conversion methods
@@ -287,7 +287,7 @@ public static class UriStringConverter
   /// <returns>The converted object instance.</returns>
   public static object? ConvertTo(string? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -298,7 +298,7 @@ public static class UriStringConverter
   /// <returns>The extracted string representation.</returns>
   public static string? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (string?)BaseConverter.ConvertFrom(value, typeof(string), ConversionFromMap, openXmlDefaultValue);
+    return (string?)BaseConverter.ConvertFrom(value, typeof(string), openXmlDefaultValue);
   }
 
   #endregion

@@ -11,15 +11,15 @@ public static class TSBooleanConverter
     new(typeof(TSBoolean), typeof(string), nameof(TSBooleanFromString), nameof(TSBooleanToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="TSBooleanConverter"/>.
   /// </summary>
   static TSBooleanConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(TSBooleanConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(TSBooleanConverter), supportedConversions);
   }
 
   #region TrueFalseBlankValue conversion.
@@ -100,7 +100,7 @@ public static class TSBooleanConverter
   /// <returns>The converted object suitable for the specified target type.</returns>
   public static object? ConvertTo(TSBoolean? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -112,7 +112,7 @@ public static class TSBooleanConverter
   /// name="value"/> is <see langword="null"/>.</returns>
   public static TSBoolean? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (TSBoolean?)BaseConverter.ConvertFrom(value, typeof(TSBoolean), ConversionFromMap, openXmlDefaultValue);
+    return (TSBoolean?)BaseConverter.ConvertFrom(value, typeof(TSBoolean), openXmlDefaultValue);
   }
 
   #endregion

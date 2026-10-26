@@ -23,15 +23,15 @@ public static class Int16Converter
     new(typeof(Int16), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int16Converter"/>.
   /// </summary>
   static Int16Converter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(Int16Converter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(Int16Converter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -526,7 +526,7 @@ public static class Int16Converter
   /// <returns>The converted value, or null if the element has no content.</returns>
   public static object? ConvertTo(Int16? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -540,7 +540,7 @@ public static class Int16Converter
   /// <returns>An Int16 representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static Int16? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Int16?)BaseConverter.ConvertFrom(value, typeof(Int16), ConversionFromMap, openXmlDefaultValue);
+    return (Int16?)BaseConverter.ConvertFrom(value, typeof(Int16), openXmlDefaultValue);
   }
 
   #endregion

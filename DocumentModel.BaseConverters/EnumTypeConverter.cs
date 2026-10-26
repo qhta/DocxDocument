@@ -29,18 +29,16 @@ public static partial class EnumTypeConverter
     new(typeof(string), typeof(DX.EnumValue<>), nameof(ConvertFromOpenXmlEnumValueToString), nameof(ConvertToOpenXmlEnumValueFromString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="EnumTypeConverter"/>.
   /// </summary>
   static EnumTypeConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions, ConversionToMap,
-      ConversionFromMap);
-    BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), stringConversions, ConversionToMap,
-      ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions);
+    BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), stringConversions);
   }
 
   /// <summary>
@@ -994,7 +992,7 @@ public static partial class EnumTypeConverter
   /// <returns>True if the conversion was successful; otherwise, false.</returns>
   public static bool TryConvertTo(object? value, Type targetType, out object? result, string? openXmlDefaultValue)
   {
-    return BaseConverter.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result);
+    return BaseConverter.TryConvertTo(value, targetType, openXmlDefaultValue, out result);
   }
 
   /// <summary>
@@ -1013,7 +1011,7 @@ public static partial class EnumTypeConverter
   {
     try
     {
-      return BaseConverter.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out result);
+      return BaseConverter.TryConvertFrom(value, targetType, openXmlDefaultValue, out result);
     }
     catch
     {
@@ -1031,7 +1029,7 @@ public static partial class EnumTypeConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(object? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -1044,7 +1042,7 @@ public static partial class EnumTypeConverter
   /// is <see langword="null"/>.</returns>
   public static object? ConvertFrom(object? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue);
+    return BaseConverter.ConvertFrom(value, targetType, openXmlDefaultValue);
   }
 
   #endregion

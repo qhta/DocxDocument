@@ -13,12 +13,12 @@ public static class SingleConverter
     new(typeof(Single), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   static SingleConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(SingleConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(SingleConverter), supportedConversions);
   }
 
   #region SingleValue conversion methods
@@ -166,7 +166,7 @@ public static class SingleConverter
   /// <returns>The converted object instance.</returns>
   public static object? ConvertTo(Single? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -177,7 +177,7 @@ public static class SingleConverter
   /// <returns>The extracted Single representation.</returns>
   public static Single? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Single?)BaseConverter.ConvertFrom(value, typeof(Single), ConversionFromMap, openXmlDefaultValue);
+    return (Single?)BaseConverter.ConvertFrom(value, typeof(Single), openXmlDefaultValue);
   }
 
   #endregion

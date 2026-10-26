@@ -14,15 +14,15 @@ public static class DecimalConverter
     new(typeof(Decimal), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="DecimalConverter"/>.
   /// </summary>
   static DecimalConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(DecimalConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(DecimalConverter), supportedConversions);
   }
 
   #region DecimalValue conversion.
@@ -223,7 +223,7 @@ public static class DecimalConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Decimal? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -235,7 +235,7 @@ public static class DecimalConverter
   /// is <see langword="null"/>.</returns>
   public static Decimal? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Decimal?)BaseConverter.ConvertFrom(value, typeof(Decimal), ConversionFromMap, openXmlDefaultValue);
+    return (Decimal?)BaseConverter.ConvertFrom(value, typeof(Decimal), openXmlDefaultValue);
   }
 
   #endregion

@@ -23,15 +23,15 @@ public static class UInt16Converter
     new(typeof(UInt16), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="UInt16Converter"/>.
   /// </summary>
   static UInt16Converter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(UInt16Converter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(UInt16Converter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -516,7 +516,7 @@ public static class UInt16Converter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(UInt16? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -530,7 +530,7 @@ public static class UInt16Converter
   /// <returns>An UInt16 representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static UInt16? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (UInt16?)BaseConverter.ConvertFrom(value, typeof(UInt16), ConversionFromMap, openXmlDefaultValue);
+    return (UInt16?)BaseConverter.ConvertFrom(value, typeof(UInt16), openXmlDefaultValue);
   }
 
   #endregion

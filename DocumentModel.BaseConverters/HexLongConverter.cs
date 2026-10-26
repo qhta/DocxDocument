@@ -23,15 +23,15 @@ public static class HexLongConverter
     new(typeof(HexLong), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="HexLongConverter"/>.
   /// </summary>
   static HexLongConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(HexLongConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexLongConverter), supportedConversions);
   }
 
 
@@ -502,7 +502,7 @@ public static class HexLongConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HexLong? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -514,7 +514,7 @@ public static class HexLongConverter
   /// is <see langword="null"/>.</returns>
   public static HexLong? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexLong?)BaseConverter.ConvertFrom(value, typeof(HexLong), ConversionFromMap, openXmlDefaultValue);
+    return (HexLong?)BaseConverter.ConvertFrom(value, typeof(HexLong), openXmlDefaultValue);
   }
 
   #endregion

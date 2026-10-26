@@ -14,15 +14,15 @@ public static class StringListConverter
     new(typeof(StringList), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="StringListConverter"/>.
   /// </summary>
   static StringListConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(StringListConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(StringListConverter), supportedConversions);
   }
 
 
@@ -237,7 +237,7 @@ public static class StringListConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(StringList? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -249,7 +249,7 @@ public static class StringListConverter
   /// is <see langword="null"/>.</returns>
   public static StringList? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (StringList?)BaseConverter.ConvertFrom(value, typeof(StringList), ConversionFromMap, openXmlDefaultValue);
+    return (StringList?)BaseConverter.ConvertFrom(value, typeof(StringList), openXmlDefaultValue);
   }
 
   #endregion

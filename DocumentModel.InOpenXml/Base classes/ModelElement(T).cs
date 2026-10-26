@@ -76,7 +76,7 @@ public abstract partial class ModelElement<OpenXmlElementType>: ModelElement
   /// <summary>
   /// Backstage object type is explicitly defined as a type parameter
   /// </summary>
-  public override Type BackstageObjectType {
+  public override Type? BackstageObjectType {
     get
     {
       if (!typeof(OpenXmlElementType).IsAbstract)

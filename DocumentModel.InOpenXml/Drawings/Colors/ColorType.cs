@@ -39,6 +39,8 @@ public partial class ColorType : ModelElement
   /// <param name="internalColor"></param>
   public ColorType(Color internalColor): base()
   {
+    if (internalColor.BackstageObjectType == null) 
+      throw new ArgumentNullException(nameof(internalColor));  
     SetBackstageObjectType(internalColor.BackstageObjectType);
     InternalColor = internalColor;
   }

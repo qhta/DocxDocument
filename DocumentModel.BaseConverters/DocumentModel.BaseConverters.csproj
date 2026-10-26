@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
-    <DocumentationFile>docs\BaseConvertes.xml</DocumentationFile>
+    <DocumentationFile>docs\BaseConverters.xml</DocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>

@@ -23,15 +23,15 @@ public static class Int32Converter
     new(typeof(Int32), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int32Converter"/>.
   /// </summary>
   static Int32Converter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(Int32Converter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(Int32Converter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -522,7 +522,7 @@ public static class Int32Converter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Int32? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -534,7 +534,7 @@ public static class Int32Converter
   /// is <see langword="null"/>.</returns>
   public static Int32? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Int32?)BaseConverter.ConvertFrom(value, typeof(Int32), ConversionFromMap, openXmlDefaultValue);
+    return (Int32?)BaseConverter.ConvertFrom(value, typeof(Int32), openXmlDefaultValue);
   }
 
   #endregion

@@ -24,15 +24,15 @@ public static class ByteConverter
     new(typeof(Byte), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="ByteConverter"/>.
   /// </summary>
   static ByteConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(ByteConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(ByteConverter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -519,7 +519,7 @@ public static class ByteConverter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(Byte? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -533,7 +533,7 @@ public static class ByteConverter
   /// <returns>A Byte representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static Byte? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Byte?)BaseConverter.ConvertFrom(value, typeof(Byte), ConversionFromMap, openXmlDefaultValue);
+    return (Byte?)BaseConverter.ConvertFrom(value, typeof(Byte), openXmlDefaultValue);
   }
 
   #endregion

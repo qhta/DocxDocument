@@ -23,15 +23,15 @@ public static class HexCharConverter
     new(typeof(HexChar), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="HexCharConverter"/>.
   /// </summary>
   static HexCharConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(HexCharConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexCharConverter), supportedConversions);
   }
 
 
@@ -512,7 +512,7 @@ public static class HexCharConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HexChar? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -524,7 +524,7 @@ public static class HexCharConverter
   /// is <see langword="null"/>.</returns>
   public static HexChar? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexChar?)BaseConverter.ConvertFrom(value, typeof(HexChar), ConversionFromMap, openXmlDefaultValue);
+    return (HexChar?)BaseConverter.ConvertFrom(value, typeof(HexChar), openXmlDefaultValue);
   }
 
   #endregion

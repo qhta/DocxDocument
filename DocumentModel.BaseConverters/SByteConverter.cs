@@ -24,15 +24,15 @@ public static class SByteConverter
     new(typeof(SByte), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="SByteConverter"/>.
   /// </summary>
   static SByteConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(SByteConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(SByteConverter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -516,7 +516,7 @@ public static class SByteConverter
   /// <returns>The converted value, or null if the element has no content.</returns>
   public static object? ConvertTo(SByte? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -530,7 +530,7 @@ public static class SByteConverter
   /// <returns>An SByte representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static SByte? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (SByte?)BaseConverter.ConvertFrom(value, typeof(SByte), ConversionFromMap, openXmlDefaultValue);
+    return (SByte?)BaseConverter.ConvertFrom(value, typeof(SByte), openXmlDefaultValue);
   }
 
   #endregion

@@ -15,15 +15,15 @@ public static class HexBinaryConverter
     new(typeof(HexBinary), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="HexBinaryConverter"/>.
   /// </summary>
   static HexBinaryConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(HexBinaryConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexBinaryConverter), supportedConversions);
   }
 
   #region HexBinaryValue conversion.
@@ -279,7 +279,7 @@ public static class HexBinaryConverter
   /// <returns>The converted value, or null if the element has no content.</returns>
   public static object? ConvertTo(HexBinary? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -293,7 +293,7 @@ public static class HexBinaryConverter
   /// <returns>An HexBinary representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static HexBinary? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexBinary?)BaseConverter.ConvertFrom(value, typeof(HexBinary), ConversionFromMap, openXmlDefaultValue);
+    return (HexBinary?)BaseConverter.ConvertFrom(value, typeof(HexBinary), openXmlDefaultValue);
   }
 
   #endregion

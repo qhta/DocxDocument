@@ -20,15 +20,15 @@ public static class TwipsConverter
     new(typeof(Twips), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int32Converter"/>.
   /// </summary>
   static TwipsConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(TwipsConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(TwipsConverter), supportedConversions);
   }
 
   #region Int16Value conversion.
@@ -413,7 +413,7 @@ public static class TwipsConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Twips? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -425,7 +425,7 @@ public static class TwipsConverter
   /// is <see langword="null"/>.</returns>
   public static Twips? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Twips?)BaseConverter.ConvertFrom(value, typeof(Twips), ConversionFromMap, openXmlDefaultValue);
+    return (Twips?)BaseConverter.ConvertFrom(value, typeof(Twips), openXmlDefaultValue);
   }
 
   #endregion

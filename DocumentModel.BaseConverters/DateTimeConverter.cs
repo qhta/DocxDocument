@@ -14,15 +14,15 @@ public static class DateTimeConverter
     new(typeof(DateTime), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="DateTimeConverter"/>.
   /// </summary>
   static DateTimeConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(DateTimeConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(DateTimeConverter), supportedConversions);
   }
 
   #region StringValue conversion.
@@ -196,7 +196,7 @@ public static class DateTimeConverter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(DateTime? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -210,7 +210,7 @@ public static class DateTimeConverter
   /// <returns>An DateTime representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static DateTime? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (DateTime?)BaseConverter.ConvertFrom(value, typeof(DateTime), ConversionFromMap, openXmlDefaultValue);
+    return (DateTime?)BaseConverter.ConvertFrom(value, typeof(DateTime), openXmlDefaultValue);
   }
 
   #endregion

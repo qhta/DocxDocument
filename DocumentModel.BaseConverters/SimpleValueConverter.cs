@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.OpenXml;
+﻿using System.Runtime.CompilerServices;
+
+namespace DocumentModel.OpenXml;
 
 /// <summary>
 /// Provides utility methods for converting simple values between types, including support for implicit conversion operators.
@@ -89,30 +91,15 @@ public static class SimpleValueConverter
 
   /// <summary>
   /// Registers the conversion methods from a specific converter type into the global conversion maps.
-  /// It retrieves the static fields named ConversionToMap and ConversionFromMap from the converter type
-  /// and appends their contents to the global ConversionToMap and ConversionFromMap, respectively.
+  /// It retrieves the static fields named ConverterToMap and ConversionFromMap from the converter type
+  /// and appends their contents to the global ConverterToMap and ConversionFromMap, respectively.
   /// If the required fields are not found, an InvalidOperationException is thrown.
   /// </summary>
   /// <param name="converterType"></param>
   /// <exception cref="InvalidOperationException"></exception>
   public static void RegisterConverterType(Type converterType)
   {
-    var conversionToMapField = converterType.GetField(nameof(ConversionToMap),
-      BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
-    var conversionFromMapField = converterType.GetField(nameof(ConversionFromMap),
-      BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
-    if (conversionToMapField != null && conversionFromMapField != null)
-    {
-      var conversionToMap = (ConversionToMap)conversionToMapField.GetValue(null)!;
-      var conversionFromMap = (ConversionFromMap)conversionFromMapField.GetValue(null)!;
-      ConversionToMap.Append(conversionToMap);
-      ConversionFromMap.Append(conversionFromMap);
-    }
-    else
-    {
-      throw new InvalidOperationException(
-        $"Converter type {converterType.FullName} must have static fields named {nameof(ConversionToMap)} and {nameof(ConversionFromMap)}.");
-    }
+    RuntimeHelpers.RunClassConstructor(converterType.TypeHandle);
   }
 
 
@@ -167,7 +154,7 @@ public static class SimpleValueConverter
         targetType = newTargetType;
       }
     }
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -191,7 +178,7 @@ public static class SimpleValueConverter
     var sourceType = value.GetType();
     if (sourceType == targetType)
       return true;
-    if (BaseConverter.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result))
+    if (BaseConverter.TryConvertTo(value, targetType, openXmlDefaultValue, out result))
       return true;
 
     if (BaseTypeMappings.TryGetValue(sourceType, out var newTargetType))
@@ -200,7 +187,7 @@ public static class SimpleValueConverter
       {
         value = newValue;
         targetType = newTargetType;
-        if (BaseConverter.TryConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue, out result))
+        if (BaseConverter.TryConvertTo(value, targetType, openXmlDefaultValue, out result))
           return true;
       }
     }
@@ -231,7 +218,7 @@ public static class SimpleValueConverter
         return newValue;
       }
     }
-    return BaseConverter.ConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue);
+    return BaseConverter.ConvertFrom(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -266,7 +253,7 @@ public static class SimpleValueConverter
       result = newValue;
       return true;
     }
-    return BaseConverter.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out result);
+    return BaseConverter.TryConvertFrom(value, targetType, openXmlDefaultValue, out result);
   }
 
   /// <summary>
@@ -299,7 +286,7 @@ public static class SimpleValueConverter
       }
     }
 
-    if (BaseConverter.TryConvertFrom(value, targetType, ConversionFromMap, openXmlDefaultValue, out var anyResult))
+    if (BaseConverter.TryConvertFrom(value, targetType, openXmlDefaultValue, out var anyResult))
     {
       result = (ModelElementType?)anyResult;
       return true;

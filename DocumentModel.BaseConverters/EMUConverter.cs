@@ -18,15 +18,15 @@ public static class EMUConverter
     new(typeof(EMU), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int32Converter"/>.
   /// </summary>
   static EMUConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(EMUConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(EMUConverter), supportedConversions);
   }
   #region Int32Value conversion.
 
@@ -350,7 +350,7 @@ public static class EMUConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(EMU? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -362,7 +362,7 @@ public static class EMUConverter
   /// is <see langword="null"/>.</returns>
   public static EMU? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (EMU?)BaseConverter.ConvertFrom(value, typeof(EMU), ConversionFromMap, openXmlDefaultValue);
+    return (EMU?)BaseConverter.ConvertFrom(value, typeof(EMU), openXmlDefaultValue);
   }
 
   #endregion

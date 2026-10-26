@@ -23,15 +23,15 @@ public static class UInt32Converter
     new(typeof(UInt32), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="UInt32Converter"/>.
   /// </summary>
   static UInt32Converter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(UInt32Converter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(UInt32Converter), supportedConversions);
   }
 
 
@@ -518,7 +518,7 @@ public static class UInt32Converter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(UInt32? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -530,7 +530,7 @@ public static class UInt32Converter
   /// is <see langword="null"/>.</returns>
   public static UInt32? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (UInt32?)BaseConverter.ConvertFrom(value, typeof(UInt32), ConversionFromMap, openXmlDefaultValue);
+    return (UInt32?)BaseConverter.ConvertFrom(value, typeof(UInt32), openXmlDefaultValue);
   }
 
   #endregion

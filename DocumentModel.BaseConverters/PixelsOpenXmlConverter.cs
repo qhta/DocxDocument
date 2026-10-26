@@ -14,8 +14,8 @@ public static class PixelsOpenXmlConverter
     new(typeof(Pixels), typeof(DXW.MarginWidth), nameof(ConvertFromOpenXmlPixelsMeasureType), nameof(ConvertToOpenXmlPixelsMeasureType)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="PixelsOpenXmlConverter"/>.
@@ -33,7 +33,7 @@ public static class PixelsOpenXmlConverter
   /// conversions involving Pixels in Open XML documents.</remarks>
   public static void RegisterOpenXmlConversion()
   {
-    BaseConverter.RegisterConversionMethods(typeof(PixelsOpenXmlConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(PixelsOpenXmlConverter), supportedConversions);
     SimpleValueConverter.RegisterConverterType(typeof(PixelsOpenXmlConverter));
   }
 

@@ -23,15 +23,15 @@ public static class UInt64Converter
     new(typeof(UInt64), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for this converter.
   /// </summary>
   static UInt64Converter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(UInt64Converter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(UInt64Converter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -519,7 +519,7 @@ public static class UInt64Converter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(UInt64? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -531,7 +531,7 @@ public static class UInt64Converter
   /// is <see langword="null"/>.</returns>
   public static UInt64? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (UInt64?)BaseConverter.ConvertFrom(value, typeof(UInt64), ConversionFromMap, openXmlDefaultValue);
+    return (UInt64?)BaseConverter.ConvertFrom(value, typeof(UInt64), openXmlDefaultValue);
   }
 
   #endregion

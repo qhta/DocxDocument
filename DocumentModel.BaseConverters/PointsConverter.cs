@@ -18,15 +18,15 @@ public static class PointsConverter
     new(typeof(Points), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="Int32Converter"/>.
   /// </summary>
   static PointsConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(PointsConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(PointsConverter), supportedConversions);
   }
   #region Int32Value conversion.
 
@@ -350,7 +350,7 @@ public static class PointsConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(Points? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -362,7 +362,7 @@ public static class PointsConverter
   /// is <see langword="null"/>.</returns>
   public static Points? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (Points?)BaseConverter.ConvertFrom(value, typeof(Points), ConversionFromMap, openXmlDefaultValue);
+    return (Points?)BaseConverter.ConvertFrom(value, typeof(Points), openXmlDefaultValue);
   }
 
   #endregion

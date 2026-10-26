@@ -11,7 +11,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// OpenXmlElementType can be changed in derived classes;
   /// </summary>
-  public override Type BackstageObjectType
+  public override Type? BackstageObjectType
 	{
     get
     {

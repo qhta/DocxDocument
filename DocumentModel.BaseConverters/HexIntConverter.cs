@@ -23,15 +23,15 @@ public static class HexIntConverter
     new(typeof(HexInt), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="HexIntConverter"/>.
   /// </summary>
   static HexIntConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(HexIntConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexIntConverter), supportedConversions);
   }
 
 
@@ -523,7 +523,7 @@ public static class HexIntConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HexInt? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -535,7 +535,7 @@ public static class HexIntConverter
   /// is <see langword="null"/>.</returns>
   public static HexInt? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexInt?)BaseConverter.ConvertFrom(value, typeof(HexInt), ConversionFromMap, openXmlDefaultValue);
+    return (HexInt?)BaseConverter.ConvertFrom(value, typeof(HexInt), openXmlDefaultValue);
   }
 
   #endregion

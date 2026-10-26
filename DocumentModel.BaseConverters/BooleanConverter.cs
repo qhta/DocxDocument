@@ -28,15 +28,13 @@ public static class BooleanConverter
     new(typeof(Boolean), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="BooleanConverter"/>.
   /// </summary>
   static BooleanConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(BooleanConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(BooleanConverter), supportedConversions);
   }
 
 
@@ -718,7 +716,7 @@ public static class BooleanConverter
   /// <exception cref="NotSupportedException"></exception>
   public static object? ConvertTo(bool? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -730,7 +728,7 @@ public static class BooleanConverter
   /// <exception cref="NotSupportedException"></exception>
   public static bool? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (bool?)BaseConverter.ConvertFrom(value, typeof(bool), ConversionFromMap, openXmlDefaultValue);
+    return (bool?)BaseConverter.ConvertFrom(value, typeof(bool), openXmlDefaultValue);
   }
 
   /// <summary>
@@ -743,7 +741,7 @@ public static class BooleanConverter
   /// <returns>The OpenXml value or element of the specified type</returns>
   public static T? ConvertTo<T>(bool? value, string? openXmlDefaultValue = null)
   {
-    return (T?)BaseConverter.ConvertTo(value, typeof(T), ConversionToMap, openXmlDefaultValue);
+    return (T?)BaseConverter.ConvertTo(value, typeof(T), openXmlDefaultValue);
   }
   #endregion
 

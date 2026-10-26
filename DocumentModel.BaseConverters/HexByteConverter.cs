@@ -23,15 +23,15 @@ public static class HexByteConverter
     new(typeof(HexByte), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="HexByteConverter"/>.
   /// </summary>
   static HexByteConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(HexByteConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexByteConverter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -520,7 +520,7 @@ public static class HexByteConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HexByte? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -532,7 +532,7 @@ public static class HexByteConverter
   /// is <see langword="null"/>.</returns>
   public static HexByte? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (HexByte?)BaseConverter.ConvertFrom(value, typeof(HexByte), ConversionFromMap, openXmlDefaultValue);
+    return (HexByte?)BaseConverter.ConvertFrom(value, typeof(HexByte), openXmlDefaultValue);
   }
 
   #endregion

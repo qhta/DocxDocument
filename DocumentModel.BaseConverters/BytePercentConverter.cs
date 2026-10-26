@@ -22,15 +22,15 @@ public static class BytePercentConverter
     new(typeof(BytePercent), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="BytePercentConverter"/>.
   /// </summary>
   static BytePercentConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(BytePercentConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(BytePercentConverter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -490,19 +490,19 @@ public static class BytePercentConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(BytePercent? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="BytePercent"/>. Can be <see langword="null"/>.</param>
-  /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
   public static BytePercent? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (BytePercent?)BaseConverter.ConvertFrom(value, typeof(BytePercent), ConversionFromMap, openXmlDefaultValue);
+    return (BytePercent?)BaseConverter.ConvertFrom(value, typeof(BytePercent), openXmlDefaultValue);
   }
 
   #endregion

@@ -16,15 +16,15 @@ public static class Base64BinaryConverter
     new(typeof(Base64Binary), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="Base64BinaryConverter"/>.
   /// </summary>
   static Base64BinaryConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(Base64BinaryConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(Base64BinaryConverter), supportedConversions);
   }
 
   #region Base64BinaryValue conversion.
@@ -218,7 +218,7 @@ public static class Base64BinaryConverter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(Base64Binary? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -232,7 +232,7 @@ public static class Base64BinaryConverter
   /// <returns>An Base64Binary representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static Base64Binary? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (Base64Binary?)BaseConverter.ConvertFrom(value, typeof(Base64Binary), ConversionFromMap, openXmlDefaultValue);
+    return (Base64Binary?)BaseConverter.ConvertFrom(value, typeof(Base64Binary), openXmlDefaultValue);
   }
 
   #endregion

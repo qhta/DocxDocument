@@ -23,15 +23,15 @@ public static class HexColorConverter
     new(typeof(HexColor), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="HexColorConverter"/>.
   /// </summary>
   static HexColorConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(HexColorConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(HexColorConverter), supportedConversions);
   }
 
 
@@ -514,7 +514,7 @@ public static class HexColorConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(HexColor? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -526,7 +526,7 @@ public static class HexColorConverter
   /// is <see langword="null"/>.</returns>
   public static HexColor? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (HexColor?)BaseConverter.ConvertFrom(value, typeof(HexColor), ConversionFromMap, openXmlDefaultValue);
+    return (HexColor?)BaseConverter.ConvertFrom(value, typeof(HexColor), openXmlDefaultValue);
   }
 
   #endregion

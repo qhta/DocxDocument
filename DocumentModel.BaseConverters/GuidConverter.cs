@@ -14,15 +14,15 @@ public static class GuidConverter
     new(typeof(Guid), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for <see cref="GuidConverter"/>.
   /// </summary>
   static GuidConverter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(GuidConverter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(GuidConverter), supportedConversions);
   }
 
   #region StringValue conversion.
@@ -196,7 +196,7 @@ public static class GuidConverter
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
   public static object? ConvertTo(Guid? value, Type targetType, string? openXmlDefaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -210,7 +210,7 @@ public static class GuidConverter
   /// <returns>A Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static Guid? ConvertFrom(object? value, string? openXmlDefaultValue)
   {
-    return (Guid?)BaseConverter.ConvertFrom(value, typeof(Guid), ConversionFromMap, openXmlDefaultValue);
+    return (Guid?)BaseConverter.ConvertFrom(value, typeof(Guid), openXmlDefaultValue);
   }
 
   #endregion

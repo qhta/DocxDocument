@@ -23,15 +23,15 @@ public static class Int64Converter
     new(typeof(Int64), typeof(string), nameof(ConvertFromString), nameof(ConvertToString))
   ];
 
-  internal static readonly ConversionToMap ConversionToMap = new();
-  internal static readonly ConversionFromMap ConversionFromMap = new();
+  
+  
 
   /// <summary>
   /// Initializes the conversion maps for this converter.
   /// </summary>
   static Int64Converter()
   {
-    BaseConverter.RegisterConversionMethods(typeof(Int64Converter), supportedConversions, ConversionToMap, ConversionFromMap);
+    BaseConverter.RegisterConversionMethods(typeof(Int64Converter), supportedConversions);
   }
 
   #region SByteValue conversion.
@@ -516,7 +516,7 @@ public static class Int64Converter
   /// <returns>The converted value, or null if the element has no content.</returns>
   public static object? ConvertTo(Int64? value, Type targetType, string? openXmlDefaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, ConversionToMap, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
   }
 
   /// <summary>
@@ -530,7 +530,7 @@ public static class Int64Converter
   /// <returns>An Int64 representation of the input value, or null if the input is null or cannot be converted.</returns>
   public static Int64? ConvertFrom(object? value, string? openXmlDefaultValue = null)
   {
-    return (Int64?)BaseConverter.ConvertFrom(value, typeof(Int64), ConversionFromMap, openXmlDefaultValue);
+    return (Int64?)BaseConverter.ConvertFrom(value, typeof(Int64), openXmlDefaultValue);
   }
 
   #endregion
