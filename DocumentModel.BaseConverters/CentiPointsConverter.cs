@@ -290,9 +290,9 @@ public static class CentiPointsConverter
   /// Converts an OpenXml OpenXmlLeafElement to CPS.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The CPS value, or null if the element has no content.</returns>
-  private static CentiPoints? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  private static CentiPoints? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -307,7 +307,7 @@ public static class CentiPointsConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
+    var convertedValue = ConvertFrom(value, defaultValue);
     return (CentiPoints)convertedValue!;
   }
 
@@ -316,9 +316,9 @@ public static class CentiPointsConverter
   /// </summary>
   /// <param name="value">The CPS value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(CentiPoints? value, Type targetType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(CentiPoints? value, Type targetType, string? defaultValue)
   {
     if (value is null) return null;
 
@@ -332,7 +332,7 @@ public static class CentiPointsConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -346,23 +346,23 @@ public static class CentiPointsConverter
   /// </summary>
   /// <param name="value">The CPS value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(CentiPoints? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(CentiPoints? value, Type targetType, string? defaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="CentiPoints"/>. Can be <see langword="null"/>.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static CentiPoints? ConvertFrom(object? value, string? openXmlDefaultValue)
+  public static CentiPoints? ConvertFrom(object? value, string? defaultValue)
   {
-    return (CentiPoints?)BaseConverter.ConvertFrom(value, typeof(CentiPoints), openXmlDefaultValue);
+    return (CentiPoints?)BaseConverter.ConvertFrom(value, typeof(CentiPoints), defaultValue);
   }
 
   #endregion

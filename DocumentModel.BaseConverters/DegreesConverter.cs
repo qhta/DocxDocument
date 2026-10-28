@@ -167,9 +167,9 @@ public static class DegreesConverter
   /// Converts an OpenXml OpenXmlLeafElement to Degrees.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Degrees value, or null if the element has no content.</returns>
-  private static Degrees? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  private static Degrees? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -184,7 +184,7 @@ public static class DegreesConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
+    var convertedValue = ConvertFrom(value, defaultValue);
     return (Degrees)convertedValue!;
   }
 
@@ -193,9 +193,9 @@ public static class DegreesConverter
   /// </summary>
   /// <param name="value">The Degrees value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Degrees? value, Type targetType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Degrees? value, Type targetType, string? defaultValue)
   {
     if (value is null) return null;
 
@@ -209,7 +209,7 @@ public static class DegreesConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -223,23 +223,23 @@ public static class DegreesConverter
   /// </summary>
   /// <param name="value">The Degrees value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(Degrees? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(Degrees? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="Degrees"/>. Can be <see langword="null"/>.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static Degrees? ConvertFrom(object? value, string? openXmlDefaultValue = null)
+  public static Degrees? ConvertFrom(object? value, string? defaultValue = null)
   {
-    return (Degrees?)BaseConverter.ConvertFrom(value, typeof(Degrees), openXmlDefaultValue);
+    return (Degrees?)BaseConverter.ConvertFrom(value, typeof(Degrees), defaultValue);
   }
 
   #endregion

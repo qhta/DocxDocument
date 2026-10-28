@@ -88,17 +88,17 @@
             <param name="targetType">The type of OpenXml element to create.</param>
             <returns>An instance of the element type, or null if the input value is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.Base64BinaryConverter.ConvertTo(DocumentModel.Base64Binary,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.Base64BinaryConverter.ConvertTo(DocumentModel.Base64Binary,System.Type,System.Object)">
             <summary>
             Converts a value to a specified target type.
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion is not supported.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.Base64BinaryConverter.ConvertFrom(System.Object,System.String)">
+        <member name="M:DocumentModel.OpenXml.Base64BinaryConverter.ConvertFrom(System.Object,System.Object)">
             <summary>
             Converts an Open XML value to a nullable Base64Binary, if possible.
             </summary>
@@ -106,7 +106,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include Base64BinaryValue, Base64BinaryValue, Base64BinaryValue, UBase64BinaryValue, Base64BinaryValue,
             UBase64BinaryValue, UBase64BinaryValue, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An Base64Binary representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.ConversionMethodInfo">
@@ -178,18 +178,6 @@
             Represents base functionality for specific converters.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.GetValProperty(System.Type)">
-            <summary>
-            Retrieves the public instance property named "Val" from the specified type, or returns the single declared public
-            instance property if only one exists.
-            </summary>
-            <remarks>If the specified type does not declare a property named "Val", and declares exactly one public
-            instance property, that property is returned. If there are no public instance properties or more than one (other
-            than "Val"), the method returns <see langword="null"/>.</remarks>
-            <param name="type">The type to search for a public instance property named "Val" or a single declared public instance property.</param>
-            <returns>A <see cref="T:System.Reflection.PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
-            only one exists; otherwise, <see langword="null"/>.</returns>
-        </member>
         <member name="M:DocumentModel.OpenXml.BaseConverter.RegisterConversionMethods(System.Type,DocumentModel.OpenXml.ConversionMethodInfo[])">
             <summary>
             Registers conversion methods for the specified model type using the provided converter type and supported
@@ -202,17 +190,17 @@
             <param name="converterType">The type that contains the static conversion methods to be registered.</param>
             <param name="supportedConversions">An array of supported conversion method information, specifying the target types and corresponding method names.</param>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertTo(System.Object,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertTo(System.Object,System.Type,System.Object)">
             <summary>
             Converts a value to the specified target type using standard type conversion.
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The type to convert the value to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.NotSupportedException">Thrown when the conversion is not supported.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertTo(System.Object,System.Type,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertTo(System.Object,System.Type,System.Object,System.Object@)">
             <summary>
             Attempts to convert the specified value to the given target type using the provided conversion map.
             </summary>
@@ -222,24 +210,24 @@
             is undefined.</remarks>
             <param name="value">The value to convert. Can be null.</param>
             <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
             was null or no conversion was necessary. This parameter is passed uninitialized.</param>
             <returns>true if the value was successfully converted to the target type or was already of the target type; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertFrom(System.Object,System.Type,System.String)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.ConvertFrom(System.Object,System.Type,System.Object)">
             <summary>
             Converts a value to the specified target type using standard type conversion.
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The type to convert the value to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided.</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is provided.</param>
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.NotSupportedException">Thrown if a required conversion is not supported or if a necessary property for conversion cannot be found on the
             source type.</exception>
             <returns>true if the conversion was successful or not required; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertFrom(System.Object,System.Type,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryConvertFrom(System.Object,System.Type,System.Object,System.Object@)">
             <summary>
             Attempts to convert the specified value to the given target type using the provided conversion map.
             </summary>
@@ -248,7 +236,7 @@
             performed, a NotSupportedException is thrown.</remarks>
             <param name="value">The value to convert. May be null.</param>
             <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used, when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string used, when no value is provided</param>
             <param name="result"></param>
         </member>
         <member name="M:DocumentModel.OpenXml.BaseConverter.TryImplicitConvertTo(System.Object,System.Type,System.Object@)">
@@ -260,13 +248,13 @@
             <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
             <returns>True if an implicit conversion was performed; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.BaseConverter.TryImplicitConvertFrom(System.Object,System.Type,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.BaseConverter.TryImplicitConvertFrom(System.Object,System.Type,System.Object,System.Object@)">
             <summary>
             Attempts to convert a value from the specified target type using an implicit conversion operator, if available.
             </summary>
             <param name="source">The source value to convert.</param>
             <param name="targetType">The type to convert the value From.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
             <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
             <returns>True if an implicit conversion was performed; otherwise, false.</returns>
         </member>
@@ -294,6 +282,18 @@
             <param name="targetType">Target type to convert.</param>
             <param name="result">Converted result.</param>
             <returns></returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.BaseConverter.GetValProperty(System.Type)">
+            <summary>
+            Retrieves the public instance property named "Val" from the specified type, or returns the single declared public
+            instance property if only one exists.
+            </summary>
+            <remarks>If the specified type does not declare a property named "Val", and declares exactly one public
+            instance property, that property is returned. If there are no public instance properties or more than one (other
+            than "Val"), the method returns <see langword="null"/>.</remarks>
+            <param name="type">The type to search for a public instance property named "Val" or a single declared public instance property.</param>
+            <returns>A <see cref="T:System.Reflection.PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
+            only one exists; otherwise, <see langword="null"/>.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.BooleanConverter">
             <summary>
@@ -581,7 +581,7 @@
             <param name="value">The Boolean value to create the OpenXmlLeafElement element. If <see langword="null"/>, the method returns <see
             langword="null"/>.</param>
             <param name="targetType">The type of OpenXmlLeafElement to instantiate. Must be a type derived from DX.OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new instance of the specified OpenXmlLeafElement with its value set to <paramref name="value"/>; or <see
             langword="null"/> if <paramref name="value"/> is <see langword="null"/>.</returns>
         </member>
@@ -608,7 +608,7 @@
             </summary>
             <param name="value">The boolean value to convert.</param>
             <param name="targetType">The type of the OpenXml element to create.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>An OpenXml element representing the boolean value.</returns>
             <exception cref="T:System.NotSupportedException"></exception>
         </member>
@@ -617,7 +617,7 @@
             Converts an OpenXml value or element to a boolean value.
             </summary>
             <param name="value">The OpenXml value or element to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string which is used when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string which is used when no value is provided</param>
             <returns>The boolean value represented by the element.</returns>
             <exception cref="T:System.NotSupportedException"></exception>
         </member>
@@ -628,7 +628,7 @@
             </summary>
             <typeparam name="T">Result type</typeparam>
             <param name="value">Value to convert</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The OpenXml value or element of the specified type</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.ByteConverter">
@@ -817,7 +817,7 @@
             Converts an OpenXml OpenXmlLeafElement to Byte.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Byte value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.ByteConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.Byte},System.Type,System.String)">
@@ -826,7 +826,7 @@
             </summary>
             <param name="value">The Byte value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.ByteConverter.ConvertFromHexBinaryValue(DocumentFormat.OpenXml.HexBinaryValue,System.String)">
@@ -834,7 +834,7 @@
             Converts an OpenXml HexBinaryValue to Byte.
             </summary>
             <param name="HexBinaryValue">The HexBinaryValue to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Byte value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.ByteConverter.ConvertToHexBinaryValue(System.Nullable{System.Byte},System.Type)">
@@ -851,7 +851,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion is not supported.</exception>
         </member>
@@ -863,7 +863,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include ByteValue, ByteValue, ByteValue, UByteValue, ByteValue,
             UByteValue, UByteValue, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A Byte representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.BytePercentConverter">
@@ -1052,7 +1052,7 @@
             Converts an OpenXml OpenXmlLeafElement to BytePercent.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The BytePercent value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.BytePercentConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.BytePercent},System.Type,System.String)">
@@ -1061,7 +1061,7 @@
             </summary>
             <param name="value">The BytePercent value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.BytePercentConverter.ConvertTo(System.Nullable{DocumentModel.BytePercent},System.Type,System.String)">
@@ -1070,7 +1070,7 @@
             </summary>
             <param name="value">The BytePercent value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.BytePercentConverter.ConvertFrom(System.Object,System.String)">
@@ -1078,7 +1078,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.BytePercent"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -1212,7 +1212,7 @@
             Converts an OpenXml OpenXmlLeafElement to CPS.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The CPS value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertToOpenXmlLeafElement(DocumentModel.CentiPoints,System.Type,System.String)">
@@ -1221,7 +1221,7 @@
             </summary>
             <param name="value">The CPS value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertTo(DocumentModel.CentiPoints,System.Type,System.String)">
@@ -1230,7 +1230,7 @@
             </summary>
             <param name="value">The CPS value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.CentiPointsConverter.ConvertFrom(System.Object,System.String)">
@@ -1238,7 +1238,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.CentiPoints"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -1302,7 +1302,7 @@
             Converts an OpenXml OpenXmlLeafElement to DateTime.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The DateTime value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DateTimeConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.DateTime},System.Type,System.String)">
@@ -1311,7 +1311,7 @@
             </summary>
             <param name="value">The DateTime value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DateTimeConverter.ConvertTo(System.Nullable{System.DateTime},System.Type,System.String)">
@@ -1320,7 +1320,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion is not supported.</exception>
         </member>
@@ -1332,7 +1332,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include DateTimeValue, DateTimeValue, DateTimeValue, UDateTimeValue, DateTimeValue,
             UDateTimeValue, UDateTimeValue, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An DateTime representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.DecimalConverter">
@@ -1409,7 +1409,7 @@
             Converts an OpenXml OpenXmlLeafElement to Decimal.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Decimal value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DecimalConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.Decimal},System.Type,System.String)">
@@ -1418,7 +1418,7 @@
             </summary>
             <param name="value">The Decimal value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DecimalConverter.ConvertTo(System.Nullable{System.Decimal},System.Type,System.String)">
@@ -1427,7 +1427,7 @@
             </summary>
             <param name="value">The Decimal value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DecimalConverter.ConvertFrom(System.Object,System.String)">
@@ -1435,7 +1435,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:System.Decimal"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -1513,7 +1513,7 @@
             Converts an OpenXml OpenXmlLeafElement to Degrees.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Degrees value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DegreesConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.Degrees},System.Type,System.String)">
@@ -1522,7 +1522,7 @@
             </summary>
             <param name="value">The Degrees value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DegreesConverter.ConvertTo(System.Nullable{DocumentModel.Degrees},System.Type,System.String)">
@@ -1531,7 +1531,7 @@
             </summary>
             <param name="value">The Degrees value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DegreesConverter.ConvertFrom(System.Object,System.String)">
@@ -1539,7 +1539,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.Degrees"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -1576,6 +1576,21 @@
             <param name="value">The Double value.</param>
             <returns>A new DoubleValue containing the Double, or null if the input Double is null.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.DoubleConverter.ConvertFromString(System.String)">
+            <summary>
+            Converts the specified string representation of a number to its double equivalent.
+            </summary>
+            <param name="value">The string to convert. The string may be null or contain a valid double representation.</param>
+            <returns>A double equivalent to the number contained in the input string, or null if the input is null or
+            not a valid double.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.DoubleConverter.ConvertToString(System.Nullable{System.Double})">
+            <summary>
+            Converts a nullable double value to its string representation.
+            </summary>
+            <param name="value">The nullable double value to convert. If null, the method returns null.</param>
+            <returns>A string representation of the specified value, or null if the value is null.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.DoubleConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
             <summary>
             Retrieves the text content from an OpenXmlLeafTextElement.
@@ -1596,7 +1611,7 @@
             Retrieves the text content from an OpenXmlLeafElement.
             </summary>
             <param name="element">The OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The text content of the element, or null if the element is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DoubleConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.Double},System.Type,System.String)">
@@ -1605,7 +1620,7 @@
             </summary>
             <param name="value">The Double value to set.</param>
             <param name="targetType">The target type for the created target instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new instance of the specified OpenXml element type with the value set.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DoubleConverter.ConvertTo(System.Nullable{System.Double},System.Type,System.String)">
@@ -1614,7 +1629,7 @@
             </summary>
             <param name="value">ISource Double to translate.</param>
             <param name="targetType">Destination Open XML type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted object instance.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.DoubleConverter.ConvertFrom(System.Object,System.String)">
@@ -1622,7 +1637,7 @@
             Converts any registered Open XML instance back to a CLR Double.
             </summary>
             <param name="value">ISource Open XML object to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The extracted Double representation.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.EMUConverter">
@@ -1755,7 +1770,7 @@
             Converts an OpenXml OpenXmlLeafElement to EMU.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The EMU value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EMUConverter.ConvertToOpenXmlLeafElement(DocumentModel.EMU,System.Type,System.String)">
@@ -1764,7 +1779,7 @@
             </summary>
             <param name="value">The EMU value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EMUConverter.ConvertTo(DocumentModel.EMU,System.Type,System.String)">
@@ -1773,7 +1788,7 @@
             </summary>
             <param name="value">The EMU value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EMUConverter.ConvertFrom(System.Object,System.String)">
@@ -1781,7 +1796,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.EMU"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -2257,7 +2272,7 @@
             </summary>
             <param name="openXmlValue">The openXmlValue to convert.</param>
             <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Enum value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToOpenXmlLeafElement(System.Enum,System.Type,System.String)">
@@ -2266,7 +2281,7 @@
             </summary>
             <param name="value">The Enum value to convert.</param>
             <param name="openXmlType">The target OpenXmlValues type for the created EnumValue instance. Must be of OpenXml EnumValue type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new EnumValue, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromOpenXmlEnumValueToString(DocumentFormat.OpenXml.OpenXmlSimpleType)">
@@ -2291,10 +2306,10 @@
             <param name="value">The Enum value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
             <param name="result">The converted value, or null if the conversion failed.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>True if the conversion was successful; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.TryConvertFrom(System.Object,System.Type,System.String,System.Object@)">
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.TryConvertFrom(System.Object,System.Type,System.Object,System.Object@)">
             <summary>
             Attempts to convert the specified value to the specified target type.
             </summary>
@@ -2303,7 +2318,7 @@
             conversion failures.</remarks>
             <param name="value">The object to convert. This can be null, in which case the conversion will not be performed.</param>
             <param name="targetType">The type to which the value should be converted. This must be a valid type that the conversion supports.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
             <param name="result">When this method returns, contains the converted value if the conversion was successful; otherwise, it will be
             null.</param>
             <returns>true if the conversion was successful; otherwise, false.</returns>
@@ -2314,7 +2329,7 @@
             </summary>
             <param name="value">The Enum value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFrom(System.Object,System.Type,System.String)">
@@ -2323,7 +2338,7 @@
             </summary>
             <param name="value">The value to convert to an <see cref="T:System.Enum"/>. Can be <see langword="null"/>.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -2387,7 +2402,7 @@
             Converts an OpenXml OpenXmlLeafElement to Guid.
             </summary>
             <param name="element">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Guid value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.GuidConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.Guid},System.Type,System.String)">
@@ -2396,7 +2411,7 @@
             </summary>
             <param name="value">The Guid value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.GuidConverter.ConvertTo(System.Nullable{System.Guid},System.Type,System.String)">
@@ -2405,7 +2420,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion is not supported.</exception>
         </member>
@@ -2417,7 +2432,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include GuidValue, GuidValue, GuidValue, UGuidValue, GuidValue,
             UGuidValue, UGuidValue, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.HalfPointsConverter">
@@ -2550,7 +2565,7 @@
             Converts an OpenXml OpenXmlLeafElement to HPS.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The HPS value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertToOpenXmlLeafElement(DocumentModel.HalfPoints,System.Type,System.String)">
@@ -2559,7 +2574,7 @@
             </summary>
             <param name="value">The HPS value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertTo(DocumentModel.HalfPoints,System.Type,System.String)">
@@ -2568,7 +2583,7 @@
             </summary>
             <param name="value">The HPS value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HalfPointsConverter.ConvertFrom(System.Object,System.String)">
@@ -2576,7 +2591,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HalfPoints"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -2654,7 +2669,7 @@
             Retrieves a HexBinary from an OpenXmlLeafElement having a "Value" property containing a base64 string.
             </summary>
             <param name="element">The element to retrieve the value from.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A HexBinary representing the value, or null if the element is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexBinaryConverter.ConvertToOpenXmlLeafElement(DocumentModel.HexBinary,System.Type,System.String)">
@@ -2663,7 +2678,7 @@
             </summary>
             <param name="value">The HexBinary to convert.</param>
             <param name="targetType">The type of OpenXml element to create.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An instance of the element type, or null if the input value is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexBinaryConverter.ConvertFromFontSignature(DocumentFormat.OpenXml.Wordprocessing.FontSignature)">
@@ -2687,7 +2702,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexBinaryConverter.ConvertFrom(System.Object,System.String)">
@@ -2698,7 +2713,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include HexBinaryValue, HexBinaryValue, HexBinaryValue, UHexBinaryValue, HexBinaryValue,
             UHexBinaryValue, UHexBinaryValue, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An HexBinary representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.HexByteConverter">
@@ -2887,7 +2902,7 @@
             Converts an OpenXml OpenXmlLeafElement to HexByte.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The HexByte value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexByteConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.HexByte},System.Type,System.String)">
@@ -2896,7 +2911,7 @@
             </summary>
             <param name="value">The HexByte value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexByteConverter.ConvertFromString(System.String)">
@@ -2920,7 +2935,7 @@
             </summary>
             <param name="value">The HexByte value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexByteConverter.ConvertFrom(System.Object,System.String)">
@@ -2928,7 +2943,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexByte"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -3118,7 +3133,7 @@
             Converts an OpenXml OpenXmlLeafElement to HexChar.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The HexChar value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexCharConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.HexChar},System.Type,System.String)">
@@ -3127,7 +3142,7 @@
             </summary>
             <param name="value">The HexChar value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexCharConverter.ConvertFromString(System.String)">
@@ -3151,7 +3166,7 @@
             </summary>
             <param name="value">The HexChar value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexCharConverter.ConvertFrom(System.Object,System.String)">
@@ -3159,7 +3174,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexChar"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -3349,7 +3364,7 @@
             Converts an OpenXml OpenXmlLeafElement to RGB.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The RGB value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexColorConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.HexColor},System.Type,System.String)">
@@ -3358,7 +3373,7 @@
             </summary>
             <param name="value">The RGB value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexColorConverter.ConvertFromString(System.String)">
@@ -3382,7 +3397,7 @@
             </summary>
             <param name="value">The RGB value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexColorConverter.ConvertFrom(System.Object,System.String)">
@@ -3390,7 +3405,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexColor"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -3580,7 +3595,7 @@
             Converts an OpenXml OpenXmlLeafElement to HexInt.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The HexInt value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexIntConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.HexInt},System.Type,System.String)">
@@ -3589,7 +3604,7 @@
             </summary>
             <param name="value">The HexInt value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexIntConverter.ConvertFromString(System.String)">
@@ -3613,7 +3628,7 @@
             </summary>
             <param name="value">The HexInt value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexIntConverter.ConvertFrom(System.Object,System.String)">
@@ -3621,7 +3636,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexInt"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -3811,7 +3826,7 @@
             Converts an OpenXml OpenXmlLeafElement to HexLong.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The HexLong value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexLongConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.HexLong},System.Type,System.String)">
@@ -3820,7 +3835,7 @@
             </summary>
             <param name="value">The HexLong value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexLongConverter.ConvertFromString(System.String)">
@@ -3844,7 +3859,7 @@
             </summary>
             <param name="value">The HexLong value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexLongConverter.ConvertFrom(System.Object,System.String)">
@@ -3852,7 +3867,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexLong"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -3930,7 +3945,7 @@
             Converts an OpenXml OpenXmlLeafElement to HexPercent.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The HexPercent value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexPercentConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.HexPercent},System.Type,System.String)">
@@ -3939,7 +3954,7 @@
             </summary>
             <param name="value">The HexPercent value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexPercentConverter.ConvertFromString(System.String)">
@@ -3963,7 +3978,7 @@
             </summary>
             <param name="value">The HexPercent value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.HexPercentConverter.ConvertFrom(System.Object,System.String)">
@@ -3971,7 +3986,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.HexPercent"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -4161,7 +4176,7 @@
             Converts an OpenXml OpenXmlLeafElement to Int16.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Int16 value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int16Converter.ConvertToOpenXmlLeafElement(System.Nullable{System.Int16},System.Type,System.String)">
@@ -4170,7 +4185,7 @@
             </summary>
             <param name="value">The Int16 value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int16Converter.ConvertFromHexBinaryValue(DocumentFormat.OpenXml.HexBinaryValue)">
@@ -4194,7 +4209,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int16Converter.ConvertFrom(System.Object,System.String)">
@@ -4205,7 +4220,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include SByteValue, ByteValue, Int16Value, UInt16Value, Int16Value,
             UInt16Value, UInt16Value, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An Int16 representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.Int32Converter">
@@ -4394,7 +4409,7 @@
             Converts an OpenXml OpenXmlLeafElement to Int32.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Int32 value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int32Converter.ConvertToOpenXmlLeafElement(System.Nullable{System.Int32},System.Type,System.String)">
@@ -4403,7 +4418,7 @@
             </summary>
             <param name="value">The Int32 value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int32Converter.ConvertFromHexBinaryValue(DocumentFormat.OpenXml.HexBinaryValue)">
@@ -4427,7 +4442,7 @@
             </summary>
             <param name="value">The Int32 value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int32Converter.ConvertFrom(System.Object,System.String)">
@@ -4435,7 +4450,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:System.Int32"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -4625,7 +4640,7 @@
             Converts an OpenXml OpenXmlLeafElement to Int64.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Int64 value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int64Converter.ConvertToOpenXmlLeafElement(System.Nullable{System.Int64},System.Type,System.String)">
@@ -4634,7 +4649,7 @@
             </summary>
             <param name="value">The Int64 value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int64Converter.ConvertFromHexBinaryValue(DocumentFormat.OpenXml.HexBinaryValue)">
@@ -4658,7 +4673,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.Int64Converter.ConvertFrom(System.Object,System.String)">
@@ -4669,7 +4684,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include SByteValue, ByteValue, Int16Value, UInt16Value, Int64Value,
             UInt64Value, UInt64Value, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An Int64 representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.IUpdatableElement">
@@ -4781,7 +4796,7 @@
             Retrieves a list of strings from a ListValue of StringValue elements.
             </summary>
             <param name="element">The ListValue element to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A List strings, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.ListOfConverter.CreateListValue``1(System.Collections.Generic.List{System.String})">
@@ -4866,7 +4881,7 @@
             </summary>
             <param name="modelValue">The model modelValue to convert.</param>
             <param name="openXmlType">The target Open XML element type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The converted Open XML element instance.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlElementConverter.ConvertFrom(DocumentFormat.OpenXml.OpenXmlElement,System.Type,System.String)">
@@ -4874,7 +4889,7 @@
             Converts an Open XML openXmlElement to a model object of the specified type.
             </summary>
             <param name="openXmlElement">The Open XML openXmlElement to convert from.</param>
-            <param name="openXmlDefaultValue"></param>
+            <param name="defaultValue"></param>
             <param name="modelType">The target model type.</param>
             <returns>The converted model object.</returns>
         </member>
@@ -4905,7 +4920,7 @@
             <typeparam name="ModelElementType">Type of the model element to convert</typeparam>
             <typeparam name="OpenXmlElementType">Target openXml element type</typeparam>
             <param name="modelObject"></param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The created OpenXml element or value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertTo(System.Object,System.Type,System.String)">
@@ -4914,7 +4929,7 @@
             </summary>
             <param name="modelObject">The model object to convert.</param>
             <param name="openXmlPropertyType">The target Open XML property type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <remarks>This method creates a new instance of the specified Open XML type and populates it with data from the model object.</remarks>
             <returns>The created Open XML element or value, or null if the input is null.</returns>
         </member>
@@ -4927,7 +4942,7 @@
             <paramref name="openXmlObject"/>.</remarks>
             <param name="openXmlObject">The OpenXML element to convert. Can be null.</param>
             <param name="modelType">The type of the model object to create and populate from the OpenXML element. Must not be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
             <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertFrom``2(``1)">
@@ -4945,7 +4960,7 @@
             </summary>
             <typeparam name="ModelElementType"></typeparam>
             <param name="openXmlObject"></param>
-            <param name="openXmlDefaultValue"></param>
+            <param name="defaultValue"></param>
             <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertFrom``2(System.Collections.Generic.IEnumerable{``1})">
@@ -5491,7 +5506,7 @@
             Converts an OpenXml OpenXmlLeafElement to Percentage.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Percentage value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.PercentageConverter.ConvertToOpenXmlLeafElement(System.Nullable{DocumentModel.Percentage},System.Type,System.String)">
@@ -5500,7 +5515,7 @@
             </summary>
             <param name="value">The Percentage value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.PercentageConverter.ConvertTo(System.Nullable{DocumentModel.Percentage},System.Type,System.String)">
@@ -5509,7 +5524,7 @@
             </summary>
             <param name="value">The Percentage value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.PercentageConverter.ConvertFrom(System.Object,System.String)">
@@ -5517,11 +5532,11 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.Percentage"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
-        <member name="T:DocumentModel.OpenXml.PixelsOpenXmlConverter">
+        <member name="T:DocumentModel.OpenXml.PixelsConverter">
             <summary>
             Converter class responsible for registering Open XML conversion delegates for table measurement properties,
             specifically for the Pixels property in WordprocessingML documents.
@@ -5529,12 +5544,12 @@
             allowing seamless translation between the DocumentModel representation and the Open XML SDK representation of table height properties.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.#cctor">
+        <member name="M:DocumentModel.OpenXml.PixelsConverter.#cctor">
             <summary>
-            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.PixelsOpenXmlConverter"/>.
+            Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.PixelsConverter"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.RegisterOpenXmlConversion">
+        <member name="M:DocumentModel.OpenXml.PixelsConverter.RegisterOpenXmlConversion">
             <summary>
             Registers the conversion delegates that enable conversion between the Pixels type and its Open XML
             representation.
@@ -5543,21 +5558,21 @@
             Open XML equivalents when working with OpenXmlModelConverter. This registration is required before performing
             conversions involving Pixels in Open XML documents.</remarks>
         </member>
-        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
+        <member name="M:DocumentModel.OpenXml.PixelsConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value)">
             <summary>
             Converts an OpenXml UInt32Value to Int32.
             </summary>
             <param name="UInt32Value">The UInt32Value to convert.</param>
             <returns>The Int32 value, or null if the element has no content.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertToUInt32Value(DocumentModel.Pixels)">
+        <member name="M:DocumentModel.OpenXml.PixelsConverter.ConvertToUInt32Value(DocumentModel.Pixels)">
             <summary>
             Creates an OpenXml UInt32Value from an UInt32 value.
             </summary>
             <param name="value">The UInt32 value to convert.</param>
             <returns>A new UInt32Value, or null if the input is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertFromOpenXmlPixelsMeasureType(DocumentFormat.OpenXml.Wordprocessing.PixelsMeasureType,System.Type)">
+        <member name="M:DocumentModel.OpenXml.PixelsConverter.ConvertFromOpenXmlPixelsMeasureType(DocumentFormat.OpenXml.Wordprocessing.PixelsMeasureType,System.Type)">
             <summary>
             Converts an Open XML PixelsMeasureType element to its corresponding domain model representation.
             </summary>
@@ -5566,7 +5581,7 @@
             <param name = "modelType">The target model type. Conversion is performed only if this is typeof(Pixels).</param>
             <returns>A <see cref="T:DocumentModel.Pixels"/> object if the conversion is successful; otherwise, null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.PixelsOpenXmlConverter.ConvertToOpenXmlPixelsMeasureType(DocumentModel.Pixels,System.Type)">
+        <member name="M:DocumentModel.OpenXml.PixelsConverter.ConvertToOpenXmlPixelsMeasureType(DocumentModel.Pixels,System.Type)">
             <summary>
             Converts a model object representing Pixels to an Open XML PixelsMeasureType object if the specified type
             matches.
@@ -5709,7 +5724,7 @@
             Converts an OpenXml OpenXmlLeafElement to PTS.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The PTS value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertToOpenXmlLeafElement(DocumentModel.Points,System.Type,System.String)">
@@ -5718,7 +5733,7 @@
             </summary>
             <param name="value">The PTS value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertTo(DocumentModel.Points,System.Type,System.String)">
@@ -5727,7 +5742,7 @@
             </summary>
             <param name="value">The PTS value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.PointsConverter.ConvertFrom(System.Object,System.String)">
@@ -5735,7 +5750,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.Points"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -5925,7 +5940,7 @@
             Converts an OpenXml OpenXmlLeafElement to SByte.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The SByte value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.SByteConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.SByte},System.Type,System.String)">
@@ -5934,7 +5949,7 @@
             </summary>
             <param name="value">The SByte value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.SByteConverter.ConvertFromHexBinaryValue(DocumentFormat.OpenXml.HexBinaryValue)">
@@ -5958,7 +5973,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.SByteConverter.ConvertFrom(System.Object,System.String)">
@@ -5969,22 +5984,12 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include SByteValue, ByteValue, SByteValue, USByteValue, SByteValue,
             USByteValue, USByteValue, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An SByte representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.SimpleValueConverter">
             <summary>
             Provides utility methods for converting simple values between types, including support for implicit conversion operators.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.OpenXml.SimpleValueConverter.ConversionToMap">
-            <summary>
-            Aggregates conversion mappings for converting to various types.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.OpenXml.SimpleValueConverter.ConversionFromMap">
-            <summary>
-            Aggregates conversion mappings for converting from various types.
             </summary>
         </member>
         <member name="M:DocumentModel.OpenXml.SimpleValueConverter.#cctor">
@@ -6030,7 +6035,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The type to convert the value to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion cannot be performed.</exception>
         </member>
@@ -6043,7 +6048,7 @@
             true. If the conversion fails, the result parameter will contain the original value.</remarks>
             <param name="value">The value to convert. May be null.</param>
             <param name="targetType">The type to which to attempt to convert the value. Cannot be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if the
             conversion failed.</param>
             <returns>true if the value was successfully converted to the target type; otherwise, false.</returns>
@@ -6054,7 +6059,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The type to convert the value to.</param>
-            <param name="openXmlDefaultValue"></param>
+            <param name="defaultValue"></param>
             <returns>The converted value, or null if the input is null.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion cannot be performed.</exception>
         </member>
@@ -6068,7 +6073,7 @@
             throw exceptions for failed conversions.</remarks>
             <param name="value">The value to convert. May be null.</param>
             <param name="targetType">The type to which to attempt to convert the value. Cannot be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
             was null or already of the target type; otherwise, contains null. This parameter is passed uninitialized.</param>
             <returns>true if the conversion was successful or the value was null; otherwise, false.</returns>
@@ -6080,7 +6085,7 @@
             <typeparam name="ModelElementType">The type of the model element to which to convert.</typeparam>
             <typeparam name="OpenXmlElementType">The type of the OpenXml element to convert from.</typeparam>
             <param name="value">The value to convert. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
             <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
             was null or already of the target type; otherwise, contains null. This parameter is passed uninitialized.</param>
             <returns>true if the conversion was successful or the value was null; otherwise, false.</returns>
@@ -6118,6 +6123,21 @@
             <param name="value">The Single value.</param>
             <returns>A new SingleValue containing the Single, or null if the input Single is null.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.SingleConverter.ConvertFromString(System.String)">
+            <summary>
+            Converts the specified string representation of a number to its single equivalent.
+            </summary>
+            <param name="value">The string to convert. The string may be null or contain a valid single representation.</param>
+            <returns>A single equivalent to the number contained in the input string, or null if the input is null or
+            not a valid single.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.SingleConverter.ConvertToString(System.Nullable{System.Single})">
+            <summary>
+            Converts a nullable single value to its string representation.
+            </summary>
+            <param name="value">The nullable single value to convert. If null, the method returns null.</param>
+            <returns>A string representation of the specified value, or null if the value is null.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.SingleConverter.ConvertFromOpenXmlLeafTextElement(DocumentFormat.OpenXml.OpenXmlLeafTextElement)">
             <summary>
             Retrieves the text content from an OpenXmlLeafTextElement.
@@ -6138,7 +6158,7 @@
             Retrieves the text content from an OpenXmlLeafElement.
             </summary>
             <param name="element">The OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The text content of the element, or null if the element is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.SingleConverter.ConvertToOpenXmlLeafElement(System.Nullable{System.Single},System.Type,System.String)">
@@ -6147,7 +6167,7 @@
             </summary>
             <param name="value">The Single value to set.</param>
             <param name="targetType">The target type for the created target instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new instance of the specified OpenXml element type with the value set.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.SingleConverter.ConvertTo(System.Nullable{System.Single},System.Type,System.String)">
@@ -6156,7 +6176,7 @@
             </summary>
             <param name="value">ISource Single to translate.</param>
             <param name="targetType">Destination Open XML type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted object instance.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.SingleConverter.ConvertFrom(System.Object,System.String)">
@@ -6164,7 +6184,7 @@
             Converts any registered Open XML instance back to a CLR Single.
             </summary>
             <param name="value">ISource Open XML object to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The extracted Single representation.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.StringConverter">
@@ -6298,7 +6318,7 @@
             </summary>
             <param name="value">ISource string to translate.</param>
             <param name="targetType">Destination Open XML type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted object instance.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.StringConverter.ConvertFrom(System.Object,System.String)">
@@ -6306,7 +6326,7 @@
             Converts any registered Open XML instance back to a CLR string.
             </summary>
             <param name="value">ISource Open XML object to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The extracted string representation.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.StringListConverter">
@@ -6413,7 +6433,7 @@
             </summary>
             <param name="value">The StringList value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.StringListConverter.ConvertFrom(System.Object,System.String)">
@@ -6421,7 +6441,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.StringList"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -6469,7 +6489,7 @@
             </summary>
             <param name="value">The tri-state source value.</param>
             <param name="targetType">The desired Open XML target type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted object suitable for the specified target type.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.TSBooleanConverter.ConvertFrom(System.Object,System.String)">
@@ -6477,7 +6497,7 @@
             Converts the specified value to a <see cref="T:DocumentModel.TSBoolean"/> instance, if a supported conversion exists. 
             </summary>
             <param name="value">The value to convert to <see cref="T:DocumentModel.TSBoolean"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A <see cref="T:DocumentModel.TSBoolean"/> representation of the specified value, or <see langword="null"/> if <paramref
             name="value"/> is <see langword="null"/>.</returns>
         </member>
@@ -6639,7 +6659,7 @@
             Converts an OpenXml OpenXmlLeafElement to Twips.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The Twips value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.TwipsConverter.ConvertToOpenXmlLeafElement(DocumentModel.Twips,System.Type,System.String)">
@@ -6648,7 +6668,7 @@
             </summary>
             <param name="value">The Twips value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.TwipsConverter.ConvertTo(DocumentModel.Twips,System.Type,System.String)">
@@ -6657,7 +6677,7 @@
             </summary>
             <param name="value">The Twips value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.TwipsConverter.ConvertFrom(System.Object,System.String)">
@@ -6665,7 +6685,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:DocumentModel.Twips"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -6855,7 +6875,7 @@
             Converts an OpenXml OpenXmlLeafElement to UInt16.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The UInt16 value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt16Converter.ConvertToOpenXmlLeafElement(System.Nullable{System.UInt16},System.Type,System.String)">
@@ -6864,7 +6884,7 @@
             </summary>
             <param name="value">The UInt16 value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt16Converter.ConvertFromHexBinaryValue(DocumentFormat.OpenXml.HexBinaryValue)">
@@ -6888,7 +6908,7 @@
             </summary>
             <param name="value">The value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the element has no content.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the conversion is not supported.</exception>
         </member>
@@ -6900,7 +6920,7 @@
             parsing fails, the method returns null.</remarks>
             <param name="value">The value to convert. Supported types include SByteValue, ByteValue, UInt16Value, UUInt16Value, UInt16Value,
             UUInt16Value, UUInt16Value, and StringValue. May be null.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An UInt16 representation of the input value, or null if the input is null or cannot be converted.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.UInt32Converter">
@@ -7089,7 +7109,7 @@
             Converts an OpenXml OpenXmlLeafElement to UInt32.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The UInt32 value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt32Converter.ConvertToOpenXmlLeafElement(System.Nullable{System.UInt32},System.Type,System.String)">
@@ -7098,7 +7118,7 @@
             </summary>
             <param name="value">The UInt32 value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt32Converter.ConvertFromString(System.String)">
@@ -7122,7 +7142,7 @@
             </summary>
             <param name="value">The UInt32 value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt32Converter.ConvertFrom(System.Object,System.String)">
@@ -7130,7 +7150,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:System.UInt32"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -7320,7 +7340,7 @@
             Converts an OpenXml OpenXmlLeafElement to UInt64.
             </summary>
             <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The UInt64 value, or null if the element has no content.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt64Converter.ConvertToOpenXmlLeafElement(System.Nullable{System.UInt64},System.Type,System.String)">
@@ -7329,7 +7349,7 @@
             </summary>
             <param name="value">The UInt64 value to convert.</param>
             <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt64Converter.ConvertFromString(System.String)">
@@ -7353,7 +7373,7 @@
             </summary>
             <param name="value">The UInt64 value to convert.</param>
             <param name="targetType">The target type to convert to.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UInt64Converter.ConvertFrom(System.Object,System.String)">
@@ -7361,7 +7381,7 @@
             Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
             </summary>
             <param name="value">The value to convert to an <see cref="T:System.UInt64"/>. Can be <see langword="null"/>.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
             is <see langword="null"/>.</returns>
         </member>
@@ -7451,7 +7471,7 @@
             </summary>
             <param name="value">ISource string to translate.</param>
             <param name="targetType">Destination Open XML type.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+            <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
             <returns>The converted object instance.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFrom(System.Object,System.String)">
@@ -7459,7 +7479,7 @@
             Converts any registered Open XML instance back to a CLR string.
             </summary>
             <param name="value">ISource Open XML object to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>The extracted string representation.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.EnumValueUtils">
@@ -7856,7 +7876,7 @@
             Creates an OpenXml element from a Variant object.
             </summary>
             <param name="variant">The Variant object to convert.</param>
-            <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+            <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
             <returns>An OpenXmlElement corresponding to the variant type and value.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown when the variant type is not supported.</exception>
         </member>

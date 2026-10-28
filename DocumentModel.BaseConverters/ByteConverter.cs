@@ -420,9 +420,9 @@ public static class ByteConverter
   /// Converts an OpenXml OpenXmlLeafElement to Byte.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Byte value, or null if the element has no content.</returns>
-  public static Byte? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  public static Byte? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -437,7 +437,7 @@ public static class ByteConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
+    var convertedValue = ConvertFrom(value, defaultValue);
     return (Byte)convertedValue!;
   }
 
@@ -446,9 +446,9 @@ public static class ByteConverter
   /// </summary>
   /// <param name="value">The Byte value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Byte? value, Type targetType, string? openXmlDefaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Byte? value, Type targetType, string? defaultValue)
   {
     if (value == null) return null;
 
@@ -462,7 +462,7 @@ public static class ByteConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -475,9 +475,9 @@ public static class ByteConverter
   /// Converts an OpenXml HexBinaryValue to Byte.
   /// </summary>
   /// <param name="HexBinaryValue">The HexBinaryValue to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Byte value, or null if the element has no content.</returns>
-  private static Byte? ConvertFromHexBinaryValue(DX.HexBinaryValue? HexBinaryValue, string? openXmlDefaultValue)
+  private static Byte? ConvertFromHexBinaryValue(DX.HexBinaryValue? HexBinaryValue, string? defaultValue)
   {
     if (HexBinaryValue == null) return null;
 
@@ -514,12 +514,12 @@ public static class ByteConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
-  public static object? ConvertTo(Byte? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(Byte? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
@@ -529,11 +529,11 @@ public static class ByteConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include ByteValue, ByteValue, ByteValue, UByteValue, ByteValue,
   /// UByteValue, UByteValue, and StringValue. May be null.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A Byte representation of the input value, or null if the input is null or cannot be converted.</returns>
-  public static Byte? ConvertFrom(object? value, string? openXmlDefaultValue = null)
+  public static Byte? ConvertFrom(object? value, string? defaultValue = null)
   {
-    return (Byte?)BaseConverter.ConvertFrom(value, typeof(Byte), openXmlDefaultValue);
+    return (Byte?)BaseConverter.ConvertFrom(value, typeof(Byte), defaultValue);
   }
 
   #endregion

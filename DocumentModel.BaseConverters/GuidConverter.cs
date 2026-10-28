@@ -135,9 +135,9 @@ public static class GuidConverter
   /// Converts an OpenXml OpenXmlLeafElement to Guid.
   /// </summary>
   /// <param name="element">The OpenXmlLeafElement to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Guid value, or null if the element has no content.</returns>
-  public static Guid? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element, string? openXmlDefaultValue)
+  public static Guid? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element, string? defaultValue)
   {
     if (element == null) return null;
 
@@ -152,7 +152,7 @@ public static class GuidConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(element);
-    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
+    var convertedValue = ConvertFrom(value, defaultValue);
     return (Guid)convertedValue!;
   }
 
@@ -161,9 +161,9 @@ public static class GuidConverter
   /// </summary>
   /// <param name="value">The Guid value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Guid? value, Type targetType, string? openXmlDefaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Guid? value, Type targetType, string? defaultValue)
   {
     if (value == null) return null;
 
@@ -177,7 +177,7 @@ public static class GuidConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -191,12 +191,12 @@ public static class GuidConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
-  public static object? ConvertTo(Guid? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(Guid? value, Type targetType, string? defaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
@@ -206,11 +206,11 @@ public static class GuidConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include GuidValue, GuidValue, GuidValue, UGuidValue, GuidValue,
   /// UGuidValue, UGuidValue, and StringValue. May be null.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A Guid representation of the input value, or null if the input is null or cannot be converted.</returns>
-  public static Guid? ConvertFrom(object? value, string? openXmlDefaultValue)
+  public static Guid? ConvertFrom(object? value, string? defaultValue)
   {
-    return (Guid?)BaseConverter.ConvertFrom(value, typeof(Guid), openXmlDefaultValue);
+    return (Guid?)BaseConverter.ConvertFrom(value, typeof(Guid), defaultValue);
   }
 
   #endregion

@@ -13,9 +13,9 @@ public static class OpenXmlElementConverter
   /// </summary>
   /// <param name="modelValue">The model modelValue to convert.</param>
   /// <param name="openXmlType">The target Open XML element type.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The converted Open XML element instance.</returns>
-  public static object? ConvertTo(object? modelValue, Type openXmlType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(object? modelValue, Type openXmlType, string? defaultValue = null)
   {
     if (modelValue == null)
       return null;
@@ -27,7 +27,7 @@ public static class OpenXmlElementConverter
     if (OpenXmlModelConverter.ConvertToOpenXmlDelegates.TryGetValue(modelType, out var convertDelegate)
         || OpenXmlModelConverter.ConvertToOpenXmlDelegates.TryGetValue(openXmlType, out convertDelegate))
     {
-      return convertDelegate(modelValue, openXmlType, openXmlDefaultValue)!;
+      return convertDelegate(modelValue, openXmlType, defaultValue)!;
     }
     if (openXmlType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)))
     {
@@ -38,7 +38,7 @@ public static class OpenXmlElementConverter
       return null;
     }
 
-    if (SimpleValueConverter.TryConvertTo(modelValue, openXmlType, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelValue, openXmlType, defaultValue, out var result))
     {
       return result;
     }
@@ -53,10 +53,10 @@ public static class OpenXmlElementConverter
   /// Converts an Open XML openXmlElement to a model object of the specified type.
   /// </summary>
   /// <param name="openXmlElement">The Open XML openXmlElement to convert from.</param>
-  /// <param name="openXmlDefaultValue"></param>
+  /// <param name="defaultValue"></param>
   /// <param name="modelType">The target model type.</param>
   /// <returns>The converted model object.</returns>
-  public static object? ConvertFrom(DX.OpenXmlElement? openXmlElement, Type modelType, string? openXmlDefaultValue = null)
+  public static object? ConvertFrom(DX.OpenXmlElement? openXmlElement, Type modelType, string? defaultValue = null)
   {
     if (openXmlElement == null)
       return null;
@@ -72,14 +72,14 @@ public static class OpenXmlElementConverter
       throw new InvalidOperationException($"No corresponding model type found for OpenXML type {openXmlType}");
     if (OpenXmlModelConverter.ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out var convertDelegate))
     {
-      return convertDelegate(openXmlElement, newModelType, openXmlDefaultValue)!;
+      return convertDelegate(openXmlElement, newModelType, defaultValue)!;
     }
 
     if (openXmlType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)) && newModelType == typeof(bool))
     {
       return true;
     }
-    if (SimpleValueConverter.TryConvertFrom(openXmlElement, newModelType, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertFrom(openXmlElement, newModelType, defaultValue, out var result))
     {
       return result;
     }

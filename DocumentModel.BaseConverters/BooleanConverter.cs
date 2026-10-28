@@ -646,10 +646,10 @@ public static class BooleanConverter
   /// <param name="value">The Boolean value to create the OpenXmlLeafElement element. If <see langword="null"/>, the method returns <see
   /// langword="null"/>.</param>
   /// <param name="targetType">The type of OpenXmlLeafElement to instantiate. Must be a type derived from DX.OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new instance of the specified OpenXmlLeafElement with its value set to <paramref name="value"/>; or <see
   /// langword="null"/> if <paramref name="value"/> is <see langword="null"/>.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Boolean? value, Type targetType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Boolean? value, Type targetType, string? defaultValue)
   {
     if (value == null) return null;
     if (targetType.GetConstructor([typeof(Boolean)]) != null)
@@ -659,7 +659,7 @@ public static class BooleanConverter
     var valProp = targetType.GetValProperty();
     if (valProp != null)
     {
-      var valValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+      var valValue = ConvertTo(value, valProp.PropertyType, defaultValue);
       valProp.SetValue(element, valValue);
     }
     return element;
@@ -711,24 +711,24 @@ public static class BooleanConverter
   /// </summary>
   /// <param name="value">The boolean value to convert.</param>
   /// <param name="targetType">The type of the OpenXml element to create.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>An OpenXml element representing the boolean value.</returns>
   /// <exception cref="NotSupportedException"></exception>
-  public static object? ConvertTo(bool? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(bool? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
   /// Converts an OpenXml value or element to a boolean value.
   /// </summary>
   /// <param name="value">The OpenXml value or element to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string which is used when no value is provided</param>
+  /// <param name="defaultValue">Default OpenXmlValue string which is used when no value is provided</param>
   /// <returns>The boolean value represented by the element.</returns>
   /// <exception cref="NotSupportedException"></exception>
-  public static bool? ConvertFrom(object? value, string? openXmlDefaultValue = null)
+  public static bool? ConvertFrom(object? value, string? defaultValue = null)
   {
-    return (bool?)BaseConverter.ConvertFrom(value, typeof(bool), openXmlDefaultValue);
+    return (bool?)BaseConverter.ConvertFrom(value, typeof(bool), defaultValue);
   }
 
   /// <summary>
@@ -737,11 +737,11 @@ public static class BooleanConverter
   /// </summary>
   /// <typeparam name="T">Result type</typeparam>
   /// <param name="value">Value to convert</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The OpenXml value or element of the specified type</returns>
-  public static T? ConvertTo<T>(bool? value, string? openXmlDefaultValue = null)
+  public static T? ConvertTo<T>(bool? value, string? defaultValue = null)
   {
-    return (T?)BaseConverter.ConvertTo(value, typeof(T), openXmlDefaultValue);
+    return (T?)BaseConverter.ConvertTo(value, typeof(T), defaultValue);
   }
   #endregion
 

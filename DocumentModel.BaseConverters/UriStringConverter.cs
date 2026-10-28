@@ -283,22 +283,22 @@ public static class UriStringConverter
   /// </summary>
   /// <param name="value">ISource string to translate.</param>
   /// <param name="targetType">Destination Open XML type.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object instance.</returns>
-  public static object? ConvertTo(string? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(string? value, Type targetType, string? defaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
   /// Converts any registered Open XML instance back to a CLR string.
   /// </summary>
   /// <param name="value">ISource Open XML object to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The extracted string representation.</returns>
-  public static string? ConvertFrom(object? value, string? openXmlDefaultValue)
+  public static string? ConvertFrom(object? value, string? defaultValue)
   {
-    return (string?)BaseConverter.ConvertFrom(value, typeof(string), openXmlDefaultValue);
+    return (string?)BaseConverter.ConvertFrom(value, typeof(string), defaultValue);
   }
 
   #endregion

@@ -420,9 +420,9 @@ public static class Int64Converter
   /// Converts an OpenXml OpenXmlLeafElement to Int64.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Int64 value, or null if the element has no content.</returns>
-  private static Int64? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  private static Int64? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -437,7 +437,7 @@ public static class Int64Converter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
+    var convertedValue = ConvertFrom(value, defaultValue);
     return (Int64)convertedValue!;
   }
 
@@ -446,9 +446,9 @@ public static class Int64Converter
   /// </summary>
   /// <param name="value">The Int64 value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Int64? value, Type targetType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Int64? value, Type targetType, string? defaultValue)
   {
     if (value == null) return null;
 
@@ -462,7 +462,7 @@ public static class Int64Converter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -512,11 +512,11 @@ public static class Int64Converter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
-  public static object? ConvertTo(Int64? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(Int64? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
@@ -526,11 +526,11 @@ public static class Int64Converter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include SByteValue, ByteValue, Int16Value, UInt16Value, Int64Value,
   /// UInt64Value, UInt64Value, and StringValue. May be null.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An Int64 representation of the input value, or null if the input is null or cannot be converted.</returns>
-  public static Int64? ConvertFrom(object? value, string? openXmlDefaultValue = null)
+  public static Int64? ConvertFrom(object? value, string? defaultValue = null)
   {
-    return (Int64?)BaseConverter.ConvertFrom(value, typeof(Int64), openXmlDefaultValue);
+    return (Int64?)BaseConverter.ConvertFrom(value, typeof(Int64), defaultValue);
   }
 
   #endregion

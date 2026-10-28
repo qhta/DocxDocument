@@ -32,9 +32,9 @@ public static partial class OpenXmlModelConverter
   /// <typeparam name="ModelElementType">Type of the model element to convert</typeparam>
   /// <typeparam name="OpenXmlElementType">Target openXml element type</typeparam>
   /// <param name="modelObject"></param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The created OpenXml element or value, or null if the input is null.</returns>
-  public static OpenXmlElementType? ConvertTo<ModelElementType, OpenXmlElementType>(ModelElementType? modelObject, string? openXmlDefaultValue = null)
+  public static OpenXmlElementType? ConvertTo<ModelElementType, OpenXmlElementType>(ModelElementType? modelObject, string? defaultValue = null)
   {
     if (modelObject == null)
       return default;
@@ -44,9 +44,9 @@ public static partial class OpenXmlModelConverter
 
     if (ConvertToOpenXmlDelegates.TryGetValue(modelType, out var convertToOpenXml) ||
         ConvertToOpenXmlDelegates.TryGetValue(openXmlType, out convertToOpenXml))
-      return (OpenXmlElementType?)convertToOpenXml(modelObject, openXmlType, openXmlDefaultValue);
+      return (OpenXmlElementType?)convertToOpenXml(modelObject, openXmlType, defaultValue);
 
-    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlType, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlType, defaultValue, out var result))
       return (OpenXmlElementType?)result;
 
     var openXmlElement = Activator.CreateInstance(openXmlType)!;
@@ -59,10 +59,10 @@ public static partial class OpenXmlModelConverter
   /// </summary>
   /// <param name="modelObject">The model object to convert.</param>
   /// <param name="openXmlPropertyType">The target Open XML property type.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <remarks>This method creates a new instance of the specified Open XML type and populates it with data from the model object.</remarks>
   /// <returns>The created Open XML element or value, or null if the input is null.</returns>
-  public static object? ConvertTo(object? modelObject, Type openXmlPropertyType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(object? modelObject, Type openXmlPropertyType, string? defaultValue = null)
   {
     if (modelObject == null)
       return null;
@@ -74,12 +74,12 @@ public static partial class OpenXmlModelConverter
 
     if (ConvertToOpenXmlDelegates.TryGetValue(modelType, out var convertToOpenXml) ||
         ConvertToOpenXmlDelegates.TryGetValue(openXmlPropertyType, out convertToOpenXml))
-      return convertToOpenXml(modelObject, openXmlPropertyType, openXmlDefaultValue);
+      return convertToOpenXml(modelObject, openXmlPropertyType, defaultValue);
 
     if (openXmlPropertyType.IsEqualOrSubclassOf(typeof(DX.OpenXmlElement)))
-      return OpenXmlElementConverter.ConvertTo(modelObject, openXmlPropertyType, openXmlDefaultValue);
+      return OpenXmlElementConverter.ConvertTo(modelObject, openXmlPropertyType, defaultValue);
 
-    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlPropertyType, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlPropertyType, defaultValue, out var result))
       return result;
 
     var openXmlElement = Activator.CreateInstance(openXmlPropertyType)!;
@@ -95,9 +95,9 @@ public static partial class OpenXmlModelConverter
   /// <paramref name="openXmlObject"/>.</remarks>
   /// <param name="openXmlObject">The OpenXML element to convert. Can be null.</param>
   /// <param name="modelType">The type of the model object to create and populate from the OpenXML element. Must not be null.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
   /// <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
-  public static object? ConvertFrom(object? openXmlObject, Type modelType, string? openXmlDefaultValue = null)
+  public static object? ConvertFrom(object? openXmlObject, Type modelType, string? defaultValue = null)
   {
     if (openXmlObject == null)
       return null;
@@ -113,9 +113,9 @@ public static partial class OpenXmlModelConverter
 
     if (ConvertFromOpenXmlDelegates.TryGetValue(modelType, out var convertFromOpenXml) ||
         ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
-      return convertFromOpenXml(openXmlObject, modelType, openXmlDefaultValue);
+      return convertFromOpenXml(openXmlObject, modelType, defaultValue);
 
-    if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, defaultValue, out var result))
       return result;
 
     Type? currentModelType = modelType;
@@ -161,9 +161,9 @@ public static partial class OpenXmlModelConverter
   /// </summary>
   /// <typeparam name="ModelElementType"></typeparam>
   /// <param name="openXmlObject"></param>
-  /// <param name="openXmlDefaultValue"></param>
+  /// <param name="defaultValue"></param>
   /// <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
-  public static ModelElementType? ConvertFrom<ModelElementType>(DX.OpenXmlElement? openXmlObject, string? openXmlDefaultValue = null)
+  public static ModelElementType? ConvertFrom<ModelElementType>(DX.OpenXmlElement? openXmlObject, string? defaultValue = null)
   {
     if (openXmlObject == null)
       return default;
@@ -172,9 +172,9 @@ public static partial class OpenXmlModelConverter
 
     if (ConvertFromOpenXmlDelegates.TryGetValue(modelType, out var convertFromOpenXml) ||
         ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
-      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType, openXmlDefaultValue);
+      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType, defaultValue);
 
-    if (SimpleValueConverter.TryConvertFrom<ModelElementType, DX.OpenXmlElement>(openXmlObject, openXmlDefaultValue, out var result))
+    if (SimpleValueConverter.TryConvertFrom<ModelElementType, DX.OpenXmlElement>(openXmlObject, defaultValue, out var result))
       return result;
 
     object? modelObject = Activator.CreateInstance(modelType)!;

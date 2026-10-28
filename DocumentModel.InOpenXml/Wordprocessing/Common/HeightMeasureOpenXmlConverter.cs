@@ -26,12 +26,12 @@ public static class HeightMeasureOpenXmlConverter
   /// <param name = "openXmlElement">The Open XML element to convert. Must be an instance of DXW.TableRowHeight to perform the conversion;
   /// otherwise, the method returns null.</param>
   /// <param name = "modelType">The target model type. Conversion is performed only if this is typeof(HeightMeasure).</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
  /// <returns>A HeightMeasure object if the conversion is successful; otherwise, null.</returns>
-  private static HeightMeasure? ConvertFromOpenXmlTableRowHeight(object? openXmlElement, Type modelType, string? openXmlDefaultValue = null)
+  private static HeightMeasure? ConvertFromOpenXmlTableRowHeight(object? openXmlElement, Type modelType, string? defaultValue = null)
  {
   if (openXmlElement is DXW.TableRowHeight tableRowHeight)
-   return HeightMeasure.FromOpenXml(tableRowHeight.Val, tableRowHeight.HeightType, openXmlDefaultValue);
+   return HeightMeasure.FromOpenXml(tableRowHeight.Val, tableRowHeight.HeightType, defaultValue);
   return null;
  }
 
@@ -45,9 +45,9 @@ public static class HeightMeasureOpenXmlConverter
   /// <param name = "modelObject">The model object to convert. Must be an instance of DocumentModel.HeadingPairs to perform the conversion;
   /// otherwise, the method returns null.</param>
   /// <param name = "openXmlType">The target Open XML type. Conversion is performed only if this is typeof(DXW.TableRowHeight).</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
  /// <returns>An Open XML TableRowHeight object if the conversion is successful; otherwise, null.</returns>
-  private static object? ConvertToOpenXmlTableRowHeight(object? modelObject, Type openXmlType, string? openXmlDefaultValue = null)
+  private static object? ConvertToOpenXmlTableRowHeight(object? modelObject, Type openXmlType, string? defaultValue = null)
  {
   if (openXmlType == typeof(DXW.TableRowHeight) && modelObject is HeightMeasure HeightMeasure)
   {

@@ -10,18 +10,18 @@ public static partial class EnumTypeConverter
     new(typeof(Enum), typeof(ValueType), nameof(ConvertFromValueType), nameof(ConvertToValueType)),
     new(typeof(Enum), typeof(DX.EnumValue<>), nameof(ConvertFromEnumValue), nameof(ConvertToEnumValue)),
     new(typeof(Enum), typeof(DX.IEnumValue), nameof(ConvertFromIEnumValue), nameof(ConvertToIEnumValue)),
-    new(typeof(Enum), typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
-    new(typeof(Enum), typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
-    new(typeof(Enum), typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
-    new(typeof(Enum), typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
     new(typeof(Enum), typeof(DX.SByteValue), nameof(ConvertFromSByteValue), nameof(ConvertToSByteValue)),
     new(typeof(Enum), typeof(DX.Int16Value), nameof(ConvertFromInt16Value), nameof(ConvertToInt16Value)),
     new(typeof(Enum), typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
     new(typeof(Enum), typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
     new(typeof(Enum), typeof(DX.IntegerValue), nameof(ConvertFromIntegerValue), nameof(ConvertToIntegerValue)),
-    new(typeof(Enum), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
+    new(typeof(Enum), typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
+    new(typeof(Enum), typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
+    new(typeof(Enum), typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
+    new(typeof(Enum), typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
     new(typeof(Enum), typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
     new(typeof(Enum), typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
+    new(typeof(Enum), typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
   ];
 
   private static readonly ConversionMethodInfo[] stringConversions =
@@ -855,9 +855,9 @@ public static partial class EnumTypeConverter
   /// </summary>
   /// <param name="openXmlValue">The openXmlValue to convert.</param>
   /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The Enum value, or null if the element has no content.</returns>
-  private static Enum? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? openXmlValue, Type modelEnumType, string? openXmlDefaultValue)
+  private static Enum? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? openXmlValue, Type modelEnumType, string? defaultValue)
   {
     if (openXmlValue == null) return null;
 
@@ -871,8 +871,8 @@ public static partial class EnumTypeConverter
 
     var valObject = valProp.GetValue(openXmlValue);
     if (valObject == null)
-      valObject = openXmlDefaultValue;
-    return (Enum?)ConvertFrom(valObject, modelEnumType, openXmlDefaultValue);
+      valObject = defaultValue;
+    return (Enum?)ConvertFrom(valObject, modelEnumType, defaultValue);
   }
 
   /// <summary>
@@ -880,9 +880,9 @@ public static partial class EnumTypeConverter
   /// </summary>
   /// <param name="value">The Enum value to convert.</param>
   /// <param name="openXmlType">The target OpenXmlValues type for the created EnumValue instance. Must be of OpenXml EnumValue type.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new EnumValue, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Enum? value, Type openXmlType, string? openXmlDefaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Enum? value, Type openXmlType, string? defaultValue)
   {
     if (value == null) return null;
 
@@ -899,7 +899,7 @@ public static partial class EnumTypeConverter
       throw new InvalidOperationException($"EnumValue of type {targetInstanceType} does not have a Value property");
 
     object? targetValue = null;
-    if (value.ToString() == openXmlDefaultValue)
+    if (value.ToString() == defaultValue)
       targetValue = null;
     else
     if (valueProp.PropertyType.GetInterface("IEnumValue") != null)
@@ -907,7 +907,7 @@ public static partial class EnumTypeConverter
     else if (valueProp.PropertyType == typeof(string))
       targetValue = EnumTypeConverter.ConvertToString(value)?.ToLowerFirst();
     else
-      targetValue = Int32Converter.ConvertTo(Convert.ToInt32(value), valueProp.PropertyType, openXmlDefaultValue);
+      targetValue = Int32Converter.ConvertTo(Convert.ToInt32(value), valueProp.PropertyType, defaultValue);
     if (targetValue!=null)
     {
       valueProp.SetValue(targetInstance, targetValue);
@@ -988,11 +988,11 @@ public static partial class EnumTypeConverter
   /// <param name="value">The Enum value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
   /// <param name="result">The converted value, or null if the conversion failed.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>True if the conversion was successful; otherwise, false.</returns>
-  public static bool TryConvertTo(object? value, Type targetType, out object? result, string? openXmlDefaultValue)
+  public static bool TryConvertTo(object? value, Type targetType, out object? result, string? defaultValue)
   {
-    return BaseConverter.TryConvertTo(value, targetType, openXmlDefaultValue, out result);
+    return BaseConverter.TryConvertTo(value, targetType, defaultValue, out result);
   }
 
   /// <summary>
@@ -1003,15 +1003,15 @@ public static partial class EnumTypeConverter
   /// conversion failures.</remarks>
   /// <param name="value">The object to convert. This can be null, in which case the conversion will not be performed.</param>
   /// <param name="targetType">The type to which the value should be converted. This must be a valid type that the conversion supports.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
   /// <param name="result">When this method returns, contains the converted value if the conversion was successful; otherwise, it will be
   /// null.</param>
   /// <returns>true if the conversion was successful; otherwise, false.</returns>
-  public static bool TryConvertFrom(object? value, Type targetType, string? openXmlDefaultValue, out object? result)
+  public static bool TryConvertFrom(object? value, Type targetType, object? defaultValue, out object? result)
   {
     try
     {
-      return BaseConverter.TryConvertFrom(value, targetType, openXmlDefaultValue, out result);
+      return BaseConverter.TryConvertFrom(value, targetType, defaultValue, out result);
     }
     catch
     {
@@ -1025,11 +1025,11 @@ public static partial class EnumTypeConverter
   /// </summary>
   /// <param name="value">The Enum value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(object? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(object? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
@@ -1037,12 +1037,12 @@ public static partial class EnumTypeConverter
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="Enum"/>. Can be <see langword="null"/>.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static object? ConvertFrom(object? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertFrom(object? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertFrom(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertFrom(value, targetType, defaultValue);
   }
 
   #endregion

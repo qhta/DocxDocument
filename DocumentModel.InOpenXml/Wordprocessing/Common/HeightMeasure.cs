@@ -481,9 +481,9 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   /// <param name = "val">The height value as a UInt32Value, representing the height in OpenXML units.</param>
   /// <param name = "heightType">An optional height rule type that determines how the height value is interpreted. If null, the height type
   /// defaults to Auto.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A HeightMeasure instance that encapsulates the specified height value and its corresponding height type.</returns>
-  public static HeightMeasure FromOpenXml(DX.UInt32Value? val, DX.EnumValue<DXW.HeightRuleValues>? heightType, string? openXmlDefaultValue = null)
+  public static HeightMeasure FromOpenXml(DX.UInt32Value? val, DX.EnumValue<DXW.HeightRuleValues>? heightType, string? defaultValue = null)
   {
     HeightMeasureType? type = null;
     if (heightType != null)

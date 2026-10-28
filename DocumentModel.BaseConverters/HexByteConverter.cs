@@ -429,9 +429,9 @@ public static class HexByteConverter
   /// Converts an OpenXml OpenXmlLeafElement to HexByte.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The HexByte value, or null if the element has no content.</returns>
-  public static HexByte? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? openXmlDefaultValue)
+  public static HexByte? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -447,7 +447,7 @@ public static class HexByteConverter
     }
 
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, openXmlDefaultValue);
+    var convertedValue = ConvertFrom(value, defaultValue);
     return (HexByte)convertedValue!;
   }
 
@@ -456,9 +456,9 @@ public static class HexByteConverter
   /// </summary>
   /// <param name="value">The HexByte value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexByte? value, Type targetType, string? openXmlDefaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexByte? value, Type targetType, string? defaultValue)
   {
     if (value is null) return null;
 
@@ -472,7 +472,7 @@ public static class HexByteConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, openXmlDefaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -516,23 +516,23 @@ public static class HexByteConverter
   /// </summary>
   /// <param name="value">The HexByte value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(HexByte? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(HexByte? value, Type targetType, string? defaultValue)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="HexByte"/>. Can be <see langword="null"/>.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static HexByte? ConvertFrom(object? value, string? openXmlDefaultValue)
+  public static HexByte? ConvertFrom(object? value, string? defaultValue)
   {
-    return (HexByte?)BaseConverter.ConvertFrom(value, typeof(HexByte), openXmlDefaultValue);
+    return (HexByte?)BaseConverter.ConvertFrom(value, typeof(HexByte), defaultValue);
   }
 
   #endregion

@@ -5,7 +5,7 @@ namespace DocumentModel.OpenXml;
 /// This class ensures that the conversion logic for Pixels is properly integrated into the OpenXmlModelConverter framework,
 /// allowing seamless translation between the DocumentModel representation and the Open XML SDK representation of table height properties.
 /// </summary>
-public static class PixelsOpenXmlConverter
+public static class PixelsConverter
 {
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
@@ -18,9 +18,9 @@ public static class PixelsOpenXmlConverter
   
 
   /// <summary>
-  /// Initializes the conversion maps for <see cref="PixelsOpenXmlConverter"/>.
+  /// Initializes the conversion maps for <see cref="PixelsConverter"/>.
   /// </summary>
-  static PixelsOpenXmlConverter()
+  static PixelsConverter()
   {
     RegisterOpenXmlConversion();
   }
@@ -33,8 +33,8 @@ public static class PixelsOpenXmlConverter
   /// conversions involving Pixels in Open XML documents.</remarks>
   public static void RegisterOpenXmlConversion()
   {
-    BaseConverter.RegisterConversionMethods(typeof(PixelsOpenXmlConverter), supportedConversions);
-    SimpleValueConverter.RegisterConverterType(typeof(PixelsOpenXmlConverter));
+    BaseConverter.RegisterConversionMethods(typeof(PixelsConverter), supportedConversions);
+    SimpleValueConverter.RegisterConverterType(typeof(PixelsConverter));
   }
 
   #region UInt32Value conversion.

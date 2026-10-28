@@ -18,7 +18,7 @@ public record ConversionMethodInfo(Type ModelType, Type OpenXmlType, string Conv
 /// registered and resolved dynamically, such as in serialization frameworks or custom mapping utilities. The Append
 /// method allows merging conversion mappings from another ConverterToMap instance, facilitating
 /// extensibility.</remarks>
-public class ConversionToMap : Dictionary<(Type ISource, Type Target), Func<object, Type, string?, object?>>
+public class ConversionToMap : Dictionary<(Type ISource, Type Target), Func<object, Type, object?, object?>>
 {
   /// <summary>
   /// Appends map from other source.
@@ -42,7 +42,7 @@ public class ConversionToMap : Dictionary<(Type ISource, Type Target), Func<obje
 /// retrieved dynamically, such as in serialization frameworks or custom type mappers. The Append method allows merging
 /// conversion mappings from another ConversionFromMap instance, overwriting existing mappings for the same type
 /// pairs.</remarks>
-public class ConversionFromMap : Dictionary<(Type ISource, Type Target), Func<object, Type, string?, object?>>
+public class ConversionFromMap : Dictionary<(Type ISource, Type Target), Func<object, Type, object?, object?>>
 {
   /// <summary>
   /// Appends map from other source.
@@ -66,30 +66,7 @@ public static class BaseConverter
   internal static readonly ConversionToMap ConverterToMap = new();
   internal static readonly ConversionFromMap ConversionFromMap = new();
 
-  /// <summary>
-  /// Retrieves the public instance property named "Val" from the specified type, or returns the single declared public
-  /// instance property if only one exists.
-  /// </summary>
-  /// <remarks>If the specified type does not declare a property named "Val", and declares exactly one public
-  /// instance property, that property is returned. If there are no public instance properties or more than one (other
-  /// than "Val"), the method returns <see langword="null"/>.</remarks>
-  /// <param name="type">The type to search for a public instance property named "Val" or a single declared public instance property.</param>
-  /// <returns>A <see cref="PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
-  /// only one exists; otherwise, <see langword="null"/>.</returns>
-  public static PropertyInfo? GetValProperty(this Type type)
-  {
-    var allProps = type.GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
-    if (allProps.Length == 1)
-      return allProps[0];
-    if (type == typeof(DX.OpenXmlElement))
-      return null;
-    var baseType = type.BaseType;
-    if (baseType != null)
-      return baseType.GetValProperty();
-    return null;
-  }
 
-  private static readonly object syncObject = new object();
   /// <summary>
   /// Registers conversion methods for the specified model type using the provided converter type and supported
   /// conversions.
@@ -100,8 +77,7 @@ public static class BaseConverter
   /// is propagated.</remarks>
   /// <param name="converterType">The type that contains the static conversion methods to be registered.</param>
   /// <param name="supportedConversions">An array of supported conversion method information, specifying the target types and corresponding method names.</param>
-  public static void RegisterConversionMethods
-  (Type converterType, ConversionMethodInfo[] supportedConversions)
+  public static void RegisterConversionMethods(Type converterType, ConversionMethodInfo[] supportedConversions)
   {
     foreach (var item in supportedConversions)
     {
@@ -113,7 +89,7 @@ public static class BaseConverter
       {
         if (fromMethod != null)
         {
-          ConversionFromMap[(item.OpenXmlType, item.ModelType)] = (value, targetType, openXmlDefaultValue) =>
+          ConversionFromMap[(item.OpenXmlType, item.ModelType)] = (value, targetType, defaultValue) =>
           {
             var parameters = fromMethod.GetParameters();
             if (parameters.Length == 1)
@@ -123,19 +99,19 @@ public static class BaseConverter
             if (parameters.Length == 2)
             {
               if (parameters[1].ParameterType == typeof(string))
-                return fromMethod.InvokeDiag(null, [value, openXmlDefaultValue])!;
+                return fromMethod.InvokeDiag(null, [value, defaultValue])!;
               return fromMethod.InvokeDiag(null, [value, targetType])!;
             }
             if (parameters.Length == 3)
             {
-              return fromMethod.InvokeDiag(null, [value, targetType, openXmlDefaultValue])!;
+              return fromMethod.InvokeDiag(null, [value, targetType, defaultValue])!;
             }
             throw new InvalidOperationException($"Invalid number of parameters for method {fromMethod.Name}");
           };
         }
         if (toMethod != null)
         {
-          ConverterToMap[(item.ModelType, item.OpenXmlType)] = (value, targetType, openXmlDefaultValue) =>
+          ConverterToMap[(item.ModelType, item.OpenXmlType)] = (value, targetType, defaultValue) =>
           {
             var parameters = toMethod.GetParameters();
             if (parameters.Length == 1)
@@ -145,12 +121,12 @@ public static class BaseConverter
             if (parameters.Length == 2)
             {
               if (parameters[1].ParameterType == typeof(string))
-                return toMethod.InvokeDiag(null, [value, openXmlDefaultValue])!;
+                return toMethod.InvokeDiag(null, [value, defaultValue])!;
               return toMethod.InvokeDiag(null, [value, targetType])!;
             }
             if (parameters.Length == 3)
             {
-              return toMethod.InvokeDiag(null, [value, targetType, openXmlDefaultValue])!;
+              return toMethod.InvokeDiag(null, [value, targetType, defaultValue])!;
             }
             throw new InvalidOperationException($"Invalid number of parameters for method {toMethod.Name}");
           };
@@ -166,20 +142,21 @@ public static class BaseConverter
     }
   }
 
+
   /// <summary>
   /// Converts a value to the specified target type using standard type conversion.
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The type to convert the value to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
   /// <exception cref="NotSupportedException">Thrown when the conversion is not supported.</exception>
-  public static object? ConvertTo(object? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertTo(object? value, Type targetType, object? defaultValue)
   {
     if (value == null) return null;
 
     var sourceType = value.GetType();
-    if (TryConvertTo(value, targetType, openXmlDefaultValue, out var result))
+    if (TryConvertTo(value, targetType, defaultValue, out var result))
       return result;
 
     throw new NotSupportedException(
@@ -195,11 +172,11 @@ public static class BaseConverter
   /// is undefined.</remarks>
   /// <param name="value">The value to convert. Can be null.</param>
   /// <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <param name="result">When this method returns, contains the converted value if the conversion succeeded, or the original value if it
   /// was null or no conversion was necessary. This parameter is passed uninitialized.</param>
   /// <returns>true if the value was successfully converted to the target type or was already of the target type; otherwise, false.</returns>
-  public static bool TryConvertTo(object? value, Type targetType, string? openXmlDefaultValue, out object? result)
+  public static bool TryConvertTo(object? value, Type targetType, object? defaultValue, out object? result)
   {
     result = value;
     if (value == null) return true;
@@ -223,7 +200,7 @@ public static class BaseConverter
           (sourceSearchType != sourceType) &&
           ConverterToMap.TryGetValue((sourceType, targetSubType), out conversionFunc))
       {
-        result = conversionFunc(value, targetType, openXmlDefaultValue);
+        result = conversionFunc(value, targetType, defaultValue);
         return true;
       }
       targetSubType = targetSubType.BaseType;
@@ -242,7 +219,7 @@ public static class BaseConverter
     {
       var valProp = targetType.GetValProperty();
       if (valProp != null)
-        if (TryConvertTo(value, valProp.PropertyType, openXmlDefaultValue, out object? valValue))
+        if (TryConvertTo(value, valProp.PropertyType, defaultValue, out object? valValue))
         {
           var targetInstance = Activator.CreateInstance(targetType);
           valProp.SetValue(targetInstance, valValue);
@@ -268,17 +245,17 @@ public static class BaseConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The type to convert the value to.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided.</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is provided.</param>
   /// <returns>The converted value, or null if the input is null.</returns>
   /// <exception cref="NotSupportedException">Thrown if a required conversion is not supported or if a necessary property for conversion cannot be found on the
   /// source type.</exception>
   /// <returns>true if the conversion was successful or not required; otherwise, false.</returns>
-  public static object? ConvertFrom(object? value, Type targetType, string? openXmlDefaultValue)
+  public static object? ConvertFrom(object? value, Type targetType, object? defaultValue)
   {
     if (value == null) return null;
 
     var sourceType = value.GetType();
-    if (TryConvertFrom(value, targetType, openXmlDefaultValue, out var result))
+    if (TryConvertFrom(value, targetType, defaultValue, out var result))
       return result;
 
     throw new NotSupportedException(
@@ -293,10 +270,10 @@ public static class BaseConverter
   /// performed, a NotSupportedException is thrown.</remarks>
   /// <param name="value">The value to convert. May be null.</param>
   /// <param name="targetType">The type to which the value should be converted. Cannot be null.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used, when no value is provided</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used, when no value is provided</param>
   /// <param name="result"></param>
   public static bool TryConvertFrom
-    (object? value, Type targetType, string? openXmlDefaultValue, out object? result)
+    (object? value, Type targetType, object? defaultValue, out object? result)
   {
     result = value;
     if (value == null) return true;
@@ -325,7 +302,7 @@ public static class BaseConverter
         {
           if (targetType.Name == "RowSpacingRule")
             Debug.Assert(true);
-          result = conversionFunc(value, targetType, openXmlDefaultValue);
+          result = conversionFunc(value, targetType, defaultValue);
           return true;
         }
         catch
@@ -342,13 +319,13 @@ public static class BaseConverter
       else
         sourceSubType = sourceSubType.BaseType;
     }
-    if (TryImplicitConvertFrom(value, targetType, openXmlDefaultValue, out result))
+    if (TryImplicitConvertFrom(value, targetType, defaultValue, out result))
       return true;
 
     if (value is DX.OpenXmlLeafTextElement textElement)
     {
       var valValue = textElement.Text;
-      if (TryConvertFrom(valValue, targetType, openXmlDefaultValue, out result))
+      if (TryConvertFrom(valValue, targetType, defaultValue, out result))
         return true;
     }
     if (sourceType.IsSubclassOf(typeof(DX.OpenXmlLeafElement)))
@@ -357,7 +334,7 @@ public static class BaseConverter
       if (valProp != null)
       {
         var valValue = valProp.GetValue(value);
-        if (valValue != null && TryConvertFrom(valValue, targetType, openXmlDefaultValue, out result))
+        if (valValue != null && TryConvertFrom(valValue, targetType, defaultValue, out result))
           return true;
       }
     }
@@ -368,7 +345,7 @@ public static class BaseConverter
         throw new NotSupportedException($"Val property in {sourceType.FullName} not found.");
 
       var valValue = valProp.GetValue(value);
-      if (TryConvertFrom(valValue, targetType, openXmlDefaultValue, out result))
+      if (TryConvertFrom(valValue, targetType, defaultValue, out result))
         return true;
     }
     if (TryUseIConvertibleInterface(value, targetType, out result))
@@ -416,10 +393,10 @@ public static class BaseConverter
   /// </summary>
   /// <param name="source">The source value to convert.</param>
   /// <param name="targetType">The type to convert the value From.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is provided</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
   /// <param name="result">The converted value if the conversion succeeds; otherwise, null.</param>
   /// <returns>True if an implicit conversion was performed; otherwise, false.</returns>
-  public static bool TryImplicitConvertFrom(object? source, Type targetType, string? openXmlDefaultValue, out object? result)
+  public static bool TryImplicitConvertFrom(object? source, Type targetType, object? defaultValue, out object? result)
   {
     result = null;
     if (source == null) return true;
@@ -463,7 +440,7 @@ public static class BaseConverter
       }
       if (sourceType.Name.StartsWith("EnumValue`"))
       {
-        return EnumTypeConverter.TryConvertFrom(source, targetType, openXmlDefaultValue, out result);
+        return EnumTypeConverter.TryConvertFrom(source, targetType, defaultValue, out result);
       }
       return false;
     }
@@ -545,5 +522,29 @@ public static class BaseConverter
     }
     result = null;
     return false;
+  }
+
+
+  /// <summary>
+  /// Retrieves the public instance property named "Val" from the specified type, or returns the single declared public
+  /// instance property if only one exists.
+  /// </summary>
+  /// <remarks>If the specified type does not declare a property named "Val", and declares exactly one public
+  /// instance property, that property is returned. If there are no public instance properties or more than one (other
+  /// than "Val"), the method returns <see langword="null"/>.</remarks>
+  /// <param name="type">The type to search for a public instance property named "Val" or a single declared public instance property.</param>
+  /// <returns>A <see cref="PropertyInfo"/> representing the "Val" property, or the single declared public instance property if
+  /// only one exists; otherwise, <see langword="null"/>.</returns>
+  public static PropertyInfo? GetValProperty(this Type type)
+  {
+    var allProps = type.GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
+    if (allProps.Length == 1)
+      return allProps[0];
+    if (type == typeof(DX.OpenXmlElement))
+      return null;
+    var baseType = type.BaseType;
+    if (baseType != null)
+      return baseType.GetValProperty();
+    return null;
   }
 }

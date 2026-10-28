@@ -314,7 +314,7 @@
             </summary>
             <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
             <param name="modelType">Model object type to convert to.</param>
-            <param name="openXmlDefaultValue">The default value to use if the OpenXml value is null or cannot be converted.</param>
+            <param name="defaultValue">The default value to use if the OpenXml value is null or cannot be converted.</param>
             <returns>Converted model object of the specified type.</returns>
         </member>
         <member name="T:DocumentModel.ConvertToOpenXmlDelegate">
@@ -323,7 +323,7 @@
             </summary>
             <param name="modelValue">Model object to convert from.</param>
             <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
-            <param name="openXmlDefaultValue">The default value to use if the model value is null or cannot be converted.</param>
+            <param name="defaultValue">The default value to use if the model value is null or cannot be converted.</param>
             <returns>Converted OpenXml object of the specified type.</returns>
         </member>
         <member name="T:DocumentModel.ModelTypeMapping">

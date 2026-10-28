@@ -96,23 +96,23 @@ public static class TSBooleanConverter
   /// </summary>
   /// <param name="value">The tri-state source value.</param>
   /// <param name="targetType">The desired Open XML target type.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string suppressed in the target element</param>
+  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object suitable for the specified target type.</returns>
-  public static object? ConvertTo(TSBoolean? value, Type targetType, string? openXmlDefaultValue = null)
+  public static object? ConvertTo(TSBoolean? value, Type targetType, string? defaultValue = null)
   {
-    return BaseConverter.ConvertTo(value, targetType, openXmlDefaultValue);
+    return BaseConverter.ConvertTo(value, targetType, defaultValue);
   }
 
   /// <summary>
   /// Converts the specified value to a <see cref="TSBoolean"/> instance, if a supported conversion exists. 
   /// </summary>
   /// <param name="value">The value to convert to <see cref="TSBoolean"/>. Can be <see langword="null"/>.</param>
-  /// <param name="openXmlDefaultValue">Default OpenXmlValue string used when no value is supported</param>
+  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A <see cref="TSBoolean"/> representation of the specified value, or <see langword="null"/> if <paramref
   /// name="value"/> is <see langword="null"/>.</returns>
-  public static TSBoolean? ConvertFrom(object? value, string? openXmlDefaultValue = null)
+  public static TSBoolean? ConvertFrom(object? value, string? defaultValue = null)
   {
-    return (TSBoolean?)BaseConverter.ConvertFrom(value, typeof(TSBoolean), openXmlDefaultValue);
+    return (TSBoolean?)BaseConverter.ConvertFrom(value, typeof(TSBoolean), defaultValue);
   }
 
   #endregion
