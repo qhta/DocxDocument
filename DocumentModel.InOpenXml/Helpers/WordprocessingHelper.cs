@@ -137,7 +137,7 @@ public static class WordprocessingHelper
   public static DXPP.IPackageProperties? GetCoreProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExists = false)
   {
     var coreFilePropertiesPart = wordDocument.CoreFilePropertiesPart;
-    if (coreFilePropertiesPart==null)
+    if (coreFilePropertiesPart == null)
     {
       if (!createIfNotExists)
         return null;
@@ -361,16 +361,16 @@ public static class WordprocessingHelper
   /// <returns>The theme element.</returns>
   public static DXD.Theme? GetTheme(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExists = false)
   {
-    var mainPart = wordDocument.MainDocumentPart;
-      if (mainPart == null && !createIfNotExists)
-        return null;
-    if (mainPart==null)
-      mainPart =wordDocument.AddMainDocumentPart();
-    DXPP.ThemePart? part = mainPart.ThemePart;
-      if (part == null && !createIfNotExists)
+    var mainDocumentPart = wordDocument.MainDocumentPart;
+    if (mainDocumentPart == null && !createIfNotExists)
+      return null;
+    if (mainDocumentPart == null)
+      mainDocumentPart = wordDocument.AddMainDocumentPart();
+    DXPP.ThemePart? part = mainDocumentPart.ThemePart;
+    if (part == null && !createIfNotExists)
       return null;
     if (part == null)
-      part = mainPart.AddNewPart<DXPP.ThemePart>();
+      part = mainDocumentPart.AddNewPart<DXPP.ThemePart>();
     var theme = part.Theme ??= new DXD.Theme();
     return theme;
   }
@@ -379,14 +379,22 @@ public static class WordprocessingHelper
   /// Retrieves the Styles element for the specified Wordprocessing document, creating it if necessary.
   /// </summary>
   /// <param name = "wordDocument">The Document instance.</param>
+  /// <param name="createIfNotExists">Whether to create the Styles element if it does not exist.</param>
   /// <returns>The Styles element.</returns>
-  public static DXW.Styles GetStyles(this DXPP.WordprocessingDocument wordDocument)
+  public static DXW.Styles? GetStyles(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExists = false)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    //var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
-    DXPP.StyleDefinitionsPart part = mainPart.StyleDefinitionsPart ?? mainPart.AddNewPart<DXPP.StyleDefinitionsPart>();
-    var Styles = part.Styles ??= new DXW.Styles();
-    return Styles;
+    var mainDocumentPart = wordDocument.MainDocumentPart;
+    if (mainDocumentPart == null && !createIfNotExists)
+      return null;
+    if (mainDocumentPart == null)
+      mainDocumentPart = wordDocument.AddMainDocumentPart();
+    DXPP.StyleDefinitionsPart? part = mainDocumentPart.StyleDefinitionsPart;
+    if (part == null && !createIfNotExists)
+      return null;
+    if (part == null)
+      part = mainDocumentPart.AddNewPart<DXPP.StyleDefinitionsPart>();
+    var styles = part.Styles ??= new DXW.Styles();
+    return styles;
   }
 
   /// <summary>

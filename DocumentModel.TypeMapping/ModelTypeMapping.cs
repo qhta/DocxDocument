@@ -162,7 +162,7 @@ public static class ModelTypeMapping
   /// <returns>Array of writable model properties</returns>
   public static ModelPropertyInfo[] GetModelProperties(this Type aType, bool sorted = false)
   {
-    var result = aType.GetModelPropertiesInfo().ToArray();
+    var result = aType.GetModelPropertiesInfo().Where(property=>property.CanWrite).ToArray();
     if (sorted)
     {
       Array.Sort(result, (x, y) =>

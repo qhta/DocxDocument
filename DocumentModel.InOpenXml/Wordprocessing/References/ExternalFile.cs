@@ -142,21 +142,24 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
     if (openXmlElement is not DX.OpenXmlElement element)
       throw new InvalidOperationException($"OpenXmlElement expected in {nameof(LoadUriFromOpenXml)}");
     var doc = element.GetWordprocessingDocument();
-    if (doc == null)
-      throw new InvalidOperationException($"No WordprocessingDocument is known for {element} of type {element.GetType()}");
-    if (openXmlElement is DXW.RelationshipType relationshipType)
-      Id = relationshipType.Id;
-    else
-      throw new InvalidOperationException($"OpenXmlElement is a {openXmlElement.GetType()} but not RelationshipType");
-    if (Id == null)
-      throw new InvalidOperationException($"No Id property in {element} of type {element.GetType()}");
-    var openXmlPart = openXmlElement.GetOpenXmlPart();
-    if (openXmlPart == null)
-      openXmlPart = doc.MainDocumentPart;
-    if (openXmlPart == null)
-      throw new InvalidOperationException("No OpenXmlPart found for loading external relationship");
-    var foundRel = openXmlPart.ExternalRelationships.FirstOrDefault(r => r.Id == Id);
-    if (foundRel != null)
-      Uri = foundRel.Uri?.ToString();
+    if (doc != null)
+    {
+      if (openXmlElement is DXW.RelationshipType relationshipType)
+        Id = relationshipType.Id;
+      else
+        throw new InvalidOperationException($"OpenXmlElement is a {openXmlElement.GetType()} but not RelationshipType");
+      if (Id == null)
+        throw new InvalidOperationException($"No Id property in {element} of type {element.GetType()}");
+
+      var openXmlPart = openXmlElement.GetOpenXmlPart();
+      if (openXmlPart == null)
+        openXmlPart = doc.MainDocumentPart;
+      if (openXmlPart == null)
+        throw new InvalidOperationException("No OpenXmlPart found for loading external relationship");
+
+      var foundRel = openXmlPart.ExternalRelationships.FirstOrDefault(r => r.Id == Id);
+      if (foundRel != null)
+        Uri = foundRel.Uri?.ToString();
+    }
   }
 }

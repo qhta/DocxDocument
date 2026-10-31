@@ -47,6 +47,13 @@
             status and UI priority, to facilitate consistent document styling.</remarks>
             <returns>A AbstractNumberings object containing predefined abstract numbering, including primary numbering and annotations.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
+            <summary>
+            Gets the OpenXml representation of the model collection from the specified document.
+            </summary>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
+        </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest">
             <summary>
             Comprehensive test for BaseParagraphProperties.
@@ -71,44 +78,17 @@
             <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
             <returns>A populated BaseParagraphProperties object.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.SerializeToXml(DocumentModel.Wordprocessing.Styles)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
-            Serializes a Styles object to an XML string.
+            Gets the OpenXml representation of the model collection from the specified document.
             </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized XML string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.DeserializeFromXml(System.String)">
-            <summary>
-            Deserializes a Styles object from an XML string.
-            </summary>
-            <param name="xml">The XML string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.SerializeToJson(DocumentModel.Wordprocessing.Styles)">
-            <summary>
-            Serializes a Styles object to a JSON string.
-            </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized JSON string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.DeserializeFromJson(System.String)">
-            <summary>
-            Deserializes a Styles object from a JSON string.
-            </summary>
-            <param name="json">The JSON string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest">
             <summary>
             Comprehensive test for BaseRunProperties.
             </summary>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
-            <summary>
-            Runs all BaseRUnProperties tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.CreateSampleData">
             <summary>
@@ -122,6 +102,13 @@
             </summary>
             <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
             <returns>A populated BaseRUnProperties object.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
+            <summary>
+            Gets the OpenXml representation of the model collection from the specified document.
+            </summary>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseTableCellPropertiesTest">
             <summary>
@@ -199,12 +186,6 @@
             Comprehensive test for BaseTableProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
-            <summary>
-            Paragraphs all BaseTableProperties tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
-        </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.CreateSampleData">
             <summary>
             Creates a sample BaseTableProperties object with test data for all properties.
@@ -219,33 +200,12 @@
             <param name="isUpdated">Indicates whether to create updated sample properties for update scenarios.</param>
             <returns>A populated BaseTableProperties object.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.SerializeToXml(DocumentModel.Wordprocessing.Styles)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
-            Serializes a Styles object to an XML string.
+            Gets the OpenXml representation of the model collection from the specified document.
             </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized XML string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.DeserializeFromXml(System.String)">
-            <summary>
-            Deserializes a Styles object from an XML string.
-            </summary>
-            <param name="xml">The XML string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.SerializeToJson(DocumentModel.Wordprocessing.Styles)">
-            <summary>
-            Serializes a Styles object to a JSON string.
-            </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized JSON string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.DeserializeFromJson(System.String)">
-            <summary>
-            Deserializes a Styles object from a JSON string.
-            </summary>
-            <param name="json">The JSON string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest">
             <summary>
@@ -299,6 +259,13 @@
             </summary>
             <param name="json">The JSON string to deserialize.</param>
             <returns>The deserialized Styles object, or null if deserialization fails.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
+            <summary>
+            Gets the OpenXml representation of the model collection from the specified document.
+            </summary>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseThemeTest">
             <summary>
@@ -1103,6 +1070,13 @@
             <param name="json">The JSON string to deserialize.</param>
             <returns>The deserialized Numbering object, or null if deserialization fails.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
+            <summary>
+            Gets the OpenXml representation of the model collection from the specified document.
+            </summary>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.Program.Exec(DocumentModel.InOpenXml.Test._AbstractTestClass,DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
             Runs the specified test method and reports the result to the console.
@@ -1239,6 +1213,13 @@
             <param name="json">The JSON string to deserialize.</param>
             <returns>The deserialized Styles object, or null if deserialization fails.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.SectionPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
+            <summary>
+            Gets the OpenXml representation of the model collection from the specified document.
+            </summary>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
+        </member>
         <member name="T:DocumentModel.InOpenXml.Test.StatisticPropertiesTest">
             <summary>
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties.StatisticProperties"/>.
@@ -1300,24 +1281,6 @@
             Comprehensive test for Styles DocDefaults DefaultParagraphProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
-            <summary>
-            Paragraphs all Styles DocDefaults DefaultParagraphProperties tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestStoreDataInOpenXmlDocument(System.Boolean)">
-            <summary>
-            Tests setting sample Styles to a new document and outputs the result to the console.
-            </summary>
-            <returns>true if the document Styles are successfully stored and verified; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
-            <summary>
-            Tests updating the Styles of a document and outputs the result to the console.
-            </summary>
-            <returns>true if the document Styles are successfully updated and verified; otherwise, false.</returns>
-        </member>
         <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestValidateOpenXml(System.Boolean)">
             <summary>
             Tests validating the OpenXml generated from the document containing sample Styles against the OpenXml schema.
@@ -1358,46 +1321,17 @@
             <param name="json">The JSON string to deserialize.</param>
             <returns>The deserialized Styles object, or null if deserialization fails.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
+            <summary>
+            Gets the OpenXml representation of the model collection from the specified document.
+            </summary>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
+        </member>
         <member name="T:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest">
             <summary>
             Comprehensive test for Styles DocDefaults DefaultRunProperties.
             </summary>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
-            <summary>
-            Runs all Styles DocDefaults DefaultRunProperties tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestXmlSerialization(System.Boolean)">
-            <summary>
-            Tests XML serialization and deserialization of Styles DocDefaults DefaultRunProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestJsonSerialization(System.Boolean)">
-            <summary>
-            Tests JSON serialization and deserialization of Styles DocDefaults DefaultRunProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestStoreDataInOpenXmlDocument(System.Boolean)">
-            <summary>
-            Tests setting sample Styles to a new document and outputs the result to the console.
-            </summary>
-            <returns>true if the document Styles are successfully stored and verified; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
-            <summary>
-            Tests updating the Styles of a document and outputs the result to the console.
-            </summary>
-            <returns>true if the document Styles are successfully updated and verified; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestValidateOpenXml(System.Boolean)">
-            <summary>
-            Tests validating the OpenXml generated from the document containing sample Styles against the OpenXml schema.
-            </summary>
-            <returns>true if the OpenXml is valid according to the schema; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.CreateSampleData">
             <summary>
@@ -1405,12 +1339,12 @@
             </summary>
             <returns>A populated Styles object.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.SerializeToXml(DocumentModel.Wordprocessing.Styles)">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
-            Serializes a Styles object to an XML string.
+            Gets the OpenXml representation of the model collection from the specified document.
             </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized XML string.</returns>
+            <param name="document">The document from which to retrieve the OpenXml representation.</param>
+            <returns>The OpenXml representation of the model collection.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.ThemeTest">
             <summary>

@@ -21,6 +21,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
     get => GetProperty(ref _TopBorder);
     set => SetProperty(ref _TopBorder, value);
   }
+
   private Border<DXW.TopBorder>? _TopBorder;
 
   /// <summary>

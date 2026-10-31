@@ -165,12 +165,9 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
     get => GetProperty(ref _WrapIndent);
     set
     {
-      if (WrapRight != null)
-        WrapRight = null;
       SetProperty(ref _WrapIndent, value);
     }
   }
-
   private Twips? _WrapIndent;
   /// <summary>
   ///   Specifies the right justification of the wrapped line of an instance of mathematical text. 
@@ -188,13 +185,11 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
     get => GetProperty(ref _WrapRight);
     set
     {
-      if (WrapIndent != null)
-        WrapIndent = null;
       SetProperty(ref _WrapRight, value);
     }
   }
-
   private bool? _WrapRight;
+
   /// <summary>
   ///   Specifies the document setting for the default placement of integral limits, 
   ///   when converted from a linear form to a two-dimensional output (professional form). 

@@ -7,6 +7,7 @@
 [DataContract]
 [XmlRoot("DefinedStyles", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(Styles))]
+[DirectAccess(false)]
 public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles, DXW.Style>
 {
   /// <summary>
@@ -31,18 +32,22 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public Styles? Styles => Parent as Styles;
+  public Styles? Styles
+  {
+    [DebuggerStepThrough]
+    get => Parent as Styles;
+  }
 
-  ///// <summary>
-  ///// Gets updatable element for this collection of defined styles,
-  ///// which is the <see cref = "DXW.Styles"/> element that contains the individual <see cref = "DXW.Style"/> elements
-  ///// representing each defined style.
-  ///// </summary>
-  ///// <returns></returns>
-  //public override object? GetBackstageObject([CallerMemberName] string context = "")
-  //{
-  //  return Styles?.GetBackstageObject(context) as DXW.Styles;
-  //}
+  /// <summary>
+  /// Gets updatable element for this collection of defined styles,
+  /// which is the <see cref = "DXW.Styles"/> element that contains the individual <see cref = "DXW.Style"/> elements
+  /// representing each defined style.
+  /// </summary>
+  /// <returns></returns>
+  public override DXW.Styles? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  {
+    return Styles?.GetBackstageObject(createIfNotExists, context) as DXW.Styles;
+  }
 
   /// <summary>
   /// Updates the styles in the specified OpenXml element by removing all existing styles and adding new styles defined
@@ -85,5 +90,10 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
     }
 
     SetIsLoading(false);
+  }
+
+  public override void Add(Style modelItem)
+  {
+    base.Add(modelItem);
   }
 }

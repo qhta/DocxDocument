@@ -138,7 +138,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlUpdateData(nameof(UpdateStyleHide))]
   public StyleHide? IsHidden
   {
-    get => _IsHidden;
+    get => GetProperty(ref _IsHidden);
     set => SetProperty(ref _IsHidden, value);
   }
   private StyleHide? _IsHidden;

@@ -5180,6 +5180,16 @@
             <param name="openXmlElement">The target Open XML element.</param>
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
         </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.DoUpdateElementCollection(System.Collections.IEnumerable,DocumentFormat.OpenXml.OpenXmlCompositeElement,System.Type)">
+            <summary>
+            Effective method for update element collection
+            </summary>
+            <param name="modelObject">The source model object. Must be IEnumerable&lt;object&gt;</param>
+            <param name="openXmlElement">The target Open XML element.</param>
+            <param name="openXmlChildType">The type of the child elements in the Open XML element.</param>
+            <returns><see langword="true"/> if the element collection was updated successfully; otherwise, <see langword="false"/>.</returns>
+            <exception cref="T:System.InvalidOperationException"></exception>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChildUsingSchemaOrder(DocumentFormat.OpenXml.OpenXmlCompositeElement,DocumentFormat.OpenXml.OpenXmlElement,System.Nullable{System.Int32})">
             <summary>
             Adds a child element to the specified parent element using model metadata order from <see cref="T:DocumentModel.OpenXmlElementAttribute"/>.

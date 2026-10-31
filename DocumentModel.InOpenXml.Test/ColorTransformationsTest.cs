@@ -101,7 +101,7 @@ public class ColorTransformationsTest : BaseThemeTest
     Console.WriteLine($"--- {TestName} {testMethodName}  ---");
     var document = CreateDocumentWithInitializedThemePart();
     var theme = document.Theme!;
-    var xmlString = SerializeObjectToXml(theme);
+    var xmlString = SerializeToXml(theme);
     if (verbose)
       Console.WriteLine($"\nSerialized XML (theme):\n{xmlString}");
     var deserializedTheme = DeserializeObjectFromXml(typeof(Theme), xmlString);
@@ -120,7 +120,7 @@ public class ColorTransformationsTest : BaseThemeTest
     {
       IColor baseColor = CreateSampleColor(baseType);
 
-      xmlString = SerializeObjectToXml(baseColor);
+      xmlString = SerializeToXml(baseColor);
       if (verbose)
         Console.WriteLine($"\nBase color model ({baseType.Name}):\n{xmlString}");
 
@@ -137,7 +137,7 @@ public class ColorTransformationsTest : BaseThemeTest
           tintableOther.Tint = tintableBase.Tint;
           tintableOther.Shade = tintableBase.Shade;
         }
-        xmlString = SerializeObjectToXml(otherColor);
+        xmlString = SerializeToXml(otherColor);
         if (verbose)
           Console.WriteLine($"\n  Color model conversion ({baseType.Name} -> {otherType.Name}):\n{xmlString}");
 
@@ -183,7 +183,7 @@ public class ColorTransformationsTest : BaseThemeTest
     {
       var baseColor = CreateSampleColor(type);
       AttachToDocumentContext(baseColor, document);
-      var xmlString = SerializeObjectToXml(baseColor);
+      var xmlString = SerializeToXml(baseColor);
       if (verbose)
         Console.WriteLine($"\nBaseColor ({type.Name}):\n{xmlString}");
       var previousRGBA = baseColor.RGBAComponents;

@@ -131,66 +131,66 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         done = itemsRemoved > 0;
       }
       else
-      if (args.Action == NotifyCollectionChangedAction.Replace)
-      {
-        if (args.NewItems == null || args.OldItems == null)
-          throw new InvalidOperationException(
-            "NewItems and OldItems cannot be null for Replace action in ModelElementCollection.");
-
-        var newItems = args.NewItems!.Cast<ItemType>().ToArray();
-        var oldItems = args.OldItems!.Cast<ItemType>().ToArray();
-
-        if (newItems.Count() != oldItems.Count())
-          throw new InvalidOperationException(
-            "NewItems and OldItems must have the same count for Replace action in ModelElementCollection.");
-        var itemsRemoved = 0;
-        var itemsAdded = 0;
-        var itemsUpdated = 0;
-        for (int i = 0; i < newItems.Count(); i++)
+        if (args.Action == NotifyCollectionChangedAction.Replace)
         {
-          var newItem = newItems[i];
-          var oldItem = oldItems[i];
-          var oldOpenXmlElement = oldItem.GetBackstageObject(false) as DX.OpenXmlElement;
-          var newOpenXmlElement = newItem.GetBackstageObject(true) as DX.OpenXmlElement;
-          if (oldOpenXmlElement != newOpenXmlElement)
-          {
-            if (oldOpenXmlElement != null)
-            {
-              oldOpenXmlElement.Remove();
-              itemsRemoved++;
-            }
+          if (args.NewItems == null || args.OldItems == null)
+            throw new InvalidOperationException(
+              "NewItems and OldItems cannot be null for Replace action in ModelElementCollection.");
 
-            if (newOpenXmlElement != null)
+          var newItems = args.NewItems!.Cast<ItemType>().ToArray();
+          var oldItems = args.OldItems!.Cast<ItemType>().ToArray();
+
+          if (newItems.Count() != oldItems.Count())
+            throw new InvalidOperationException(
+              "NewItems and OldItems must have the same count for Replace action in ModelElementCollection.");
+          var itemsRemoved = 0;
+          var itemsAdded = 0;
+          var itemsUpdated = 0;
+          for (int i = 0; i < newItems.Count(); i++)
+          {
+            var newItem = newItems[i];
+            var oldItem = oldItems[i];
+            var oldOpenXmlElement = oldItem.GetBackstageObject(false) as DX.OpenXmlElement;
+            var newOpenXmlElement = newItem.GetBackstageObject(true) as DX.OpenXmlElement;
+            if (oldOpenXmlElement != newOpenXmlElement)
             {
-              if (newOpenXmlElement.Parent != openXmlCompositeElement)
-                openXmlCompositeElement.AppendChild(newOpenXmlElement);
-              itemsAdded++;
+              if (oldOpenXmlElement != null)
+              {
+                oldOpenXmlElement.Remove();
+                itemsRemoved++;
+              }
+
+              if (newOpenXmlElement != null)
+              {
+                if (newOpenXmlElement.Parent != openXmlCompositeElement)
+                  openXmlCompositeElement.AppendChild(newOpenXmlElement);
+                itemsAdded++;
+              }
             }
+            else
+            {
+              if (newOpenXmlElement != null)
+              {
+                newItem.UpdateData(newOpenXmlElement, context);
+                itemsUpdated++;
+              }
+            }
+          }
+          if (itemsRemoved == 0 && itemsAdded == 0 && itemsUpdated == 0)
+            throw new InvalidOperationException($"No items were replaced from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
+
+          done = true;
+        }
+        else
+          if (args.Action == NotifyCollectionChangedAction.Move)
+          {
+            throw new NotSupportedException($"The Move action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
           }
           else
-          {
-            if (newOpenXmlElement != null)
+            if (args.Action == NotifyCollectionChangedAction.Reset)
             {
-              newItem.UpdateData(newOpenXmlElement, context);
-              itemsUpdated++;
+              throw new NotSupportedException($"The Reset action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
             }
-          }
-        }
-        if (itemsRemoved == 0 && itemsAdded == 0 && itemsUpdated == 0)
-          throw new InvalidOperationException($"No items were replaced from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
-
-        done = true;
-      }
-      else
-      if (args.Action == NotifyCollectionChangedAction.Move)
-      {
-        throw new NotSupportedException($"The Move action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
-      }
-      else
-      if (args.Action == NotifyCollectionChangedAction.Reset)
-      {
-        throw new NotSupportedException($"The Reset action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
-      }
     }
     else
     {
@@ -206,11 +206,23 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
             child.Remove();
           }
 
-          foreach (var item in this)
+          foreach (var item in Items.ToArray())
           {
-            OpenXmlItemType openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
-            openXmlCompositeElement.Append(openXmlElement);
-            item.UpdateData(openXmlElement, context);
+            var openXmlElement = item.BackstageObject as DX.OpenXmlElement;
+            if (openXmlElement == null)
+            {
+              openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
+              item.UpdateData(openXmlElement, context);
+            }
+            else
+              item.UpdateBackstageObject();
+            var n = openXmlCompositeElement.Elements().Count();
+            if (openXmlElement is DXW.Style style)
+              Debug.Assert(true);
+            openXmlCompositeElement.AddChildElement(openXmlElement);
+            var m = openXmlCompositeElement.Elements().Count();
+            if (m-n!=1)
+              Debug.WriteLine($"Warning: Adding {openXmlElement} to {openXmlCompositeElement} did not result in exactly one new child element. Before: {n}, After: {m}");
           }
 
           done = true;
@@ -234,6 +246,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
     Clear();
     foreach (var item in sourceArray)
     {
+      if (item == null)
+        Debug.Assert(true);
       var newItem = Activator.CreateInstance<ItemType>();
       newItem.CopyFrom(item);
       Add(newItem);

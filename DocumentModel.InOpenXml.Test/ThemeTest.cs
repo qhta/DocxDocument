@@ -16,12 +16,10 @@ public class ThemeTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    var t0 = DateTime.Now;
-    if (!StoreThemeInDocument(verbose)) return false;
-    var t1 = DateTime.Now;
-    TotalStoreInOpenXml += (t1 - t0).TotalMilliseconds;
-    Console.WriteLine($"Store Theme In Document Time: {(t1 - t0).TotalMilliseconds} ms");
-
+    if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
+    {
+      if (!StoreThemeInDocument(verbose)) return false;
+    }
     return true;
   }
 
@@ -37,7 +35,9 @@ public class ThemeTest : _AbstractTestClass
     var testFileName = Path.Combine(_AbstractTestClass.TestFileDir, "TestThemeCreate.docx");
     using (var document = Document.Open(testFileName, FileMode.CreateNew))
     {
+      var t0 = DateTime.Now;
       document.Theme = testData;
+      TotalStoreInOpenXml += (DateTime.Now - t0).TotalMilliseconds;
     }
 
     Theme storedData;

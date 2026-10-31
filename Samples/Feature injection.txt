@@ -1,0 +1,16 @@
+public interface IMyFeature
+{
+    string Value { get; }
+}
+
+public sealed class MyFeature : IMyFeature
+{
+    public string Value => "custom";
+}
+
+// Example: inject on package or part
+wordDoc.Features.Set<IMyFeature>(new MyFeature());
+// or: wordDoc.MainDocumentPart.Features.Set<IMyFeature>(new MyFeature());
+
+// Later from any element in that part:
+var feature = element.Features.Get<IMyFeature>();

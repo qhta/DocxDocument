@@ -43,8 +43,8 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    base.AttachAndLoad(wordprocessingDocument);
-    var styles = wordprocessingDocument.GetStyles();
+    Attach(wordprocessingDocument);
+    var styles = wordprocessingDocument.GetStyles(true);
     SetBackstageObject(styles, "AttachAndLoad");
     LoadBackstageData("AttachAndLoad");
   }
@@ -55,8 +55,8 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    base.AttachAndUpdate(wordprocessingDocument);
-    var styles = wordprocessingDocument.GetStyles();
+    Attach(wordprocessingDocument);
+    var styles = wordprocessingDocument.GetStyles(true);
     SetBackstageObject(styles, "AttachAndUpdate");
     UpdateBackstageObject("AttachAndUpdate");
   }

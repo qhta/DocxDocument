@@ -186,4 +186,15 @@ public class NumberingInstancesTest : _AbstractModelTestClass<Numbering>
     var jsonOptions = new JsonSerializerOptions { WriteIndented = true };
     return JsonSerializer.Deserialize<Numbering>(json, jsonOptions);
   }
+
+
+  /// <summary>
+  /// Gets the OpenXml representation of the model collection from the specified document.
+  /// </summary>
+  /// <param name="document">The document from which to retrieve the OpenXml representation.</param>
+  /// <returns>The OpenXml representation of the model collection.</returns>
+  protected override string GetOpenXmlFromDocument(Document document)
+  {
+    return document.WordprocessingDocument!.MainDocumentPart!.NumberingDefinitionsPart!.Numbering!.OuterXml;
+  }
 }

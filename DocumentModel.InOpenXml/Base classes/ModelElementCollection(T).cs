@@ -61,8 +61,11 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
     get
     {
       if (HasDirectAccess)
-        return GetSourceElements().Count(AcceptSourceItem);
-
+      {
+         if (SourceCollection!=null)
+           return GetSourceElements().Count(AcceptSourceItem);
+      }
+      else
       if (IsLazyLoadEnabled)
         TryLazyLoad();
       
@@ -137,34 +140,35 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   protected virtual IEnumerable<DX.OpenXmlElement> GetSourceElements()
   {
 
-    bool done = false;
     var sourceCollection = SourceCollection;
     if (sourceCollection != null)
     {
         foreach (var element in sourceCollection)
         {
-          done = true;
           yield return element;
         }
     }
-    if (!done)
-    {
-      foreach (var item in Items)
-      {
-        if (item.BackstageObject is DX.OpenXmlElement result)
-          yield return result;
-
-        var openXmlElementType = ModelTypeMapping.GetOpenXmlTypeForModelType(item.GetType());
-        if (openXmlElementType!=null)
-        {
-          if (OpenXmlModelConverter.ConvertTo(item, openXmlElementType) is DX.OpenXmlElement element)
-          {
-            item.SetBackstageObject(element);
-            yield return element;
-          }
-        }
-      }
-    }
+    //else
+    //{
+    //  foreach (var item in Items.ToArray())
+    //  {
+    //    var openXmlElement = item.BackstageObject as DX.OpenXmlElement;
+    //    if (openXmlElement == null)
+    //    {
+    //      var openXmlElementType = ModelTypeMapping.GetOpenXmlTypeForModelType(item.GetType());
+    //      if (openXmlElementType != null)
+    //      {
+    //        if (OpenXmlModelConverter.ConvertTo(item, openXmlElementType) is DX.OpenXmlElement element)
+    //        {
+    //          item.SetBackstageObject(element);
+    //          openXmlElement = element;
+    //        }
+    //      }
+    //      if (openXmlElement != null)
+    //        yield return openXmlElement;
+    //    }
+    //  }
+    //}
   }
 
   /// <summary>

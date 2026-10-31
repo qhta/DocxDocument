@@ -8,7 +8,6 @@ namespace DocumentModel;
 /// <summary>
 /// Base class for all model elements, providing property change notification support.
 /// </summary>
-[DirectAccess]
 public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<ModelElement>,/* IChildItem,*/
   ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable, ISerializationEnabling, IEmptyCheckable,
   IPropertiesProvider, IWordprocessingDocumentAware
@@ -98,6 +97,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         if (thisValue == null)
         {
           var newElement = (ModelElement)Activator.CreateInstance(otherValue.GetType())!;
+          if (this is DMW.ParagraphBorders)
+            Debug.Assert(true);
           newElement.CopyFrom(otherElement);
           modelProperty.SetValue(this, newElement);
         }
@@ -113,7 +114,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
           modelProperty.SetValue(this, otherValue);
         }
     }
-
     if (otherInstance is IEnumerable otherEnumerable)
     {
       (this as IList)?.Clear();
@@ -130,7 +130,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         }
       }
     }
-
     var updatableElement = ((IUpdatableElement)this).GetBackstageObject(false);
     if (updatableElement != null)
       UpdateData(updatableElement, "Copy");
@@ -379,9 +378,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public object? BackstageObject
+  public virtual object? BackstageObject
   {
-    get => _BackstageObject;
+    [DebuggerStepThrough] get => _BackstageObject;
     set => _BackstageObject = value;
   }
   private object? _BackstageObject;
@@ -389,6 +388,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Gets a type of backstage object to create;
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public virtual Type? BackstageObjectType
   {
     get

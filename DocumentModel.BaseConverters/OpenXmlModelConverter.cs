@@ -464,7 +464,7 @@ public static partial class OpenXmlModelConverter
 
       }
       var currentOpenXmlValue = openXmlProperty.GetValue(openXmlObject);
-      if (openXmlValue != currentOpenXmlValue && (openXmlValue as DX.OpenXmlElement)?.Parent == null)
+      if (openXmlValue != currentOpenXmlValue)
       {
         if (openXmlValue == null || openXmlProperty.PropertyType.IsInstanceOfType(openXmlValue))
         {
@@ -482,6 +482,10 @@ public static partial class OpenXmlModelConverter
                   openXmlElement.RemoveAttribute(attribute.LocalName, attribute.NamespaceUri);
               }
             }
+          }
+          if ((openXmlValue is DX.OpenXmlElement openXmlElement2) && openXmlElement2.Parent != null)
+          {
+            openXmlElement2.Remove();
           }
           openXmlProperty.SetValue(openXmlObject, openXmlValue);
         }
@@ -710,7 +714,7 @@ public static partial class OpenXmlModelConverter
 
     var modelPropertyType = modelProperty.PropertyType.GetNotNullableType();
     var collectionInterface = modelPropertyType.GetInterfaces()
-      .FirstOrDefault(i => i.IsGenericType && i.GetGenericTypeDefinition() == typeof(ICollection<>));
+      .FirstOrDefault(i => i.IsGenericType && i.GetGenericTypeDefinition() == typeof(IEnumerable<>));
     if (collectionInterface == null)
       throw new InvalidOperationException($"Model property {modelProperty.Name} must be a collection of known type.");
 
@@ -724,24 +728,7 @@ public static partial class OpenXmlModelConverter
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
 
-    var children = openXmlElement.ChildElements.Where(item => openXmlChildType.IsAssignableFrom(item.GetType())).ToArray();
-    foreach (var child in children)
-      openXmlElement.RemoveChild(child);
-    var modelElementsCollection = (IEnumerable<object>)modelValue;
-    bool updated = false;
-    foreach (var modelElement in modelElementsCollection)
-    {
-      var concreteOpenXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelElement.GetType().GetNotNullableType()) ??
-                                     openXmlChildType;
-      var openXmlChildElement = ConvertTo(modelElement, concreteOpenXmlChildType, modelProperty.OpenXmlDefaultValue);
-      if (openXmlChildElement is not DX.OpenXmlElement o)
-        throw new InvalidOperationException($"Converted Open XML child element is not of type DX.OpenXmlElement " +
-                                            $"for model property {modelProperty.Name}");
-
-      AddChildUsingSchemaOrder(openXmlElement, o, modelProperty.OpenXmlElementOrder);
-      updated = true;
-    }
-    return updated;
+    return DoUpdateElementCollection((IEnumerable)modelProperty.GetValue(modelObject)!, openXmlElement, openXmlChildType);
   }
 
   /// <summary>
@@ -754,9 +741,8 @@ public static partial class OpenXmlModelConverter
   public static bool UpdateElementCollection(object modelObject, DX.OpenXmlCompositeElement openXmlElement)
   {
     var modelType = modelObject.GetType();
-    var openXmlType = openXmlElement.GetType();
     var collectionInterface = modelType.GetInterfaces()
-      .FirstOrDefault(i => i.IsGenericType && i.GetGenericTypeDefinition() == typeof(ICollection<>));
+      .FirstOrDefault(i => i.IsGenericType && i.GetGenericTypeDefinition() == typeof(IEnumerable<>));
     if (collectionInterface == null)
       throw new InvalidOperationException($"{modelType} must be a collection of known type.");
 
@@ -769,20 +755,39 @@ public static partial class OpenXmlModelConverter
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
 
-    var children = openXmlElement.ChildElements.Where(item => openXmlChildType.IsAssignableFrom(item.GetType())).ToArray();
-    foreach (var child in children)
-      openXmlElement.RemoveChild(child);
-    var modelElementsCollection = (IEnumerable<object>)modelObject;
-    foreach (var modelElement in modelElementsCollection)
-    {
-      var concreteOpenXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelElement.GetType().GetNotNullableType()) ??
-                                     openXmlChildType;
-      var openXmlChildElement = ConvertTo(modelElement, concreteOpenXmlChildType, null);
-      if (openXmlChildElement is not DX.OpenXmlElement o)
-        throw new InvalidOperationException($"Converted Open XML child element is not of a DX.OpenXmlElement");
+    return DoUpdateElementCollection((IEnumerable)modelObject, openXmlElement, openXmlChildType);
 
-      if (!AddChildUsingSchemaOrder(openXmlElement, o, null))
-        return false;
+    return false;
+  }
+
+  /// <summary>
+  /// Effective method for update element collection
+  /// </summary>
+  /// <param name="modelObject">The source model object. Must be IEnumerable&lt;object&gt;</param>
+  /// <param name="openXmlElement">The target Open XML element.</param>
+  /// <param name="openXmlChildType">The type of the child elements in the Open XML element.</param>
+  /// <returns><see langword="true"/> if the element collection was updated successfully; otherwise, <see langword="false"/>.</returns>
+  /// <exception cref="InvalidOperationException"></exception>
+  private static bool DoUpdateElementCollection
+    (IEnumerable modelObject, DX.OpenXmlCompositeElement openXmlElement, Type openXmlChildType)
+  {
+    List<object> modelElementsCollection = modelObject.Cast<object>().ToList();
+    var children = openXmlElement.ChildElements.Where(item => openXmlChildType.IsAssignableFrom(item.GetType())).ToArray();
+    if (modelElementsCollection.Count()!=children.Count())
+    {
+      foreach (var child in children)
+        openXmlElement.RemoveChild(child);
+      foreach (var modelElement in modelElementsCollection)
+      {
+        var concreteOpenXmlChildType =
+          ModelTypeMapping.GetOpenXmlTypeForModelType(modelElement.GetType().GetNotNullableType()) ?? openXmlChildType;
+        var openXmlChildElement = ConvertTo(modelElement, concreteOpenXmlChildType, null);
+        if (openXmlChildElement is not DX.OpenXmlElement o)
+          throw new InvalidOperationException($"Converted Open XML child element is not of a DX.OpenXmlElement");
+
+        if (!AddChildUsingSchemaOrder(openXmlElement, o, int.MaxValue))
+          return false;
+      }
     }
     return true;
   }
@@ -801,6 +806,8 @@ public static partial class OpenXmlModelConverter
     if (child == null)
       throw new ArgumentNullException(nameof(child));
 
+    if (child.Parent == parentElement)
+      return true;
     var normalizedChildOrder = NormalizeOpenXmlElementOrder(childOrder) ??
                                GetOpenXmlElementOrder(parentElement.GetType(), child.GetType());
 
@@ -918,6 +925,8 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlObject">The Open XML object containing the data to be loaded into the model object.</param>
   public static bool LoadData(object modelObject, object openXmlObject)
   {
+    if (openXmlObject.GetType().Name=="Styles")
+      Debug.Assert(true);
     (modelObject as ILoadable)?.SetBackstageObject(openXmlObject);
     (modelObject as ILoadable)?.SetIsLoading(true);
     var modelType = modelObject.GetType();
@@ -1051,6 +1060,9 @@ public static partial class OpenXmlModelConverter
   /// <returns>true if the property was successfully loaded; otherwise, false.</returns>
   public static bool LoadProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject)
   {
+    //Debug.WriteLine($"LoadProperty({modelObject}.{modelProperty.Name})");
+    if (modelProperty.Name == "Borders")
+      Debug.Assert(true);
     if (TryLoadUsingPropertyLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingTypeLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingElementAttribute(modelObject, modelProperty, openXmlObject)) return true;
@@ -1304,8 +1316,8 @@ public static partial class OpenXmlModelConverter
   {
     //Debug.WriteLine($"Loading collection children for model collection of type {modelCollection.GetType()} " +
     //                $"from Open XML type {openXmlElement.GetType()}");
-    if (TryRegisterLazyLoad(modelCollection, openXmlElement))
-      return true;
+    //if (TryRegisterLazyLoad(modelCollection, openXmlElement))
+    //  return true;
 
     var modelPropertyType = modelCollection.GetType();
     if (!TryGetCollectionLoadMetadata(modelPropertyType, out var modelItemType, out var openXmlChildType))

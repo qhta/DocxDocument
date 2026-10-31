@@ -76,6 +76,9 @@ public abstract partial class ModelElement<OpenXmlElementType>: ModelElement
   /// <summary>
   /// Backstage object type is explicitly defined as a type parameter
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public override Type? BackstageObjectType {
     get
     {

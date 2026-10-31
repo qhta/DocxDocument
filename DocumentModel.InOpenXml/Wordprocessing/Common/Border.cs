@@ -36,6 +36,9 @@ public partial class Border<T>: Border where T: DXW.BorderType
   /// <summary>
   ///  Specifies the OpenXmlElementTypes for the GradientFill class.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public override Type BackstageObjectType => typeof(T);
 
   ///// <summary>
@@ -197,7 +200,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
   /// <param name = "border">The OpenXML border element containing color, theme color, tint, and shade information to be loaded.</param>
   public void LoadColor(DXW.BorderType border)
   {
-    this.Color = DMW.WordColor.FromOpenXml(border.Color, border.ThemeColor, border.ThemeTint, border.ThemeShade);
+    _Color = DMW.WordColor.FromOpenXml(border.Color, border.ThemeColor, border.ThemeTint, border.ThemeShade);
   }
 
   /// <summary>

@@ -96,6 +96,7 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
   /// <param name = "args">The argument object of the event.</param>
   private void Items_CollectionChanged(object? sender, NotifyCollectionChangedEventArgs args)
   {
+    var collection = sender as ObservableCollection<ItemType>;
     if (args.Action == NotifyCollectionChangedAction.Add)
     {
       if (args.NewItems != null)
@@ -141,6 +142,11 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
     CollectionChanged?.Invoke(this, args);
     if (!IsLoading && IsNotificationEnabled)
       SetIsModified(true);
+    foreach (var item in collection!)
+    {
+      if (item == null)
+        throw new InvalidOperationException("Collection cannot contain null items.");
+    }
   }
 
   /// <summary>

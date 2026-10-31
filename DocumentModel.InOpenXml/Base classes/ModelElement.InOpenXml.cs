@@ -203,7 +203,11 @@ public abstract partial class ModelElement
     if (modelPropertyInfo == null)
       throw new InvalidOperationException($"Model property info for '{callerName}' not found in type '{thisType.FullName}'.");
 
+    //if (OpenXmlModelConverter.LoadProperty(this, modelPropertyInfo, openXmlElement))
+    //  return (ModelType?)field;
 
+    //if (modelPropertyInfo.LoadMethod!=null)
+    //  return (ModelType?)modelPropertyInfo.LoadMethod.Invoke(this, [openXmlElement]);
     var openXmlPropertyName = modelPropertyInfo.OpenXmlPropertyName;
     if (openXmlPropertyName == null)
     {
@@ -393,6 +397,8 @@ public abstract partial class ModelElement
   /// notification.</param>
   protected void SetProperty(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
   {
+    if (propertyName == "AttachedSchemas")
+      Debug.Assert(true);
     //if (newValue is string stringValue && stringValue.Length == 0)
     //  newValue = null;
     if (!Equals(fieldValue, newValue))

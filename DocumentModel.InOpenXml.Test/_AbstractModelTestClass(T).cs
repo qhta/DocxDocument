@@ -364,7 +364,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// </summary>
   /// <param name="document">The document from which to retrieve the OpenXml representation.</param>
   /// <returns>The OpenXml representation of the model collection.</returns>
-  protected virtual string? GetOpenXmlFromDocument(Document document) => null;
+  protected abstract string? GetOpenXmlFromDocument(Document document);
 
   /// <summary>
   /// Compares two objects of type T and returns a boolean indicating whether they are equal, along with an optional message describing the comparison result.

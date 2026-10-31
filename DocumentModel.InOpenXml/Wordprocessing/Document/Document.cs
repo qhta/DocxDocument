@@ -49,7 +49,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   /// <param name = "wordprocessingDocument">The Open XML word processing document to attach to.</param>
   public Document(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    _WordprocessingDocument = wordprocessingDocument;
+    SetBackstageObject(wordprocessingDocument);
     _IsNotificationEnabled = true;
   }
 
@@ -61,24 +61,23 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public override DXPP.WordprocessingDocument? WordprocessingDocument
   {
-    [DebuggerStepThrough]
-    get => _WordprocessingDocument;
+    [DebuggerStepThrough] get => base.WordprocessingDocument;
     protected set
     {
-      _WordprocessingDocument = value;
-      if (_WordprocessingDocument != null)
+      base.WordprocessingDocument = value;
+      base.BackstageObject = value;
+      if (value != null)
       {
-        var disposableFeature = _WordprocessingDocument.Features.Get<IDisposableFeature>();
+        var disposableFeature = value.Features.Get<IDisposableFeature>();
         if (disposableFeature != null)
         {
-          disposableFeature.Register(() => Detach());
+          disposableFeature.Register(Detach);
         }
 
       }
     }
   }
 
-  private DXPP.WordprocessingDocument? _WordprocessingDocument;
 
   /// <summary>
   /// Implements the IWordprocessingDocumentAware interface to attach this instance to the specified word processing document.
@@ -96,7 +95,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     _IsNotificationEnabled = false;
-    _WordprocessingDocument = wordprocessingDocument;
+    WordprocessingDocument = wordprocessingDocument;
     //wordprocessingDocument.GetPackageProperties();
     //CoreProperties.AttachAndLoad(wordprocessingDocument);
     _IsNotificationEnabled = null;
@@ -108,7 +107,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   /// <param name = "wordprocessingDocument">The word processing document to attach and update.</param>
   public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    _WordprocessingDocument = wordprocessingDocument;
+    WordprocessingDocument = wordprocessingDocument;
     //CoreProperties.AttachAndUpdate(wordprocessingDocument);
   }
 
@@ -125,7 +124,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
     _StatisticProperties?.Detach();
     _CustomProperties?.Detach();
     _DocumentSettings?.Detach();
-    _WordprocessingDocument = null;
+    WordprocessingDocument = null;
   }
 
   /// <summary>
@@ -171,7 +170,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public string? Filename
   {
-    get => _Filename;
+    [DebuggerStepThrough] get => _Filename;
     set
     {
       if (_Filename != value)
@@ -192,7 +191,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public bool IsEditable
   {
-    get => _IsEditable;
+    [DebuggerStepThrough] get => _IsEditable;
     set
     {
       if (_IsEditable != value)
@@ -284,8 +283,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DMDPR.CoreProperties CoreProperties
   {
-    [DebuggerStepThrough]
-    get => _CoreProperties ??= new DMDPR.CoreProperties(this);
+    [DebuggerStepThrough] get => _CoreProperties ??= new DMDPR.CoreProperties(this);
     set
     {
       if (WordprocessingDocument!=null)
@@ -303,7 +301,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DMDPR.ContentProperties ContentProperties
   {
-    get => _ContentProperties ??= new DMDPR.ContentProperties(this);
+    [DebuggerStepThrough] get => _ContentProperties ??= new DMDPR.ContentProperties(this);
     set => ContentProperties.CopyFrom(value);
   }
   private DMDPR.ContentProperties? _ContentProperties;
@@ -316,7 +314,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DMDPR.StatisticProperties StatisticProperties
   {
-    get => _StatisticProperties ??= new DMDPR.StatisticProperties(this);
+    [DebuggerStepThrough] get => _StatisticProperties ??= new DMDPR.StatisticProperties(this);
     set => StatisticProperties.CopyFrom(value);
   }
   private DMDPR.StatisticProperties? _StatisticProperties;
@@ -329,7 +327,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DMDPR.CustomProperties CustomProperties
   {
-    get => _CustomProperties ??= new DMDPR.CustomProperties(this);
+    [DebuggerStepThrough] get => _CustomProperties ??= new DMDPR.CustomProperties(this);
     set => CustomProperties.CopyFrom(value);
   }
   private DMDPR.CustomProperties? _CustomProperties;
@@ -343,7 +341,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DMDPR.BuiltInProperties BuiltInProperties
   {
-    get => _builtInProperties ??= new DMDPR.BuiltInProperties(this);
+    [DebuggerStepThrough] get => _builtInProperties ??= new DMDPR.BuiltInProperties(this);
     set => SetProperty(ref _builtInProperties, value);
   }
   private DMDPR.BuiltInProperties? _builtInProperties;
@@ -354,7 +352,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   /// </summary>
   public DMDPR.DocumentProperties DocumentProperties
   {
-    get => _DocumentProperties ??= new DMDPR.DocumentProperties(this);
+    [DebuggerStepThrough] get => _DocumentProperties ??= new DMDPR.DocumentProperties(this);
     set => SetProperty(ref _DocumentProperties, value);
   }
   private DMDPR.DocumentProperties? _DocumentProperties;
@@ -367,7 +365,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DocumentSettings DocumentSettings
   {
-    get => _DocumentSettings ??= new DocumentSettings(this);
+    [DebuggerStepThrough] get => _DocumentSettings ??= new DocumentSettings(this);
     set => DocumentSettings.CopyFrom(value);
   }
   private DocumentSettings? _DocumentSettings;
@@ -415,7 +413,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public Rsids Rsids
   {
-    get => _Rsids ??= new Rsids(this);
+    [DebuggerStepThrough] get => _Rsids ??= new Rsids(this);
     set => Rsids.CopyFrom(value);
   }
   private Rsids? _Rsids;
@@ -428,7 +426,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DocumentVariables DocumentVariables
   {
-    get => _DocumentVariables ??= new DocumentVariables(this);
+    [DebuggerStepThrough] get => _DocumentVariables ??= new DocumentVariables(this);
     set => DocumentVariables.CopyFrom(value);
   }
   private DocumentVariables? _DocumentVariables;
@@ -441,7 +439,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public FontTable FontTable
   {
-    get => _FontTable ??= new FontTable(this);
+    [DebuggerStepThrough] get => _FontTable ??= new FontTable(this);
     set => FontTable.CopyFrom(value);
   }
   private FontTable? _FontTable;
@@ -454,7 +452,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public DMD.Theme Theme
   {
-    get => _Theme ??= new DMD.Theme(this);
+    [DebuggerStepThrough] get => _Theme ??= new DMD.Theme(this);
     set
     {
       if (WordprocessingDocument != null)
@@ -473,9 +471,15 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public Styles Styles
   {
-    get => _Styles ??= new Styles(this);
-    set => Styles.CopyFrom(value);
+    [DebuggerStepThrough] get => _Styles ??= new Styles(this);
+    set
+    {
+      if (WordprocessingDocument != null)
+        Styles.Attach(WordprocessingDocument);
+      Styles.CopyFrom(value);
+    }
   }
+
   private Styles? _Styles;
 
   /// <summary>
@@ -486,7 +490,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public Numbering Numbering
   {
-    get => _Numbering ??= new Numbering(this);
+    [DebuggerStepThrough] get => _Numbering ??= new Numbering(this);
     set => Numbering.CopyFrom(value);
   }
   private Numbering? _Numbering;
@@ -499,7 +503,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [NotMapped]
   public Body Body
   {
-    get => _Body ??= new Body(this, WordprocessingDocument?.GetBody());
+    [DebuggerStepThrough] get => _Body ??= new Body(this, WordprocessingDocument?.GetBody());
     set => SetProperty(ref _Body, value);
   }
   private Body? _Body;

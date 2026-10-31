@@ -155,6 +155,9 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// <summary>
   /// Returns OpenXmlCollectionType
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped] 
   public override Type BackstageObjectType => typeof(OpenXmlCollectionType);
 
   /// <summary>
