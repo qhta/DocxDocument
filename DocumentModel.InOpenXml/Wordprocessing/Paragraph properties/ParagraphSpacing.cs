@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("ParagraphSpacing", Namespace = "DocumentModel.Wordprocessing")]
 [SimpleType]
-public partial class ParagraphSpacing : ModelElement//<DXW.SpacingBeforeOrAfter>
+public partial class ParagraphSpacing : ModelElement<DXW.SpacingBetweenLines>
 {
   /// <summary>
   /// Prevents serialization of the ParagraphSpacing element if all properties are null, indicating that no spacing settings are defined.
@@ -18,16 +18,31 @@ public partial class ParagraphSpacing : ModelElement//<DXW.SpacingBeforeOrAfter>
   }
 
   /// <summary>
+  /// Raw copy fields.
+  /// </summary>
+  /// <param name="otherInstance"></param>
+  public override void CopyFrom(ModelElement otherInstance)
+  {
+    if (otherInstance is ParagraphSpacing other)
+    {
+      _Distance = other._Distance;
+      _Lines = other._Lines;
+      _AutoSpacing = other._AutoSpacing;
+    }
+  }
+
+
+  /// <summary>
   /// Spacing specified in twentieths of a point.
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
   public Twips? Distance
   {
-    get => _distance;
-    set => SetProperty(ref _distance, value);
+    get => _Distance;
+    set => SetProperty(ref _Distance, value);
   }
-  private Twips? _distance;
+  private Twips? _Distance;
 
   /// <summary>
   /// Spacing between lines, specified in line units.

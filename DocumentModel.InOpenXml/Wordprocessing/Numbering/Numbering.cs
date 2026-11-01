@@ -38,8 +38,7 @@ public sealed partial class Numbering : ModelElement<DXW.Numbering>
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    base.AttachAndLoad(wordprocessingDocument);
-    var numbering = wordprocessingDocument.GetNumbering();
+    var numbering = wordprocessingDocument.GetNumbering(true);
     SetBackstageObject(numbering, "AttachAndLoad");
     LoadBackstageData("AttachAndLoad");
   }
@@ -50,9 +49,8 @@ public sealed partial class Numbering : ModelElement<DXW.Numbering>
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    base.AttachAndUpdate(wordprocessingDocument);
-    var numbering = wordprocessingDocument.GetNumbering();
-    SetBackstageObject(numbering, "AttachAndUpdate");
+    var numbering = wordprocessingDocument.GetNumbering(true);
+    SetBackstageObject(numbering);
     UpdateData(numbering, "AttachAndUpdate");
   }
 

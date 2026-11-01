@@ -346,8 +346,11 @@ public static partial class OpenXmlModelConverter
     {
       if (updatableElement.IsUpdating)
         return false;
-      if (updatableElement.GetBackstageObject(false)!=null)
+
+      if (updatableElement.GetBackstageObject(false) != null)
+      {
         updatableElement.UpdateBackstageObject();
+      }
     }
     else if (modelValue != null)
     {

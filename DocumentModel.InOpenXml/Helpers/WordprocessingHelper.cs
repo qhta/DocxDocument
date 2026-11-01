@@ -15,9 +15,9 @@ public static class WordprocessingHelper
     var wordDocument = DXPP.WordprocessingDocument.Create(filename, DX.WordprocessingDocumentType.Document);
     {
       // Add the MainDocumentPart, root Document and the Body.
-      var mainPart = wordDocument.AddMainDocumentPart();
-      var properties = mainPart.OpenXmlPackage.PackageProperties;
-      var document = mainPart.Document = new DXW.Document();
+      var mainDocumentPart = wordDocument.AddMainDocumentPart();
+      var properties = mainDocumentPart.OpenXmlPackage.PackageProperties;
+      var document = mainDocumentPart.Document = new DXW.Document();
       var body = document.AppendChild(new DXW.Body());
     }
 
@@ -61,9 +61,9 @@ public static class WordprocessingHelper
   private static void InitWordprocessingDocument(DXPP.WordprocessingDocument wordDocument)
   {
     // Add the MainDocumentPart, root Document and the Body.
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
     var packageProperties = wordDocument.GetCoreProperties(true);
-    var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
+    var document = mainDocumentPart.Document ?? (mainDocumentPart.Document = new DXW.Document());
     var body = document.Body ?? (document.Body = document.AppendChild(new DXW.Body()));
   }
 
@@ -90,8 +90,8 @@ public static class WordprocessingHelper
       // We need to change the file type from template to document.
       wordDocument.ChangeDocumentType(DX.WordprocessingDocumentType.Document);
       // MainDocumentPart, root Document and Body already exist just access them
-      var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-      var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
+      var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+      var document = mainDocumentPart.Document ?? (mainDocumentPart.Document = new DXW.Document());
       var body = document.Body ?? (document.Body = document.AppendChild(new DXW.Body()));
       document.Save();
     }
@@ -103,9 +103,9 @@ public static class WordprocessingHelper
   /// <param name = "wordDocument">The Document to initialize.</param>
   public static void EnsureDocumentIsInitialized(this DXPP.WordprocessingDocument wordDocument)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
-    var properties = mainPart.OpenXmlPackage.PackageProperties;
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var document = mainDocumentPart.Document ?? (mainDocumentPart.Document = new DXW.Document());
+    var properties = mainDocumentPart.OpenXmlPackage.PackageProperties;
     var contentProperties = wordDocument.ExtendedFilePropertiesPart ?? wordDocument.AddExtendedFilePropertiesPart();
     var body = document.Body ?? (document.Body = document.AppendChild(new DXW.Body()));
   }
@@ -121,9 +121,9 @@ public static class WordprocessingHelper
   /// exist, a new one is created and returned.</returns>
   public static DXPP.MainDocumentPart GetMainDocumentPart(this DXPP.WordprocessingDocument wordDocument)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
-    return mainPart;
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var document = mainDocumentPart.Document ?? (mainDocumentPart.Document = new DXW.Document());
+    return mainDocumentPart;
   }
 
 #pragma warning disable OOXML0001
@@ -159,8 +159,8 @@ public static class WordprocessingHelper
   /// <returns>The extended file properties element.</returns>
   public static DXEP.Properties? GetExtendedFileProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExists = false)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? (createIfNotExists ? wordDocument.AddMainDocumentPart() : null);
-    if (mainPart == null) return null;
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? (createIfNotExists ? wordDocument.AddMainDocumentPart() : null);
+    if (mainDocumentPart == null) return null;
     var part = wordDocument.ExtendedFilePropertiesPart ?? (createIfNotExists ? wordDocument.AddExtendedFilePropertiesPart() : null);
     if (part == null) return null;
     var properties = part.Properties ?? (createIfNotExists ? (part.Properties = new DXEP.Properties()) : null);
@@ -174,8 +174,8 @@ public static class WordprocessingHelper
   /// <returns>The custom file properties element.</returns>
   public static DXCP.Properties GetCustomFileProperties(this DXPP.WordprocessingDocument wordDocument)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var document = mainDocumentPart.Document ?? (mainDocumentPart.Document = new DXW.Document());
     DXPP.CustomFilePropertiesPart part = wordDocument.CustomFilePropertiesPart ?? wordDocument.AddCustomFilePropertiesPart();
     var properties = part.Properties ?? (part.Properties = new DXCP.Properties());
     return properties;
@@ -188,8 +188,8 @@ public static class WordprocessingHelper
   /// <returns>The document settings element.</returns>
   public static DXW.Settings GetDocumentSettings(this DXPP.WordprocessingDocument wordDocument)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    DXPP.DocumentSettingsPart part = mainPart.DocumentSettingsPart ?? mainPart.AddNewPart<DXPP.DocumentSettingsPart>();
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    DXPP.DocumentSettingsPart part = mainDocumentPart.DocumentSettingsPart ?? mainDocumentPart.AddNewPart<DXPP.DocumentSettingsPart>();
     var settings = part.Settings ?? (part.Settings = new DXW.Settings());
     return settings;
   }
@@ -201,8 +201,8 @@ public static class WordprocessingHelper
   /// <returns>The document variables element.</returns>
   public static DXW.DocumentVariables GetDocumentVariables(this DXPP.WordprocessingDocument wordDocument)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    DXPP.DocumentSettingsPart part = mainPart.DocumentSettingsPart ?? mainPart.AddNewPart<DXPP.DocumentSettingsPart>();
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    DXPP.DocumentSettingsPart part = mainDocumentPart.DocumentSettingsPart ?? mainDocumentPart.AddNewPart<DXPP.DocumentSettingsPart>();
     var settings = part.Settings ?? (part.Settings = new DXW.Settings());
     var documentVariables = settings.Elements<DXW.DocumentVariables>().FirstOrDefault();
     if (documentVariables == null)
@@ -221,9 +221,9 @@ public static class WordprocessingHelper
   /// <returns>The document Rsids element.</returns>
   public static DXW.Rsids? GetRsids(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExists = false)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? (createIfNotExists ? wordDocument.AddMainDocumentPart() : null);
-    if (mainPart == null) return null;
-    DXPP.DocumentSettingsPart? part = mainPart.DocumentSettingsPart ?? (createIfNotExists ? mainPart.AddNewPart<DXPP.DocumentSettingsPart>() : null);
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? (createIfNotExists ? wordDocument.AddMainDocumentPart() : null);
+    if (mainDocumentPart == null) return null;
+    DXPP.DocumentSettingsPart? part = mainDocumentPart.DocumentSettingsPart ?? (createIfNotExists ? mainDocumentPart.AddNewPart<DXPP.DocumentSettingsPart>() : null);
     if (part == null) return null;
     var settings = part.Settings ?? (createIfNotExists ? part.Settings = new DXW.Settings() : null);
     if (settings == null) return null;
@@ -248,8 +248,8 @@ public static class WordprocessingHelper
   /// relationship exists.</returns>
   public static DXPP.ReferenceRelationship GetMainDocumentPartRelationship(this DXPP.WordprocessingDocument wordDocument, string relationshipId)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var relationship = mainPart.GetReferenceRelationship(relationshipId);
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var relationship = mainDocumentPart.GetReferenceRelationship(relationshipId);
     return relationship;
   }
 
@@ -266,8 +266,8 @@ public static class WordprocessingHelper
   /// exists.</returns>
   public static DXPP.ExternalRelationship GetMainDocumentPartExternalRelationship(this DXPP.WordprocessingDocument wordDocument, string relationshipId)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var relationship = mainPart.GetExternalRelationship(relationshipId);
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var relationship = mainDocumentPart.GetExternalRelationship(relationshipId);
     return relationship;
   }
 
@@ -283,8 +283,8 @@ public static class WordprocessingHelper
   /// <returns>An ExternalRelationship object representing the newly created external relationship for the main document part.</returns>
   public static DXPP.ExternalRelationship CreateMainDocumentPartExternalRelationship(this DXPP.WordprocessingDocument wordDocument, string relationshipId, string uri)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    var relationship = mainPart.AddExternalRelationship(relationshipId, new Uri(uri));
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    var relationship = mainDocumentPart.AddExternalRelationship(relationshipId, new Uri(uri));
     return relationship;
   }
 
@@ -346,9 +346,9 @@ public static class WordprocessingHelper
   /// <returns>The font table element.</returns>
   public static DXW.Fonts GetFontTable(this DXPP.WordprocessingDocument wordDocument)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    //var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
-    DXPP.FontTablePart part = mainPart.FontTablePart ?? mainPart.AddNewPart<DXPP.FontTablePart>();
+    var mainDocumentPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
+    //var document = mainDocumentPart.Document ?? (mainDocumentPart.Document = new DXW.Document());
+    DXPP.FontTablePart part = mainDocumentPart.FontTablePart ?? mainDocumentPart.AddNewPart<DXPP.FontTablePart>();
     var fonts = part.Fonts ??= new DXW.Fonts();
     return fonts;
   }
@@ -401,13 +401,22 @@ public static class WordprocessingHelper
   /// Retrieves the Numbering element for the specified Wordprocessing document, creating it if necessary.
   /// </summary>
   /// <param name = "wordDocument">The Document instance.</param>
+  /// <param name="createIfNotExists">Whether to create the Numbering element if it does not exist.</param>
   /// <returns>The Numbering element.</returns>
-  public static DXW.Numbering GetNumbering(this DXPP.WordprocessingDocument wordDocument)
+  public static DXW.Numbering? GetNumbering(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExists)
   {
-    var mainPart = wordDocument.MainDocumentPart ?? wordDocument.AddMainDocumentPart();
-    //var document = mainPart.Document ?? (mainPart.Document = new DXW.Document());
-    DXPP.NumberingDefinitionsPart part = mainPart.NumberingDefinitionsPart ?? mainPart.AddNewPart<DXPP.NumberingDefinitionsPart>();
-    var Numbering = part.Numbering ??= new DXW.Numbering();
-    return Numbering;
+    var mainDocumentPart = wordDocument.MainDocumentPart;
+    if (mainDocumentPart == null && !createIfNotExists)
+      return null;
+    if (mainDocumentPart == null)
+      mainDocumentPart = wordDocument.AddMainDocumentPart();
+    DXPP.NumberingDefinitionsPart? part = mainDocumentPart.NumberingDefinitionsPart;
+    if (part == null && !createIfNotExists)
+      return null;
+    if (part == null)
+      part = mainDocumentPart.AddNewPart<DXPP.NumberingDefinitionsPart>();
+    var numbering = part.Numbering ??= new DXW.Numbering();
+    return numbering;
+
   }
 }

@@ -5,10 +5,10 @@ namespace DocumentModel.InOpenXml.Test;
 /// </summary>
 public class BaseTableRowPropertiesTest : _AbstractModelTestClass<BaseTableRowProperties>
 {
+
   /// <summary>
-  /// Paragraphs all BaseTableRowProperties tests.
+  /// Do not run StoreInOpenXml
   /// </summary>
-  /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
     whichTests &= WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases;

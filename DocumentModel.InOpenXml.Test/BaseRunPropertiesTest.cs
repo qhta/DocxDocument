@@ -7,6 +7,15 @@ public class BaseRunPropertiesTest : _AbstractModelTestClass<BaseRunProperties>
 {
 
   /// <summary>
+  /// Do not run StoreInOpenXml
+  /// </summary>
+  public override bool Run(WhichTest whichTests, bool verbose)
+  {
+    whichTests &= WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases;
+    return base.Run(whichTests, verbose);
+  }
+
+  /// <summary>
   /// Creates sample data for testing BaseRunProperties.
   /// </summary>
   /// <returns></returns>

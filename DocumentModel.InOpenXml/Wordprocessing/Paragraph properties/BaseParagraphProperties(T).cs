@@ -268,8 +268,9 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
   public ParagraphSpacing? SpacingBefore
   {
     get => _SpacingBefore ??= LoadBefore(GetBackstageObject(true));
-    set => SetProperty(ref _SpacingBefore, value);
+    set => SetProperty(ref _SpacingBefore, value); 
   }
+
   private ParagraphSpacing? _SpacingBefore;
 
   /// <summary>

@@ -61,9 +61,8 @@
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
-            Run all BaseParagraphProperties tests.
+            Do not run StoreInOpenXml
             </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.CreateSampleData">
             <summary>
@@ -88,6 +87,11 @@
         <member name="T:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest">
             <summary>
             Comprehensive test for BaseRunProperties.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
+            <summary>
+            Do not run StoreInOpenXml
             </summary>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.CreateSampleData">
@@ -186,6 +190,11 @@
             Comprehensive test for BaseTableProperties.
             </summary>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
+            <summary>
+            Do not run StoreInOpenXml
+            </summary>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.CreateSampleData">
             <summary>
             Creates a sample BaseTableProperties object with test data for all properties.
@@ -214,9 +223,8 @@
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
             <summary>
-            Paragraphs all BaseTableRowProperties tests.
+            Do not run StoreInOpenXml
             </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.CreateSampleData">
             <summary>

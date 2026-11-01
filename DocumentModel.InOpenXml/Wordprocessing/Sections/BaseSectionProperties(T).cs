@@ -69,7 +69,7 @@ public abstract partial class BaseSectionProperties<T>: ModelElement<T>
   /// Vertical alignment of text on the page.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.VerticalTextAlignment))]
+  [OpenXmlElement(typeof(DXW.VerticalTextAlignmentOnPage))]
   public VerticalJustification? VerticalTextAlignmentOnPage
   {
     get => GetProperty(ref _VerticalTextAlignmentOnPage);

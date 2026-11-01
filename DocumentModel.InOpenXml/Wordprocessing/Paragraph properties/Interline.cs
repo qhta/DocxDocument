@@ -6,8 +6,22 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Interline", Namespace = "DocumentModel.Wordprocessing")]
 [SimpleType]
-public partial class Interline : ModelElement
+public partial class Interline : ModelElement<DXW.SpacingBetweenLines>
 {
+
+  /// <summary>
+  /// Raw copy fields.
+  /// </summary>
+  /// <param name="otherInstance"></param>
+  public override void CopyFrom(ModelElement otherInstance)
+  {
+    if (otherInstance is Interline other)
+    {
+      _Distance = other._Distance;
+      _Rule = other._Rule;
+    }
+  }
+
   /// <summary>
   /// Spacing between lines in the paragraph, specified in twentieths of a point or as a multiple of line height.
   /// </summary>
@@ -15,10 +29,10 @@ public partial class Interline : ModelElement
   [OpenXmlNotMapped]
   public Twips? Distance
   {
-    get => _distance;
-    set => SetProperty(ref _distance, value);
+    get => _Distance;
+    set => SetProperty(ref _Distance, value);
   }
-  private Twips? _distance;
+  private Twips? _Distance;
 
   /// <summary>
   /// Type of spacing rule applied between lines (e.g., auto, exact, at least, multiple).
@@ -27,10 +41,10 @@ public partial class Interline : ModelElement
   [OpenXmlNotMapped]
   public LineSpacingRule? Rule
   {
-    get => _rule;
-    set => SetProperty(ref _rule, value);
+    get => _Rule;
+    set => SetProperty(ref _Rule, value);
   }
-  private LineSpacingRule? _rule;
+  private LineSpacingRule? _Rule;
 
   /// <summary>
   /// Returns a string representation of the Interline object, reflecting the line spacing rule and distance in a human-readable format.

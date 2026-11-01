@@ -97,7 +97,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         if (thisValue == null)
         {
           var newElement = (ModelElement)Activator.CreateInstance(otherValue.GetType())!;
-          if (this is DMW.ParagraphBorders)
+          if (this is DMW.ParagraphSpacing)
             Debug.Assert(true);
           newElement.CopyFrom(otherElement);
           modelProperty.SetValue(this, newElement);
@@ -402,8 +402,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       if (openXmlItemTypes.Length > 1)
         throw new InvalidOperationException($"Multiple OpenXml element types found for model element type {modelItemType}.");
       var openXmlItemType = openXmlItemTypes.FirstOrDefault();
-      if (openXmlItemType==null)
-        throw new InvalidOperationException($"No OpenXml element type found for model element type {modelItemType}.");
       return openXmlItemType;
     }
   }
@@ -439,8 +437,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       var backstageObjectType = BackstageObjectType;
       if (backstageObjectType == null)
-        throw new InvalidOperationException($"BackstageObjectType is null " + 
-               $"when attempting to create a new backstage object for {this}.");
+        return null;
+        //throw new InvalidOperationException($"BackstageObjectType is null " + 
+        //       $"when attempting to create a new backstage object for {this}.");
 
       if (backstageObjectType.IsAbstract)
         throw new InvalidOperationException($"BackstageObjectType ({backstageObjectType}) is abstract " +

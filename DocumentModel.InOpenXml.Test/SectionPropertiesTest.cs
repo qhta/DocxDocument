@@ -39,7 +39,7 @@ public class SectionPropertiesTest : _AbstractModelTestClass<SectionProperties>
       RsidSect = isUpdated ? new HexInt(0x1004) : new HexInt(0x0004),
       SectionType = isUpdated ? SectionStart.EvenPage : SectionStart.NextPage,
       FormProtection = isUpdated,
-      VerticalTextAlignmentOnPage = isUpdated ? VerticalJustification.Bottom : VerticalJustification.Top,
+      VerticalTextAlignmentOnPage = isUpdated ? VerticalJustification.Top : VerticalJustification.Bottom,
       NoEndnote = true,
       TitlePage = true,
       TextDirection = isUpdated ? TextDirection.TopToBottomVertical : TextDirection.LeftToRight,

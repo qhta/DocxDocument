@@ -6,8 +6,20 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("ParagraphIndent", Namespace = "DocumentModel.Wordprocessing")]
 [SimpleType]
-public class ParagraphIndent: ModelElement
+public class ParagraphIndent: ModelElement<DXW.Indentation>
 {
+  /// <summary>
+  /// Raw copy fields.
+  /// </summary>
+  /// <param name="otherInstance"></param>
+  public override void CopyFrom(ModelElement otherInstance)
+  {
+    if (otherInstance is ParagraphIndent other)
+    {
+      _Distance = other._Distance;
+      _Chars = other._Chars;
+    }
+  }
 
   /// <summary>
   /// Prevents serialization of the ParagraphIndent element if all properties are null, indicating that no intent settings are defined.
@@ -25,10 +37,10 @@ public class ParagraphIndent: ModelElement
   [OpenXmlNotMapped]
   public Twips? Distance
   {
-    get => _distance;
-    set => SetProperty(ref _distance, value);
+    get => _Distance;
+    set => SetProperty(ref _Distance, value);
   }
-  private Twips? _distance;
+  private Twips? _Distance;
 
   /// <summary>
   /// Intent between lines, specified in line units.
@@ -37,10 +49,10 @@ public class ParagraphIndent: ModelElement
   [OpenXmlNotMapped]
   public Int32? Chars
   {
-    get => _chars;
-    set => SetProperty(ref _chars, value);
+    get => _Chars;
+    set => SetProperty(ref _Chars, value);
   }
-  private Int32? _chars;
+  private Int32? _Chars;
 
   /// <summary>
   /// Converts intent settings from the provided source values,

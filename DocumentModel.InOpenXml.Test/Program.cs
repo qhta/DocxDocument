@@ -40,18 +40,18 @@ internal class Program
 
     //if (!Exec(new LatentStylesTest(), WhichTest.All, verbose)) return;
     //if (!Exec(new StyleDefinitionsTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new StyleDocDefaultsRunPropertiesTest(), WhichTest.StoreInOpenXml, verbose)) return;
-    if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), WhichTest.StoreInOpenXml, verbose)) return;
-    //if (!Exec(new AbstractNumberingsTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new NumberingInstancesTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new SectionPropertiesTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodyItemsEnumerationTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodyParagraphsEnumerationTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodySectionsEnumerationTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodyParagraphsItemsEnumerationTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodyRunItemsEnumerationTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodyRunTextModificationTest(), WhichTest.All, verbose)) return;
-    //if (!Exec(new BodySerializationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new StyleDocDefaultsRunPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new AbstractNumberingsTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new NumberingInstancesTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new SectionPropertiesTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodyItemsEnumerationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodyParagraphsEnumerationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodySectionsEnumerationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodyParagraphsItemsEnumerationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodyRunItemsEnumerationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodyRunTextModificationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodySerializationTest(), WhichTest.All, verbose)) return;
 
     Console.WriteLine("All tests passed.");
     Console.WriteLine();

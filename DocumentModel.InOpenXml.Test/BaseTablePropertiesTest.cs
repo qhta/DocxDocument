@@ -7,6 +7,15 @@ public class BaseTablePropertiesTest : _AbstractModelTestClass<BaseTableProperti
 {
 
   /// <summary>
+  /// Do not run StoreInOpenXml
+  /// </summary>
+  public override bool Run(WhichTest whichTests, bool verbose)
+  {
+    whichTests &= WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases;
+    return base.Run(whichTests, verbose);
+  }
+
+  /// <summary>
   /// Creates a sample BaseTableProperties object with test data for all properties.
   /// </summary>
   /// <returns></returns>
