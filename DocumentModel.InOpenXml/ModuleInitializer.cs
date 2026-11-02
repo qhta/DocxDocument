@@ -11,6 +11,7 @@ internal static class ModuleInitializer
     ModelTypeMapping.Initialize(typeof(ModuleInitializer).Assembly);
     DMW.TableMeasureOpenXmlConverter.RegisterOpenXmlConversion();
     DMW.HeightMeasureOpenXmlConverter.RegisterOpenXmlConversion();
+    DMW.Section.RegisterOpenXmlConversion();
 
     //DocumentModel2OpenXmlMapping.WriteCsv("DocumentModel2OpenXmlMapping.csv");
   }

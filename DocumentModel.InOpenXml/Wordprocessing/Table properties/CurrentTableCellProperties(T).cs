@@ -52,7 +52,6 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.HorizontalMerge))]
-  [OpenXmlDefaultValue(nameof(DXW.MergedCellValues.Continue))]
   public MergedCell? HorizontalMerge
   {
     get => GetProperty(ref _HorizontalMerge);
@@ -66,7 +65,6 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   [DataMember]
   //[OpenXmlProperty(nameof(DXW.TableCellProperties.VerticalMerge))]
   [OpenXmlElement(typeof(DXW.VerticalMerge))]
-  [OpenXmlDefaultValue(nameof(DXW.MergedCellValues.Continue))]
   public MergedCell? VerticalMerge
   {
     get => GetProperty(ref _VerticalMerge);

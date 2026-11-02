@@ -96,23 +96,21 @@ public static class TSBooleanConverter
   /// </summary>
   /// <param name="value">The tri-state source value.</param>
   /// <param name="targetType">The desired Open XML target type.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object suitable for the specified target type.</returns>
-  public static object? ConvertTo(TSBoolean? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(TSBoolean? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts the specified value to a <see cref="TSBoolean"/> instance, if a supported conversion exists. 
   /// </summary>
   /// <param name="value">The value to convert to <see cref="TSBoolean"/>. Can be <see langword="null"/>.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A <see cref="TSBoolean"/> representation of the specified value, or <see langword="null"/> if <paramref
   /// name="value"/> is <see langword="null"/>.</returns>
-  public static TSBoolean? ConvertFrom(object? value, string? defaultValue = null)
+  public static TSBoolean? ConvertFrom(object? value)
   {
-    return (TSBoolean?)BaseConverter.ConvertFrom(value, typeof(TSBoolean), defaultValue);
+    return (TSBoolean?)BaseConverter.ConvertFrom(value, typeof(TSBoolean));
   }
 
   #endregion

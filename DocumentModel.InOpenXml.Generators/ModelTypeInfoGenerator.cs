@@ -121,8 +121,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
           source.AppendLine($"        OpenXmlAttributeTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlAttributeTypeName)},");
         if (propertyInfo.DefaultValueLiteral != null)
           source.AppendLine($"        DefaultValue = {propertyInfo.DefaultValueLiteral},");
-        if (propertyInfo.OpenXmlDefaultValue != null)
-          source.AppendLine($"        OpenXmlDefaultValue = {ToNullableStringLiteral(propertyInfo.OpenXmlDefaultValue)},");
         if (propertyInfo.OpenXmlElementTypeNames.Length > 0)
           source.AppendLine($"        OpenXmlElementTypeNames = {ToStringArrayLiteral(propertyInfo.OpenXmlElementTypeNames)},");
         if (propertyInfo.OpenXmlElementOrder.HasValue)
@@ -180,7 +178,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("          modelPropertyInfo.OpenXmlAttributeType = ResolveType(openXmlAttributeTypeName, modelType);");
     source.AppendLine("        }");
     source.AppendLine("        modelPropertyInfo.DefaultValue = features.DefaultValue;");
-    source.AppendLine("        modelPropertyInfo.OpenXmlDefaultValue = features.OpenXmlDefaultValue;");
     source.AppendLine("        if (features.OpenXmlElementTypeNames.Length > 0)");
     source.AppendLine("        {");
     source.AppendLine("          var resolvedElementTypes = new global::System.Collections.Generic.List<global::System.Type>(features.OpenXmlElementTypeNames.Length);");
@@ -272,7 +269,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    public bool OpenXmlAttributeDirectAccess { get; init; }");
     source.AppendLine("    public string? OpenXmlAttributeTypeName { get; init; }");
     source.AppendLine("    public object? DefaultValue { get; init; }");
-    source.AppendLine("    public string? OpenXmlDefaultValue { get; init; }");
     source.AppendLine("    public string[] OpenXmlElementTypeNames { get; init; } = global::System.Array.Empty<string>();");
     source.AppendLine("    public int? OpenXmlElementOrder { get; init; }");
     source.AppendLine("    public string? OpenXmlElementCollectionTypeName { get; init; }");
@@ -391,7 +387,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       generated.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
       generated.OpenXmlAttributeTypeName = openXmlAttributeTypeName;
       generated.DefaultValueLiteral = GetDefaultValueLiteral(property);
-      generated.OpenXmlDefaultValue = GetOpenXmlDefaultValue(property);
       generated.OpenXmlElementTypeNames = GetOpenXmlElementTypeNames(property);
       generated.OpenXmlElementOrder = GetOpenXmlElementOrder(property);
       generated.OpenXmlElementCollectionTypeName = GetOpenXmlElementCollectionTypeName(property);
@@ -1027,23 +1022,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
   }
 
   /// <summary>
-  /// Gets the Open XML default value configured for a property.
-  /// </summary>
-  /// <param name="property">The property to inspect.</param>
-  /// <returns>The configured Open XML default value string, or <see langword="null"/> when not configured.</returns>
-  private static string? GetOpenXmlDefaultValue(IPropertySymbol property)
-  {
-    if (!TryFindPropertyAttribute(property, "DocumentModel.Attributes.OpenXmlDefaultValueAttribute", out var attribute) &&
-        !TryFindPropertyAttribute(property, "DocumentModel.OpenXmlDefaultValueAttribute", out attribute))
-      return null;
-
-    if (attribute is null || attribute.ConstructorArguments.Length == 0)
-      return null;
-
-    return attribute.ConstructorArguments[0].Value as string;
-  }
-
-  /// <summary>
   /// Converts a Roslyn typed constant into a C# literal expression.
   /// </summary>
   /// <param name="value">The typed constant to convert.</param>
@@ -1370,10 +1348,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     /// Gets or sets the C# literal expression for the default value.
     /// </summary>
     public string? DefaultValueLiteral { get; set; }
-    /// <summary>
-    /// Gets or sets the Open XML default value text.
-    /// </summary>
-    public string? OpenXmlDefaultValue { get; set; }
     /// <summary>
     /// Gets or sets the Open XML element type names.
     /// </summary>

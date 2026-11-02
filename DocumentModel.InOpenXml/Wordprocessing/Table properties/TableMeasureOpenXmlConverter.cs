@@ -16,12 +16,10 @@ public static class TableMeasureOpenXmlConverter
   /// conversions involving TableWidth in Open XML documents.</remarks>
   public static void RegisterOpenXmlConversion()
   {
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DMW.TableMeasure)] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DMW.TableMeasure)] = ConvertToOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXW.TableWidth)] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXW.TableWidth)] = ConvertToOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXW.TableCellSpacing)] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXW.TableCellSpacing)] = ConvertToOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableWidth))] = ConvertFromOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableWidth))] = ConvertToOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellSpacing))] = ConvertFromOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellSpacing))] = ConvertToOpenXmlTableWidth;
 
   }
 
@@ -31,9 +29,8 @@ public static class TableMeasureOpenXmlConverter
   /// <param name = "openXmlElement">The Open XML element to convert. Must be an instance of DXW.TableWidth to perform the conversion;
   /// otherwise, the method returns null.</param>
   /// <param name = "modelType">The target model type. Conversion is performed only if this is typeof(TableMeasure).</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A TableMeasure object if the conversion is successful; otherwise, null.</returns>
-  private static TableMeasure? ConvertFromOpenXmlTableWidth(object? openXmlElement, Type modelType, string? defaultValue)
+  private static TableMeasure? ConvertFromOpenXmlTableWidth(object? openXmlElement, Type modelType)
   {
     if (openXmlElement == null)
       return null;
@@ -61,14 +58,14 @@ public static class TableMeasureOpenXmlConverter
       TableMeasureType? type = null;
       if (typePropertyValue is DX.EnumValue<DXW.TableWidthUnitValues> enumValue)
       {
-        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(enumValue.Value, typeof(TableMeasureType), defaultValue);
+        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(enumValue.Value, typeof(TableMeasureType));
         if (type == null)
           throw new InvalidOperationException($"Unexpected value for TableWidthUnitValues: {enumValue.Value}");
       }
       else
       if (typePropertyValue is DX.EnumValue<DXW.TableWidthValues> widthValue)
       {
-        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(widthValue.Value, typeof(TableMeasureType), defaultValue);
+        type = (TableMeasureType?)EnumTypeConverter.ConvertFrom(widthValue.Value, typeof(TableMeasureType));
         if (type == null)
           throw new InvalidOperationException($"Unexpected value for TableWidthValues: {widthValue.Value}");
       }
@@ -86,10 +83,9 @@ public static class TableMeasureOpenXmlConverter
   /// <param name = "modelObject">The model object representing the table measurement to convert. This should be an instance of TableMeasure or
   /// null.</param>
   /// <param name = "openXmlType">The target OpenXml type for conversion. Must be typeof(DXW.TableWidth) to perform the conversion.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new DXW.TableWidth object representing the converted table measurement if the parameters are valid; otherwise,
   /// null.</returns>
-  private static object? ConvertToOpenXmlTableWidth(object? modelObject, Type openXmlType, string? defaultValue)
+  private static object? ConvertToOpenXmlTableWidth(object? modelObject, Type openXmlType)
   {
     if (modelObject is TableMeasure tableMeasure)
     {

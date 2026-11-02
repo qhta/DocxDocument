@@ -17,14 +17,14 @@ public static partial class OpenXmlModelConverter
   }
 
   /// <summary>
-  /// Represents a collection of delegates to convert a type from OpenXml.
+  /// Represents a collection of delegates to convert a type pair from openXmlType to ModelType.
   /// </summary>
-  public static readonly Dictionary<Type, ConvertFromOpenXmlDelegate> ConvertFromOpenXmlDelegates = new();
+  public static readonly Dictionary<(Type modelType, Type openXmlType), ConvertFromOpenXmlDelegate> ConvertFromOpenXmlDelegates = new();
 
   /// <summary>
-  /// Represents a collection of delegates to convert a type to OpenXml.
+  /// Represents a collection of delegates to convert a type pair from ModelType to openXmlType.
   /// </summary>
-  public static readonly Dictionary<Type, ConvertToOpenXmlDelegate> ConvertToOpenXmlDelegates = new();
+  public static readonly Dictionary<(Type modelType, Type openXmlType), ConvertToOpenXmlDelegate> ConvertToOpenXmlDelegates = new();
 
   /// <summary>
   /// Generic version of ConvertTo that converts a model object to an Open XML element of the specified type.
@@ -32,9 +32,8 @@ public static partial class OpenXmlModelConverter
   /// <typeparam name="ModelElementType">Type of the model element to convert</typeparam>
   /// <typeparam name="OpenXmlElementType">Target openXml element type</typeparam>
   /// <param name="modelObject"></param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The created OpenXml element or value, or null if the input is null.</returns>
-  public static OpenXmlElementType? ConvertTo<ModelElementType, OpenXmlElementType>(ModelElementType? modelObject, string? defaultValue = null)
+  public static OpenXmlElementType? ConvertTo<ModelElementType, OpenXmlElementType>(ModelElementType? modelObject)
   {
     if (modelObject == null)
       return default;
@@ -42,11 +41,11 @@ public static partial class OpenXmlModelConverter
     var modelType = typeof(ModelElementType).GetNotNullableType();
     var openXmlType = typeof(OpenXmlElementType).GetNotNullableType();
 
-    if (ConvertToOpenXmlDelegates.TryGetValue(modelType, out var convertToOpenXml) ||
-        ConvertToOpenXmlDelegates.TryGetValue(openXmlType, out convertToOpenXml))
-      return (OpenXmlElementType?)convertToOpenXml(modelObject, openXmlType, defaultValue);
+    if (ConvertToOpenXmlDelegates.TryGetValue((modelType, openXmlType), out var convertToOpenXml) ||
+        ConvertToOpenXmlDelegates.TryGetValue((modelType, openXmlType), out convertToOpenXml))
+      return (OpenXmlElementType?)convertToOpenXml(modelObject, openXmlType);
 
-    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlType, defaultValue, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlType, out var result))
       return (OpenXmlElementType?)result;
 
     var openXmlElement = Activator.CreateInstance(openXmlType)!;
@@ -59,10 +58,9 @@ public static partial class OpenXmlModelConverter
   /// </summary>
   /// <param name="modelObject">The model object to convert.</param>
   /// <param name="openXmlPropertyType">The target Open XML property type.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <remarks>This method creates a new instance of the specified Open XML type and populates it with data from the model object.</remarks>
   /// <returns>The created Open XML element or value, or null if the input is null.</returns>
-  public static object? ConvertTo(object? modelObject, Type openXmlPropertyType, string? defaultValue = null)
+  public static object? ConvertTo(object? modelObject, Type openXmlPropertyType)
   {
     if (modelObject == null)
       return null;
@@ -72,14 +70,14 @@ public static partial class OpenXmlModelConverter
     if (modelType == openXmlPropertyType)
       return modelObject;
 
-    if (ConvertToOpenXmlDelegates.TryGetValue(modelType, out var convertToOpenXml) ||
-        ConvertToOpenXmlDelegates.TryGetValue(openXmlPropertyType, out convertToOpenXml))
-      return convertToOpenXml(modelObject, openXmlPropertyType, defaultValue);
+    if (ConvertToOpenXmlDelegates.TryGetValue((modelType, openXmlPropertyType), out var convertToOpenXml) ||
+        ConvertToOpenXmlDelegates.TryGetValue((modelType, openXmlPropertyType), out convertToOpenXml))
+      return convertToOpenXml(modelObject, openXmlPropertyType);
 
     if (openXmlPropertyType.IsEqualOrSubclassOf(typeof(DX.OpenXmlElement)))
-      return OpenXmlElementConverter.ConvertTo(modelObject, openXmlPropertyType, defaultValue);
+      return OpenXmlElementConverter.ConvertTo(modelObject, openXmlPropertyType);
 
-    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlPropertyType, defaultValue, out var result))
+    if (SimpleValueConverter.TryConvertTo(modelObject, openXmlPropertyType, out var result))
       return result;
 
     var openXmlElement = Activator.CreateInstance(openXmlPropertyType)!;
@@ -95,9 +93,8 @@ public static partial class OpenXmlModelConverter
   /// <paramref name="openXmlObject"/>.</remarks>
   /// <param name="openXmlObject">The OpenXML element to convert. Can be null.</param>
   /// <param name="modelType">The type of the model object to create and populate from the OpenXML element. Must not be null.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is provided</param>
   /// <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
-  public static object? ConvertFrom(object? openXmlObject, Type modelType, string? defaultValue = null)
+  public static object? ConvertFrom(object? openXmlObject, Type modelType)
   {
     if (openXmlObject == null)
       return null;
@@ -111,11 +108,11 @@ public static partial class OpenXmlModelConverter
     if (modelType.IsAssignableFrom(openXmlObject.GetType()!))
       return openXmlObject;
 
-    if (ConvertFromOpenXmlDelegates.TryGetValue(modelType, out var convertFromOpenXml) ||
-        ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
-      return convertFromOpenXml(openXmlObject, modelType, defaultValue);
+    if (ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType), out var convertFromOpenXml) ||
+        ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType), out convertFromOpenXml))
+      return convertFromOpenXml(openXmlObject, modelType);
 
-    if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, defaultValue, out var result))
+    if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, out var result))
       return result;
 
     Type? currentModelType = modelType;
@@ -161,20 +158,18 @@ public static partial class OpenXmlModelConverter
   /// </summary>
   /// <typeparam name="ModelElementType"></typeparam>
   /// <param name="openXmlObject"></param>
-  /// <param name="defaultValue"></param>
   /// <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
-  public static ModelElementType? ConvertFrom<ModelElementType>(DX.OpenXmlElement? openXmlObject, string? defaultValue = null)
+  public static ModelElementType? ConvertFrom<ModelElementType>(DX.OpenXmlElement? openXmlObject)
   {
     if (openXmlObject == null)
       return default;
     var modelType = typeof(ModelElementType).GetNotNullableType();
     var openXmlType = openXmlObject.GetType().GetNotNullableType();
 
-    if (ConvertFromOpenXmlDelegates.TryGetValue(modelType, out var convertFromOpenXml) ||
-        ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
-      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType, defaultValue);
+    if (ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType), out var convertFromOpenXml))
+      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType);
 
-    if (SimpleValueConverter.TryConvertFrom<ModelElementType, DX.OpenXmlElement>(openXmlObject, defaultValue, out var result))
+    if (SimpleValueConverter.TryConvertFrom<ModelElementType, DX.OpenXmlElement>(openXmlObject, out var result))
       return result;
 
     object? modelObject = Activator.CreateInstance(modelType)!;
@@ -196,9 +191,8 @@ public static partial class OpenXmlModelConverter
     var openXmlType = typeof(OpenXmlElementType).GetNotNullableType();
 
 
-    if (ConvertFromOpenXmlDelegates.TryGetValue(modelType, out var convertFromOpenXml) ||
-        ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
-      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType, null);
+    if (ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType), out var convertFromOpenXml))
+      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType);
 
     //if (SimpleValueConverter.TryConvertFrom<ModelElementType, OpenXmlElementTypes>(openXmlObject, out var result))
     //  return result;
@@ -421,7 +415,7 @@ public static partial class OpenXmlModelConverter
     {
       if (modelValue != null)
       {
-        var openXmlAttributeValue = (string?)ConvertTo(modelValue, typeof(string), modelProperty.OpenXmlDefaultValue);
+        var openXmlAttributeValue = (string?)ConvertTo(modelValue, typeof(string));
         if (openXmlObject is DX.OpenXmlElement openXmlElement)
         {
           var ss = openXmlAttributeName.Split(':');
@@ -463,7 +457,7 @@ public static partial class OpenXmlModelConverter
         if (modelValue is IUpdatableElement updatableValue)
           openXmlValue = updatableValue.GetBackstageObject(true);
         if (openXmlValue == null)
-          openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType, modelProperty.OpenXmlDefaultValue);
+          openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType);
 
       }
       var currentOpenXmlValue = openXmlProperty.GetValue(openXmlObject);
@@ -471,21 +465,21 @@ public static partial class OpenXmlModelConverter
       {
         if (openXmlValue == null || openXmlProperty.PropertyType.IsInstanceOfType(openXmlValue))
         {
-          if (modelProperty.OpenXmlDefaultValue != null)
-          {
-            if (openXmlValue is DX.OpenXmlElement openXmlElement)
-            {
-              var defaultValue = modelProperty.OpenXmlDefaultValue.ToString();
-              if (!string.IsNullOrEmpty(defaultValue))
-              {
-                var attributesToRemove = openXmlElement.GetAttributes()
-                  .Where(a => string.Equals(a.Value, defaultValue, StringComparison.OrdinalIgnoreCase))
-                  .ToArray();
-                foreach (var attribute in attributesToRemove)
-                  openXmlElement.RemoveAttribute(attribute.LocalName, attribute.NamespaceUri);
-              }
-            }
-          }
+          //if (modelProperty.OpenXmlDefaultValue != null)
+          //{
+          //  if (openXmlValue is DX.OpenXmlElement openXmlElement)
+          //  {
+              //var defaultValue = modelProperty.OpenXmlDefaultValue.ToString();
+              //if (!string.IsNullOrEmpty(defaultValue))
+              //{
+              //  var attributesToRemove = openXmlElement.GetAttributes()
+              //    .Where(a => string.Equals(a.Value, defaultValue, StringComparison.OrdinalIgnoreCase))
+              //    .ToArray();
+              //  foreach (var attribute in attributesToRemove)
+              //    openXmlElement.RemoveAttribute(attribute.LocalName, attribute.NamespaceUri);
+              //}
+          //  }
+          //}
           if ((openXmlValue is DX.OpenXmlElement openXmlElement2) && openXmlElement2.Parent != null)
           {
             openXmlElement2.Remove();
@@ -676,7 +670,7 @@ public static partial class OpenXmlModelConverter
     if (modelValue is IUpdatableElement updatableValue)
       openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject(true)!;
     if (openXmlChildElement == null || openXmlChildElement.GetType() != openXmlChildType)
-      openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType, modelProperty.OpenXmlDefaultValue)!;
+      openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;
     if (openXmlChildElement == null)
       throw new InvalidOperationException($"Failed to create instance of Open XML child element " +
                                           $"of type {openXmlChildType} for model property {modelProperty.Name}");
@@ -760,7 +754,6 @@ public static partial class OpenXmlModelConverter
 
     return DoUpdateElementCollection((IEnumerable)modelObject, openXmlElement, openXmlChildType);
 
-    return false;
   }
 
   /// <summary>
@@ -784,7 +777,7 @@ public static partial class OpenXmlModelConverter
       {
         var concreteOpenXmlChildType =
           ModelTypeMapping.GetOpenXmlTypeForModelType(modelElement.GetType().GetNotNullableType()) ?? openXmlChildType;
-        var openXmlChildElement = ConvertTo(modelElement, concreteOpenXmlChildType, null);
+        var openXmlChildElement = ConvertTo(modelElement, concreteOpenXmlChildType);
         if (openXmlChildElement is not DX.OpenXmlElement o)
           throw new InvalidOperationException($"Converted Open XML child element is not of a DX.OpenXmlElement");
 
@@ -1100,17 +1093,17 @@ public static partial class OpenXmlModelConverter
 
         if (modelPropertyType.IsSimpleValueType())
         {
-          var modelValue = ConvertFrom(openXmlValue, modelPropertyType, modelProperty.OpenXmlDefaultValue);
-          if (modelValue == null && modelProperty.OpenXmlDefaultValue != null)
-          {
-            openXmlValue = GetOpenXmlDefaultValue(openXmlProperty, modelProperty.OpenXmlDefaultValue);
-            modelValue = ConvertFrom(openXmlValue, modelPropertyType, modelProperty.OpenXmlDefaultValue);
-          }
-          if (modelValue != null && !modelPropertyType.IsInstanceOfType(modelValue))
-          {
-            modelValue = SimpleValueConverter.ConvertFrom(modelValue, modelPropertyType, modelProperty.OpenXmlDefaultValue);
-          }
-          modelValue = ConvertValue(modelValue, modelPropertyType);
+          var modelValue = ConvertFrom(openXmlValue, modelPropertyType);
+          //if (modelValue == null && modelProperty.OpenXmlDefaultValue != null)
+          //{
+          //  openXmlValue = GetOpenXmlDefaultValue(openXmlProperty);
+          //  modelValue = ConvertFrom(openXmlValue, modelPropertyType);
+          //}
+          //if (modelValue != null && !modelPropertyType.IsInstanceOfType(modelValue))
+          //{
+          //  modelValue = SimpleValueConverter.ConvertFrom(modelValue, modelPropertyType);
+          //}
+          //modelValue = ConvertValue(modelValue, modelPropertyType);
           modelProperty.SetValue(modelObject, modelValue);
           return true;
         }
@@ -1272,7 +1265,7 @@ public static partial class OpenXmlModelConverter
 
     foreach (var childElement in children)
     {
-      var modelValue = ConvertFrom(childElement, modelPropertyType, modelProperty.OpenXmlDefaultValue);
+      var modelValue = ConvertFrom(childElement, modelPropertyType);
       if (modelValue != null && !modelPropertyType.IsInstanceOfType(modelValue))
         throw new InvalidOperationException(
           $"Converted value {modelValue} is not of type {modelPropertyType} for model property {modelProperty.Name}");
@@ -1345,7 +1338,7 @@ public static partial class OpenXmlModelConverter
         if (!filteredCollection.AcceptItem(openXmlChildElement))
           continue;
       }
-      var modelItem = ConvertFrom(openXmlChildElement, modelItemType, null);
+      var modelItem = ConvertFrom(openXmlChildElement, modelItemType);
       if (modelItem != null && !modelItemType.IsInstanceOfType(modelItem))
         throw new InvalidOperationException($"Converted model Item is not compatible to {modelItemType}");
       modelAddMethod.InvokeDiag(modelCollection, [modelItem]);
@@ -1488,62 +1481,6 @@ public static partial class OpenXmlModelConverter
     }
     return value;
   }
-
-
-  /// <summary>
-  /// Gets the default value for an OpenXml property based on its type and a string representation of the default value.
-  /// </summary>
-  /// <param name="openXmlProperty">The OpenXml property information.</param>
-  /// <param name="defaultValue">The string representation of the default value.</param>
-  /// <returns>The default value converted to the appropriate type.</returns>
-  /// <exception cref="NotSupportedException"></exception>
-  public static object? GetOpenXmlDefaultValue(OpenXmlPropertyInfo openXmlProperty, string defaultValue)
-  {
-    var propertyType = openXmlProperty.PropertyType.GetNotNullableType();
-    if (propertyType.IsEnum)
-    {
-      return Enum.Parse(propertyType, defaultValue);
-    }
-    if (propertyType == typeof(bool))
-    {
-      return bool.Parse(defaultValue);
-    }
-    if (propertyType == typeof(int))
-    {
-      return int.Parse(defaultValue);
-    }
-    if (propertyType == typeof(double))
-    {
-      return double.Parse(defaultValue);
-    }
-    if (propertyType == typeof(string))
-    {
-      return defaultValue;
-    }
-    if (propertyType.BaseType == typeof(DX.OpenXmlLeafElement))
-    {
-      var valProperty = propertyType.GetProperty("Val");
-      if (valProperty != null)
-      {
-        propertyType = valProperty.PropertyType;
-        if (propertyType.Name == "EnumValue`1")
-        {
-          var enumType = propertyType.GetGenericArguments()[0];
-          var enumValueProp = enumType.GetProperty(defaultValue, BindingFlags.Static | BindingFlags.Public | BindingFlags.IgnoreCase);
-          if (enumValueProp == null)
-            throw new NotSupportedException($"Default value '{defaultValue}' for enum type {enumType} is not supported.");
-          var enumValueInstance = enumValueProp.GetValue(null);
-          return enumValueInstance;
-        }
-        else
-        {
-          return Convert.ChangeType(defaultValue, propertyType);
-        }
-      }
-    }
-    throw new NotSupportedException($"Default value for type {propertyType} is not supported.");
-  }
-
 
   /// <param name="modelType">The model type to search for properties</param>
   extension(Type modelType)

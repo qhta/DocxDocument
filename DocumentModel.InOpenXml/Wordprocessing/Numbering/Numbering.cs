@@ -51,7 +51,7 @@ public sealed partial class Numbering : ModelElement<DXW.Numbering>
   {
     var numbering = wordprocessingDocument.GetNumbering(true);
     SetBackstageObject(numbering);
-    UpdateData(numbering, "AttachAndUpdate");
+    UpdateData(numbering!, "AttachAndUpdate");
   }
 
   /// <summary>

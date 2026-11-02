@@ -212,12 +212,11 @@ public static class Base64BinaryConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
-  public static object? ConvertTo(Base64Binary? value, Type targetType, object? defaultValue)
+  public static object? ConvertTo(Base64Binary? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
@@ -227,11 +226,10 @@ public static class Base64BinaryConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include Base64BinaryValue, Base64BinaryValue, Base64BinaryValue, UBase64BinaryValue, Base64BinaryValue,
   /// UBase64BinaryValue, UBase64BinaryValue, and StringValue. May be null.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An Base64Binary representation of the input value, or null if the input is null or cannot be converted.</returns>
-  public static Base64Binary? ConvertFrom(object? value, object? defaultValue)
+  public static Base64Binary? ConvertFrom(object? value)
   {
-    return (Base64Binary?)BaseConverter.ConvertFrom(value, typeof(Base64Binary), defaultValue);
+    return (Base64Binary?)BaseConverter.ConvertFrom(value, typeof(Base64Binary));
   }
 
   #endregion

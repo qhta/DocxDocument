@@ -299,22 +299,20 @@ public static class StringConverter
   /// </summary>
   /// <param name="value">ISource string to translate.</param>
   /// <param name="targetType">Destination Open XML type.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object instance.</returns>
-  public static object? ConvertTo(string? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(string? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts any registered Open XML instance back to a CLR string.
   /// </summary>
   /// <param name="value">ISource Open XML object to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The extracted string representation.</returns>
-  public static string? ConvertFrom(object? value, string? defaultValue = null)
+  public static string? ConvertFrom(object? value)
   {
-    return (string?)BaseConverter.ConvertFrom(value, typeof(string), defaultValue);
+    return (string?)BaseConverter.ConvertFrom(value, typeof(string));
   }
 
   #endregion

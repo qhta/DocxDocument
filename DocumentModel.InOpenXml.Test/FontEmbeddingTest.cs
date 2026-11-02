@@ -11,7 +11,7 @@ public class FontEmbeddingTestClass : _AbstractTestClass
   /// <returns></returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    if (whichTests.HasFlag(WhichTest.LoadFromInOpenXml))
+    if (whichTests.HasFlag(WhichTest.LoadFromOpenXml))
       if (!TestEmbedFontsFull(verbose)) return false;
     return true;
   }

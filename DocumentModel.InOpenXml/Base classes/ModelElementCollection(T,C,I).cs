@@ -246,8 +246,6 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
     Clear();
     foreach (var item in sourceArray)
     {
-      if (item == null)
-        Debug.Assert(true);
       var newItem = Activator.CreateInstance<ItemType>();
       newItem.CopyFrom(item);
       Add(newItem);

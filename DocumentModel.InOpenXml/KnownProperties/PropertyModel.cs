@@ -68,12 +68,12 @@ public partial class PropertyModel : PropertyDescriptor
     if (component == null)
       component = Component;
     // Try to get default value from attribute
-    var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
-    if (defaultValueAttr != null)
-    {
-      PropertyInfo.SetValue(component, defaultValueAttr.Value);
-      return;
-    }
+    //var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
+    //if (defaultValueAttr != null)
+    //{
+    //  PropertyInfo.SetValue(componentAttr.Value);
+    //  return;
+    //}
 
     // For reference types, reset to null
     if (!PropertyInfo.PropertyType.IsValueType)
@@ -120,12 +120,12 @@ public partial class PropertyModel : PropertyDescriptor
       return false;
     var currentValue = PropertyInfo.GetValue(component);
     // Check if there's a default value attribute
-    var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
-    if (defaultValueAttr != null)
-    {
-      // Serialize if value differs from default
-      return !Equals(currentValue, defaultValueAttr.Value);
-    }
+    //var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
+    //if (defaultValueAttr != null)
+    //{
+    //  // Serialize if value differs from default
+    //  return !Equals(currentValueAttr.Value);
+    //}
 
     // For reference types, serialize if not null
     if (!PropertyInfo.PropertyType.IsValueType)
@@ -135,7 +135,7 @@ public partial class PropertyModel : PropertyDescriptor
       return currentValue != null;
     // For value types, compare with default(T)
     var defaultValue = Activator.CreateInstance(PropertyInfo.PropertyType);
-    return !Equals(currentValue, defaultValue);
+    return !Equals(currentValue);
   }
 
   /// <summary>

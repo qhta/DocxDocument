@@ -34,7 +34,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public bool IsLazyLoadEnabled => _IsLazyLoadEnabled && BackstageObject != null;
+  public virtual bool IsLazyLoadEnabled => _IsLazyLoadEnabled && BackstageObject != null;
 
   private readonly bool _IsLazyLoadEnabled;
 

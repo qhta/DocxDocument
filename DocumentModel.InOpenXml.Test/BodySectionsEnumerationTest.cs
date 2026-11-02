@@ -13,12 +13,10 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    var t0 = DateTime.Now;
-    if (!TestEnumerateBodySectionPropertiesRead(false)) return false;
-
-    if (!TestEnumerateBodySectionsRead(false)) return false;
-    var t1 = DateTime.Now;
-    TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
+    if (whichTests.HasFlag(WhichTest.LoadFromOpenXml))
+      if (!TestEnumerateBodySectionPropertiesRead(false)) return false;
+    if (whichTests.HasFlag(WhichTest.LoadFromOpenXml))
+      if (!TestEnumerateBodySectionsRead(false)) return false;
 
     return true;
   }
@@ -55,7 +53,6 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     var t2 = DateTime.Now;
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
@@ -92,14 +89,11 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
       }
     }
     Console.WriteLine($"\nEnumerated: {sectionPropertiesCount} Section Properties");
-    if (verbose)
-      if (paraTimeSpan.Any())
-        Console.WriteLine($"Mean Section Properties read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
+    if (paraTimeSpan.Any())
+      TotalLoadFromOpenXml += paraTimeSpan.Sum(t => t.TotalMilliseconds);
 
-
-    var t4 = DateTime.Now;
     //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
-    t3 = t4;
+
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
 
@@ -130,9 +124,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
       return false;
     }
 
-    var t0 = DateTime.Now;
     using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(SampleFilePath, false);
-    var t1 = DateTime.Now;
     //Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
     var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
@@ -143,17 +135,18 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     }
 
 
-    var t2 = DateTime.Now;
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int sectionIndex = 0;
     int sectionsCount = 0;
     int totalRangeItemsCount = 0;
-    foreach (var section in modelBody.Sections)
+    var t0 = DateTime.Now;
+    var sections = modelBody.Sections.ToList();
+    TotalLoadFromOpenXml += (DateTime.Now - t0).TotalMilliseconds;
+    foreach (var section in sections)
     {
       //Debug.WriteLine($"Section {sectionIndex}");
       DMW.Range range = section.Range;
@@ -183,9 +176,6 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
       Console.WriteLine($"✗ Body items count mismatch: {bodyItemsCount} vs {totalRangeItemsCount}");
       return false;
     }
-    var t4 = DateTime.Now;
-    //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
-    t3 = t4;
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
 

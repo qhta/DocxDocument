@@ -92,8 +92,4 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
     SetIsLoading(false);
   }
 
-  public override void Add(Style modelItem)
-  {
-    base.Add(modelItem);
-  }
 }

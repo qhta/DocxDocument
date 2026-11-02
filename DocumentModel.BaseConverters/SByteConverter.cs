@@ -419,9 +419,8 @@ public static class SByteConverter
   /// Converts an OpenXml OpenXmlLeafElement to SByte.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The SByte value, or null if the element has no content.</returns>
-  public static SByte? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
+  public static SByte? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -436,7 +435,7 @@ public static class SByteConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, defaultValue);
+    var convertedValue = ConvertFrom(value);
     return (SByte)convertedValue!;
   }
 
@@ -445,9 +444,8 @@ public static class SByteConverter
   /// </summary>
   /// <param name="value">The SByte value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(SByte? value, Type targetType, string? defaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(SByte? value, Type targetType)
   {
     if (value == null) return null;
 
@@ -461,7 +459,7 @@ public static class SByteConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -512,11 +510,10 @@ public static class SByteConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
-  public static object? ConvertTo(SByte? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(SByte? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
@@ -526,11 +523,10 @@ public static class SByteConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include SByteValue, ByteValue, SByteValue, USByteValue, SByteValue,
   /// USByteValue, USByteValue, and StringValue. May be null.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An SByte representation of the input value, or null if the input is null or cannot be converted.</returns>
-  public static SByte? ConvertFrom(object? value, string? defaultValue = null)
+  public static SByte? ConvertFrom(object? value)
   {
-    return (SByte?)BaseConverter.ConvertFrom(value, typeof(SByte), defaultValue);
+    return (SByte?)BaseConverter.ConvertFrom(value, typeof(SByte));
   }
 
   #endregion

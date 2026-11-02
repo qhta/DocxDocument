@@ -233,23 +233,21 @@ public static class StringListConverter
   /// </summary>
   /// <param name="value">The StringList value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(StringList? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(StringList? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="StringList"/>. Can be <see langword="null"/>.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static StringList? ConvertFrom(object? value, string? defaultValue = null)
+  public static StringList? ConvertFrom(object? value)
   {
-    return (StringList?)BaseConverter.ConvertFrom(value, typeof(StringList), defaultValue);
+    return (StringList?)BaseConverter.ConvertFrom(value, typeof(StringList));
   }
 
   #endregion

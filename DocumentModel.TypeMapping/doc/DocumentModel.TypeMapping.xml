@@ -197,11 +197,6 @@
             Gets or sets the value from <see cref="T:System.ComponentModel.DefaultValueAttribute"/> associated with the model property, if any.
             </summary>
         </member>
-        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlDefaultValue">
-            <summary>
-            Gets or sets the value from <see cref="T:DocumentModel.Attributes.OpenXmlDefaultValueAttribute"/> associated with the model property, if any.
-            </summary>
-        </member>
         <member name="M:DocumentModel.ModelPropertyInfo.GetValue(System.Object)">
             <summary>
             Gets the value of the model property from the given model instance.
@@ -314,7 +309,6 @@
             </summary>
             <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
             <param name="modelType">Model object type to convert to.</param>
-            <param name="defaultValue">The default value to use if the OpenXml value is null or cannot be converted.</param>
             <returns>Converted model object of the specified type.</returns>
         </member>
         <member name="T:DocumentModel.ConvertToOpenXmlDelegate">
@@ -323,7 +317,6 @@
             </summary>
             <param name="modelValue">Model object to convert from.</param>
             <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
-            <param name="defaultValue">The default value to use if the model value is null or cannot be converted.</param>
             <returns>Converted OpenXml object of the specified type.</returns>
         </member>
         <member name="T:DocumentModel.ModelTypeMapping">
@@ -703,11 +696,6 @@
         <member name="P:DocumentModel.OpenXmlPropertyInfo.PropertyType">
             <summary>
             Gets the type of the model property. This is determined by checking the property type and getting its underlying type if it's nullable.
-            </summary>
-        </member>
-        <member name="P:DocumentModel.OpenXmlPropertyInfo.OpenXmlDefaultValue">
-            <summary>
-            Gets the default value of the OpenXml property, if specified. This is determined by checking for the <see cref="T:DocumentModel.Attributes.OpenXmlDefaultValueAttribute"/> on the property.
             </summary>
         </member>
         <member name="M:DocumentModel.OpenXmlPropertyInfo.GetValue(System.Object,System.String)">

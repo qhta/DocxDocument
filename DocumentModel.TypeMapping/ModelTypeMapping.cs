@@ -8,19 +8,17 @@ namespace DocumentModel;
 /// </summary>
 /// <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
 /// <param name="modelType">Model object type to convert to.</param>
-/// <param name="defaultValue">The default value to use if the OpenXml value is null or cannot be converted.</param>
 /// <returns>Converted model object of the specified type.</returns>
-public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type modelType, string? defaultValue);
+public delegate object? ConvertFromOpenXmlDelegate(object? openXmlValue, Type modelType);
 
 /// <summary>
 /// Defines a delegate to convert an object from a model to OpenXml.
 /// </summary>
 /// <param name="modelValue">Model object to convert from.</param>
 /// <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
-/// <param name="defaultValue">The default value to use if the model value is null or cannot be converted.</param>
 /// <returns>Converted OpenXml object of the specified type.</returns>
 
-public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXmlType, string? defaultValue);
+public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXmlType);
 
 /// <summary>
 /// Provides a mapping between DocumentModel element types and their corresponding OpenXML types.
@@ -317,8 +315,6 @@ public static class ModelTypeMapping
           modelPropertyInfo.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
           modelPropertyInfo.OpenXmlAttributeType = openXmlAttributeType;
           modelPropertyInfo.DefaultValue = property.GetCustomAttributeDiag<System.ComponentModel.DefaultValueAttribute>()?.Value;
-          modelPropertyInfo.OpenXmlDefaultValue = GetOpenXmlDefaultValue(property);
-
           var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
           if (!string.IsNullOrEmpty(loadMethodName))
             modelPropertyInfo.LoadMethod = aType.GetMethod(loadMethodName,
@@ -798,7 +794,7 @@ public static class ModelTypeMapping
     var openXmlProperty = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
     if (openXmlProperty == null) return null;
 
-    var result = new OpenXmlPropertyInfo(openXmlProperty) { OpenXmlDefaultValue = modelProperty.OpenXmlDefaultValue };
+    var result = new OpenXmlPropertyInfo(openXmlProperty);
     return result;  
   }
 }

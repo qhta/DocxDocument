@@ -185,7 +185,7 @@ public partial class Border<T>: Border where T: DXW.BorderType
       border.Val = EnumTypeConverter.CreateOpenXmlEnumValue<DXW.BorderValues, BorderType>(Type.Value)!;
     else if (ArtStyle != null)
       border.Val =
-        (DX.EnumValue<DXW.BorderValues>)EnumTypeConverter.ConvertTo(ArtStyle, typeof(DX.EnumValue<DXW.BorderValues>), null)!;
+        (DX.EnumValue<DXW.BorderValues>)EnumTypeConverter.ConvertTo(ArtStyle, typeof(DX.EnumValue<DXW.BorderValues>))!;
     else
       border.Val = null;
   }

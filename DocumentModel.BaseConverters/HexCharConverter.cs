@@ -421,9 +421,8 @@ public static class HexCharConverter
   /// Converts an OpenXml OpenXmlLeafElement to HexChar.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The HexChar value, or null if the element has no content.</returns>
-  public static HexChar? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
+  public static HexChar? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -439,7 +438,7 @@ public static class HexCharConverter
     }
 
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, defaultValue);
+    var convertedValue = ConvertFrom(value);
     return (HexChar)convertedValue!;
   }
 
@@ -448,9 +447,8 @@ public static class HexCharConverter
   /// </summary>
   /// <param name="value">The HexChar value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexChar? value, Type targetType, string? defaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(HexChar? value, Type targetType)
   {
     if (value is null) return null;
 
@@ -464,7 +462,7 @@ public static class HexCharConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -508,23 +506,21 @@ public static class HexCharConverter
   /// </summary>
   /// <param name="value">The HexChar value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(HexChar? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(HexChar? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="HexChar"/>. Can be <see langword="null"/>.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static HexChar? ConvertFrom(object? value, string? defaultValue = null)
+  public static HexChar? ConvertFrom(object? value)
   {
-    return (HexChar?)BaseConverter.ConvertFrom(value, typeof(HexChar), defaultValue);
+    return (HexChar?)BaseConverter.ConvertFrom(value, typeof(HexChar));
   }
 
   #endregion

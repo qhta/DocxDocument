@@ -147,9 +147,8 @@ public static class DoubleConverter
   /// Retrieves the text content from an OpenXmlLeafElement.
   /// </summary>
   /// <param name="element">The OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The text content of the element, or null if the element is null.</returns>
-  public static Double? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element, string? defaultValue)
+  public static Double? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element)
   {
     if (element == null) return null;
 
@@ -163,7 +162,7 @@ public static class DoubleConverter
     if (value is DX.DoubleValue DoubleValue)
       return DoubleValue.Value;
 
-    return ConvertFrom(value, defaultValue);
+    return ConvertFrom(value);
   }
 
   /// <summary>
@@ -171,9 +170,8 @@ public static class DoubleConverter
   /// </summary>
   /// <param name="value">The Double value to set.</param>
   /// <param name="targetType">The target type for the created target instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new instance of the specified OpenXml element type with the value set.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Double? value, Type targetType, string? defaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Double? value, Type targetType)
   {
     if (value == null) return null;
 
@@ -195,22 +193,20 @@ public static class DoubleConverter
   /// </summary>
   /// <param name="value">ISource Double to translate.</param>
   /// <param name="targetType">Destination Open XML type.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object instance.</returns>
-  public static object? ConvertTo(Double? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(Double? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts any registered Open XML instance back to a CLR Double.
   /// </summary>
   /// <param name="value">ISource Open XML object to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The extracted Double representation.</returns>
-  public static Double? ConvertFrom(object? value, string? defaultValue = null)
+  public static Double? ConvertFrom(object? value)
   {
-    return (Double?)BaseConverter.ConvertFrom(value, typeof(Double), defaultValue);
+    return (Double?)BaseConverter.ConvertFrom(value, typeof(Double));
   }
 
   #endregion

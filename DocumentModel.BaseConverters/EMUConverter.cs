@@ -290,9 +290,8 @@ public static class EMUConverter
   /// Converts an OpenXml OpenXmlLeafElement to EMU.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The EMU value, or null if the element has no content.</returns>
-  private static EMU? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
+  private static EMU? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -307,7 +306,7 @@ public static class EMUConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, defaultValue);
+    var convertedValue = ConvertFrom(value);
     return (EMU)convertedValue!;
   }
 
@@ -316,9 +315,8 @@ public static class EMUConverter
   /// </summary>
   /// <param name="value">The EMU value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(EMU? value, Type targetType, string? defaultValue)
+  private static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(EMU? value, Type targetType)
   {
     if (value is null) return null;
 
@@ -332,7 +330,7 @@ public static class EMUConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -346,23 +344,21 @@ public static class EMUConverter
   /// </summary>
   /// <param name="value">The EMU value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the input is null.</returns>
-  public static object? ConvertTo(EMU? value, Type targetType, string? defaultValue)
+  public static object? ConvertTo(EMU? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts the specified value to a nullable 32-bit integer, if a supported conversion exists.
   /// </summary>
   /// <param name="value">The value to convert to an <see cref="EMU"/>. Can be <see langword="null"/>.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A nullable 32-bit integer representing the converted value, or <see langword="null"/> if <paramref name="value"/>
   /// is <see langword="null"/>.</returns>
-  public static EMU? ConvertFrom(object? value, string? defaultValue)
+  public static EMU? ConvertFrom(object? value)
   {
-    return (EMU?)BaseConverter.ConvertFrom(value, typeof(EMU), defaultValue);
+    return (EMU?)BaseConverter.ConvertFrom(value, typeof(EMU));
   }
 
   #endregion

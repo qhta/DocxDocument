@@ -21,7 +21,7 @@ public enum WhichTest
   /// <summary>
   /// Test for validating the model collection data in an OpenXml document.
   /// </summary>
-  LoadFromInOpenXml = 1 << 3,
+  LoadFromOpenXml = 1 << 3,
   /// <summary>
   /// Test for storing the model collection data in an OpenXml document and verifying its correctness.
   /// </summary>

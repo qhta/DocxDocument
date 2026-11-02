@@ -147,9 +147,8 @@ public static class SingleConverter
   /// Retrieves the text content from an OpenXmlLeafElement.
   /// </summary>
   /// <param name="element">The OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The text content of the element, or null if the element is null.</returns>
-  public static Single? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element, string? defaultValue)
+  public static Single? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? element)
   {
     if (element == null) return null;
 
@@ -163,7 +162,7 @@ public static class SingleConverter
     if (value is DX.SingleValue singleValue)
       return singleValue.Value;
 
-    return ConvertFrom(value, defaultValue);
+    return ConvertFrom(value);
   }
 
   /// <summary>
@@ -171,9 +170,8 @@ public static class SingleConverter
   /// </summary>
   /// <param name="value">The Single value to set.</param>
   /// <param name="targetType">The target type for the created target instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>A new instance of the specified OpenXml element type with the value set.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Single? value, Type targetType, string? defaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(Single? value, Type targetType)
   {
     if (value == null) return null;
 
@@ -195,22 +193,20 @@ public static class SingleConverter
   /// </summary>
   /// <param name="value">ISource Single to translate.</param>
   /// <param name="targetType">Destination Open XML type.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted object instance.</returns>
-  public static object? ConvertTo(Single? value, Type targetType, string? defaultValue = null)
+  public static object? ConvertTo(Single? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
   /// Converts any registered Open XML instance back to a CLR Single.
   /// </summary>
   /// <param name="value">ISource Open XML object to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The extracted Single representation.</returns>
-  public static Single? ConvertFrom(object? value, string? defaultValue = null)
+  public static Single? ConvertFrom(object? value)
   {
-    return (Single?)BaseConverter.ConvertFrom(value, typeof(Single), defaultValue);
+    return (Single?)BaseConverter.ConvertFrom(value, typeof(Single));
   }
 
   #endregion

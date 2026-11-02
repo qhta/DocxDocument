@@ -6,20 +6,20 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Section", Namespace = "DocumentModel.Wordprocessing")]
 [ContentProperty(nameof(Items))]
-public class Section: ModelElement
+public class Section : ModelElement
 {
 
   /// <summary>
   /// Initializes a new instance of the Section class.
   /// </summary>
-  public Section(): base() { }
+  public Section() : base() { }
 
   /// <summary>
   /// Initializes a new instance of the Section class with the specified parent element and section properties.
   /// </summary>
   /// <param name="parent">The parent element that will contain this Section instance. It can be ParagraphProperties or AbstractBody</param>
   /// <param name="sectionProperties">The properties of the section, such as page size, margins, and other layout settings.</param>
-  public Section(ModelElement parent, SectionProperties? sectionProperties): base(parent)
+  public Section(ModelElement parent, SectionProperties? sectionProperties) : base(parent)
   {
     SectionProperties = sectionProperties;
   }
@@ -30,9 +30,9 @@ public class Section: ModelElement
   /// </summary>
   public int Number
   {
-    get => (Collection as Sections)?.IndexOf(this)+1 ?? 0; 
+    get => (Collection as Sections)?.IndexOf(this) + 1 ?? 0;
     // ReSharper disable once ValueParameterNotUsed
-    set 
+    set
     {
       // Do nothing, as the section number is determined by its position in the collection and cannot be set directly.
       // The set accessor is provided to satisfy the XmlSerialization property contract
@@ -51,7 +51,7 @@ public class Section: ModelElement
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public Paragraph? Paragraph => (SectionProperties?.Parent as ParagraphProperties)?.Parent as Paragraph;
+  public Paragraph? Paragraph { get; set; }
 
   /// <summary>
   /// Parent items collections get from the parent Sections collection.
@@ -59,7 +59,7 @@ public class Section: ModelElement
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public ContentItemsCollection? ParentItemsCollection => (Parent as Sections)?.ParentItemsCollection;
+  public ContentItemsCollection? ParentItemsCollection => (Collection as Sections)?.ParentItemsCollection;
 
   /// <summary>
   /// Gets the range of the section, which includes the start and end positions of the section within the document.
@@ -91,13 +91,13 @@ public class Section: ModelElement
       if (sectionStart is null)
         throw new InvalidOperationException("Section start not found.");
       var sectionEnd = (Paragraph as ModelElement) ?? this;
-      var range = new Range(this, (Parent as ModelElement)!, sectionStart, sectionEnd);
+      var range = new Range(this, ParentItemsCollection!, sectionStart, sectionEnd);
       return range;
     }
     else
     {
       throw new InvalidOperationException("Section is not part of a section collection.");
-    } 
+    }
   }
 
   /// <summary>
@@ -105,4 +105,53 @@ public class Section: ModelElement
   /// </summary>
   public RangeItemsCollections Items => Range.Items;
 
+
+  /// <summary>
+  /// Registers OpenXml conversion methods.
+  /// </summary>
+  public static new void RegisterOpenXmlConversion()
+  {
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(Section), typeof(DXW.Paragraph))]
+      = ConvertFromOpenXmlParagraph;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(Section), typeof(DXW.SectionProperties))]
+      = ConvertFromOpenXmlSectionProperties;
+  }
+
+  /// <summary>
+  /// Converts an OpenXml Paragraph to model Section if possible.
+  /// </summary>
+  private static object? ConvertFromOpenXmlParagraph(object? openXmlElement, Type modelType)
+  {
+    if (modelType == typeof(Section) && openXmlElement is DXW.Paragraph openXmlParagraph)
+    {
+      var paragraph = OpenXmlModelConverter.ConvertFrom(openXmlParagraph, typeof(Paragraph));
+      var openXmlSectionProperties = openXmlParagraph.ParagraphProperties?.SectionProperties;
+      {
+        if (OpenXmlModelConverter.ConvertFrom(openXmlSectionProperties, typeof(SectionProperties)) is SectionProperties
+            sectionProperties)
+        {
+          sectionProperties.SetParent(paragraph);
+          return new Section { SectionProperties = sectionProperties, Paragraph = paragraph as Paragraph};
+        }
+      }
+    }
+    return null;
+  }
+
+
+  /// <summary>
+  /// Converts an OpenXml SectionProperties to model Section if possible.
+  /// </summary>
+  private static object? ConvertFromOpenXmlSectionProperties(object? openXmlElement, Type modelType)
+  {
+    if (modelType == typeof(Section) && openXmlElement is DXW.SectionProperties openXmlSectionProperties)
+    {
+      if (OpenXmlModelConverter.ConvertFrom(openXmlSectionProperties, typeof(SectionProperties)) is SectionProperties
+          sectionProperties)
+      {
+        return new Section { SectionProperties = sectionProperties };
+      }
+    }
+    return null;
+  }
 }

@@ -59,14 +59,14 @@ public static class BooleanConverterTest
   public static bool TestBoolConversion(Type openXmlType)
   {
     bool trueInput = true;
-    var trueOpenXml = OpenXml.BooleanConverter.ConvertTo(trueInput, openXmlType, null);
-    var trueOutput = OpenXml.BooleanConverter.ConvertFrom(trueOpenXml!, null);
+    var trueOpenXml = OpenXml.BooleanConverter.ConvertTo(trueInput, openXmlType);
+    var trueOutput = OpenXml.BooleanConverter.ConvertFrom(trueOpenXml!);
     if (trueOutput != true)
       return false;
 
     bool falseInput = false;
-    var falseOpenXml = OpenXml.BooleanConverter.ConvertTo(falseInput, openXmlType, null);
-    var falseOutput = OpenXml.BooleanConverter.ConvertFrom(falseOpenXml!, null);
+    var falseOpenXml = OpenXml.BooleanConverter.ConvertTo(falseInput, openXmlType);
+    var falseOutput = OpenXml.BooleanConverter.ConvertFrom(falseOpenXml!);
     if (falseOutput != false)
       return false;
 

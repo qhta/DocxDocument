@@ -1397,7 +1397,7 @@
             Test for edge cases, such as empty model collections or other special scenarios that may arise during testing.
             </summary>
         </member>
-        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.LoadFromInOpenXml">
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.LoadFromOpenXml">
             <summary>
             Test for validating the model collection data in an OpenXml document.
             </summary>

@@ -8,7 +8,7 @@ public class Range: ModelElement
   /// <summary>
   /// Data source for the range, representing the underlying model element that contains the structure for the range.
   /// </summary>
-  public ModelElement SourceElement { get; private set; }
+  public ContentItemsCollection SourceCollection { get; private set; }
 
   /// <summary>
   /// Gets or sets the starting model element of the range, indicating where the range begins within the document.
@@ -24,13 +24,12 @@ public class Range: ModelElement
   /// Initializes a new instance of the <see cref="Range"/> class with the specified parent, start, and end model elements.
   /// </summary>
   /// <param name="parent">The parent model element that contains this range.</param>
-  /// <param name="sourceElement">The model element that serves as the data source for the range.</param>
+  /// <param name="sourceCollection">The source collection for the range.</param>
   /// <param name="start">The starting model element of the range.</param>
   /// <param name="end">The ending model element of the range.</param>
-  public Range(ModelElement parent, ModelElement sourceElement, ModelElement start, ModelElement end)
+  public Range(ModelElement parent, ContentItemsCollection sourceCollection, ModelElement start, ModelElement end) : base(parent)
   {
-    SetParent(parent);
-    SourceElement = sourceElement;
+    SourceCollection = sourceCollection;
     Start = start;
     End = end;
   }
@@ -42,7 +41,7 @@ public class Range: ModelElement
   {
     get
     {
-      var result = _Items ??= new RangeItemsCollections(this, SourceElement);
+      var result = _Items ??= new RangeItemsCollections(this, SourceCollection);
       return result;
     }
   }

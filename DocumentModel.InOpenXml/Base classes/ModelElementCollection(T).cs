@@ -128,7 +128,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
     if (HasDirectAccess)
       return EnumerateDirectly().GetEnumerator();
 
-    if (IsLazyLoadEnabled)
+    if (IsLazyLoadEnabled && !IsLoaded)
       return EnumerateLazy().GetEnumerator();
 
     return base.GetEnumerator();

@@ -135,9 +135,8 @@ public static class DateTimeConverter
   /// Converts an OpenXml OpenXmlLeafElement to DateTime.
   /// </summary>
   /// <param name="OpenXmlLeafElement">The OpenXmlLeafElement to convert.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>The DateTime value, or null if the element has no content.</returns>
-  public static DateTime? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement, string? defaultValue)
+  public static DateTime? ConvertFromOpenXmlLeafElement(DX.OpenXmlLeafElement? OpenXmlLeafElement)
   {
     if (OpenXmlLeafElement == null) return null;
 
@@ -152,7 +151,7 @@ public static class DateTimeConverter
         throw new InvalidOperationException($"OpenXmlLeafElement of type {sourceType} does not have a string Val property");
     }
     var value = valProp.GetValue(OpenXmlLeafElement);
-    var convertedValue = ConvertFrom(value, defaultValue);
+    var convertedValue = ConvertFrom(value);
     return (DateTime)convertedValue!;
   }
 
@@ -161,9 +160,8 @@ public static class DateTimeConverter
   /// </summary>
   /// <param name="value">The DateTime value to convert.</param>
   /// <param name="targetType">The target type for the created OpenXmlLeafElement instance. Must be a subclass of OpenXmlLeafElement.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>A new OpenXmlLeafElement, or null if the input is null.</returns>
-  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(DateTime? value, Type targetType, string? defaultValue)
+  public static DX.OpenXmlLeafElement? ConvertToOpenXmlLeafElement(DateTime? value, Type targetType)
   {
     if (value == null) return null;
 
@@ -177,7 +175,7 @@ public static class DateTimeConverter
       else
         throw new InvalidOperationException($"OpenXmlLeafElement of type {element.GetType()} does not have a string Val property");
     }
-    var convertedValue = ConvertTo(value, valProp.PropertyType, defaultValue);
+    var convertedValue = ConvertTo(value, valProp.PropertyType);
     valProp.SetValue(element, convertedValue);
     return element;
   }
@@ -191,12 +189,11 @@ public static class DateTimeConverter
   /// </summary>
   /// <param name="value">The value to convert.</param>
   /// <param name="targetType">The target type to convert to.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string suppressed in the target element</param>
   /// <returns>The converted value, or null if the element has no content.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the conversion is not supported.</exception>
-  public static object? ConvertTo(DateTime? value, Type targetType, string? defaultValue)
+  public static object? ConvertTo(DateTime? value, Type targetType)
   {
-    return BaseConverter.ConvertTo(value, targetType, defaultValue);
+    return BaseConverter.ConvertTo(value, targetType);
   }
 
   /// <summary>
@@ -206,11 +203,10 @@ public static class DateTimeConverter
   /// parsing fails, the method returns null.</remarks>
   /// <param name="value">The value to convert. Supported types include DateTimeValue, DateTimeValue, DateTimeValue, UDateTimeValue, DateTimeValue,
   /// UDateTimeValue, UDateTimeValue, and StringValue. May be null.</param>
-  /// <param name="defaultValue">Default OpenXmlValue string used when no value is supported</param>
   /// <returns>An DateTime representation of the input value, or null if the input is null or cannot be converted.</returns>
-  public static DateTime? ConvertFrom(object? value, string? defaultValue)
+  public static DateTime? ConvertFrom(object? value)
   {
-    return (DateTime?)BaseConverter.ConvertFrom(value, typeof(DateTime), defaultValue);
+    return (DateTime?)BaseConverter.ConvertFrom(value, typeof(DateTime));
   }
 
   #endregion

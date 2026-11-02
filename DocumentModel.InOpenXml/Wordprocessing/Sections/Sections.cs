@@ -4,6 +4,8 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Sections", Namespace = "DocumentModel.Wordprocessing")]
+[LazyLoad(true)]
+[DirectAccess(false)]
 public class Sections : ModelElementCollection<Section>
 {
 
@@ -11,13 +13,17 @@ public class Sections : ModelElementCollection<Section>
   /// Creates a new instance of the Sections class with the specified parent element.
   /// </summary>
   /// <param name="parent">The parent ModelElement that owns this collection. It must implement IStory interface.</param>
-  public Sections(ModelElement parent)
+  public Sections(ModelElement parent): base(parent, parent.GetBackstageObject(false) as DX.OpenXmlElement)
   {
-    if (parent is not IStory)
-      throw new ArgumentException("Parent must implement IStory interface.", nameof(parent));
-    SetParent(parent);
   }
 
+  /// <summary>
+  /// BackstageObject == null ignored
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
+  public override bool IsLazyLoadEnabled => true;
 
   /// <summary>
   /// Gets the collection of content items from the parent IStory element, which is used to manage and synchronize the sections in this collection.
@@ -148,11 +154,18 @@ public class Sections : ModelElementCollection<Section>
   }
 
   /// <summary>
+  /// Accepts only paragraphs with section properties or section properties themselves.
+  /// </summary>
+  /// <param name="item"></param>
+  /// <returns></returns>
+  public override bool AcceptSourceItem(DX.OpenXmlElement item) => item is DXW.Paragraph paragraph && paragraph.ParagraphProperties?.SectionProperties != null || item is DXW.SectionProperties;
+
+  /// <summary>
   /// Sections cannot be updated directly; this method is not implemented and will throw a NotImplementedException if called.
   /// </summary>
   /// <returns></returns>
   /// <exception cref="NotImplementedException"></exception>
-  public override bool UpdateBackstageObject(object? context)
+  public override bool UpdateBackstageObject(object? context = null)
   {
     throw new NotImplementedException();
   }
