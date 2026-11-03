@@ -3,7 +3,7 @@ namespace DocumentModel;
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
 [DirectAccess]
-public partial class ContentItemsCollection : ModelElementCollection<ModelElement, DX.OpenXmlCompositeElement>
+public partial class ContentItemsCollection : ModelElementCollection<ModelElement, DX.OpenXmlCompositeElement>, IFilteringCollection
 {
 
   /// <summary>
@@ -247,5 +247,17 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     //  modelItem.UpdateData(openXmlElement);
     openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue-1);
 
+  }
+
+  /// <summary>
+  /// Delegates filtering to parent collections that implement IFilteringCollection. If the parent collection does not implement IFilteringCollection, all items are accepted by default.
+  /// </summary>
+  /// <param name="item"></param>
+  /// <returns></returns>
+  public bool AcceptItem(object item)
+  {
+    if (Parent is IFilteringCollection filteredCollection)
+      return filteredCollection.AcceptItem(item);
+    return true;
   }
 }

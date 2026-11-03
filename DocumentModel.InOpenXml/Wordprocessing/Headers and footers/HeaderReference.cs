@@ -13,5 +13,8 @@ public class HeaderReference : HeaderFooterReference
   /// <summary>
   /// Gets the specific OpenXml element type associated with this header reference, enabling type-safe operations and interactions with the underlying OpenXml structure.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public override Type BackstageObjectType => typeof(DXW.HeaderReference);
 }

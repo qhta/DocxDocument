@@ -19,6 +19,7 @@ public class PrecomputedModelTypeInfo
     bool hasDirectAccess,
     bool isLazyLoad,
     bool hasProperties,
+    Type[] knownTypes,
     int openXmlItemAttributeCount,
     Type? openXmlItemType,
     Type? openXmlType)
@@ -31,6 +32,7 @@ public class PrecomputedModelTypeInfo
     HasDirectAccess = hasDirectAccess;
     IsLazyLoad = isLazyLoad;
     HasProperties = hasProperties;
+    KnownTypes = knownTypes;
     OpenXmlItemAttributeCount = openXmlItemAttributeCount;
     OpenXmlItemType = openXmlItemType;
     OpenXmlType = openXmlType;
@@ -77,6 +79,11 @@ public class PrecomputedModelTypeInfo
   public bool HasProperties { get; }
 
   /// <summary>
+  /// Gets derived model types declared via <see cref="System.Runtime.Serialization.KnownTypeAttribute"/>.
+  /// </summary>
+  public Type[] KnownTypes { get; }
+
+  /// <summary>
   /// Gets the number of <see cref="OpenXmlItemAttribute"/> instances on the model type.
   /// </summary>
   public int OpenXmlItemAttributeCount { get; }
@@ -120,13 +127,15 @@ public static class ModelTypeRegistry
     bool hasDirectAccess,
     bool isLazyLoad,
     bool hasProperties,
+    Type[]? knownTypes,
     int openXmlItemAttributeCount,
     Type? openXmlItemType,
     Type? openXmlType)
   {
+    knownTypes ??= Array.Empty<Type>();
     PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
       loadMethodName, updateMethodName,
-      hasDirectAccess, isLazyLoad, hasProperties,
+      hasDirectAccess, isLazyLoad, hasProperties, knownTypes,
       openXmlItemAttributeCount, openXmlItemType, openXmlType);
   }
 
@@ -147,7 +156,7 @@ public static class ModelTypeRegistry
     Type? openXmlType)
   {
     Register(type, modelProperties, xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName,
-      hasDirectAccess, isLazyLoad, InferHasPropertiesFromDataMembers(modelProperties),
+      hasDirectAccess, isLazyLoad, InferHasPropertiesFromDataMembers(modelProperties), Array.Empty<Type>(),
       openXmlItemAttributeCount, openXmlItemType, openXmlType);
   }
 

@@ -27,9 +27,9 @@ public static class OpenXmlElementMapper
   {
     foreach (var modelType in typeList)
     {
-      if (modelType.IsAbstract)
-        continue;
       if (ModelType2OpenXmlElementMapping.ContainsKey(modelType))
+        continue;
+      if (modelType.IsGenericTypeDefinition)
         continue;
       var openXmlTypeAttributes = modelType.GetCustomAttributes<OpenXmlTypeAttribute>().ToArray();
       if (openXmlTypeAttributes.Any())

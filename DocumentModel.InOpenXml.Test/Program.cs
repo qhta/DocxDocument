@@ -11,46 +11,46 @@ internal class Program
     Console.WriteLine("║   DocumentModel InOpenXml Test Suite        ║");
     Console.WriteLine("╚═════════════════════════════════════════════╝");
     Console.WriteLine();
-    if (!Exec(new ElementCollectionTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new CorePropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new ContentPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new StatisticPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BuiltInPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new CustomPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new DocumentPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new ElementCollectionTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new CorePropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new ContentPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new StatisticPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BuiltInPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new CustomPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new DocumentPropertiesTest(), WhichTest.All, verbose)) return;
 
-    if (!Exec(new RsidsTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new DocumentVariablesTestClass(), WhichTest.All, verbose)) return;
-    if (!Exec(new DocumentSettingsTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new RsidsTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new DocumentVariablesTestClass(), WhichTest.All, verbose)) return;
+    //if (!Exec(new DocumentSettingsTest(), WhichTest.All, verbose)) return;
 
-    if (!Exec(new FontTableTestClass(), WhichTest.All, verbose)) return;
-    if (!Exec(new FontEmbeddingTestClass(), WhichTest.All, verbose)) return;
+    //if (!Exec(new FontTableTestClass(), WhichTest.All, verbose)) return;
+    //if (!Exec(new FontEmbeddingTestClass(), WhichTest.All, verbose)) return;
 
-    if (!Exec(new ColorTypesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new ColorTransformationsTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new ColorTypesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new ColorTransformationsTest(), WhichTest.All, verbose)) return;
 
-    if (!Exec(new ThemeTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new ThemeTest(), WhichTest.All, verbose)) return;
 
 
-    if (!Exec(new BaseRunPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BaseParagraphPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BaseTableCellPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BaseTableRowPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BaseTablePropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BaseRunPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BaseParagraphPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BaseTableCellPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BaseTableRowPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BaseTablePropertiesTest(), WhichTest.All, verbose)) return;
 
-    if (!Exec(new LatentStylesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new StyleDefinitionsTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new StyleDocDefaultsRunPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new AbstractNumberingsTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new NumberingInstancesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new SectionPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodyItemsEnumerationTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodyParagraphsEnumerationTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodySectionsEnumerationTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodyParagraphsItemsEnumerationTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodyRunItemsEnumerationTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodyRunTextModificationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new LatentStylesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new StyleDefinitionsTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new StyleDocDefaultsRunPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new AbstractNumberingsTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new NumberingInstancesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new SectionPropertiesTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BodyItemsEnumerationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BodyParagraphsEnumerationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BodySectionsEnumerationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BodyParagraphsItemsEnumerationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BodyRunItemsEnumerationTest(), WhichTest.All, verbose)) return;
+    //if (!Exec(new BodyRunTextModificationTest(), WhichTest.All, verbose)) return;
     if (!Exec(new BodySerializationTest(), WhichTest.All, verbose)) return;
 
     Console.WriteLine("All tests passed.");

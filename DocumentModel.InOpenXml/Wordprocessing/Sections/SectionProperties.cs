@@ -40,7 +40,10 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   public HeaderFooterReferences? HeaderFooterReferences
   {
     get => GetElementCollection<HeaderFooterReferences, DXW.HeaderFooterReferenceType>(ref _HeaderFooterReferences, GetBackstageObject(true));
-    set => SetProperty(ref _HeaderFooterReferences, value);
+    set
+    {
+      SetProperty(ref _HeaderFooterReferences, value);
+    }
   }
 
   private HeaderFooterReferences? _HeaderFooterReferences;

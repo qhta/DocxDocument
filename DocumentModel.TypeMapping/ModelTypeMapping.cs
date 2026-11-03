@@ -253,7 +253,6 @@ public static class ModelTypeMapping
   /// <returns>A <see cref="ModelPropertiesInfo"/> object containing model property infos.</returns>
   private static ModelPropertiesInfo InternalGetModelPropertiesInfo(Type aType)
   {
-    if (aType.IsGenericType) Debug.Assert(true);
     var modelProperties =
        aType.GetProperties(BindingFlags.Public | BindingFlags.Instance)
        .Where(item => !item.IsIndexer())
@@ -374,24 +373,42 @@ public static class ModelTypeMapping
 
   }
 
+
   /// <summary>
-  /// Retrieves the corresponding OpenXML type for the specified model element type.
+  /// Retrieves the corresponding OpenXML types for the specified model element type.
   /// </summary>
   /// <param name="modelType">The type of the model element for which to obtain the mapped OpenXML type. Cannot be null.</param>
   /// <remarks>Corresponding OpenXML types are determined by the OpenXmlTypeAttribute applied to model element types.</remarks>
-  /// <returns>The OpenXML type that is mapped to the specified model element type, or null if not found.</returns>
+  /// <returns>The OpenXML type array that is mapped to the specified model element type, or null if not found.</returns>
   public static Type? GetOpenXmlTypeForModelType(Type modelType)
+  {
+    var typeCandidates = GetOpenXmlTypesForModelType(modelType);
+    if (typeCandidates.Length>1)
+      throw new InvalidOperationException($"Multiple OpenXml types found for model type {modelType.FullName}: {string.Join(", ", typeCandidates.Select(t => t.FullName))}");
+    return typeCandidates?.FirstOrDefault();
+  }
+
+  /// <summary>
+  /// Retrieves the corresponding OpenXML types for the specified model element type.
+  /// </summary>
+  /// <param name="modelType">The type of the model element for which to obtain the mapped OpenXML type. Cannot be null.</param>
+  /// <remarks>Corresponding OpenXML types are determined by the OpenXmlTypeAttribute applied to model element types.</remarks>
+  /// <returns>The OpenXML type array that is mapped to the specified model element type, or empty array if not found.</returns>
+  public static Type[] GetOpenXmlTypesForModelType(Type modelType)
   {
     if (modelType.IsAbstract)
     {
-      return null;
+      var abstractTypeCandidates = OpenXmlElementMapper.GetOpenXmlElementTypes(modelType);
+      if (abstractTypeCandidates.Length > 0)
+        return abstractTypeCandidates;
+      var modelTypeInfo = GetOrCreateModelTypeInfo(modelType);
+      if (modelTypeInfo.KnownTypes.Length>0)
+        return modelTypeInfo.KnownTypes.SelectMany(GetOpenXmlTypesForModelType).ToArray();
+      return Array.Empty<Type>();
     }
     var typeCandidates = OpenXmlElementMapper.GetOpenXmlElementTypes(modelType);
 
-    if (typeCandidates.Count() > 1)
-      throw new InvalidOperationException($"Ambiguous OpenXML type mapping for model element type {modelType}");
-
-    return typeCandidates.First();
+    return typeCandidates;
   }
 
   /// <summary>
@@ -460,6 +477,7 @@ public static class ModelTypeMapping
           ? modelType.GetMethod(precomputed.UpdateMethodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
           : null;
         modelTypeInfo.OpenXmlType = precomputed.OpenXmlType;
+        modelTypeInfo.KnownTypes = precomputed.KnownTypes;
         modelTypeInfo.ModelPropertiesInfo = new ModelPropertiesInfo { Properties = precomputed.ModelProperties };
       }
       else
@@ -482,6 +500,13 @@ public static class ModelTypeMapping
             BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
         }
         modelTypeInfo.OpenXmlType = GetTypeOpenXmlType(modelType);
+        modelTypeInfo.KnownTypes = modelType
+          .GetCustomAttributes<System.Runtime.Serialization.KnownTypeAttribute>()
+          .Select(attribute => attribute.Type)
+          .Where(knownType => knownType != null)
+          .Distinct()
+          .Cast<Type>()
+          .ToArray();
         modelTypeInfo.ModelPropertiesInfo = InternalGetModelPropertiesInfo(modelType);
         modelTypeInfo.HasProperties = modelTypeInfo.ModelPropertiesInfo.Properties.Any(p => p.IsDataMember);
 

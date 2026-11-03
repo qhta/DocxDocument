@@ -30,21 +30,7 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
     get => GetProperty(ref _NonVisualPictureProperties);
-    set
-    {
-      SetProperty(ref _NonVisualPictureProperties, value);
-      if (BackstageObject?.NonVisualPictureProperties==null)
-      {
-        throw new InvalidOperationException($"BackstageObject's NonVisualPictureProperties is null when attempting to set NonVisualPictureProperties for {this}.");
-      }
-      else
-      {
-        if (BackstageObject.NonVisualPictureProperties.NonVisualDrawingProperties== null)
-        {
-          throw new InvalidOperationException($"BackstageObject's NonVisualPictureProperties.NonVisualDrawingProperties is null when attempting to set NonVisualPictureProperties for {this}.");
-        }
-      }
-    }
+    set => SetProperty(ref _NonVisualPictureProperties, value);
   }
 
   private NonVisualPictureProperties? _NonVisualPictureProperties;

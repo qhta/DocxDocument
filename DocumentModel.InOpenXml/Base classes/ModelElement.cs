@@ -97,8 +97,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         if (thisValue == null)
         {
           var newElement = (ModelElement)Activator.CreateInstance(otherValue.GetType())!;
-          if (this is DMW.ParagraphSpacing)
-            Debug.Assert(true);
+
           newElement.CopyFrom(otherElement);
           modelProperty.SetValue(this, newElement);
         }

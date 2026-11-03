@@ -125,9 +125,6 @@ public static partial class OpenXmlModelConverter
 
     object modelObject = Activator.CreateInstance(currentModelType)!;
 
-    if (modelObject.GetType().Name == "CustomProperties")
-      Debug.Assert(true);
-
     if (modelObject is ILoadable loadable)
     {
       if (loadable.HasDirectAccess || loadable.IsLazyLoadEnabled)
@@ -797,6 +794,7 @@ public static partial class OpenXmlModelConverter
   /// <returns><see langword="true"/> when the child element is added.</returns>
   public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child, int? childOrder = null)
   {
+
     if (parentElement == null)
       throw new ArgumentNullException(nameof(parentElement));
     if (child == null)
@@ -921,8 +919,6 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlObject">The Open XML object containing the data to be loaded into the model object.</param>
   public static bool LoadData(object modelObject, object openXmlObject)
   {
-    if (openXmlObject.GetType().Name=="Styles")
-      Debug.Assert(true);
     (modelObject as ILoadable)?.SetBackstageObject(openXmlObject);
     (modelObject as ILoadable)?.SetIsLoading(true);
     var modelType = modelObject.GetType();
@@ -1056,9 +1052,6 @@ public static partial class OpenXmlModelConverter
   /// <returns>true if the property was successfully loaded; otherwise, false.</returns>
   public static bool LoadProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject)
   {
-    //Debug.WriteLine($"LoadProperty({modelObject}.{modelProperty.Name})");
-    if (modelProperty.Name == "Borders")
-      Debug.Assert(true);
     if (TryLoadUsingPropertyLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingTypeLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingElementAttribute(modelObject, modelProperty, openXmlObject)) return true;
@@ -1245,8 +1238,6 @@ public static partial class OpenXmlModelConverter
   public static void LoadChildElement(object modelObject, ModelPropertyInfo modelProperty, DX.OpenXmlCompositeElement openXmlElement,
     Type? openXmlChildType)
   {
-    if (openXmlElement.GetType().Name=="Picture")
-      Debug.Assert(true);
     var modelPropertyType = modelProperty.PropertyType;
     var openXmlType = openXmlElement.GetType();
     if (openXmlChildType == null)
@@ -1286,10 +1277,9 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlItemType"></param>
   /// <exception cref="InvalidOperationException"></exception>
   public static void TryLoadChildElementCollection
-    (object modelObject, ModelPropertyInfo modelProperty, DX.OpenXmlCompositeElement openXmlElement, Type openXmlItemType)
+  (object modelObject, ModelPropertyInfo modelProperty, DX.OpenXmlCompositeElement openXmlElement,
+    Type openXmlItemType)
   {
-    //Debug.WriteLine($"Loading child element collection for model property {modelProperty.Name} of type {modelProperty.PropertyType} " +
-    //                $"from Open XML type {openXmlElement.GetType()} into model type {modelObject.GetType()}");
     var modelPropertyType = modelProperty.PropertyType;
 
     object? modelValue = modelProperty.GetValue(modelObject);
@@ -1312,11 +1302,6 @@ public static partial class OpenXmlModelConverter
   /// <exception cref="InvalidOperationException"></exception>
   public static bool TryLoadCollectionChildren(object modelCollection, DX.OpenXmlCompositeElement openXmlElement, Type openXmlItemType)
   {
-    //Debug.WriteLine($"Loading collection children for model collection of type {modelCollection.GetType()} " +
-    //                $"from Open XML type {openXmlElement.GetType()}");
-    //if (TryRegisterLazyLoad(modelCollection, openXmlElement))
-    //  return true;
-
     var modelPropertyType = modelCollection.GetType();
     if (!TryGetCollectionLoadMetadata(modelPropertyType, out var modelItemType, out var openXmlChildType))
       return false;
@@ -1403,7 +1388,8 @@ public static partial class OpenXmlModelConverter
   /// otherwise, null.</returns>
   public static DX.OpenXmlElement? ResolveTypedChildElement(DX.OpenXmlElement childElement, Type openXmlChildType)
   {
-    if (childElement.GetType() == openXmlChildType)
+    var childType = childElement.GetType();
+    if (openXmlChildType.IsAssignableFrom(childType) && childElement is not DX.OpenXmlUnknownElement)
       return childElement;
     if (childElement is not DX.OpenXmlUnknownElement)
       return null;

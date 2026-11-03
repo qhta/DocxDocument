@@ -94,8 +94,6 @@ public abstract partial class ModelElement
       var openXmlElement = openXmlParentElement.ChildElements.FirstOrDefault(item => item.GetType() == openXmlType);
       if (openXmlElement != null)
       {
-        if (openXmlType==typeof(DXW.VerticalMerge))
-          Debug.Assert(true);
         var currentModelType = modelType;
         if (modelType.IsAbstract)
           currentModelType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
@@ -359,10 +357,6 @@ public abstract partial class ModelElement
             wordprocessingDocumentAware.AttachAndUpdate(wordprocessingDocument);
           }
         }
-        if (this is DMD.ColorType)
-          Debug.Assert(true);
-        if (this is DMD.SchemeColorDef)
-          Debug.Assert(true);
         var backstageObject = GetBackstageObject(false,"SetProperty");
         if (backstageObject != null)
         {
@@ -393,10 +387,6 @@ public abstract partial class ModelElement
   /// notification.</param>
   protected void SetProperty(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
   {
-    if (propertyName == "AttachedSchemas")
-      Debug.Assert(true);
-    //if (newValue is string stringValue && stringValue.Length == 0)
-    //  newValue = null;
     if (!Equals(fieldValue, newValue))
     {
       var oldValue = fieldValue;

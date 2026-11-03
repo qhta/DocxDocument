@@ -255,8 +255,6 @@ public static partial class EnumTypeConverter
       return null;
 
     var openXmlEnumValuesType = openXmlEnumValuesObject.GetType();
-    //if (modelEnumType.Name == "SchemeColors")
-    //  Debug.Assert(true);
     var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlEnumValuesType);
     var enumValue = enumValuesMap.GetValue1(valObject);
     return (Enum)enumValue;

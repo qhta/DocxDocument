@@ -218,8 +218,6 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
             else
               item.UpdateBackstageObject();
             var n = openXmlCompositeElement.Elements().Count();
-            if (openXmlElement is DXW.Style style)
-              Debug.Assert(true);
             openXmlCompositeElement.AddChildElement(openXmlElement);
             var m = openXmlCompositeElement.Elements().Count();
             if (m-n!=1)

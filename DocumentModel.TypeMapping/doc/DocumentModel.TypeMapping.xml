@@ -287,6 +287,11 @@
             Gets or sets a value indicating whether OpenXml item metadata has been initialized.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelTypeInfo.KnownTypes">
+            <summary>
+            Gets or sets derived model types declared via <see cref="T:System.Runtime.Serialization.KnownTypeAttribute"/>.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelTypeInfo.XmlRootName">
             <summary>
             Gets or sets the XML root name for the model type, if specified via <see cref="T:System.Xml.Serialization.XmlRootAttribute"/>.
@@ -416,11 +421,19 @@
         </member>
         <member name="M:DocumentModel.ModelTypeMapping.GetOpenXmlTypeForModelType(System.Type)">
             <summary>
-            Retrieves the corresponding OpenXML type for the specified model element type.
+            Retrieves the corresponding OpenXML types for the specified model element type.
             </summary>
             <param name="modelType">The type of the model element for which to obtain the mapped OpenXML type. Cannot be null.</param>
             <remarks>Corresponding OpenXML types are determined by the OpenXmlTypeAttribute applied to model element types.</remarks>
-            <returns>The OpenXML type that is mapped to the specified model element type, or null if not found.</returns>
+            <returns>The OpenXML type array that is mapped to the specified model element type, or null if not found.</returns>
+        </member>
+        <member name="M:DocumentModel.ModelTypeMapping.GetOpenXmlTypesForModelType(System.Type)">
+            <summary>
+            Retrieves the corresponding OpenXML types for the specified model element type.
+            </summary>
+            <param name="modelType">The type of the model element for which to obtain the mapped OpenXML type. Cannot be null.</param>
+            <remarks>Corresponding OpenXML types are determined by the OpenXmlTypeAttribute applied to model element types.</remarks>
+            <returns>The OpenXML type array that is mapped to the specified model element type, or empty array if not found.</returns>
         </member>
         <member name="M:DocumentModel.ModelTypeMapping.GetModelTypeForOpenXmlType(System.Type)">
             <summary>
@@ -528,7 +541,7 @@
             Contains precomputed serializable property names for a model type.
             </summary>
         </member>
-        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
+        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Type[],System.Int32,System.Type,System.Type)">
             <summary>
             Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedModelTypeInfo"/> class.
             </summary>
@@ -573,6 +586,11 @@
             Gets a value indicating whether the model type exposes any mapped model properties.
             </summary>
         </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.KnownTypes">
+            <summary>
+            Gets derived model types declared via <see cref="T:System.Runtime.Serialization.KnownTypeAttribute"/>.
+            </summary>
+        </member>
         <member name="P:DocumentModel.PrecomputedModelTypeInfo.OpenXmlItemAttributeCount">
             <summary>
             Gets the number of <see cref="T:DocumentModel.OpenXmlItemAttribute"/> instances on the model type.
@@ -593,7 +611,7 @@
             Registry for precomputed serializable metadata generated at build time.
             </summary>
         </member>
-        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Type[],System.Int32,System.Type,System.Type)">
             <summary>
             Registers precomputed serializable metadata for a model type.
             </summary>

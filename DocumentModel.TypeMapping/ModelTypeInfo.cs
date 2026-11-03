@@ -61,6 +61,11 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public bool OpenXmlItemInfoInitialized { get; set; }
 
   /// <summary>
+  /// Gets or sets derived model types declared via <see cref="System.Runtime.Serialization.KnownTypeAttribute"/>.
+  /// </summary>
+  public Type[] KnownTypes { get; set; } = Array.Empty<Type>();
+
+  /// <summary>
   /// Gets or sets the XML root name for the model type, if specified via <see cref="XmlRootAttribute"/>.
   /// </summary>
   public string? XmlRootName { get; set; }

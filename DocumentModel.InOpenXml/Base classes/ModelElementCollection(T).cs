@@ -210,8 +210,6 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
       //Debug.WriteLine($"TryEnumerateLazy ({alreadyLoaded}) begin");
       SetIsLoading(true);
       OpenXmlModelConverter.Init();
-      if (this is DMDPR.CustomProperties)
-        Debug.Assert(true);
       var sourceCollection = SourceCollection ??
                              throw new InvalidOperationException(
                                "Can't lazy load data because the source collection is null.");

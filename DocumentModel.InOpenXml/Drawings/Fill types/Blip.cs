@@ -30,7 +30,7 @@ namespace DocumentModel.Drawings;
 [ChildOf(typeof(GraphicData))]
 [ChildOf(typeof(PictureBullet))]
 [ChildOf(typeof(DMD.Pictures.BlipFill))]
-public partial class Blip : ModelElementWithItems<DXD.Blip>
+public partial class Blip : ModelElementWithItems<DXD.Blip>, IFilteringCollection
 {
   /// <summary>
   /// Gets or sets the reference to an embedded picture.
@@ -63,10 +63,22 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   /// List of extensions for the blip.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.BlipExtensionList), Order=Int32.MaxValue)]
+  [OpenXmlElement(typeof(DXD.BlipExtensionList), Order = Int32.MaxValue)]
   public BlipExtensionList? ExtensionList
   {
-    get => GetProperty(ref _ExtensionList); set => SetProperty(ref _ExtensionList, value);
+    get => GetProperty(ref _ExtensionList); 
+    set => SetProperty(ref _ExtensionList, value);
   }
   private BlipExtensionList? _ExtensionList;
+
+  /// <summary>
+  /// Excludes BlipExtensionList from content items.
+  /// </summary>
+  /// <param name="item"></param>
+  /// <returns></returns>
+  public bool AcceptItem(object item)
+  {
+    var itemType = item.GetType();
+    return itemType!= typeof(DXD.BlipExtensionList);
+  }
 }

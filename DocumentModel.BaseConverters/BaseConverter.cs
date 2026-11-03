@@ -296,8 +296,6 @@ public static class BaseConverter
       {
         try
         {
-          if (targetType.Name == "RowSpacingRule")
-            Debug.Assert(true);
           result = conversionFunc(value, targetType);
           return true;
         }
