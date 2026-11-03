@@ -381,7 +381,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual object? BackstageObject
   {
     [DebuggerStepThrough] get => _BackstageObject;
-    set => _BackstageObject = value;
   }
   private object? _BackstageObject;
 

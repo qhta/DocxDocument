@@ -79,7 +79,7 @@ public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : Mode
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
   /// <param name="context">An optional context object for the update operation.</param>
-  protected override bool UpdateDataCollection(OpenXmlElementType openXmlCompositeElement, object? context)
+  protected override bool TryUpdateDataCollection(OpenXmlElementType openXmlCompositeElement, object? context)
   {
     SetBackstageObject(openXmlCompositeElement);
 

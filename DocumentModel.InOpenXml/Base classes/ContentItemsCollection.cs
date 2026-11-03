@@ -172,9 +172,28 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
   /// <param name="context">An optional context object for the update operation.</param>
-  protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
+  /// <returns>>true is update was performed, false if it was not needed.</returns>
+  protected override bool TryUpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
     SetBackstageObject(openXmlCompositeElement);
+
+    var currentChildren = openXmlCompositeElement.Elements().Where(AcceptSourceItem).ToArray();
+    var requiredChildren = this.Select(modelItem => modelItem.GetBackstageObject(false)).ToArray();
+    var needsUpdate = true;
+    if (requiredChildren.Count() == currentChildren.Count())
+    {
+      needsUpdate = false;
+      for (int i = 0; i < requiredChildren.Count(); i++)
+      {
+        if (currentChildren[i] != requiredChildren[i])
+        {
+          needsUpdate = true;
+          break;
+        }
+      }
+    }
+    if (!needsUpdate)
+      return false;
 
     foreach (var modelItem in this)
     {
@@ -188,7 +207,9 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
         child.Remove();
       }
       
-      DX.OpenXmlElement openXmlElement = (DX.OpenXmlElement)Activator.CreateInstance(openXmlItemType)!;
+      var openXmlElement = modelItem.GetBackstageObject(true) as DX.OpenXmlElement;
+      if (openXmlElement is null)
+        throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
       modelItem.UpdateData(openXmlElement);
       openXmlCompositeElement.AddChildElement(openXmlElement);
     }

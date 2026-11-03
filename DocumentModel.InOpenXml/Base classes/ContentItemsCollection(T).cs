@@ -92,34 +92,6 @@ public abstract partial class ContentItemsCollection<ItemType> : ContentItemsCol
   }
 
   /// <summary>
-  /// Updates the Open XML composite element to reflect the current state of the collection.
-  /// </summary>
-  /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
-  /// <param name="context">An optional context object for the update operation.</param>
-  protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
-  {
-    SetBackstageObject(openXmlCompositeElement);
-
-    foreach (var modelItem in this)
-    {
-      var modelItemType = modelItem.GetType();
-      var openXmlItemTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelItemType);
-
-      var openXmlItemType = openXmlItemTypes.First();
-      var children = openXmlCompositeElement.Elements().Where(item => item.GetType().IsEqualOrSubclassOf(openXmlItemType)).ToArray();
-      foreach (var child in children)
-      {
-        child.Remove();
-      }
-
-      DX.OpenXmlElement openXmlElement = (DX.OpenXmlElement)Activator.CreateInstance(openXmlItemType)!;
-      modelItem.UpdateData(openXmlElement);
-      openXmlCompositeElement.AddChildElement(openXmlElement);
-    }
-    return true;
-  }
-
-  /// <summary>
   /// Returns an enumerator that iterates through the collection of model elements.
   /// </summary>
   /// <returns></returns>

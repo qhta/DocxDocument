@@ -44,29 +44,31 @@ public partial class ModelElement : IXmlSerializableObject
     ReadAttributes(reader, serializableProperties);
 
     reader.ReadStartElement();
-    if (isEmptyElement)
-      return;
-
-    reader.MoveToContent();
-    var localName = reader.LocalName;
-    // Read child elements serialized as properties.
-    if (reader.NodeType != XmlNodeType.EndElement)
-      ReadProperties(reader, serializableProperties);
-
-    // Read remaining child elements serialized as collection items.
-    if (reader.NodeType != XmlNodeType.EndElement)
-      ReadItems(reader);
-
-    if (reader.NodeType == XmlNodeType.None)
-      return;
-
-    if (isElement && !isEmptyElement)
+    if (!isEmptyElement)
     {
-      if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
-        throw new XmlException(
-          $"Unexpected XML node. Expected end element for '{entryElement}', but found '{reader.Name}'.");
-      reader.ReadEndElement();
-    }
+      reader.MoveToContent();
+      var localName = reader.LocalName;
+
+      // Read child elements serialized as properties.
+      if (reader.NodeType != XmlNodeType.EndElement)
+        ReadProperties(reader, serializableProperties);
+
+      // Read remaining child elements serialized as collection items.
+      if (reader.NodeType != XmlNodeType.EndElement)
+        ReadItems(reader);
+
+      if (reader.NodeType != XmlNodeType.None)
+      {
+        if (isElement && !isEmptyElement)
+        {
+          if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
+            throw new XmlException(
+              $"Unexpected XML node. Expected end element for '{entryElement}', but found '{reader.Name}'.");
+
+          reader.ReadEndElement();
+        }
+      }
+    }    
   }
 
   /// <summary>

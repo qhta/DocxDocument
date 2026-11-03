@@ -61,6 +61,14 @@ public abstract partial class ModelElement<OpenXmlElementType>: ModelElement
   }
 
   /// <summary>
+  /// BackstageObject must be of the specified type
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped] 
+  public override OpenXmlElementType? BackstageObject { get => (OpenXmlElementType?)base.BackstageObject;}
+
+  /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
   /// </summary>
   /// <param name="openXmlElement">The OpenXml element for which to get the corresponding model item type.</param>

@@ -1245,6 +1245,8 @@ public static partial class OpenXmlModelConverter
   public static void LoadChildElement(object modelObject, ModelPropertyInfo modelProperty, DX.OpenXmlCompositeElement openXmlElement,
     Type? openXmlChildType)
   {
+    if (openXmlElement.GetType().Name=="Picture")
+      Debug.Assert(true);
     var modelPropertyType = modelProperty.PropertyType;
     var openXmlType = openXmlElement.GetType();
     if (openXmlChildType == null)

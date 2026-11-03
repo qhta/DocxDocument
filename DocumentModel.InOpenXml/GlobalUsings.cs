@@ -30,6 +30,7 @@ global using DMDPR = DocumentModel.DocumentProperties;
 global using DMCX = DocumentModel.CustomXml;
 global using DMD = DocumentModel.Drawings;
 global using DMDO = DocumentModel.Drawings.Office;
+global using DMDP = DocumentModel.Drawings.Pictures;
 global using DMH = DocumentModel.HTML;
 global using DMM = DocumentModel.Math;
 global using DMPr = DocumentModel.Properties;

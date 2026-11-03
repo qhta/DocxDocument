@@ -65,7 +65,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
     protected set
     {
       base.WordprocessingDocument = value;
-      base.BackstageObject = value;
+      base.SetBackstageObject(value);
       if (value != null)
       {
         var disposableFeature = value.Features.Get<IDisposableFeature>();

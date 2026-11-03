@@ -21,6 +21,7 @@ namespace DocumentModel.Drawings.Pictures;
 [ChildOf(typeof(DMWD.WordprocessingGroupType<>))]
 public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicData>
 {
+
   /// <summary>
   ///   Non-Visual Picture Properties.
   /// </summary>
@@ -28,8 +29,24 @@ public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDP.NonVisualPictureProperties), Order = 0)]
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
-    get => GetProperty(ref _NonVisualPictureProperties); set => SetProperty(ref _NonVisualPictureProperties, value);
+    get => GetProperty(ref _NonVisualPictureProperties);
+    set
+    {
+      SetProperty(ref _NonVisualPictureProperties, value);
+      if (BackstageObject?.NonVisualPictureProperties==null)
+      {
+        throw new InvalidOperationException($"BackstageObject's NonVisualPictureProperties is null when attempting to set NonVisualPictureProperties for {this}.");
+      }
+      else
+      {
+        if (BackstageObject.NonVisualPictureProperties.NonVisualDrawingProperties== null)
+        {
+          throw new InvalidOperationException($"BackstageObject's NonVisualPictureProperties.NonVisualDrawingProperties is null when attempting to set NonVisualPictureProperties for {this}.");
+        }
+      }
+    }
   }
+
   private NonVisualPictureProperties? _NonVisualPictureProperties;
 
   /// <summary>

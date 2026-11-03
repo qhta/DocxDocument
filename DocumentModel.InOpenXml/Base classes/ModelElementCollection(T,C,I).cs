@@ -82,13 +82,14 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
   /// <param name="context">An optional context object for the update operation.</param>
-  protected override bool UpdateDataCollection(OpenXmlCompositeElement openXmlCompositeElement, object? context)
+  /// <returns>>true if update was performed, false otherwise.</returns>
+  protected override bool TryUpdateDataCollection(OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
     bool done = false;
     SetBackstageObject(openXmlCompositeElement);
     string? contextStr = (context as NotifyCollectionChangedEventArgs)?.Action.ToString() ?? context?.ToString();
     //if (this is DMCX.SchemaLibrary)
-    //  Debug.WriteLine($"Start {this}.UpdateDataCollection({openXmlCompositeElement.ChildElements.Count}, {contextStr})");
+    //  Debug.WriteLine($"Start {this}.TryUpdateDataCollection({openXmlCompositeElement.ChildElements.Count}, {contextStr})");
     if (context is NotifyCollectionChangedEventArgs args)
     {
       if (args.Action == NotifyCollectionChangedAction.Add)
@@ -231,7 +232,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
     }
     //if (this is DMCX.SchemaLibrary)
     //  Debug.WriteLine(
-    //    $"End {this}.UpdateDataCollection({openXmlCompositeElement.ChildElements.Count}, {contextStr}) done={done}");
+    //    $"End {this}.TryUpdateDataCollection({openXmlCompositeElement.ChildElements.Count}, {contextStr}) done={done}");
     return done;
   }
 

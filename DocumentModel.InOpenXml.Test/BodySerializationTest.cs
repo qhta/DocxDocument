@@ -207,6 +207,17 @@ public class BodySerializationTest : _AbstractTestClass
         }
         itemIndex++;
         modelBody.Add(modelElement);
+        if (itemIndex==1)
+          if (modelElement.BackstageObject is DXW.Paragraph paragraph)
+            if (paragraph.ChildElements.Last() is DXW.Run run)
+              if (run.ChildElements.Last() is DXW.Drawing drawing)
+                if (drawing.ChildElements.Last() is DXDW.Inline inline)
+                  if (inline.ChildElements.Last() is DXD.Graphic graphic)
+                    if (graphic.GraphicData?.ChildElements.Last() is DXDP.Picture picture)
+                    {
+                      if (picture.NonVisualPictureProperties?.NonVisualDrawingProperties?.Name == null)
+                        Debug.Assert(true);
+                    }
       }
       var itemsCount = modelBody.Items.Count();
       Console.WriteLine($"\nDeserialized: {itemsCount} Items. Xml file items count was: {xmlFileItemsCount}");

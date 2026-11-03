@@ -142,7 +142,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// <summary>
   /// Override of TryUpdateModelProperty that updates the attached OpenXmlCollection with current data. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
-  public override bool UpdateBackstageObject(object? context)
+  public override bool UpdateBackstageObject(object? context = null)
   {
     if (SourceOpenXmlCompositeElement != null)
     {
@@ -225,7 +225,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
 
   /// <summary>
   ///   Stores data from this model element collection to the specified OpenXml element.
-  ///   Calls the abstract <see cref = "UpdateDataCollection"/> method for the actual mapping logic.
+  ///   Calls the abstract <see cref = "TryUpdateDataCollection"/> method for the actual mapping logic.
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to store data to.</param>
   /// <param name = "context">An optional context object for the update operation.</param>
@@ -233,7 +233,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {
-      return UpdateDataCollection(openXmlModeledElement, context);
+      return TryUpdateDataCollection(openXmlModeledElement, context);
     }
     return false;
   }
@@ -245,5 +245,5 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// <param name = "openXmlCompositeElement">The OpenXml collection to store data to.</param>
   /// <param name="context">An optional context object for the update operation.</param>
   /// <returns>True if the update was successful; otherwise, false.</returns>
-  protected abstract bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement, object? context);
+  protected abstract bool TryUpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement, object? context);
 }
