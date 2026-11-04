@@ -5085,6 +5085,19 @@
             <returns><see langword="true"/> if the element collection was updated successfully; otherwise, <see langword="false"/>.</returns>
             <exception cref="T:System.InvalidOperationException"></exception>
         </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChildElementUsingSchema(DocumentFormat.OpenXml.OpenXmlCompositeElement,DocumentFormat.OpenXml.OpenXmlElement,System.Type)">
+            <summary>
+            Adds a child OpenXmlElement using schema order.
+            </summary>
+            <remarks>
+            This method uses parent AddChild method which fails if a child element of the specified type already exists.
+            In this case, the method will insert the child element after the last existing child of the specified type.
+            </remarks>
+            <param name="parentElement">The openXml parent element to add child element to</param>
+            <param name="childElement">The child element to add</param>
+            <param name="openXmlChildType">The child element type used when more elements can be added</param>
+            <returns>True if the child element was added; false when the child element is already a child of the parent element.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChildUsingSchemaOrder(DocumentFormat.OpenXml.OpenXmlCompositeElement,DocumentFormat.OpenXml.OpenXmlElement,System.Nullable{System.Int32})">
             <summary>
             Adds a child element to the specified parent element using model metadata order from <see cref="T:DocumentModel.OpenXmlElementAttribute"/>.

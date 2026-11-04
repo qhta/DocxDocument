@@ -36,14 +36,11 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// Collection of header references associated with the current instance.
   /// </summary>
   [DataMember]
-  [OpenXmlElementCollection(typeof(DXW.HeaderFooterReferenceType), Order = 1)]
+  [OpenXmlElementCollection(typeof(DXW.HeaderFooterReferenceType), Order = 0)]
   public HeaderFooterReferences? HeaderFooterReferences
   {
     get => GetElementCollection<HeaderFooterReferences, DXW.HeaderFooterReferenceType>(ref _HeaderFooterReferences, GetBackstageObject(true));
-    set
-    {
-      SetProperty(ref _HeaderFooterReferences, value);
-    }
+    set => SetProperty(ref _HeaderFooterReferences, value);
   }
 
   private HeaderFooterReferences? _HeaderFooterReferences;

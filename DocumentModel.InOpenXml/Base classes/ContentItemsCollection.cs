@@ -245,7 +245,13 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     }
     //if (openXmlElement is not DXW.TextType)
     //  modelItem.UpdateData(openXmlElement);
-    openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue-1);
+    //openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue-1);
+    if (openXmlElement.Parent==null || openXmlElement.Parent!=openXmlCompositeElement)
+    {
+      if (openXmlElement.Parent != null)
+        openXmlElement.Remove();
+      openXmlCompositeElement.Append(openXmlElement);
+    }
 
   }
 
