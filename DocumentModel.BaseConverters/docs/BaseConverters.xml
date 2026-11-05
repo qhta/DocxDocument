@@ -5103,7 +5103,7 @@
             Adds a child element to the specified parent element using model metadata order from <see cref="T:DocumentModel.OpenXmlElementAttribute"/>.
             </summary>
             <param name="parentElement">The parent Open XML composite element.</param>
-            <param name="child">The child element to add.</param>
+            <param name="childElement">The child element to add.</param>
             <param name="childOrder">Optional explicit order value to use for insertion.</param>
             <returns><see langword="true"/> when the child element is added.</returns>
         </member>

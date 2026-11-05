@@ -11,7 +11,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class BiLevel: ModelElement<DXD.BiLevel>
+public partial class BiLevel: Effect<DXD.BiLevel>
 {
   /// <summary>
   /// Threshold value used to determine the separation between the two levels.

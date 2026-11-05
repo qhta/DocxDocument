@@ -21,6 +21,6 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class Duotone : ColorHolder<DXD.Duotone>
+public partial class Duotone : ColorEffect<DXD.Duotone>
 {
 }

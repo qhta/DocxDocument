@@ -21,7 +21,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class AlphaInverse : ColorHolder<DXD.AlphaInverse>
+public partial class AlphaInverse : ColorEffect<DXD.AlphaInverse>
 {
 
 }

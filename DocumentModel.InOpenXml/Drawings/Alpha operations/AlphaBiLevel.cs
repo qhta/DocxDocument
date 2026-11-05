@@ -11,7 +11,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class AlphaBiLevel : ModelElement<DXD.AlphaBiLevel>
+public partial class AlphaBiLevel : Effect<DXD.AlphaBiLevel>
 {
   /// <summary>
   /// Threshold value used to determine the bi-level separation of the alpha channel.

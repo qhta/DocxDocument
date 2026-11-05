@@ -818,50 +818,51 @@ public static partial class OpenXmlModelConverter
   /// Adds a child element to the specified parent element using model metadata order from <see cref="OpenXmlElementAttribute"/>.
   /// </summary>
   /// <param name="parentElement">The parent Open XML composite element.</param>
-  /// <param name="child">The child element to add.</param>
+  /// <param name="childElement">The child element to add.</param>
   /// <param name="childOrder">Optional explicit order value to use for insertion.</param>
   /// <returns><see langword="true"/> when the child element is added.</returns>
-  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement child, int? childOrder = null)
+  public static bool AddChildUsingSchemaOrder(this DX.OpenXmlCompositeElement parentElement, DX.OpenXmlElement childElement, int? childOrder = null)
   {
-      parentElement.AddChild(child);
+    if (childElement.Parent == parentElement)
+      return false;
+
+    var normalizedChildOrder = GetOpenXmlElementOrder(parentElement.GetType(), childElement.GetType()) ?? Int32.MaxValue;
+
+    DX.OpenXmlElement? insertAfter = null;
+    foreach (DX.OpenXmlElement existing in parentElement.ChildElements)
+    {
+      var existingOrder = GetOpenXmlElementOrder(parentElement.GetType(), existing.GetType());
+      if (existingOrder == null)
+      {
+        insertAfter = existing;
+        continue;
+      }
+
+      if (existingOrder.Value <= normalizedChildOrder)
+      {
+        insertAfter = existing;
+        continue;
+      }
+
+      if (childElement.Parent != null)
+        childElement.Remove();
+
+      if (insertAfter != null)
+        parentElement.InsertAfter(childElement, insertAfter);
+      else
+        parentElement.InsertBefore(childElement, existing);
+
       return true;
+    }
+
+    if (childElement.Parent != null)
+      childElement.Remove();
+    if (insertAfter != null)
+      parentElement.InsertAfter(childElement, insertAfter);
+    else
+      parentElement.Append(childElement);
+    return true;
   }
-
-    //DX.OpenXmlElement? insertAfter = null;
-    //foreach (DX.OpenXmlElement existing in parentElement.ChildElements)
-    //{
-    //  var existingOrder = GetOpenXmlElementOrder(parentElement.GetType(), existing.GetType());
-    //  if (existingOrder == null)
-    //  {
-    //    insertAfter = existing;
-    //    continue;
-    //  }
-
-    //  if (existingOrder.Value <= normalizedChildOrder.Value)
-    //  {
-    //    insertAfter = existing;
-    //    continue;
-    //  }
-
-    //  if (child.Parent != null)
-    //    child.Remove();
-
-    //  if (insertAfter != null)
-    //    parentElement.InsertAfter(child, insertAfter);
-    //  else
-    //    parentElement.InsertBefore(child, existing);
-
-    //  return true;
-    //}
-
-    //if (child.Parent != null)
-    //  child.Remove();
-    //if (insertAfter != null)
-    //  parentElement.InsertAfter(child, insertAfter);
-    //else
-    //  parentElement.Append(child);
-    //return true;
-  //}
 
   private static readonly ConcurrentDictionary<Type, Dictionary<Type, int>> OpenXmlChildOrderByParentType = new();
 

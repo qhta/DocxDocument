@@ -40,9 +40,11 @@
                   <offset x="0" y="0" />
                   <extents cx="5759450" cy="8195945" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -9639,14 +9641,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="5102788" cy="3152121" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -22621,9 +22628,11 @@
                   <offset x="0" y="0" />
                   <extents cx="4278232" cy="1360999" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -22705,9 +22714,11 @@
                         <offset x="0" y="0" />
                         <extents cx="2290445" cy="1071880" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                 </graphicData>
@@ -22758,9 +22769,11 @@
                         <offset x="0" y="0" />
                         <extents cx="2203450" cy="1297940" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                 </graphicData>
@@ -29836,14 +29849,19 @@
                         <fillRectangle />
                       </stretch>
                     </blipFill>
-                    <shapeProperties blackWhiteMode="Auto" noFill="true">
+                    <shapeProperties blackWhiteMode="Auto">
                       <transform2D>
                         <offset x="2955138" y="2257753" />
                         <extents cx="496770" cy="496770" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
+                      <fill>
+                        <d:NoFill />
+                      </fill>
                       <outline>
                         <fill>
                           <d:NoFill />
@@ -29903,14 +29921,19 @@
                         <fillRectangle />
                       </stretch>
                     </blipFill>
-                    <shapeProperties blackWhiteMode="Auto" noFill="true">
+                    <shapeProperties blackWhiteMode="Auto">
                       <transform2D>
                         <offset x="2963867" y="394071" />
                         <extents cx="496770" cy="496769" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
+                      <fill>
+                        <d:NoFill />
+                      </fill>
                       <outline>
                         <fill>
                           <d:NoFill />
@@ -29970,14 +29993,19 @@
                         <fillRectangle />
                       </stretch>
                     </blipFill>
-                    <shapeProperties blackWhiteMode="Auto" noFill="true">
+                    <shapeProperties blackWhiteMode="Auto">
                       <transform2D>
                         <offset x="2976359" y="1238414" />
                         <extents cx="596562" cy="596563" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
+                      <fill>
+                        <d:NoFill />
+                      </fill>
                       <outline>
                         <fill>
                           <d:NoFill />
@@ -40976,14 +41004,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="2236251" cy="1920692" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -41182,14 +41215,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="3190642" cy="2033693" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -42192,14 +42230,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="3465421" cy="2435705" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -42985,14 +43028,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="4222573" cy="2421329" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -43115,14 +43163,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="3700187" cy="2771853" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -43821,14 +43874,19 @@
                         <fillRectangle />
                       </stretch>
                     </blipFill>
-                    <shapeProperties blackWhiteMode="Auto" noFill="true">
+                    <shapeProperties blackWhiteMode="Auto">
                       <transform2D>
                         <offset x="1594485" y="38735" />
                         <extents cx="2978785" cy="1666875" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
+                      <fill>
+                        <d:NoFill />
+                      </fill>
                       <outline>
                         <fill>
                           <d:NoFill />
@@ -43881,14 +43939,19 @@
                         <fillRectangle />
                       </stretch>
                     </blipFill>
-                    <shapeProperties blackWhiteMode="Auto" noFill="true">
+                    <shapeProperties blackWhiteMode="Auto">
                       <transform2D>
                         <offset x="1594485" y="38735" />
                         <extents cx="2978785" cy="1666875" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
+                      <fill>
+                        <d:NoFill />
+                      </fill>
                       <outline>
                         <fill>
                           <d:NoFill />
@@ -66378,14 +66441,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="2678700" cy="1609231" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -66646,9 +66714,11 @@
                   <offset x="0" y="0" />
                   <extents cx="2578913" cy="1189518" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -70734,14 +70804,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="92523" cy="106907" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -70799,14 +70874,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="101641" cy="101641" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -70868,14 +70948,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="92523" cy="106907" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -83452,9 +83537,11 @@
                         <offset x="4155619" y="1474579" />
                         <extents cx="467350" cy="467350" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -86622,9 +86709,11 @@
                         <offset x="737487" y="123456" />
                         <extents cx="1752600" cy="1762125" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                 </wd:WordprocessingCanvas>
@@ -87381,9 +87470,11 @@
                         <offset x="770895" y="455851" />
                         <extents cx="1752600" cy="1266825" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -92891,21 +92982,25 @@
                   <extensionList>
                     <d:BlipExtension useLocalDpi="false" uri="{28A0092B-C50C-407E-A947-70E740481C1C}" />
                   </extensionList>
-                  <Grayscale />
                 </blip>
                 <sourceRectangle />
                 <stretch>
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="4942205" cy="2129155" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -94940,14 +95035,19 @@
                         <fillRectangle />
                       </stretch>
                     </blipFill>
-                    <shapeProperties blackWhiteMode="Auto" noFill="true">
+                    <shapeProperties blackWhiteMode="Auto">
                       <transform2D horizontalFlip="true">
                         <offset x="7426" y="1449487" />
                         <extents cx="1182075" cy="1182075" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
+                      <fill>
+                        <d:NoFill />
+                      </fill>
                       <outline>
                         <fill>
                           <d:NoFill />
@@ -208617,9 +208717,11 @@
                   <offset x="0" y="0" />
                   <extents cx="5325055" cy="4307237" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -208863,9 +208965,11 @@
                   <offset x="0" y="0" />
                   <extents cx="5223967" cy="3480917" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -209985,9 +210089,11 @@
                         <offset x="0" y="0" />
                         <extents cx="5173511" cy="1834566" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                 </graphicData>
@@ -210069,9 +210175,11 @@
                         <offset x="0" y="0" />
                         <extents cx="2599534" cy="1533874" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                 </graphicData>
@@ -210125,9 +210233,11 @@
                         <offset x="0" y="0" />
                         <extents cx="2530823" cy="1594196" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                 </graphicData>
@@ -210221,9 +210331,11 @@
                   <offset x="0" y="0" />
                   <extents cx="4932965" cy="2274536" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -211549,14 +211661,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="2834233" cy="1698805" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -244737,9 +244854,11 @@
                   <offset x="0" y="0" />
                   <extents cx="4981132" cy="1645675" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -245677,9 +245796,11 @@
                         <offset x="1867272" y="1486965" />
                         <extents cx="504115" cy="504115" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280143,9 +280264,11 @@
                         <offset x="498348" y="1499616" />
                         <extents cx="594360" cy="240792" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280222,9 +280345,11 @@
                         <offset x="1010412" y="310896" />
                         <extents cx="478536" cy="179832" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280301,9 +280426,11 @@
                         <offset x="1929384" y="2737104" />
                         <extents cx="755904" cy="239268" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280546,9 +280673,11 @@
                         <offset x="1517904" y="961644" />
                         <extents cx="611124" cy="367284" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280625,9 +280754,11 @@
                         <offset x="2516124" y="954024" />
                         <extents cx="611124" cy="329184" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280704,9 +280835,11 @@
                         <offset x="1429512" y="2089404" />
                         <extents cx="591312" cy="239268" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -280815,9 +280948,11 @@
                         <offset x="2458212" y="2013204" />
                         <extents cx="707136" cy="321564" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -291828,14 +291963,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="3145766" cy="3127552" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -294092,9 +294232,11 @@
                   <offset x="0" y="0" />
                   <extents cx="4889002" cy="1435611" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
               </shapeProperties>
             </dp:Picture>
           </graphicData>
@@ -294182,14 +294324,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="1582854" cy="1171466" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -309112,14 +309259,19 @@
                   <fillRectangle />
                 </stretch>
               </blipFill>
-              <shapeProperties blackWhiteMode="Auto" noFill="true">
+              <shapeProperties blackWhiteMode="Auto">
                 <transform2D>
                   <offset x="0" y="0" />
                   <extents cx="4312939" cy="3234704" />
                 </transform2D>
-                <presetGeometry preset="Rectangle">
-                  <adjustValueList />
-                </presetGeometry>
+                <geometry>
+                  <d:PresetGeometry preset="Rectangle">
+                    <adjustValueList />
+                  </d:PresetGeometry>
+                </geometry>
+                <fill>
+                  <d:NoFill />
+                </fill>
                 <outline>
                   <fill>
                     <d:NoFill />
@@ -310109,9 +310261,11 @@
                         <offset x="1615773" y="938338" />
                         <extents cx="676454" cy="676454" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <dp:Picture>
@@ -310139,9 +310293,11 @@
                         <offset x="103120" y="938338" />
                         <extents cx="676454" cy="676454" />
                       </transform2D>
-                      <presetGeometry preset="Rectangle">
-                        <adjustValueList />
-                      </presetGeometry>
+                      <geometry>
+                        <d:PresetGeometry preset="Rectangle">
+                          <adjustValueList />
+                        </d:PresetGeometry>
+                      </geometry>
                     </shapeProperties>
                   </dp:Picture>
                   <wd:Shape>
@@ -317757,9 +317913,11 @@
                               <offset x="0" y="0" />
                               <extents cx="4284000" cy="1263565" />
                             </transform2D>
-                            <presetGeometry preset="Rectangle">
-                              <adjustValueList />
-                            </presetGeometry>
+                            <geometry>
+                              <d:PresetGeometry preset="Rectangle">
+                                <adjustValueList />
+                              </d:PresetGeometry>
+                            </geometry>
                           </shapeProperties>
                         </dp:Picture>
                         <wd:Shape>
@@ -317947,9 +318105,11 @@
                               <offset x="0" y="0" />
                               <extents cx="4355480" cy="1284648" />
                             </transform2D>
-                            <presetGeometry preset="Rectangle">
-                              <adjustValueList />
-                            </presetGeometry>
+                            <geometry>
+                              <d:PresetGeometry preset="Rectangle">
+                                <adjustValueList />
+                              </d:PresetGeometry>
+                            </geometry>
                           </shapeProperties>
                         </dp:Picture>
                         <wd:Shape>

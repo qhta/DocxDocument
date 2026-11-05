@@ -26,7 +26,7 @@
 [ChildOf(typeof(DMDO.ShapeProperties))]
 [ChildOf(typeof(DMD.Pictures.ShapeProperties))]
 [ChildOf(typeof(ShapeProperties))]
-public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
+public partial class CustomGeometry: Geometry<DXD.CustomGeometry>
 {
   /// <summary>
   ///   List of adjustment values for the custom geometry.

@@ -11,22 +11,8 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   /// <summary>
   /// Collection of color transformation operations that can be applied to the base color.
   /// </summary>
-  //[XmlIgnore]
-  //[JsonIgnore]
   public ColorTransformations ColorTransformations =>
   _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject(true));
-
-  ///// <summary>
-  ///// ColorTransformations as serialized, but ignored if null or empty.
-  ///// </summary>
-  //[XmlArray(null)]
-  //[JsonPropertyName(nameof(ColorTransformations))]
-  //[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-  //public ColorTransformations? SerializedColorTransformations
-  //{
-  //  get => _ColorTransformations is { Count: > 0 } ? _ColorTransformations : null;
-  //  set => _ColorTransformations = value;
-  //}
   private ColorTransformations? _ColorTransformations;
 
   /// <summary>

@@ -21,7 +21,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class ColorReplacement : ColorHolder<DXD.ColorReplacement>
+public partial class ColorReplacement : ColorEffect<DXD.ColorReplacement>
 {
 
  /// <summary>

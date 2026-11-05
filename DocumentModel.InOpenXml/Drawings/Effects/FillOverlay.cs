@@ -23,7 +23,7 @@
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(EffectList))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class FillOverlay: ModelElement<DXD.FillOverlay>
+public partial class FillOverlay: Effect<DXD.FillOverlay>
 {
   /// <summary>
   ///   Blend
@@ -38,7 +38,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   private BlendMode? _Blend;
 
   /// <summary>
-  ///   NoFill.
+  ///   Fill type
   /// </summary>
   [DataMember]
   [OpenXmlElements(typeof(DXD.BlipFill), typeof(DXD.GradientFill), typeof(DXD.GroupFill), typeof(DXD.NoFill), typeof(DXD.PatternFill), typeof(DXD.SolidFill))]

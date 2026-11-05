@@ -41,7 +41,7 @@
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
 [ChildOf(typeof(DMWD.WholeFormatting))]
-public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList, DXD.Effect>
+public partial class EffectList : ModelElementCollection<CustomEffect, DXD.EffectList, DXD.Effect>
 {
  /// <summary>
  /// Blur effect applied to the element.

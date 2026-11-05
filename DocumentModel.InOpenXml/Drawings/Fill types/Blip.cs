@@ -30,7 +30,7 @@ namespace DocumentModel.Drawings;
 [ChildOf(typeof(GraphicData))]
 [ChildOf(typeof(PictureBullet))]
 [ChildOf(typeof(DMD.Pictures.BlipFill))]
-public partial class Blip : ModelElementWithItems<DXD.Blip>, IFilteringCollection
+public partial class Blip : ModelElement<DXD.Blip>
 {
   /// <summary>
   /// Gets or sets the reference to an embedded picture.
@@ -60,6 +60,23 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>, IFilteringCollectio
   private BlipCompression? _CompressionState;
 
   /// <summary>
+  /// Collection of image transformation operations that can be applied to the base image.
+  /// </summary>
+  public BlipEffects BlipEffects =>
+    _BlipEffects ??= new BlipEffects(this, GetBackstageObject(true)!);
+  private BlipEffects? _BlipEffects;
+
+  /// <summary>
+  /// Adds an effect definition to the <see cref="BlipEffects"/> collection.
+  /// This method is needed by XmlSerialization
+  /// </summary>
+  /// <param name="effect">The effect to add.</param>
+  public void Add(Effect effect)
+  {
+    BlipEffects.Add(effect);
+  }
+
+  /// <summary>
   /// List of extensions for the blip.
   /// </summary>
   [DataMember]
@@ -71,14 +88,4 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>, IFilteringCollectio
   }
   private BlipExtensionList? _ExtensionList;
 
-  /// <summary>
-  /// Excludes BlipExtensionList from content items.
-  /// </summary>
-  /// <param name="item"></param>
-  /// <returns></returns>
-  public bool AcceptItem(object item)
-  {
-    var itemType = item.GetType();
-    return itemType!= typeof(DXD.BlipExtensionList);
-  }
 }

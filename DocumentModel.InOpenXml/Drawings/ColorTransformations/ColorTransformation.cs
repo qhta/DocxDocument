@@ -36,25 +36,6 @@
 
 public abstract class ColorTransformation : ModelElement, IChildItem, IColorTransformation
 {
-  ///// <summary>
-  ///// Gets or sets the underlying Open XML element that can be updated by this model element.
-  ///// It can be an OpenXmlElement or any other object that represents the data source for this model.
-  ///// If null, a new OpenXmlType element is created.
-  ///// </summary>
-  //public override DX.OpenXmlElement? GetBackstageObject([CallerMemberName] string context = "")
-  //{
-  //  var openXmlElement = base.GetBackstageObject(context) as DX.OpenXmlElement;
-  //  if (openXmlElement == null)
-  //  {
-  //    var modelItemType = this.GetType();
-  //    var openXmlItemType = OpenXmlElementType;
-  //    if (openXmlItemType.IsAbstract)
-  //      return null;
-  //    openXmlElement = Activator.CreateInstance(openXmlItemType) as DX.OpenXmlElement;
-  //    base.SetBackstageObject(openXmlElement);
-  //  }
-  //  return openXmlElement;
-  //}
 
   /// <summary>
   /// Abstract method to transform a given color based on the specific color transformation logic implemented in derived classes.

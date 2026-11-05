@@ -12,7 +12,7 @@
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(EffectList))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class Blur: ModelElement<DXD.Blur>
+public partial class Blur: Effect<DXD.Blur>
 {
   /// <summary>
   /// Radius of the blur effect.

@@ -56,7 +56,6 @@
     <Compile Remove="Drawings\Colors\DrawingsColorBase.ShouldSerialize.cs" />
     <Compile Remove="Drawings\Colors\DrowingsColorBase.XmlSerialization.cs" />
     <Compile Remove="Drawings\Colors\HslColor.XmlSerialization.cs" />
-    <Compile Remove="Drawings\Colors\IColorHolder.cs" />
     <Compile Remove="Drawings\Colors\PresetColor.XmlSerialization.cs" />
     <Compile Remove="Drawings\Colors\RgbColorModelHex.XmlSerialization.cs" />
     <Compile Remove="Drawings\Colors\RgbColorModelPercentage.XmlSerialization.cs" />

@@ -10,7 +10,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class TintEffect : ModelElement<DXD.TintEffect>
+public partial class TintEffect : Effect<DXD.TintEffect>
 {
  /// <summary>
  ///   Hue adjustment value for the tint effect.

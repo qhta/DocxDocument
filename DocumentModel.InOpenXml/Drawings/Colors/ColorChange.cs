@@ -11,7 +11,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class ColorChange: ModelElement<DXD.ColorChange>
+public partial class ColorChange: Effect<DXD.ColorChange>
 {
   /// <summary>
   /// Consider alpha values.

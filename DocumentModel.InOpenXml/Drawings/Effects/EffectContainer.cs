@@ -61,12 +61,12 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Effect))]
- public Effect? Effect
+ public CustomEffect? Effect
  {
    get => GetProperty(ref _Effect);
    set => SetProperty(ref _Effect, value);
  }
- private Effect? _Effect;
+ private CustomEffect? _Effect;
 
  /// <summary>
  ///   Gets or sets an effect that applies a bi-level alpha threshold.

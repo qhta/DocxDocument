@@ -11,7 +11,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class AlphaReplace : ModelElement<DXD.AlphaReplace>
+public partial class AlphaReplace : Effect<DXD.AlphaReplace>
 {
   /// <summary>
   /// Alpha value to be applied, replacing the existing alpha channel.

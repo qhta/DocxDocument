@@ -17,7 +17,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class AlphaModulationEffect : ModelElement<DXD.AlphaModulationEffect>
+public partial class AlphaModulationEffect : Effect<DXD.AlphaModulationEffect>
 {
   /// <summary>
   /// Effect container that defines the parameters for alpha modulation.

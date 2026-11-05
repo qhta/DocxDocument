@@ -11,7 +11,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class AlphaModulationFixed : ModelElement<DXD.AlphaModulationFixed>
+public partial class AlphaModulationFixed : Effect<DXD.AlphaModulationFixed>
 {
   /// <summary>
   /// Fixed amount by which the alpha channel is modulated.

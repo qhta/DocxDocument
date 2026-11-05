@@ -10,7 +10,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class Hsl : ModelElement<DXD.Hsl>
+public partial class Hsl : Effect<DXD.Hsl>
 {
   /// <summary>
   ///   Hue component of the color.

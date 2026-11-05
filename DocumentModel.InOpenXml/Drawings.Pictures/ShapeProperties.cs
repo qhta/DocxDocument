@@ -56,97 +56,27 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   ///   Custom geometry definition for the shape, allowing for user-defined shapes and paths.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.CustomGeometry))]
-  public CustomGeometry? CustomGeometry
+  [OpenXmlElements(typeof(DXD.CustomGeometry), typeof(DXD.PresetGeometry))]
+  public Geometry? Geometry
   {
-    get => GetProperty(ref _CustomGeometry);
-    set => SetProperty(ref _CustomGeometry, value);
+    get => GetProperty(ref _Geometry);
+    set => SetProperty(ref _Geometry, value);
   }
-  private CustomGeometry? _CustomGeometry;
+  private Geometry? _Geometry;
 
-  /// <summary>
-  ///   Preset geometry definition for the shape, selecting from predefined shapes and line types.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.PresetGeometry))]
-  public PresetGeometry? PresetGeometry
-  {
-    get => GetProperty(ref _PresetGeometry);
-    set => SetProperty(ref _PresetGeometry, value);
-  }
-  private PresetGeometry? _PresetGeometry;
 
   /// <summary>
   ///   Indicates that the shape has no fill applied.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.NoFill))]
-  public bool? NoFill
+  [OpenXmlElements(typeof(DXD.BlipFill), typeof(DXD.GradientFill), typeof(DXD.GroupFill), typeof(DXD.NoFill), typeof(DXD.PatternFill), typeof(DXD.SolidFill))]
+  public Fill? Fill
   {
-    get => GetProperty(ref _NoFill);
-    set => SetProperty(ref _NoFill, value);
+    get => GetProperty(ref _Fill);
+    set => SetProperty(ref _Fill, value);
   }
-  private bool? _NoFill;
+  private Fill? _Fill;
 
-  /// <summary>
-  ///   Solid fill formatting for the shape, specifying a single color fill.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.SolidFill))]
-  public SolidFill? SolidFill
-  {
-    get => GetProperty(ref _SolidFill);
-    set => SetProperty(ref _SolidFill, value);
-  }
-  private SolidFill? _SolidFill;
-
-  /// <summary>
-  ///   Gradient fill formatting for the shape, specifying a color gradient fill.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.GradientFill))]
-  public GradientFill? GradientFill
-  {
-    get => GetProperty(ref _GradientFill);
-    set => SetProperty(ref _GradientFill, value);
-  }
-  private GradientFill? _GradientFill;
-
-  /// <summary>
-  ///   Blip fill formatting for the shape, specifying an image or texture fill.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXDP.BlipFill))]
-  public Drawings.BlipFill? BlipFill
-  {
-    get => GetProperty(ref _BlipFill);
-    set => SetProperty(ref _BlipFill, value);
-  }
-  private Drawings.BlipFill? _BlipFill;
-
-  /// <summary>
-  ///   Pattern fill formatting for the shape, specifying a repeating pattern fill.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.PatternFill))]
-  public PatternFill? PatternFill
-  {
-    get => GetProperty(ref _PatternFill);
-    set => SetProperty(ref _PatternFill, value);
-  }
-  private PatternFill? _PatternFill;
-
-  /// <summary>
-  ///   Indicates that the shape uses the group fill from its parent group shape.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.GroupFill))]
-  public bool? GroupFill
-  {
-    get => GetProperty(ref _GroupFill);
-    set => SetProperty(ref _GroupFill, value);
-  }
-  private bool? _GroupFill;
 
   /// <summary>
   ///   Outline (stroke) formatting for the shape, specifying line color, width, and style.

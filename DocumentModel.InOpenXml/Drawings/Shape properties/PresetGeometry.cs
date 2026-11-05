@@ -22,7 +22,7 @@
 [ChildOf(typeof(DMDO.ShapeProperties))]
 [ChildOf(typeof(DMD.Pictures.ShapeProperties))]
 [ChildOf(typeof(ShapeProperties))]
-public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
+public partial class PresetGeometry: Geometry<DXD.PresetGeometry>
 {
   /// <summary>
   ///   Preset shape type.

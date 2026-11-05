@@ -10,7 +10,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class LuminanceEffect : ModelElement<DXD.LuminanceEffect>
+public partial class LuminanceEffect : Effect<DXD.LuminanceEffect>
 {
   /// <summary>
   ///   Brightness adjustment value.
