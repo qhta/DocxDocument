@@ -140,6 +140,8 @@ public class XmlComparer
     return ok;
   }
 
+  private static int Level = 0;
+
   /// <summary>
   /// Compares two XML elements and their attributes, child elements, and values recursively.
   /// </summary>
@@ -150,9 +152,12 @@ public class XmlComparer
   /// <returns>True if the XML elements are identical; otherwise, false.</returns>
   private bool CompareXmlElements(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
-    if (headElement == null)
-      if (testElement.Name.LocalName == "p")
-        headElement = testElement;
+    //if (_verbose)
+    //  Console.WriteLine($"{new string(' ', Level * 2)}Comparing {validElement.GetStartTag()}");
+    Level++;
+    //if (headElement == null)
+      if (validElement.Name.LocalName == "p")
+        headElement = validElement;
     // ReSharper disable once ReplaceWithSingleAssignment.True
     var ok = true;
     if (!CompareAttributes(headElement, groupElement, testElement, validElement))
@@ -163,7 +168,7 @@ public class XmlComparer
       if (CheckElementsOrder)
         if (!CompareChildElementsOrder(headElement, groupElement, testElement, validElement))
           ok = false;
-
+    Level--;
     return ok;
   }
 
@@ -241,6 +246,7 @@ public class XmlComparer
           Console.Write(".");
         elementsChecked++;
       }
+
     }
     bool ok = true;
     var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
@@ -252,14 +258,14 @@ public class XmlComparer
 
       if (!testElementsGrouping.TryGetValue(validElementGroup.Key, out var testElementsGroup))
       {
-        if (!(validItem.IsEmpty && validItem.Name.LocalName.StartsWith("title")))
-        {
-          if (groupElement == null)
-            groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}",
-            WhereToAdd.LastItem);
-          ok = false;
-        }
+        //if (!(validItem.IsEmpty && validItem.Name.LocalName.StartsWith("title")))
+        //{
+        if (groupElement == null)
+          groupElement = testElement.Parent ?? testElement;
+        EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}",
+          WhereToAdd.LastItem);
+        ok = false;
+        //}
         continue;
       }
 
@@ -395,8 +401,12 @@ public class XmlComparer
   /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
   public void EmitDiffEntry(XElement? headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
   {
-    if (_verbose)
-      Console.WriteLine(testItemMessage);
+    //if (_verbose)
+    //{
+    //  Console.WriteLine(testItemMessage);
+    //  Console.WriteLine($"  in {groupElement.GetStartTag()}");
+    //  Console.WriteLine($"    in {headElement?.GetStartTag()}");
+    //}
     var diffEntry = new DiffEntry
     {
       RootElement = TestRoot,
@@ -460,10 +470,7 @@ public static class XmlComparerTools
       testString = testString.RemoveNamespaceAttributes();
 
 
-      if (diffEntry.HeadElement != null)
-        diffWriter.WriteLine($"---- {diffEntry.HeadElement.GetStartTag()} ----");
       diffWriter.WriteLine($"{testString}");
-      diffWriter.WriteLine($"=======================");
     }
   }
 

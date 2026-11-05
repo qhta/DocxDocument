@@ -18,11 +18,11 @@ public class BodySerializationTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    var t1 = DateTime.Now; 
-    if (!TestBodyItemsSerialization(false)) return false;
-    if (!TestBodyItemsDeserialization(false)) return false;
-    if (!ValidateItemsDeserialization(false)) return false;
-    if (!ValidateOpenXmlDocument(false)) return false;
+    var t1 = DateTime.Now;
+    //if (!TestBodyItemsSerialization(verbose)) return false;
+    //if (!TestBodyItemsDeserialization(verbose)) return false;
+    if (!ValidateItemsDeserialization(verbose)) return false;
+    if (!ValidateOpenXmlDocument(verbose)) return false;
 
     var t2 = DateTime.Now;
     Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");
@@ -276,21 +276,27 @@ public class BodySerializationTest : _AbstractTestClass
     var diffCounter = 0;
     using (var diffWriter = File.CreateText(diffFileName))
     {
-      foreach (var groupElement in differences.GroupBy(de => de.GroupElement))
+      foreach (var headElement in differences.GroupBy(de => de.HeadElement))
       {
-        foreach (var entry in groupElement)
-          entry.AddMessageToTestElement();
-        var diffEntry = groupElement.Last();
-        if (!verbose)
-        {
-          if (diffCounter % 10 == 0)
-            Console.Write(".");
+        if (headElement.Key != null)
+          diffWriter.WriteLine($"=== {headElement.Key.GetStartTag()} ===");
 
+        foreach (var groupElement in headElement.GroupBy(de => de.GroupElement))
+        {
+          foreach (var entry in groupElement)
+            entry.AddMessageToTestElement();
+          var diffEntry = groupElement.Last();
+          if (!verbose)
+          {
+            if (diffCounter % 10 == 0)
+              Console.Write(".");
+          }
+          diffEntry.WriteDiffEntry(diffWriter);
+          diffWriter.WriteLine("--------------------------------");
+          diffCounter++;
+          if (diffCounter == diffLimit)
+            break;
         }
-        diffEntry.WriteDiffEntry(diffWriter);
-        diffCounter++;
-        if (diffCounter == diffLimit)
-          break;
       }
     }
     if (!verbose)

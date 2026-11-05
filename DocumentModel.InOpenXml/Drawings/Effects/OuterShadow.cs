@@ -20,8 +20,10 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(EffectList))]
-public partial class OuterShadow : ModelElement<DXD.OuterShadow>
+public partial class OuterShadow : Effect<DXD.OuterShadow>
 {
+  public OuterShadow(): base() { }
+
   /// <summary>
   ///   Blur radius of the shadow.
   /// </summary>

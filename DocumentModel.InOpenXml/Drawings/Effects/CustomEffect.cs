@@ -9,7 +9,7 @@
 [ChildOf(typeof(EffectContainer))]
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
-public partial class CustomEffect: ModelElement<DXD.Effect>
+public partial class CustomEffect: Effect<DXD.Effect>
 {
   /// <summary>
   ///   Reference identifier that links to a specific effect definition.

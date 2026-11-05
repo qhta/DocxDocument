@@ -826,7 +826,15 @@ public static partial class OpenXmlModelConverter
     if (childElement.Parent == parentElement)
       return false;
 
-    var normalizedChildOrder = GetOpenXmlElementOrder(parentElement.GetType(), childElement.GetType()) ?? Int32.MaxValue;
+    //if (childOrder == null)
+    //  childOrder = GetOpenXmlElementOrder(parentElement.GetType(), childElement.GetType());
+    if (childOrder == null)
+    {
+      if (childElement.Parent != null && childElement.Parent!=parentElement)
+        childElement.Remove();
+      parentElement.AddChild(childElement);
+      return true;
+    }
 
     DX.OpenXmlElement? insertAfter = null;
     foreach (DX.OpenXmlElement existing in parentElement.ChildElements)
@@ -838,7 +846,7 @@ public static partial class OpenXmlModelConverter
         continue;
       }
 
-      if (existingOrder.Value <= normalizedChildOrder)
+      if (existingOrder.Value <= childOrder)
       {
         insertAfter = existing;
         continue;
