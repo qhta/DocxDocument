@@ -291,6 +291,7 @@ public class BodySerializationTest : _AbstractTestClass
             if (diffCounter % 10 == 0)
               Console.Write(".");
           }
+          diffWriter.WriteLine($"Test file line number: {diffEntry.TestFileLineNumber}");
           diffEntry.WriteDiffEntry(diffWriter);
           diffWriter.WriteLine("--------------------------------");
           diffCounter++;

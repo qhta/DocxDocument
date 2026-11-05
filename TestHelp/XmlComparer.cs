@@ -59,6 +59,11 @@ public class DiffEntry
   public string Message { get; set; } = null!;
 
   /// <summary>
+  /// Gets or sets the line number in the test XML file where the difference was detected.
+  /// </summary>
+  public int? TestFileLineNumber { get; set; }
+
+  /// <summary>
   /// Where to add the comment in the XML element when reporting differences.
   /// </summary>
   public WhereToAdd WhereToAdd { get; set; }
@@ -116,8 +121,8 @@ public class XmlComparer
     TestFileName = testFileName;
     ValidFileName = validFileName;
 
-    var testXml = XDocument.Load(testFileName);
-    var validXml = XDocument.Load(validFileName);
+    var testXml = XDocument.Load(testFileName, LoadOptions.SetLineInfo);
+    var validXml = XDocument.Load(validFileName, LoadOptions.SetLineInfo);
     TestRoot = testXml.Document?.Root;
     ValidRoot = validXml.Document?.Root;
     if (TestRoot == null || ValidRoot == null)
@@ -414,9 +419,17 @@ public class XmlComparer
       GroupElement = groupElement,
       TestElement = testElement,
       Message = testItemMessage,
+      TestFileLineNumber = GetLineNumber(testElement),
       WhereToAdd = whereToAdd
     };
     diffEntries.Add(diffEntry);
+  }
+
+  private static int? GetLineNumber(XElement element)
+  {
+    if (element is IXmlLineInfo lineInfo && lineInfo.HasLineInfo())
+      return lineInfo.LineNumber;
+    return null;
   }
 }
 
@@ -468,7 +481,6 @@ public static class XmlComparerTools
       var testString = strWriter.ToString();
 
       testString = testString.RemoveNamespaceAttributes();
-
 
       diffWriter.WriteLine($"{testString}");
     }
