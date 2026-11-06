@@ -1,0 +1,1404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid wp14">
+  <w:body>
+    <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="008D0ABF" w:rsidRDefault="00DC5A5D" w14:paraId="0FCF5CCA" w14:textId="77777777">
+      <w:pPr>
+        <w:pStyle w:val="Figure" />
+      </w:pPr>
+      <w:r w:rsidRPr="00001019">
+        <w:rPr>
+          <w:noProof />
+        </w:rPr>
+        <mc:AlternateContent>
+          <mc:Choice Requires="wpc">
+            <w:drawing>
+              <wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="265C5F01" wp14:editId="0FCD5605">
+                <wp:extent cx="4485737" cy="2922905" />
+                <wp:effectExtent l="0" t="0" r="0" b="0" />
+                <wp:docPr id="55" name="Kanwa 55" />
+                <wp:cNvGraphicFramePr>
+                  <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" />
+                </wp:cNvGraphicFramePr>
+                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                  <a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas">
+                    <wpc:wpc>
+                      <wpc:bg>
+                        <a:solidFill>
+                          <a:prstClr val="white" />
+                        </a:solidFill>
+                      </wpc:bg>
+                      <wpc:whole />
+                      <wps:wsp>
+                        <wps:cNvPr id="37" name="Rectangle 6" />
+                        <wps:cNvSpPr>
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="66523" y="1321430" />
+                            <a:ext cx="1045081" cy="496769" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:headEnd />
+                            <a:tailEnd />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="2">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="1">
+                            <a:schemeClr val="lt1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="dk1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4B569936" w14:textId="77777777">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r>
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="dark1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>Jakość oprogramowania</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr anchor="ctr" />
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="38" name="Rectangle 12" />
+                        <wps:cNvSpPr>
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="1834745" y="376142" />
+                            <a:ext cx="1045080" cy="496769" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:headEnd />
+                            <a:tailEnd />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="2">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="1">
+                            <a:schemeClr val="lt1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="dk1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4DC02227" w14:textId="77777777">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00540146">
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="dark1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>Jakość użytkowa</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr anchor="ctr" />
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="40" name="Rectangle 13" />
+                        <wps:cNvSpPr>
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="1834745" y="1321430" />
+                            <a:ext cx="1045080" cy="496769" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:headEnd />
+                            <a:tailEnd />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="2">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="1">
+                            <a:schemeClr val="lt1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="dk1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7C8E5F7F" w14:textId="77777777">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00540146">
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="dark1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>Jakość zewnętrzna</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr anchor="ctr" />
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="41" name="Rectangle 14" />
+                        <wps:cNvSpPr>
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="1834745" y="2266718" />
+                            <a:ext cx="1045080" cy="496770" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:headEnd />
+                            <a:tailEnd />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="2">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="1">
+                            <a:schemeClr val="lt1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="dk1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7DCD31E3" w14:textId="77777777">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00540146">
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="dark1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>Jakość wewnętrzna</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr anchor="ctr" />
+                      </wps:wsp>
+                      <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                        <pic:nvPicPr>
+                          <pic:cNvPr id="42" name="Picture 27" descr="MCj04339320000[1]" />
+                          <pic:cNvPicPr>
+                            <a:picLocks noChangeAspect="1" noChangeArrowheads="1" />
+                          </pic:cNvPicPr>
+                        </pic:nvPicPr>
+                        <pic:blipFill>
+                          <a:blip r:embed="rId40" cstate="print">
+                            <a:extLst>
+                              <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
+                                <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                  <a14:imgLayer r:embed="rId41">
+                                    <a14:imgEffect>
+                                      <a14:saturation sat="0" />
+                                    </a14:imgEffect>
+                                  </a14:imgLayer>
+                                </a14:imgProps>
+                              </a:ext>
+                              <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+                                <a14:useLocalDpi val="0" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main" />
+                              </a:ext>
+                            </a:extLst>
+                          </a:blip>
+                          <a:srcRect />
+                          <a:stretch>
+                            <a:fillRect />
+                          </a:stretch>
+                        </pic:blipFill>
+                        <pic:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="2955138" y="2257753" />
+                            <a:ext cx="496770" cy="496770" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:srgbClr val="FFFFFF" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:srgbClr val="000000" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                          </a:extLst>
+                        </pic:spPr>
+                      </pic:pic>
+                      <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                        <pic:nvPicPr>
+                          <pic:cNvPr id="43" name="Picture 28" descr="MCj04348880000[1]" />
+                          <pic:cNvPicPr>
+                            <a:picLocks noChangeAspect="1" noChangeArrowheads="1" />
+                          </pic:cNvPicPr>
+                        </pic:nvPicPr>
+                        <pic:blipFill>
+                          <a:blip r:embed="rId42" cstate="print">
+                            <a:extLst>
+                              <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
+                                <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                  <a14:imgLayer r:embed="rId43">
+                                    <a14:imgEffect>
+                                      <a14:saturation sat="0" />
+                                    </a14:imgEffect>
+                                  </a14:imgLayer>
+                                </a14:imgProps>
+                              </a:ext>
+                              <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+                                <a14:useLocalDpi val="0" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main" />
+                              </a:ext>
+                            </a:extLst>
+                          </a:blip>
+                          <a:srcRect />
+                          <a:stretch>
+                            <a:fillRect />
+                          </a:stretch>
+                        </pic:blipFill>
+                        <pic:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="2963867" y="394071" />
+                            <a:ext cx="496770" cy="496769" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:srgbClr val="FFFFFF" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:srgbClr val="000000" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                          </a:extLst>
+                        </pic:spPr>
+                      </pic:pic>
+                      <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                        <pic:nvPicPr>
+                          <pic:cNvPr id="44" name="Picture 29" descr="MCj04339410000[1]" />
+                          <pic:cNvPicPr>
+                            <a:picLocks noChangeAspect="1" noChangeArrowheads="1" />
+                          </pic:cNvPicPr>
+                        </pic:nvPicPr>
+                        <pic:blipFill>
+                          <a:blip r:embed="rId44" cstate="print">
+                            <a:extLst>
+                              <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
+                                <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                  <a14:imgLayer r:embed="rId45">
+                                    <a14:imgEffect>
+                                      <a14:saturation sat="0" />
+                                    </a14:imgEffect>
+                                  </a14:imgLayer>
+                                </a14:imgProps>
+                              </a:ext>
+                              <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+                                <a14:useLocalDpi val="0" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main" />
+                              </a:ext>
+                            </a:extLst>
+                          </a:blip>
+                          <a:srcRect />
+                          <a:stretch>
+                            <a:fillRect />
+                          </a:stretch>
+                        </pic:blipFill>
+                        <pic:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="2976359" y="1238414" />
+                            <a:ext cx="596562" cy="596563" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:srgbClr val="FFFFFF" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:srgbClr val="000000" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                          </a:extLst>
+                        </pic:spPr>
+                      </pic:pic>
+                      <wps:wsp>
+                        <wps:cNvPr id="45" name="Text Box 30" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="3314085" y="0" />
+                            <a:ext cx="812165" cy="225425" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4683313B" w14:textId="77777777">
+                              <w:pPr>
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00540146">
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="text1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>punkt widzenia</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="none">
+                          <a:spAutoFit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="46" name="Text Box 31" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="3411471" y="476739" />
+                            <a:ext cx="700405" cy="225425" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="73DCD909" w14:textId="77777777">
+                              <w:pPr>
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00540146">
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="text1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>użytkownika</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="none">
+                          <a:spAutoFit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="47" name="Text Box 32" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="3579681" y="1368930" />
+                            <a:ext cx="725230" cy="433990" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00A33377" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7A4C5F1D" w14:textId="3AACF3FE">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:cstheme="minorHAnsi" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00A33377">
+                                <w:rPr>
+                                  <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:cstheme="minorHAnsi" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>kierownika projektu</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="square">
+                          <a:noAutofit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="48" name="Text Box 33" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="3451906" y="2312560" />
+                            <a:ext cx="766445" cy="359410" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4D12AE3C" w14:textId="77777777">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r w:rsidRPr="00540146">
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="text1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>projektanta - programisty</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="square">
+                          <a:spAutoFit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="49" name="Łącznik: łamany 49" />
+                        <wps:cNvCnPr />
+                        <wps:spPr>
+                          <a:xfrm rot="5400000" flipH="1" flipV="1">
+                            <a:off x="863453" y="350139" />
+                            <a:ext cx="696903" cy="1245681" />
+                          </a:xfrm>
+                          <a:prstGeom prst="bentConnector2">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:tailEnd type="triangle" />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="1">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="tx1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:bodyPr />
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="50" name="Łącznik prosty ze strzałką 50" />
+                        <wps:cNvCnPr />
+                        <wps:spPr>
+                          <a:xfrm>
+                            <a:off x="1111604" y="1569815" />
+                            <a:ext cx="723141" cy="0" />
+                          </a:xfrm>
+                          <a:prstGeom prst="straightConnector1">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:tailEnd type="triangle" />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="1">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="tx1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:bodyPr />
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="51" name="Łącznik: łamany 51" />
+                        <wps:cNvCnPr />
+                        <wps:spPr>
+                          <a:xfrm rot="16200000" flipH="1">
+                            <a:off x="863452" y="1543810" />
+                            <a:ext cx="696904" cy="1245681" />
+                          </a:xfrm>
+                          <a:prstGeom prst="bentConnector2">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:ln>
+                            <a:tailEnd type="triangle" />
+                          </a:ln>
+                        </wps:spPr>
+                        <wps:style>
+                          <a:lnRef idx="1">
+                            <a:schemeClr val="dk1" />
+                          </a:lnRef>
+                          <a:fillRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:fillRef>
+                          <a:effectRef idx="0">
+                            <a:schemeClr val="dk1" />
+                          </a:effectRef>
+                          <a:fontRef idx="minor">
+                            <a:schemeClr val="tx1" />
+                          </a:fontRef>
+                        </wps:style>
+                        <wps:bodyPr />
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="52" name="Text Box 31" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="668273" y="429114" />
+                            <a:ext cx="1073150" cy="225425" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4F64204B" w14:textId="77777777">
+                              <w:pPr>
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r>
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="text1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>wymagania użytkowe</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="none">
+                          <a:spAutoFit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="53" name="Text Box 31" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="1093855" y="1187117" />
+                            <a:ext cx="740890" cy="389890" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="274C7A9B" w14:textId="77777777">
+                              <w:pPr>
+                                <w:jc w:val="center" />
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r>
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="text1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>wymagania zewnętrzne</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="square">
+                          <a:noAutofit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                      <wps:wsp>
+                        <wps:cNvPr id="54" name="Text Box 31" />
+                        <wps:cNvSpPr txBox="1">
+                          <a:spLocks noChangeArrowheads="1" />
+                        </wps:cNvSpPr>
+                        <wps:spPr bwMode="auto">
+                          <a:xfrm>
+                            <a:off x="601598" y="2299838" />
+                            <a:ext cx="1189990" cy="225425" />
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst />
+                          </a:prstGeom>
+                          <a:noFill />
+                          <a:ln>
+                            <a:noFill />
+                          </a:ln>
+                          <a:effectLst />
+                          <a:extLst>
+                            <a:ext uri="{909E8E84-426E-40DD-AFC4-6F175D3DCCD1}">
+                              <a14:hiddenFill xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="accent1" />
+                                </a:solidFill>
+                              </a14:hiddenFill>
+                            </a:ext>
+                            <a:ext uri="{91240B29-F687-4F45-9708-019B960494DF}">
+                              <a14:hiddenLine w="9525" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:solidFill>
+                                  <a:schemeClr val="tx1" />
+                                </a:solidFill>
+                                <a:miter lim="800000" />
+                                <a:headEnd />
+                                <a:tailEnd />
+                              </a14:hiddenLine>
+                            </a:ext>
+                            <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
+                              <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
+                              </a14:hiddenEffects>
+                            </a:ext>
+                          </a:extLst>
+                        </wps:spPr>
+                        <wps:txbx>
+                          <w:txbxContent>
+                            <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="26F64BFD" w14:textId="77777777">
+                              <w:pPr>
+                                <w:textAlignment w:val="baseline" />
+                                <w:rPr>
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                              </w:pPr>
+                              <w:r>
+                                <w:rPr>
+                                  <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                                  <w:color w:val="000000" w:themeColor="text1" />
+                                  <w:kern w:val="24" />
+                                  <w:sz w:val="16" />
+                                  <w:szCs w:val="16" />
+                                </w:rPr>
+                                <w:t>wymagania wewnętrzne</w:t>
+                              </w:r>
+                            </w:p>
+                          </w:txbxContent>
+                        </wps:txbx>
+                        <wps:bodyPr wrap="none">
+                          <a:spAutoFit />
+                        </wps:bodyPr>
+                      </wps:wsp>
+                    </wpc:wpc>
+                  </a:graphicData>
+                </a:graphic>
+              </wp:inline>
+            </w:drawing>
+          </mc:Choice>
+          <mc:Fallback>
+            <w:pict>
+              <v:group id="Kanwa 55" style="width:353.2pt;height:230.15pt;mso-position-horizontal-relative:char;mso-position-vertical-relative:line" coordsize="44856,29229" o:spid="_x0000_s1194" o:gfxdata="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76ZNm+6lr/782xryst6UHj16bN2lS5dqvXr16nz00Uff3LNnz5f79eu3aODAgd8MHjx45Z/+9KfVgwYNKpx22mnRH//4x+iUU06J7eSTT45OPPHE1SeddFLxscceu6xbt26LOnToME8Pw3DBrteyZcttklPk5X9RunbtulVRUdGpxx9//GMC+YFArvzzn/+8+txzzy3IonPOOSfS++iss86KhgwZEunz6PTTT49C0IIL5Oi4446L+vfvH+khKfTp02eVXn92xBFHPNygQYMuyeny8t8qnTp1+v0xxxzTV2BfFcDiYcOGRRdccEF04YUXxjZ8+PDo0ksvjQ3I559/fryf12effXY0dOjQEuBnnHFGDP3UU08tgQ7wvn37Rr179wb2ihYtWtwnF76fTr3Jt1eQl5+sHHXUUfvJtT4lVS4777zzChdffHEM8rLLLotGjhwZTZ06NXr22WejyZMnR6NGjYouuuiiGD6QAQxY1M0+YPP+zDPPjOQBYtioG9h24SeccEIk913o3r37x3Ld1+du+ycqcqG/kGq7CcaHKBZwV155ZQwRu/nmm6O5c+dGDzzwQAz7kksuiYGPHj06uv7666NJkybF0NkHbOqwonHjqJ7vXXHFFdHll18eG685D4oHOLD1gL122GGH1dIl5Wr+sYqUutmAAQOGS7Vfo1qgXX311dG1114bb//xj39ETzzxRDR27NgYOmCA9be//S168MEHoxtvvDHeh9ox1Mt3//rXv0bPPPNM9Pzzz0f//Oc/o7fffjt67733ogULFsQ2f/786F//+lf84Nx5552xC8d9Kz6/27lz5ybJ5eXlhxa5yH6CuxSVARRFWpWvv/569PDDD8f7sauuuip20y+++GJ01113lagRM1Sgvf/++zHEd999N3rnnXdie/PNN6M33ngj/px6X3vttRg89vLLL0ePPPJInLAJckExemGbNm0aJZeYl+9b1OVpJTf6GcodM2ZMNG7cuOi6666LbrvtthjE9OnTS4AD8NFHH42eeuqp+DiUjgH9oYceil599dXorbfeig2YfH/evHklIF955ZXopZdeio0HBM+AulEwcR214xFI2OSuC7q2eY0bN66SXGpevmtRA26vpGcuLhW4N9xwQ2w33XRTDOWee+6J3TL72KKwv//97/EDAGxs4sSJMSgUCWCDRJFAfOGFF+LPn3vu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BEVpCVUiJCJEpAlKERFbBFFRRBAEKdIVpQhSE1r6e2/++zPcnXVyvYAI8gLes9ZeM3fe3Cnne35773POzH3vegeUHmuttdbCa6+9dr/VV1991TXXXHNwLDeK5aZhm8XfNom/rb/GGmusFZ8HrLzyyr1WW221+eJ7c7389XaZI8uAAQMWD1BbBLiTA+DvAuRfwp4IeyFsesDsiO2dsT4zbMo666zzbNgjsX5nbL84lgfE998Th5rn5SO2S7cXyltppZVWDYUetuqqq/4xPnfEehXLyjKgVgGvWnfddav11luv2nDDDauNN9642mSTTapNN9202myzzerP73vf+6rBgwfb74mAflF8ZwfKjlO0Vd1dJcD2W2WVVc4YOHDgo7E+8z3veU+14oorVpaxvYYMcACr4a2//vrVRhttVAMFdvPNN6+22mqraptttqne//731+Zz7NMV33k+IF8X3989TtWG/FaWvn37LhTq2iMgPhLLrhVWWKFadtllq+WWW64GHLBnAU71AkylCXfo0KHVFltsUcPddtttq+22267acccdq5122qm27bffvlZ5fG9awL4wjrN6nLoN+r9dAm6vAHhugJ28/PLLV0svvXRtAAOdgEPVtYtOwO9973v/BTC1Ui24w4YNq4YPH17tvPPO1S677DLLgI7vdQTkh0LNI+ISJGPt8t8oAXSVcL/Xgxigq6WWWupVAUeyVQMeNGhQDVj8pUpwueett966Vi+IqV5QP/jBD1Yf+tCHZhnoQ4YM0VBeCNCHh2dYpHFJ7fJmlYC3VgC+K5adwC655JJVnz59arjLLLNMDZiimwGLvwBn/JVYpXtOwDvssEMNGMgPfOADNdRdd921NuuAA8+dB+QpkW2Pa0N+E0vE1oHgAghsWgm4f//+NWAJVrjvKjLq1wSc8TfdM4gJ+MMf/nD1kY98ZDbAGoBGEdm4uHxSG/KbUEKtvUO1twTArt69e78qYC76jQAuFQwwawZM6VtuuSUlTw33Pzoa3wKNS22X11tky6HKiymzGW4CFov79es3WwxOwJlkAawPvMEGG9RJVhmDJVkZgwHMGFzG4YSrEXDnGoWYHMedFMffuXG57fJ6S6jywAEDBkwFshkuE4tLwBrCa2XRVNwMuFUWTcnMeglYY/Ad39Vfjnj8cIBes3HJ7fLvlnB964Qin+GCW8FlqeB00/rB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lvBZrlum2cex2BZbbDEt+ufHrLXWWu2Xy95gmSsUu1K45mOiP3zfwIEDO4A1RmxY0ayOd4bAlBxx2YYd9We5WjAMdZbALRMU6Gmle89lue574v/GG2/8aFzLgXFt7WHIN1IWXXTRJQLsSVGZD/fv37/D+K43+gDz1OOf/vSn+nEar3N6EQwAKgPaeLNxZImYAQpJUkJKS/Cgp9ITNsVy046XjUJDarwD9asNNtig/bbCf1okLOGOhyy//PK3ePbJ0F8kMvVTEyobQK+a3H777dXdd99drxuVAtk+VAYSqEapDIxQNthGpvR1dYcySy67T5kxi7fOBah3kfxkgwkGD+ZpMPG356KBHBshYmA0nHbf998tSy211MLLLrvscaHaZyiWCwbYksIoydjwrbfeWt1555014Pvuu6+67bbb6lkf7wt52sJkPNAUSLniKZAyb8kYyMxncKnVfqlWsV2D8dqoBuKdJa+yeITHUx7mjKMf3hnHfySUPW6HHXbo17iFdnml0rt376WWXnrpyz3q4qkIUD3E5hknykx3CiSg3gAE2Mtinp8yMa/LJBMG2iM1GglQfnqBCvN3NgBk1m33gytcsCc0vOCtccjM77jjjmrGjBl1OMjHeDzD5XwexPO0hwQvGtB9caw945gLNW6nXcrSgPtzj7k0ZmNqSBIqkLhKgClSJYMKsPeHPP2o0j1mw43m5ACFUi54GounID3O6vFWx3Rs8IGmYnFbTAfzmWeeqcEyjQlQD9+VcFk+celxn4MOOuilONfFbTU3laj4fgH319H1qZWbBjD1eskaXKavKg565ZN5MN2zy55r9ogr913OFomXzGSBz2IxF/uXv/ylmjZtWjVlypRq+vTpVWdnZ9VcZs6cWTciYEu4oDqXR22ZdSar5/LjOu+K+LxhNJi5o/H1iEP9T08bztenT59LI27O9CRECZiKQaewdM8qMF8I895QvmbCrrrqqrofnJMHpRkM8SistxSYd39frQD+17/+ddZjs5Yl3GazXRKni8aLhKd5PGL67hG75w2Ps0CAns866HH4/w3godB5l1xyyfrnkTwF0QzYZyoWDwGWGQPlzb98n5dRsgTI24AqF1AzQJbiIzj+li9xM679xRdffJlmUYCdPHlydf/999eut3wLolmxQoOH5Ll18HkJz28xniISt2ejuzUi4vS8ce4F2IQJE+YPr1DDpm7WqI53XgnlDomYONFzxK0A5zPH+XOCAMtevaBdvpEvo9Zl8qoJ95wZstkmDUAMFVfF7TQKfuyxx6qurq4G2qp21Y8//nh1zz331PDAzaQK7ITrb6Dm6y5MgifbBteTlx7ao+bobk2M7H+v+M58CTnNNpawG9Xyzih+vS4A38QFN55h+hfA+sASJAlWAuYKAQIWOGB1l/yehuw6J+2pyUAHWNSoK1XavffeWz300EN1nO3o6Kiee+65+jO3zIWXbz1QJwWncvPNRA0q318SGgyVJuB8HBfkAPxEJHtbAxmeZkFwLak5zbZ3Eui5wzWPjv6uSfIabqqYgQu8d310YwCmYhmxBItiwQVVEgSi1zzz6QvJFMDU/re//a16+OGHa3vkkUdm2aOPPlobsE888USt5n/84x/18XV9SsDpnlsB1hgCSq1egMvHbgGmbO46rv+hAw44YA0wE3JaAs51LlysbtTV26/06tVr5QD8IBdMtaACXUL2UrW+L8Dpok3rSaxStfrAlAiwyvUERj6GY13s5XIBfPLJJ6unnnqqevrpp2cz25599tnaxHVvOOhuJWDxtzm54p5LBTuPBKsZbgL2AL0RtUgWfx3gegPcylpAf3vOUgXgr/Tv37/OmkEtYzDTNbLMgQmAjRsbiYqbrgcfAAb2gQceqMEAmxkzuLJt6gIxAVLr888/X73wwgv/YuJ6vsKSgMVggxsANmfPpYKB9Nx0M+B8MyKX++6774yIyV/lhlPJ4ZYXSsBx3NkgM267UW1vjxJw+/bu3fuBjL3gluoFlnrL0aeMwcaOZb8Zc6kXYFCMLcucM3s2rqwxAJpQZc36vVOnTq37wExi9eCDD9YDFeU7Sgk4FZyDGgmYW+aq9cP1vfWBy9hbgjXzJUa7h8UXX3xq2O1Dhw49OdS8XjSexUBuZQmey25U35xfevbsudfSSy9dqxRQy1wH2brXPswQlYCpeL/99quVBrDYC7DPFGsCIp+pyokEmXKC1fVJoEanJFaM6wYzXystX0JLyOXoVQJOyNQtWwcYSHAdh4rFZZMWGnA07Cruvf6Jh0guu8IjTY1++/2RCB4Qx1rw6quvXjjBWs/Pqey3BWQTCXGj1xgqLIEy6wxcSZZxYVYC5nZ1jTL+ctEUYjsDmVmnZCoHNuHKmJm+ru4R+BIoyisBS7JAzt/0aB7oyP4wwMACnNmzdZMW7sWPoy622GL1O8QmQMD1OaqiHrTRQON4T0WmvUF05xYtLbzPIs02x0OOrtHqAfkxyRXAWnYCTgPfDI4EqwTM9G2jVc8CDLYuUT4Sm6Ap3XZdnpdeeql2ywk4hySty5gBKt2qzDtVDHD2hUvI2ScG28BLuNpavTwHkDyUCROhJtRaLbzwwtW8885bg2XWQ8GdkbV38UABeGzE9CVCqT0jiVw84vNiIFum2W5bnGvOTbyWWGKJPaI1+3eus6k3DXgK9ouuZnTMw2Y/WLJlEsGABWXqy3KhOX/LErR1I1i6PgCngrlkyrUUy713JPvOgQkqFjfLWNwKcoL22Ti3RqLx6af74Rax2aTGXHPNVQOde+65q0UXXbSGT7lmvCIEdcWxuzTCONYDcf61QqW9AvKScQ19Ro4cuVx0+ZaPa+yb4Bm3/XJtzoElAF+ywgorzBZ7mw1kAxwm+CVcRrLAZWKaLhLA1Ks7lE9EppkVsqSqSZMm1XBzQkHspWDqNwABMDjca2bApYrTVQOckGXVYjLI9vEAgePIGYyPy/CNlXPH88wzT+2RgJeIOU8mX0LJiBEjOjXCiLdTIwv/8v777z8kGsDo2P/HcV+37rnnnn+KfX4Raj93l112+XQkaqtSs6HPRpXOUWX+APwkeOmaQUyTVfub7WKwQQ5wuWlwuWrzsznAocJNHebTkPn4K/PZvlQrwaJimTO3bHDDCBfXagDCfmBzsa1U3ErJqWbf1f8VdylTts7lct2uQQN0PA3GMdNAdv64t67wSF0GY8LzvNijR48p5r8dM1+Mk31r2M4RyeTfI7c4LP62RKNO55wS8XeT6B7NBDDdc8IFVrwyLZg/qc9Fl3GYq6Y2gKmXSwRYlso8kcFUrM9iKsASqQSsH6yCVZpKBJj6DHHmKJTvJWRgWJl0CQtpKt73uWlhQZ/bRAiXnzE9j5WZde4vCYyY3RV/65Ksmav2+9OuQ/jggVynhuD6mPuP708N0OdFCFq8UbVzRgn1fl7y0ZxYpUs2owRwPiYDsqcrxGHdJbBVEBctyZGpcn2WQOejrYYzGQBccwK2LjZShhioAksVU7XKpeQEDUyCpmigE7bPBldUvH63d4iNivkBNcfyfdfrmP4mfwBVEkjZhlM1Rn1jM2AGTUygaESeSJFDZGae15ThI9anhKIPiWqdc6YdA/B5freiOf6Cy8RmrlmCBbBfXk/AVGypUk00yJBVjClEz2nl05BAJ+xITGr3zG0CbIjTUx4Aq9CErPKpKl11mXQ1Q06XzajJ8KPviPnctqdADGM6LpeqAQBq6Zqd33fEbWYfJut3/eIy1To3mFSvMemTCwmZ5DlXXP+D0UCWaVRv9xb93wB8lcSjVHDCZTJMbnqj4j+fiMGSF3DBdqO6J2XfGGjDmPlAAKNqkw85NGlQhCJUsIoV20DmYrlqQCg5XXXG43SzKjot3bZJDQ2DWnkM2bPJCgmYTJ5aqTTfP85zuw7nd24exDGcC0jeIWO+eA+mhqrRcOOOrZG7xjh/V3i1Q0IQ+4Tn23/w4MHdl10vssgiS/bs2fMWfcOMv6CuEolVaVTMTZcqBpl7FpPduNgLcGbWzBMfLIFTNHc3ceLEegpQRQIi9qnsrGRqsU6BvivOayiA2ebNQuoDhuKpNd23Pi+QGp4BDfDNWGk4vlMqNc/nGDwGb8EDlG5X45Wh57SkuWYhRTjitjUC33Us96IBhRD8g+rJ66233pODBg3atFHdb32JBKt/r169/kqh4GbWnKbvywD2IFyqGOQSsIoBkMtmYjMorIROxVRrJkkFqgyVrmKoippUFPeo0qnJdq6Si+cRNJg8nvPwIulVNCDwDWDE7dWWjZMB55ipVGA0jhKqxipPyNExQPP3MXkpCrafSQzHcc3uQbzPYVn15L+whli8I7VLXdndUQLuymGPUW3pnkvAXLRK4sJlk6WbBlgFy5Ktp2VsZjluzcRgAwhcm8pQKSqHAVkqGWSqy3jMrKtUcdP39a0lPpbZWCgKLNeoSwegkTGqczxAMvO1nzjOvVIjV0ulORvVDNWxeBfuXaPktTJBY8bZNTAeTuIKcNRp9/2XtWhlawbgZ0q4CRhcyjYgADA3rmU2Z9OWmXiBbik+swQONOhA+K1nYKkSJBMSwGQG2woytTGJGLjcdHbFVGrC9V3u2bHFSd0aYOzPNI6EKqYClw8NmGbUEPJBAYkT964x8CauyTWC6vqd0/U7l2vQHXMO98hzSVyj/qaE5+i+X5WPGLVtnz59XmxWbyo34eoqScQoAmSAGfdsG+jWm60EDbL3egFSCSpGq1dZKq0ZciY/TEUKARqPRE1lOo5KV9Eq1rFs0wg0Bn+jspzwB4v7lemKn1yvKcX87WmfQQUf1PIYJVQumEpB1Zjci0EcniT7/cJHAo662aNR3W99iQz68LiQGQlY3zcBg5uAmQuWiHHTgKarzv/WDXhuSwO5VDQ3rTIAUTkqChiVRskqMiEzwFSa61pwwQXrmGocef75568TKI3N/jJmYK1zn9w5qJkkJdScJwaVWrlgCrZfjqJpUKBqcK4JWNenkSVYUN1Djs65RsaraIB6EuouAE8NBe/9cm13QwnAp3s7sBVgLrlUsNdNuGyAAU1XTcE+g5tmewJmGa9VgApRMSqJElWaylOJFKJSVTBYsmZTejk50MqAlx+Io2IowEBl102CBOiECRNqqJRqP4oGlVJB1aCa1VpCTbXyQu6BUhMsqEyfWSIJMA8YdTktGuF+cZ3dUrzfe2643i5wZdAl4HTRCdeQXemmE6pXT3wGPK0ZtBgt2QJMhXBnCVnlJWSVylSyhMx1vRrcNPtELlH3VylVf1SyZPQKWPH1wsYkhORKsgYqD0GpzqdhpQvmVRKsRghqqVb3wTRYUHXhmCxfKOGiiSHqcVrkHt0DOOLRMuEyb+V6VWSr7BlgUO0DMDOqRcUJ2QPwqeoEnYATMjetAlSIitH6VRjj6lRixuRUjYYz33zztYRpmq9Hjx6zmW3meHVvJEkUqrsDqqFFULnxUqnpgoF17kyYNLxWanXtGh616pIl1ASbgzzCEQ8YgpkW9bJPXPdbXwLwpnGDE8Gj3JxcSLguMGMvNyntZ/YVdzP2Amy9VHEJ13YZdI5qqZwcm6ZkBrKKVcEA+1v00f8tsGmmAP3dkKv+q0SNu06ltoLqXMCmC8646ppKtbreVCsXXKoVUGCzf25dn5tQQgxTQxTdE4MjW9xk1KhRTwNGqQCDy7Vk/E31AmuiPN8A5KYTqgGQXAeclYDFXzfvxlWIytH6VZgKpA5KyZhsH2HBc1KvBbW0BOw7PADAwIGZcZX7TResMWVcLROmMraWai0V2ww2+/k5sKMuzZl3K+DIHAdEpnmHi+R6M/6W6lXRzYCpGVStlGvmsq0DnJATMDXnQEc5ZKmSVFy6bIqxLl77jmxd3FZhnrgADkDWCmzC5aKpyLG4Yg2HSsu4mmAztjLnB7Z0wQmWYl1vCda9JFjX6B7ThCN1KMSEd+s+wBGT5hkzZsx5kXHWbzGAmnE4FZyA00UnZPunirnEdNclXLDcrP5vtuwSsopTgSrUPhqNjNs+FACwgQlgnA/EVLRlaUDzNkBpZHIKUAEDkpKZdYrN+F+6YY0C1HTDCbUE26zYEmwasMSi0cd69wFWQsHDx44d+7RWDib3/FqArfu7GwGZ2lK5XDLLWJx94IRMXSVk647BnYFrP9sc0/fFUCNahgfBADq6drVSXZ/Pzqvi7cfVygk0VAA1HtAzYcr4WrpgYEFlzW64BOvaWalYuUWaa9cVBDcTz4A8Neqt+wCPGzduiQB8hUEBNwUiyK+UZAFsqdtEcR5jcUMAZ8xlKj0VnMOXKkGlaPkqzH7U7xip+GbA2T8VTwEEHCx9ZCZhokzw9Ge530xwAKPIDAGtMuF0wwm1BJtqBbXZFbcCy3gdjSvDU0DuXsBKJFubBeT7on/Y5WK5OoBZAhajS8C2UQ843CnAbo6By2W7yXKgIyFTtBbue9mnTsAqSWWmVzBcKQNm1g0dip+Ag5tJEmUas/bZuTU6ygOOuwW1GWyqtoTrO6wE2+yKE2qCdV/pqdIbuRf3FHXR/YDF4tNOO23vUPEzZktcOMVygVRc9oNTydYBApgKqRFIy8yo3WAqGniV4G/UpXGA3AzYPioRYPtSrww4x6mBBdTnMlmi0ATMNYrBQCSwhJqKBb2Ms7lfuuJWYF8Nbhr18iDuxX1TcHjEjzequvvKqaeeumBAPiwgTzzppJO6tGBuGFwqLiEnYNvFYZDdnBtOaAk54zJ3BRqvoPI1inTx9s3GQOkq0b6Oo++ao1u6OYCDKYHKvivA3K+ZJ5+dN2M6YEBRKbCsdMMJNRXLDacrdh1pJdQSrOtNA1W9uGcN2vmjPqbFdR3c1dU1f1VV3ftgPMhhnwt7ysgPtwci1SZg5rMbse63OoBw024QMC0YNOZmgeQJ9LHBBQ+AErAG0AowpWY3hwEOZtndEX+5XqNUPjunhmYJoIoGDMRSsanWVjG2lVpfCazjN2DWyZ978dnf4v6mH3/88aMD8Fpha4ctG6AXCeueh/LCXS9w+umn7xPdp3sCdAeXCEaqlqoTNBPrUsVuMNdBBogbB5dbtp7q1XcuAYORbloss5+/US2QgDLAJUq6TtmPlV2LrwnYcZzftXDJAGk8wIAIaBljm6G+GtiEm1AZtbpuPQ736vzuwb4Ajxo1CuB1wzYN2zhsvQA8MJa9Y7lQ2Fv7ywHjx4+fN5KujQPyVaHkDjMzXBu4kqwSsIw7wSZcJsaK4YxyXwmwRgCGuAkyECqHgnkHrhk0BrTEilpTueBmXxZg0FW44zHXkvGV6wYCOBBfS7El1ASbcBOq63XdzkMA7q8J8IxQ8Amghm0WtmHY+xqfB4VR9ophSzZgv3XKjoSr/ymnnDI6lPww0OKfSnMjQFty3UAkWNDA1Bi0ZjG3GTD4AGsYJeB00yVgbhm0NMCpshysYNy2bpTtKl+lZ/JGWaBxzbY5l30AADKhMudOOM1QS7Cu1bFcO8uG7N6cM5Uf9zfjhBNOOCkAbhA2JIyKa8gBc3DYOrHOdbNVwt7aH2rjsgPuJpF8fTdAP2+qjZt0cyCLOWBQr6WYzRIuA1d2WSoYvNKdO14Zh+2nsbwSYOsGNag4lazPbBsQjqOiweBlNCiVL7ECzvk1AsASaAk24fp7NgbHzcapkQgt1jVyjUgoyx5FAo57o+CTA9xGYVuGDQmom8QS5PULyGuGrRa2QqPq39oSal680ZW6LmL0pMi0O8VEgNxcjnhl1wpYFQtuAgaNlQkWyxicLlqFaiwqC9CEyy2LyUaerOcEAeOi9ZMTcKoNJNfiPHl9lMo9a2A8iIaV+6YlWNcDpgbhOnkJw6fU6p55KuvuyfGaAVNw1NWpAY573iZsi7BXgrxG2IqNKn/ry2WXXdYj4nLfiM+7h5onhL3g0VGuW+un3KUa/107EytgJWKpYOBaAaZggFU21dmXWiRTFAocA1w+kC46YzBVSwjtm5BAdl0AO4frcV0U59jiMhhUyIs4v3NnbHWNwIr7ngjxcpw3IT1QYLjUfQFqP+HGcWxrBhziGBPgNg97f4DcqrHOXUu4uO71wzIer9So7u4toeT/C8C7hf044vQToeqZBhpUtBvVurN7RcluPOH6u0opXXQJmWvN/SVWQOr7sgSccTeHH3P2yD6lm6VWgB3X8YDV2FwfNUusNALXBWbmBK7LvfidkfzVAa+7ep7bYz4aC6jM94DmnVw35TsmwHEcLvq0+D73vEPYtgXkzKpBzqRrlUYVzxFlrgDcM2xIKPvEsNtivUOcNqSo0oHkGnWzwObOVDTI6SITMMtkCwQwhIEEbNkKMNNNApiaqRdYFQwgwBoNCM4JCBi2c7G2y6Ipz99dD+DCQlR4/ZpNvlvsCRHH1gASLG+TgH0/Y7nzx2cKHhvHeX/YjmHbN9a3DuOuN2u4a6BXj/U5683ELNHae8i6qTpAXxL291D1FLGa66Qyrg9crpyCVHBWTro5wNOdqrB00YBaAmz82GcwSxUbr7aucrPLA5zzcNfpihkQIDqPa9H4nNd1ULbPRr+uv/76+pkuLtpvanpfSR7gPtLLOK5jaZwJVyOzjEZAwd8IeNsHvJ1jORvk2DY0bHCsLxXLOf+X9CLrnjtskdGjR68RkD8RidmlAf2ByMQnx412eZzVjBBFAgAoF65CqclSnJShA2wUqwSscgHObcyxgG0FWDLleLYBkV4iPQagPAXPkgki78HNRoOtIXrU9tprr63Vq4FpTLaDyrh/x08DV2PmiWK/GVEXZwbAYWEfDNspbHjjs8y6b4B9e/3eVlmiSzX/BRdc0H/cuHG7BOgTArrBkwdjfVIsp0vSokHUEwmgUY0KSnWoUK5SUiXJAlhsbO4Hg+wYBkFUMuUCbKQKOO4STHAz1jOfNTLutswNhBe/0WWQx7Flzo7B1duX+V4JNTN3x/U3Fo30xbPOOstAxwfCdguYu8ZSNr1irL+z/qdTgJwnwPYM171iJGk7h7oPj+X4sJ/F+p0Bf2IsO+NznVxx3YCW3SQZrcpP4BpFqhlgf1PZzYCtJ2DKAioNENBZqttx/vnPf1beefYIruP4vkZgf66YJVjxOxsLi3DTFcunjjzyyPMnTZr08QC6Txj1rhxg/6f+tcBc48ePXzygLh+KHhwNYPtoAJ+NpOmiULCfRKjBloCpNB+/SQPZtCJ1l4C5aDE/+73gJFhQLAG3HVjJE5BcL+9hHy6cN7EPFbNUq79rGI7dsI443jPx3Qm33nrrFwPo3mEjAqo42/5HXY1iPHbTqNhnQctpQUuAZcy5LY2ijbDJsJsBS6IoEAAwQWHWwQHW30AV9wHlgkG11AhKVwysbalY341G0RXbnz7iiCOuuvHGG4+eNm3ayABKte8NWywA/2/8kvzrKJtGBU/kdrnrNMAlOdZLwFTsbybxqasELHEzewREqhfcMpsGNoEyGb1GQK3phtMVaxQNN2zfzjjeswcffPB1t91226kdHR2HB1Dzv1sE1Hc37qVdWpRNIgaruFlThbpMOV3oMxWXShavjTVTWGbRlCs7BxgQqkuwlKqbBnCCBU4G3Jw4Aeu7juH7GkOsP3/44Ydff/PNN4+bPHnyiQH1iDBdn15h79x/B/AmlfUDwDO6PsAyXSaA9X+tJ/hUt5hp+BEgcCVBlGxEDWAgJUmSN4AsARNzgQWxhJpDlhQrNts3lp0Ri18YOXLkrXfeeef5nZ2dXwsbFUB3DWv/E+rXUWYBNqMEKKNo3RbbQC8h2+YpDVAApkIuFmBKNqhBsdkdoliqBLMEm4pNsCwaQFe44hePO+64W26//fbvRYz9doAdGy75owG2f1j739i+zlIDNvyYgClUTE7AtqW6QfbZUxpibI4oAW1K01xwQ4H1kmIzriZU5rulYsMdd8U+Lx166KH33XvvvVcG1AvDxgfYA8Md68u+fX/ev5tLDdgwJ7CAWlKwPm8CTkvIlCqByhgKtKFKwMROik2waVxxghWb7ddoAFNCsffecccdV02fPh3cywKsBArY9j+9fINlcGS2T5u0kDyBm4ApOKGngQywmAsUcOl2QabOBMqaFQusRhCuuSsy76lHHXXUQ3fddddvA+pPwq4IoEcH2HVj2e7uvEllNsAJkouWZCXUErA4DLB+bTPQ0vwtYyyw1BrbgJ1+4oknPnL33XffNHXq1OsC7DVhowKsx2kWbFxXu7wZZd55510XYC4awIy1+roAZ2KV2wHWZRJzuVhutxlqgs0BioYb7tptt92mh2KfuOeee+4IF3xTGOWeHlA3DcW2uzv/jTJ27NhPR8Y7BVB9XCNVOZhhtMo2w5O2WwfbEmDgEnAJNmePAA633TVixIjpp5122lMB9u7ox94zc+bMuwPsebEcGnAXbVxKu7zZJVQz9Nprr51odMnQpKTK8KRRKpANYpgMMNlAzWJyPtKTgAEtFZvJU3y3K443c8yYMZMixv4tYN7HAuzlAXWnOPcijctol/9GiQqeOyr7BP8UwywQyPq2phQDyqwfIjWtCJy54RI0+JKlHGfOvq4hywDbccYZZzx///33Pxr92EdnzJjxeJzrygBsbrZnO4F6i0pU9qAA8Purrrpq4vjx4zs8BxVxsbaAUf+AuB/49jscw4cP76JKM0wAG9gwQpXDjsOGDeuKeN0ZLn/KAw888ExAfSqO8WQc67o4j5metivujhJq6hWVv3UobGwAuTugTvNEowff/MY086vxjz32WNeFF17YFS7b/zuyrMEa8Ahld5599tnTAuyk+N4LAXd6gJVE7RXH9ohMe5Ciuwu3GdYnbNeAfU5Aui9gPwc2o+iA5benO88555zOSLS6Im53nXnmmTPDzU+Jv78QNjmg/jn2OxTYxqHbZU4rAWfBAN0/ljsG7HEB7l5wWQDseu6557puuOGGjr///e8zpkyZQq2xy8wH4+8jfS/sbdblede7/h/RHS6B8sWp+QAAAABJRU5ErkJgglBLAwQKAAAAAAAAACEAr7JiE+k9AADpPQAAFAAAAGRycy9tZWRpYS9pbWFnZTMucG5niVBORw0KGgoAAAANSUhEUgAAAI8AAACPCAYAAADDY4iTAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAIdUAACHVAQSctJ0AAD1+SURBVHhe7Z0HmBVF9r5XN5tzxICiqChKcInqGoiioKKCaxYUMyYUUHSNoKIiJgyrrq4RRQXBsCLZnHXNOYABBAFFnLn9/9769Tf/suk7zDAk9dbznKf79u2u7q56+zvnVPWd+V2plEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqplEqp/PJLo0aN/tiyZctV//a3v9Vu1qxZg6ZNm7bYfvvtd9WybZMmTdqxlO3WvHnzHbRfI323uZZrtm3b9s9pFaXyWysCYv2GDRu2adGiRe+ddtrp9latWo3Zfffd/7fHHnt8vtdee83o3LnzHNmP+++//5z99ttv5r777jtl7733frtjx45PtWnT5v6dd975fMHWWfXU0fF/SKstlV9zARqpTS+pxyQBM1mgzO7atWv5IYcckhx++OFJ9+7dkx49eiTHHHNMcvzxxycnnnhi0rNnz+Skk04KSz5re6Fbt24/dOnS5ev27du/IngGoFrpKUrl11TOPvvsZbfbbrs15ZpOkvv5WB1ekJokBx10UHLooYcGaARDctRRRyVHH310cuyxxwZwDM0pp5ySnHbaaUmvXr2S008/PTnjjDOCsc53RxxxRLLnnnvOkhpdIZC2KCnRr6QImJWkNF3lnsbK3ST77LNPIqVJ/vGPfySozWGHHRY6P6s4J5xwQnLyySf/DBxD07t376RPnz7BWGfbqaeeCoBlnTp1ek2KdrLOWyu9hFL5JRbUpnHjxgN22WWXLzp06FBQDJMohkkOOOCA5MADDwzwWHWOPPLICtUBHFQnC46B6du3b3LmmWeGJcY2vmc/3NrBBx88U/HTCLnGFgTk6eWUyi+lbLXVVnXUcWOlAj/IpSQKdhMFvRXw4LJieHBZqM5xxx0XAMBdoSYGB4UxNGeddVbSr1+/sDRAViD2BzrVVa546g2Bu2/Jjf1yyrJbbrllAynOS7gpZU+JXElwV8Q5CnKDy3K8E7usONbBZaE6xDWx2gCNYqjknHPOCUs+W4XYj/05juMBUWr3xa677rp/CaBfQNlmm20aNmnSZOxuu+1WLldFIJsLj1xLRbyDyzI8uCwHyahIDE8Mzj//+c+wjBXI7gt4OB4IUTMp3pcC6HBlen9NL7NUlrYicGo1bNhwtLKesnbt2iWGR+6jAh4Hy4bH8U4xeBzrxPAAzrnnnvszgFAfw2PXRT3UR906/2dyYYcKpD+ll1sqS0tRjPOnevXqPbzjjjuW466qCs/8lMfwxC4rhofPKE8Mj5XH8FCvXGOhY8eOr8t9tUwvuVSWhpKC06d58+aJAuQkhscxDwFzVWMew+OYx8GyA2WAscVui/3imCeGh/p1zoKu60Ep0NrppZfKEi7LbrHFFrsrs/pEcU6l8JBtAY+zrRgesi3D44DZ2RZQWH1igAxO1mVxHMdTD/UR91A/52HK4+9//7sOP3vZ9PpLZUmV2rVrr12/fv17W7Ro8ZOC0gBP69atk7Zt2ya77757gEfuIsDDOI/hyY7zxKk6ahGP88TqAyiGiKUD5Vh17LJI+amP8SPq5zwAK7C/YqI1vYVSWVKlTp06DRQkT9HTnMgdJKhPZfBkBwnjoDk7SOh03bGPFQgzNAYnVh3g4fjYZVE/5+F8AKygfgSj3+ltlMqSKMqwNmnQoMHTCpQTlCd2Xe3bt68Imqsy1oM6AFCsPnZfViAgyZoVx+4qjnVil4XKcT6CdanPN7rmPdLbKJUlUaQuW6sjXm7ZsiVPcwAohsfqE8c9qA9ZV94UBSph9+WRZoCwC0NdMIDxehYcuyvqAUarDufhfECra5mr671a17p8eiulsriL3EAvuY3v6Sy5gQT3NT/X5ZQdeFAB1CCOfejwOP4BCAyAbMBi4zPf21U5SHasg+qgblYdzqtrKAjw8VKfzdJbKZXFWXbaaac11EFvXnLJJclll12WXHjhhYm2BYAMj10X8MTjPXHWFcc+dl9O3QEIGKxCNlTGSoPxPeCwP8fF4DjWsepwXtRPYH8sxeyQ3k6pLMayjIA4howHcLDLL788DN4BCi4M91WZ+sSxjwFy/OMAGgUxRMBhAxYDA1yGhv0dIFtxUDUUh/NwPs7L+bkeBfkXlWbeF3ORsqymznh2wIABP4MHO//884NrIP7ZYYcdwhKA4tHmeIadfelY3EoMEMoRuzHgMEixGRqrTQwO9VGvwcFdcl4AJg4T4HeU5rwWcxEIu8ltzAaagQMHBjM8gwYNCp+ZPsCl0FGMPpOREUjzxMfuK56ysAI5BrIK2ZVhhoklxja7KMzBceyqqB9QOR/gcn7gkfI8pWtbMb2tUlnUhdFZNf5Z55xzThmwGKAYnsGDByfXXHNNct111yU33nhjcv3114fAlg4jsN5uu+0SPfHBvRETxQE0HY5aoBxYDJGN74ESt0icRZ0oHMdnwaFe6re74jjcZwrPDF3HaumtlcqiLqnLekguqwA0sdu64oorAjxXXXVVcu211yZDhgxJbrrppuTWW29Nbr/99uSuu+5K7r333vCZfRkpRkXoTBSJDsW1YWxDITA6HMWg8zGUBmWj/vvvvz8ZP358qBdQDGGsOLiqGBzOhRsVPGUE/umtlcqiLopftpa7eNXAZOG58sor54Hnlltu+Rk8dPiDDz6YjBgxIhk5cmTy6KOPhs/Dhg1LHnrooWT48OFh+6hRo5JHHnkkfP/YY48ljz/+eDJhwoTk2WefTZ555pnk6aefTiZNmhS2sR8gAkrspvgMeLHiAA6Kx6h4CZ7FWJR+79yzZ88PLr300qAylcFjt2V47rzzzuSee+5J7rvvvgCLIaHjAeOJJ55IxowZk4wdOzaoycSJEwMcTz31VIDFBjRs4zv2YV9AIwYClNhNOcYxOKgO4BDEl+BZzEVP7V6nnnrql8Bz9dVX58ITxzw33HBDcvPNNyf//ve/k//85z8/Ux+rzMMPPxwAQl0A6MknnwwQjRs3LoCBshgkG9v4jn3YlzpwZ0BiaFAbB8d2VQwbMP7EzH8JnsVc1DkH9e7dezqDg6hLMXgAqzJ4UJ8HHnggAETHoxy4p//+97/zAGSIYmMbCsU+o0ePDhASWAOKoQEk4ieDY8UBHIJtAvbFDk+fPn3WPf7449f8Lb4Xos7oduaZZ84CHmKaGB7cWAwPcJFpOe657bbbkjvuuCO5++67K9QHgKw+BsgKBBSGCDMsNr7HAA43SGYGJIYm66asOAwZMAoucGaTAKS3tujL6aefvnGvXr22FEBXyfoKoN/UD8zUGRXwAAbQFFOeOGhGfYDH6kPsM3To0IrgOQbILgworEQGxcY2viNWYl8gJE0HEoCJ3VSsNhjgMAK+4447fiiAVklvbdEWwbI+Jtm+q2/fvlN4ryS1D2VnnnLKKRsp4l9BQP1qf+qhp/igM84441vgwSU5aDY8Vh/gIe4BHvb717/+FVL0PIDIsgAIF+YMDIAwKxEGKDY+8x37ABz1MP4DJAbGamNoUBygYfKWcSHB89pifa8HxcmAU2H6bq4a9g3Bda7WO0qltj3kkEP+kh76qyiCp5MC5ikEzCgPKuNBwhgeMi4HzXZdjn3IvGL3RfwDQI6BrEJxuh7D5HW+Yx/2BUQGBoEk66JI3bk+ZuGBB3AIlnfYYYfRW2211QrprS36IiiuyQMnNu1TEESztXxFIP1L630FUktlAL/4n34Inp0U74VUHVXBNWXhASjgiV2X1cexD+pD6p51YVYhAMJQIuCwAQvGdox9AI56GBz0hCzQoDAMFnINnJOBRVwWgTIm5blZbmvxPdwC4rQ8YLKm/fyaJCDNUZz0hQB65bTTTrtOnxupql9ksK2O2erII498BWCAAyiKKY9dl9WHMZ+s+0KBYoBQoRgiuzPDZGMbxvfsS12Awhxas2bNgqE4nB+1A9oLLrggwMNrI5iUp7ce6N+nt7boi2DYLw+W2CJwfva6JJa+/VaQfXHyyScPkpTWP/bYY1dXnPSLcG8KRFfp2rXrAwMGDCgHFFwR4FQGkNXH7ssAxS4MFbIby0Jklxabt7MP+3IM0x1MT5x33nkBap+Da+S8wIMySW2A7POWLVt20i0t8393thiKoGhsSLjYGJqsZQECHPyujcnCE088sVz2fs+ePa854YQTDpS1POKII5bayTqeVAWkffr161cGKHQMgODG8rIuxz6x+3L8487NurEYIoNkmGzexveoFsaxgAiQ1InacB5PzvK+UZpllcsmtGjRol56W4unCILVDQckc6E0HrTH4MQWQ4T68N4t4PgVSozXKBVL/EQ8ISUaJhugzK29OmvxBXRVLHJdO+naZqE2jmWAJwYI9YnjH+DBfRUDiHa0G4shMhjAlDW2sw/7cgzHU4/dFNcFOI7NeHmNOEiK84PAuXhJ/IJiGUEwEyi4GG6CcQcGrXgieOLYngXIZpdmJfLrlMDD23G8GScrHHfccXMF0DR10vuyu44++ujddO6lIk5SB6y8//77P3PRRRcFMOhw7vviiy/+mfuKFcjxjyGKYyAgsgLR+XkgGSbDYmBiaDgeGKkvBofzYqh9mmV9s8ReQVXHv2EYaBgulBsgG2DonJFQoKLxkEp+3RgDFJtB4sb8amX8hpxfgsK6d+8+U8Hq3XJrrbp161ZLASFPzhIBSoFnd6loGbDQaRjrjP8YoDgGsgLZjVmFrESGCMUAANeZhYllDAvQsb9dFIpGfVYboOXcQHzUUUfNZlRZ8FwpWze9lcVb1OGj3Pk0EDceG08FGQEjoIxFABI3Q6Pylx1ieGIDJNwa7ix1Yz97W44XoZi/Oeyww8oPP/zwyVrefuihhx6jLKONQFqsjSHXtaYgfokX3+kk4g+AAJ5s/BMrkCGKVYi2sRI5oAYGg2QDFJthscpgjm2ol/o5j8EhwNcD97jgOV+qQ7a7ZIqU4np3OI3li88aN4ys4s5QJQa2GJvgqaFh5+feAAlFwq2hQoDjN+z8xpzgKRM8nx988MFPaHnjAQcccFDnzp3XTC91kZYuXbqcoGucBSyoAfeKylh9MCDCHAMZIjo2dmUGic43SIbJQNm8DWMflIZjOJ56qJf6ORfnpK3VnpPVPgfgcpfoeJuC3zPdyfj9+MaKGU+IYUKNmBVm0o/PxAoxOLEBEeaAG9eGAgGOX7dkcAxTCl0umy2AJqtjn5Qade7QocNy6WUv9NKmTZuNBfRoJQsF1IXMh3sEnjyA7MKyAFUGUdYMil2egeF4Q2O14XyAo/Ytl3rfpyxxyf+FDHUiryWEzmXUMg+W+RkwkS0w3E6cxFwNPpxGJ3OrLE7CCLaJj1Aj5nQYIOPtOV6Eil+Gks3Wk/boPvvss1+nTp0232uvvdaSdC+subdl99577wOkjlP4JQUqgMrSwdwHDwVLZ2KAFLsyg4TFIGEGKc8AxrDEwBgazmFgOaeujz8Ovkt6zUu2yI3sZHhwPXlwVMd4WomLGHZn0g/XRnBIQ9EBlY0noUqk/oBEXIQaMbLq1y+x6BXMGR07dhylJ7C3bD/FLZvq+xqNsO66666r63zXCPYCgOCSDRCf8wCqDCLMqmSLoYqByUJDPdRncDif2mimHqbTlqirioue+i1lP7gDaag8KBbECAYJuBk9BSYUiSF4lIqn2+fMM0BCkRwjoUioT877LfzNwGnt2rV7Wq7nTtkJAmmBXy3BfRFzkQzQgaTTTB1wzXQg1214MLs0d3IWpDyYvIxBwTjWZqXBOIeA/lHx4bV77rnn0vPzGmVDtfW0f0pn0WkoRB4INTXHScQSKBLv7bJkO0MAWXhic5wETKT9qFH2HZf27dsXBE1BafePAmCmlq8qoOypbGTV9FarXFq1alVbyvccLpdOxSWTJKCgdCqxIRDRqTbD5A6PYTJQhsTGthgWG8fHcCqcKOgBekgPzZJJyYsVPdnrK8t4yfDwNOR1/sI2QMIlMARAwI17I87ANdBplWVvGNkbigRIqBEQxW/WMXTPCKxc0VzFRS/Ijm/evHnjFi1abMifj0tvf56i45YXmBuojr6qfxrXQieiogxZoKIEt3Rq//79g3HNdmkxSFkzWHnmfVyH6xQ4c3UdjwmcrdNLXHqKlGctKc9jhoenIK+zF6URXAMSmRuuDTdBvEEcwNhLFpysMQQASGRrxEUokd9zwdL3ewsCZ5ZsoiC6sFmzZodruZ1Bwh3IdpMNUEeNU1A+HaXDfRGn0ZFAg3ICEe6YYJcON0RZmDDDMD+L90XVUDclM7OVjd6r69lWl7j4Jj2rWpQuryKA/uOgmZvI6+DFZYBExwAQY0nABFiktKhAFpzYuAcCboYAyNyIkaKZ5/B7c7mxRADxy8yZTZs2faNx48ajtBwk4IYpjvpY8M1hNpsBTa6BWA0gUDpA5uFiTIaBRCBiyXXjhtzp7MfSMLE9a/7OwFh1+I7fyOuBmKE4b5AyzfXSrlr6isheTg0+yPBUdaxncRnugiCbaRLiJDqMuCwLTtZQUsdKgIBrAyDAkeKEd2T4mbAgKmy//fblxEy4QAYsAY86ON/zzz+fPPfcc0FlmLsjPnOnk1wAD4qJ2yU2IoZDMYldDAkwYQYJUIh3HDTH+6J0jIEJxoKAfVuZ50nHL60/UGCcRHHPmVwwDcbTnR0FXVqMkV/UwL9CoOMAiYZnjCqGJ89wQwxKku7j1oBI4ATjVU+gQbUACIUBmhdffDF5+eWXw5J3b4CRDFCdGd5EQKkdJzJIilvDPOlJkO0pCPYBOEAkyyLWARiApD7Gwxjz4QGhD4BQ28rUN8/LOxynfbZQXcsL0j/Jhf5RYP9R678HrCRJlsHSbl18RU/U0VKfn3hS6QQC17jTljbj6aZTCF556nFvdCxBOJ1SFZCYbyO4lttKGjVqFNaJm9jOuBKdDTwvvfRS8sorrwR4CO6B1XN0jEfhJmOQUBFcGEB5/IZrQmmAhX1QdycFwIgqARg/AOTnx7gt9gM+IAQ4HfO9+mecIOqhYzfSvn/F9CD9Ra71z6+//vqfMH3+A0DZ1L2LFig1Qhc1wnTgQTYJDPM6bWk0QCK4ppF5Yv1rBDVc6MBio9t0eocOHQI4DRs2DIE1k7e8BcAQAOoBPKjOCy+8EEbPURbahuGCbulfvAAklhjb1bnBXQIUigIIfhsBdcf1AR3goEC443fffTeZPHlyAJTgH9i4fpSVeI8l94cayV1OFeBDVVcTKc9ywBNbDBKGOmGGCpVKu33hFDVYO93U59y0pTOvoxaG0QDFLG//BTFgYlyGn/XyU15GvFGGGB4CYAYb+RMpGME0nQoExD6A6JiHoBmY6FAUAmAYtLR5Xg7jM8czvcJ26gNI2hblAUB+nw4s3333XTJ79uxkxowZiTo6qJ7jKKBBWePXVTG20z9ywR/J9hbUy1uF8pQoC5FBwhaKm9PNtZAff4cbJC21D1/YBiDcOI2IwjkrYi6LOIKnFHlfWG4TVUL6+VEdHR/Dg7sgGwOcbbfdNgTSQMG10IkoDXEVropgGHN25biJYYF0zi24Oubg+A5QyRoBd9q0aQEOQJk5c2Yya9asAIyNbW+++WZoE9rd4BSDh++Jx1A2qc8MKV0/ubENBMVymAGyZSGyxSAJItRowUCSr6+njnwReJBTfHZeZ9TU8P/cOIAg2RhzOzQcwSzugmkHoEK68+pYEPMUQwwPhkIAT/369ZMmTZqE10MAgM7H/QGOzb/0JL4CEMaSMFwfA5Sk9zwQQANkqBV1oDAxPDFAbP/444/DvRIrAbjBMSzxry4wVJTzkLHxIGp9lh68awTS5jFAlalQDE9sQFRtNZKvr6UOG2d4uJG8TqiJcaN+6YnG8niIU1fGcQiCcSeMzQASnZhXV3WNDqUjs/DgYoh5gIfAGZhQE5QP1SEe4S0BdUSFAQXuCZfHFAlGHIOrJNbiOHVaWGKoCpAYHNtXX32VvPXWWxUpOoCjKlm1MTQ22ohr9zQS7SbFni0FulX9tq4gmEeBAGh+EMXrxEYpGvMvarSV5LpGAQ8XxhjGwoxBMBoXaOLOy5qfXJSJMRmmF9i2MK4F1aCu+HwEvaTp9erVCwrEWBDuh04CFGIesh8CZxuuxa+KENfgdtXgIahm6f18HJkargtgUJ/p06cnn3zySfLaa68F1SVMIJ6yu8pCg4rFlqbvAXAeRA8B4PLlbm9Wx69MHKRrCRAZIEOUhaeYaf8qx0TLyN/frTigQKPyNCzMuANDXeKOK2Y0Jk8VTxRPNeMv+Pe8uqtjuB6ULj4XqTl/A3CrrbZKtt566zA3BhDMtfGHl+h8gCALwgCQoJq4yEbWpsau1KZMmZJ8++23Yfnee+8lr776anhIgBk3BDzZGCcLj2MuIEGpuCfDY4BoJ3mRy9R/6wFQHEwbIF1PBSCVKRIGQFXKznr06HElYz00Ko28sF7NIDshpok7rSoGbMRe/G0aOrWmI9/EKlmAia0Yad5yyy2Dka7zHpHVAzXxOA/rPFAMIAKN33jEtb7zzjvBSLkxAImNuObTTz9NPvzww+SDDz4IkDAWRefnwRPHOAYHY19iQxQcYBjXstHO3KfCjmkC6NQhQ4asYYDyVAgzPJVBpONCLJRikl/UaL0VeP1Io9IgPPnZDqiu0TjEOsRRcadV1RgowxjAIzitSRaoxgnHx/WjGmRZW2yxRVK3bt2wTvyC2hgcxnlQCmIfjvEfmrTy4EYA4qOPPgpmUPLss88+C6rGOWhfMkHDk4138uChPYGHBzuGxkZooCQkTGsogG6tbG9FQbKCIVJ9y9kUY80TE8WWBajSOEhu6zA9ieGlMAa1yITyOqE6RuMgsXGHVddQH1Ln5s2bh1HdBVVEnmYG+OK6ifGYNAWczTbbLMx1sd3gYIBDfEIHk40RVNuACPdDDGM4Pv/885BhxYa7Ykm9ZGq4ZcZ7aB8yLADKxjyx+th4kKxYVh6g4Row4GFJzCr3OlJ9uK5AWAnLgmQ1yrq1yixFZd6im2oruZtN4+GLHc0vqHGDdHTcWQtiqBaBJe6L93QWdO6NjuGasvVTJ+BgZF48OFnVYZ3tDpIxA0SnAswXX3wRDFC+/PLL5Ouvv06++eabsMTeeOONEA6QDJAxFYOnWLbF91KTcHwMj8ExPBj3q31/EkC9pFirKtNcGXiKAZQFqRhMKSrzlm7dum2nAPI7GpSglQ7LdkB1jJupqerY6Dj8PBkYo7YLAjYdxMRqtm6CcsCpU6dOGCzkmrPwMH9GfMMYkDMtDHgIxGNoSMGnTp0aMiyCZAxFQvWom871T3uAhxQdgPJcF+ZxHmDBzRJ3xfFOFhz/iBAXfeyxx34mF7ajXO6q6vxVgCirRLYsTAJ2HktRmbcccsgh6yjtnOFGxZfndUJVLa+jamJkgAzzMxuOLOedszKjs+ikbL0AATybbrppyLoY4wIesisCZVwW+5HCexTZEDFOpE4ILikGx9CQljPGAyTUwXXQ0bSN1cfwVKY+GIqDy6KOLDwGx/BgfCcRKCiWvU3nWF/grA5EqjtAZJBiRcrClLUUldzye2USX3qsh1ijJuMr3KA7aGEZjcffomEaIe+clRkNS8dkx3oAAHBq164dIELhYuXRExdA8RREbGRmekqD6gAO7gnFMTQAxMg0E6YoD21CjOIOBqDYdVl9uE5DhPE97pqsNRvvxNB43UbYoAfus1NPPXUvdf5aGBAp81wtViODlAUqC1bKSX6RS3iBEV4alSewJvDg9qgHP40ZypoY7gtXQfZFZ+Sdt5jxhNIhdEJcJyACz8YbbxwAYvoE1QEcxno4p+exPJdleAjklY1UwEOMg/IAD8YEKJkVQHIN7vSs+lQGEMb+nnOMVcfBcgyPwTRAeljmCqAhyu5qA48gWAOAsCxAhie2GKIUk/wivz6UVwJoVCL7msCDm6EeXnNA5klreQKZkIw7rzpGR+K6mAGnMfPOW8xoaOQ/O1BI526yySbJRhttlGy44Ybhe+BBeYg1GNchWAegLEQ8FIzvZOFBfYCKAT2/ccg1ZOHBgCfrvgDIEGE8KAwAkgHnZVoGJYYG4zvCD7XZ61LtnQXKOorR1hYUawKRQUKJYjWKgYohSjHJL4JnALPbNCqDcjWBx+6BUVz/qoElc1aoB8Ff3IlVNbIv6qKOvPMWMxobGHgo4vpQRIJlwNlggw3C+zS4LVSHjgcY4LHFENGhDALGbguASNtRMNws41yM6WQBcmcbnjh4BqDY/BYC9RieGEQsC5K3E2D36tWLf395xmOPPbaegv91gQgVyoMIgDDDE0OUYpJfFDQfyZNNoy5oSmwzPKgNUwx0eNaYjWbsBGAZ/KqKawNq6uMXEdVxXTQ28UveaDfzWoBTq1atoDTEMWRYxDRMgDLnFZtB4lqAJw6YWQIAEOJmPNUSj09xLY5XrECxCwMiG9uAEOg9n2WAqCNrhgbjM/uigD169HhIaftGUp71gWjs2LHrokKOhQyRQcKyapRikl/kx1szEEeD8lTVBB5umHqAh9HhPHhsbdu2DZ0BSCgVqlQMJFwX4yy4rupMWdCIjNKSCGTrZAgAcDBeCWFSE7nnmvgMQFmI+I648P333w+pOtAAkToiTHsAKXEfygPkAETnu01RDSuHATJEAGSI+J44lGwrhsfHF4PHn4GMe1Y/fNW/f/+WgqAWNnz48PVRIStR1p1hWXeWYpJflFVs1q1bt4pGrQk8HuOJ4WHJTDnG4FwWIgxVoWPIcAhmiSt8PTbg4ic0fJd37mLGUL8D+di4LsBZf/31A5RMIfAQ+ZULDIhswIPrQlWYmvA4z6RJk4LiADUdhvJwPquPFcjtGrueGCBDhOoAMapMHRxreHxsFqJ4G/uwL/BK3QuCujfqI1XZUFBsICBqxUqkzwEiuzQrkC3FpGj5vVLXMjcqN5vtgKqaX7/ADfLCFA2OewJO4p7mzZsHw/0UAwlF4liCbV8ThvowDwWYeecuZgTMdEBcF0ZAv9566wVjgpTO5RptWYBQIQJmOojJTuBhBBm1xvzCG21g10UHxgrE9cQQ5AGEkRgQAnBs1m3FoNjYbmgwzsM9Eyt27959giDYRGqzMZYFKC8msmnb/P8piuIeRiVDo9ZklNmdxCsMxDbEEmRauCPq50Vx3BSdwdgNc0zMajMImFUmAIo7m4lbwGO0Oe/cxYy0l6czO1HLfNM666xTYYwmc822GCTDBHBkREyGMpMOFKgOWSYuC4BQHwNEzIIaE4QbLFQFsMiiaC+u0VBwnXQ+2SrHGJ74fgxRDIuBwXgIOIZro82UZMxSnzYfM2bMZnJFmwiQ2oJiY61viGVhAiIbMKWIFC96yp92JsRNxhdbXaMObh43BER0WmzABEiky7xURQaD2/IP84AKeOjAuLMJ5vm+uhkXmQuxRBYeOh1o1l577WSttdYKEPv10mIQcW5esmdSlIE87oE4D3jobF7/sAIBEfGRhwloX1SYB4j7x3ioeMkLleH+6Gw+o67AZ3gAwsY95YFjaAAScDiW8+thK9e5j3niiSfqyjVvDkQCo44+bwpIqFHs1oAoVqUUkeJFjXKP03UaIW786hoSTsfQADRYFh4b57IiETADxjbbbBNe1AIeOssdjdGo7EPgnHfeYgY4jJvgCuL6ODfZFuBgvONDHARAxSDiVVQ1eHjllGvmPuhwADFAKBCdFrsw1IZ1tqNEHAMwuGKyIteBsY5i2e0BA1AYIu4pBsdQZcFB2TgvCqtrvUJAbCU4tjBEgmVzQ4RbM0hAZJCwFJHiRR0ykGyBRq1ONpNnPHmoC08Yyyw0WaMTCVR5NQJ4eCkdeHBtcWdjCwIPQSjpehYejHd6DA+pO/DYDFEMEi4XJUNRgR7VobMxoKDTDRDwWIHsquyuWBom1MqwxQE3+2GOlwyJATIwGPvERv1kfJyXflXMeZ9ivwYCpZ5imQqIAEjqUqFEQARAWt/IliJSvMiX90QpaFAaJNsB1TGoBxrUh/rygImNfYljeK+Y10IBBHgIUOOOBjK+Y14q77zF7DYFpWqsoFxxfRg//FtzzTWTNdZYI4CE+7TlgQQ8ZEGodNbdYDx4KJCByIOCTgUKtjnY9n7sE+9n9YnBMDBWGYx9MEPD8YBDXdyn2vcpnXNXwbCt3NY2UpmttV4PNdKyrs0ujdjIliJSvCiL2MdjPdWdAsgaN0MdjqHygImN1Bs1adCgQXgpnbQZeEiL3ckYnebfWeWdt5gRH6iRQifF9WGM9QAOxjwXo+FYMYhwXbgBrpl7pE4eNgOE2zFAViCUOM7EgAZXxcNKVgqEMWQYHR+DZjgMUvwZYx/A4RgMaDgXdXJ9euDe0jXsrXZoKDi208O0rdbrAxEAoUZSoC0BKI6LsBSR4kVPeVNlRuVuVGcBC2IcS6Mi63mwZI39SOn5KQyvR3hag7Q47miUDHiAKO+8lRnw0GFxfRjnApzVV189BM6GxxZDhJERojqoINcOQFagOH4BIGdZcQwEVEysorQE20DHNu8DZFYpAAIeG3AAiUHxNpZZaKiD82Fch873sVzqoWqHvwmIxqNHj240duzYhhMmTNgOiLJqBEi4Nn1fN0WkeJE/r6cTTMOF0KhcVF4nVMV4ElAdN/D8DBhwCbgs4HE2QuPGHU2noRR0Tt55KzM1RuiYuD6MTA9wVltttbAEDsaZsCxEqA7ZIdfmduL6gccKFAPkGMhxEPsADQZ0eW7OCmXXNT8DMAxgDE0MDvVxbgnDZF3fcYKjueBpaogMkuAhHgpqZJgMUopI8dK6des6yiTepWFoFC4+rxOqYlwsAGQhKWYoCp3GQB1uyx0TGyDScYwD0Wh5563MJMtB7rP1kj0ZnlVXXTXAiephhsggoY4AzfUaoPgBsQJl3RifCbAZR3KGBmTsE2dpMUCGwGY4spBgMSgYdaBk1IcBsVztV7q+06QuLQBIcDQTNE2kPn/T+vZAhBIBkdYr3BoQpYgUL+qUDRR3POU4hYvI64SqGA1LTOBGnZ+RDTBYSMBKmp7tYIzr8pOfd875GTPrDPtn62Xkm7GeVVZZJcBDppcd+QYcro/4xOM0XI/v07DHLgxgMEBDaXhpHncFbOwXA2YXZ4UyQJjByLMYFgNjaKgHKKmX+gUPXqWfgNlJUOygrKqlQUKJAEnbAkRWIiDCUkSKl1atWq2lGGM4TxY3yBOBb3VaWFVDQj1DnwdKnhEAM8YCPExbxJ1rAzAUgMbIO+/8jFFhAMrWS5LAaxnAgxG0A08MEHEWADDwCQAAZAUyRFYgA8Q6gTUj0gAPcJzP++DCUB/gyQPIIBiMGI6ssT/GsQYG85gRdtRRR30r0M+T+95VkPxdywARZoi0vRkgGSJ91xBLESle+AOP6pwDlVG8JQWao4Yq54nCf+PC4nGGbMfY+I6njkY1GFUxOobfjG+++ebzDAxidA7zXKTJeeetijFQSNyTrRvQ69atm6y88srJSiutFGIufjOPARDTJoyU427YF/cDyEAEEAYIBQIgjO+IpTiOB8Nuzuc0PFYfx0h0Np0OAAbB67F5uyHBgA8zLDbqB1KBPEP92V8wtBIYuwmYXbS+MyBJZXbQtpZaD2oEQLFLSxGZf6lTp86fBdGuarzBnTp1ek6B1jQaDJC4YEAiIM6DiJiChvVTWFVjyJ9fMAAPKXvcudRFncg+jZs9Z1WNsZ7x6Q/4YqNuBiYND6+mGh6MYQNcGxA4tTZAWQXiM3N5xEbcB8DFbs7ujXvOAuTO5h4xw5CFA/P33hfjWCCMzeBwDqnfDAF8iWBoJzDaABEqJMXZxUoERAYodmcpGtUqv5cL2VS+vosyocGdO3d+TR04l6eKi+IJAKQ4pUc6+T4Lx/yMJ5QnnhfReREr7lwyMTqEdeCMgaiOMYzPu8WcL66fjmVwEnBWXHHF4MII3g0O0OJ+cG/Ag+G+AIh7tXHdqA3gEIR7P77jHBj3YoAwriUGCItVKAtHnhkSm2GhXhtuVKo9Xep4sYDoIEjaGyJB0holAiQrESAJoB0NUsrDgpX69esvr4asvcsuu3SWlD+oALIMF0JD4KaAhtSexqCBDEVVjTQd1QEenmI3LnV5RLcmQwc2/voFDev6MdwJkAAOxusZxF3AAwyoDvAAB0pi9TFAbENluAf2xwVbpbxPrD6OkTg3907HYnRyHGgDAWYgvJ6FBOO4rLlezsG5dF3TtQSeTgJmT0GxRwpSOy3bGiJM3+2ibGtnQ5RisHCKYFpLWdF5LVu2fFcNNpv4iE6nwQAqBmN+RqxAR+EuSNUdN9DIND5PFvFWHgzVtQkTJgS5NzgY5+L8gLPCCiuEgUIyKwACXIJdGwChQACDARXzb4wB8RIb++e5OMNj9wY8WQXCcGUOuA2UlaPYNh9ji9vW9XM+qeE0gdZfsOwrUPbWci8pT0ctDVH7GCIrEZZ2+8ItilNWkeTv1ahRo5s6duz4jhqsUN14h5iBsRXg4We/bhwkeUHGcyozNUpIcd2oNlSDTGv55ZcPo80MVhKH4S6BAYsBYslPcDxwiPKgON4fwAyQ3Rv3aYBQUgfYnJ92iK+Hz1kgsmDEFh/rhw8DUM7D+eR+v9GDeJFg6CJA9lVbdDZEWu4JRIJpd60HiBwXAVLa3YumEGSrAa9RAxXybq4y4wlmbIWfwZDZAAxxVHWHCKpikuDcgULcDdAADxChOky+AgNmRWEJKMyuM2zgwJjBP+Icw2M3F6tPHkAoAp1LJ7uj/Tm+vhiIGIzYOI76bNRv45yC52up7kWC4UBZVyASMPsBkZYVSgRI2lYRF2m9bdrNi6bo6VtRDRt+OJgHSGVGg/MqBPAwEboooLHxLjOvZ8QdgzEMwEDhcsstVwEPQACQIWLJLD+AM2jo961RKI43PACWjZFieGxxDITFnY0ZJBvbDIZByR7juqjbkLLk3IL8q4EDB14gGA4VIAcJlH9oeYCsq2xfwdRZ2/bR951iiLC0mxdNEdVNaKw8OOZnND6ZFjPaSP+ihIf3cHifOQsPboiX4IGHuIdBQeCxAQmDhUCF6jBhi9vi2jGDZnjs3hwbxek9Rmc6zY+Nzq6qGY74M+a6qN8GzLqH99W2fQXGEQLisBSig7U8EIi07KLv9pfaBJeGKdvaR1DVT7t50RRd2C1cZB4c8zOknyyLX27S0AsrOM4z3g/GdWXhITDn/MCDkbqTouOSCIj9bjXruDjAASi+NzwoD/DbxdFhcexjF8a5DFEMU2xxxxezeN/42Niom3NyvTrvIw8//PCJgqKHADlSy26C5nAtDxUkh2g9qJE+dwUi4GGu6/nnn/9j2s0Lv6gx11EjfosfzoOjMuMYXACqg9HgZENM/NVkTKcyU0PNAw+Sj9s0PAwa4qIAhveaCYz5DDioDlMOGPAAmeFBfQDIAXYeQMATG4oUWx4ABoyl9/N6dpk1rkHXPuvyyy+/UipyoiA5XnDwPvPRWgJRd0Ok5cGApP0OBBxtK/63eRZGke/vQePkwTE/wz/jChiYw/hNFg3Pd2RcjGjzrkoeBAtqapiQucTwADGz+YYHFeKNReIbMjEUhxgHs/IUg8dBM/BgwBOb4yArkdVoYRv10y9cp84xVqn36YLlFAFykpYnqB2OAyIte6QQddM+3aVKB2ufekmS1Oj/tlaUm2+++S/9+/ffUI3esV+/fvsqYNtEEf6aatjl5HaeWJBAGeNpYUKUl9AVNM/R5y8UU0zVth9102W66QKAMRBGis20SE0zMTVQGESL4cHI+AzPuuuuGxQHaDBUB/caw2OXhcUBs+OeWH1sxEFWIswxUWx0upexxd/nbct+z3l0XeVSwreHDRt2vgDpIyjOkJ2m9ZMFTc8YIsFztL7bT8qzYdrtNSvqrD9eeumlzS+88MKL1YH8DZ9ynlrB86OAGafGuFiNNiUPjKoYDcg7xPxqU0/67FtvvfU93czrt99++5vy5Z+qw6Yqk/teWVg5DU8n49YAiRHnBYmPiHkY7s/Cg8oYHjIvxziAY3gApzJ4PNYDPA6cs5aFyWZlok3i9diy2/jMsV63Ubeu6Sddwzty/9cJjrMFxlla9gUgLXsJkgCRlifrgcKFtVHb8Butmv9fCvnIjaU2/QXN2wKmYvyGhva4ghqjTJSXx0BUx2ho3AXwtGrVauY999wDPG8CkG7oVWVGr1111VVvKnv4SJ03TW6tjHSebAI1AgJAqk58NGrUqDCdkoUHQAwPL4YRJFttYpflmCcPHtxWNutCgWI3FpshiteBwetZi/fL28Y618HDps+vy2PcoHa8SGCcJ2jOUbv2k/WVyvTW595aP13Lw+SqtuFPyqVdv+BFccaKgwcPPuSCCy74XB08VxbAcSN7gIr0kEbCrRiG6hoNz585IU1W530nWN7Xjb6tm/ofAOnGXtXyJTXAiyNGjHhRyvSyzvmJAtofmI9CnqmHYXoUqSrzX/xgj4A8BgcjbjE8TFUQf/HCu+MdoEVxsDjTMjxO1x00xwpko3OxeH1hGecFbF3rd3qwx8lVDZaqXKL2BJ4L1Y4A9E9M6+dqWy+tt77//vtXr/b/nciWgQMHrqYncnfZOAWrPxsppnEBhhiFhkTiaUCeKLbH+1bVqJMnm0B5vfXWKyjwnC5V+EA39h4A6cb+J3tD9qo+v6zli3pintfyGYH0jID5n2Kjb5o2bfoD8ZFAKgA0isSLU4CUFx8xUEjsFIODES8YHkyQTBYAXwme7wXRT4rFyrVeMESx+gCPAYoVCIhiA6gsVFameL0qRj2cQ+cvSBF/0nXNFERvS4XvURsOUptdprYaqOXFWvbX8kJM62eNGzeOsZ1NpfQ1C4rlnlaR9LeX4tymQPIbYppsR9MpNBoprH/jxPwP/pWGz+5fFQM6nmxUR8YfYPxWN/ShbvB9Ld/V8i0tgwvTsgIg2XOyZ/R5kr6bqGzsBTXau6rryzZt2szG/fi6cGu8pknG5viI363zekYMDkbQz/SE4RGMbwm0CQLwxfPPP5//+fmZOmuq2mF2x44d58oKdmUGiczLLiyGyJaFCMvbZjNg3oc6qZ8HVypTLohn6/MUpfEv6z4f1r3drHa5Ru1zldrmSin2IKnPFfoMRATM+8nqVfoXTqtSpC7LSm2aCpxbBc1nWbVxB9MgvKhFJwONjZiAEc3sMVU1gETByGw23njjctU1TTf4sW76Iy0NEC7sTa0HBZK9ggvT9qBA+u5pANK28UOHDp0oxXmeTle9U6VIZSgEUJBdMdFKfHTnnXeGF8Oy8GA8GIZHHfShGn6i6p+kQHLigw8+OOmOO+54VhC+pAftTanwZ+rQqdpvpoL6uco8C/whBODlQYtjI0OVVSdDFhvfsz/GsdRBfVLpgpSvTLDO1rGTlVC8of57Uq58mFzxv9UeN8iGyK7TNQ9RG10vu1J2uhS7k6yO7qPSv2xapSLXtLxkvb/ihKlkUOrMecChcxmDoXNjaDDeeWFwj6eDAbbssVUxBr2IK8hsNt1003J18DTd9Ke6+U+0rFAgrb8lswK9pu0vA5DWn9P6s9r+lGyiPo/Tcoy+G63GHK24ZpLU6ENBP5e0G5dLvMb4Ea955MHDO0WGp0WLFv9T/XfIHqZegfSULMAqm6DzTBw5cuTEu++++xm5wVcE5ztkiApUvxI4M9XZ38vVzdU1lGtZYPYduIihMFw2BmyYt7OP9mX/Mn2eo7r4V9mT1R9vKn95Wur5qBRxqEC4Q/d8u67lVl3jv7R+o+yWdFsYEOQ1Ul3jSghF2vULXoBGkt1FT897ZBwEmnkda6NBif5RCF5OZzzGbov3XmhsxkcYSENeGSqv6pgPwS6vYFCPsq2CAuC5evK+GzRo0JdShs910x+rIT6QAdA7aiAUiDjoNdkrMhToBRkAhU7VtvFajtFytOxxffeopPxxpbIvN27c+EsBMUtKUUZ8Q6APTDE88ViP7vcj1XG56rtM9QzW+o1av0M2XBA9wXlknG8iCqV9cKOTBNUkBavP3nXXXc8T4CtbfOPSSy9967zzzntfnfiB1PwDPXDvCOa31V5kkm9hupY3dA2vn3vuuS8JkueAX8ePlqKOfOSRRx7Q+e/FdJ57MK3fpfPeqeXt+nyTllzridq2m9Y3ktL84f96fSEV3UgT3dTr6pgCfx6EPyJEmssrpdlYxw1KA5OWAwbBISDhxkivrUSs161bN/yhAiYO8c8MjVcWTJNaEkPxBwY4nmN5GUyqVt6gQYM56uRv1XifqWEqXJjMLiwokJYvaYkLe1ZWoUDaNlbL0WrA/2r9UW0fJTUapfscr3t4Xar5eevWrb9XzFIAYq6Te2Xy0/AI6qmqY5DsctmlqiMEnrIB6ecrtbxBy3/L7tZ5HuJcsifUgWO1bYLWJ2mfZ/TZLhbgRuhzAAHTNd6HaX2Ylg9gOu5Bm/YHnGHp90O1vE3brtE6L7P3lDEb3kSfa0kF/6purvk4TV65+uqr91Dw+DXA8Ptt/91f/mYfRiAp6kPnAg1GwwIPioKLIs4hIAUk3sBDfQwRIBAbkX4DAwExIOECs/Dg89mPY1A03t5jYI4Xw1AkPfnlcmtzFLd8J5cwWbCTib2jxsOFVSiQ1gEoViAUgI4DoCe1/l8tH5ON0raHpQzDFfeMUtzypK7tFZ3jGylOGTEGMdIKK6xQpuuaLCWk/qt1OJAA0ECtX6w6LtI6I7bnanmOlmdjrMtIhc+XDdA2KxaxyM3pNo4ZoHquTrcZoqH6LkBk07Zb0uNJrXtq20GyDrr+pnJH/HGmdXBJC20aYX5F4DQdPHjwW2Qf8U9VSV3JRvhdE69q6gJDmkvaCzwGB6nHAAglIm5BYQAByc/GR4DhNwRxbTzlVjSCQdJ0u0GWTE4yo02MQryV/uWwgkAsSO1+UvA4Xdf6kVJ6UvmgQDID9LysAiBtH6/PQYH0OSiQ1kdpdYTWH9L6MCnA/aprqOB8vHnz5h/qegsCZ4o+P6Tv6PRrZTFAQYFkASDZP1XX2erIM7Xso+2MnVQM/2v78frcVZ3Nn2z7A9M8/F1juaHV9P3a2hb+wKT22VTKuA3rNoHBn3Tjr5H+pcbjMDUtTDXogo9So0xBZXgpitQVFWJMBIj4NQQ/X0WBrEj8eVi+J1vBtQGPwSEIBR4m96xGZGG8n8PkIvGMQSLI5tULICNQJOBGpfy992HEGRXyn5xjMJDAmndsmKxU7FJAkXT+L3V9FaPR6oCgQFo+p8/j1ejIPWqDC9HHJ3+mQLKH2EdLnnKefnn0u+5TXMI+PPU3ya7X+nWyq7WOCjjttQu7QOsMuAHQWVr2GTNmDKO2p+rz0TpvK9Qh7YJfbhEEf9KNtRc8F+jm1L6PfYvCoDaAQvyD2jD6yiAbcZAH24AJiHgfBtj4OSsuDYA8g8vAFWkm6SiqQnZBxxPXAJIVxjEO21j3NmImJkmJqQwOLszg2MhGcDHa7wd1NtMZPxtMlD0hO2HcuHHEAW31PRN/l2kJKAS6IZCWPaxjhqcA3a/1AJC+J4shrrhVRhaDApH+Mn4yWMswACe7RJ+JO8Loreo5B4C0jbmjf6itt6zxINzSVoBIN1lL8tksvVHihTI1QPgDSP5NNxAR/8S/C+KzXRzKBUxMC6A+jFEADh3LIBbjE4x1kIaiMoCEIsVqhAESv0/HTQEOLsvgcIyh4TuCbNSP73TMHMFDHEQqH6YzZP/RvTWOB8F4mYkJP/7mjL7nJW/ik6Faf0TLkVoO17YHtX4/gaw+3009+nyb7BatG6AhWg8Aya7QMQAZAJJdoPXztI2Jx9bjx49fNT39r7+kf5+OVO8L3XyZ1gtahnkg1Ahw/BqDg2aCXsBhwA3V4jOdi+sCHIJPBrcYhfU4BmpE7IPr4uUvXBRBMq4OOBznGBwbGRzjM5ybcSGpWIH4R7HBh7pm0ngyrzMETpVeXpIr+XOqTL0BBnhUjxVoqLbfrWVIg7U9HkdhEI446CqZpwAulQHQmapr8/QUv71CMKdGaC8jBSXwnKwGAqbwZ14ZGwIisie7LMaBiIEADFfHlACdzGsCKBEAGRwgAB7ezOPXB6TGZGxWnCw8KBYukXMCIAG54CkoAP9R4H4lt0sKf5+uk7f8F2hcg/RWdfCHjo7QfZ6vulCX27SN9Ds7EBcUSOthCkDG8D+ZF69tVv6X0n9LRY1RS43SUQ13ruxxNdR0YqShQ4cGNSIeAhJclBWFeR7iHgJplAI1Qq0IqPkOeEjfDQ6qAzyZ7CqsAx5BOq9fkIERFylOKlfM870C+6/lil7QNZ7GH19ML7nGBZB0j1uq3t10z924d903KTUDcUwBsF6hQNrG23lN0vGVUskWYiQ16Ho0khqst9bJbMJLVcRH/BMOXhclSAYKQLAR3DLyjEoRL6Eg7AdAVh1cVgwP6wwPMKEJlGRgBNuk6gLyO8UzX+r8IwXN39XJi+wdW+qW8b8YmBPaQyAxscjwPwAN0fauUp3VdU01H/r/LRU1JH9Bk8zjU9kPAqtcy/APN1AK3A0wkD3x924Y58ENEf/g3pigxOXxGYgMG58ZPiCbY9aegFrpfLn2+VHbZ+icn8suV2fWfIJvAQqBuIBpyctTS3zs5ZdelMmsrIYkg7lW8DBhSIxUjiqR0hNY49aIaYAIIAiSgYntAISLIz7CxTFwyYg0GZjim0Ljxo35DfycESNGfKO6H1Hdu6enLpVfUVlGT+SGkvIO6uR+UgfGUqZrGf54Nuk9MRBgoEZMaTCazOiz/9o7sRJTGrgoxTYFpfll11577ZwUSAbh+JOupaf911wYV1GHr60ObyRjyJ5BvPCTF1J/XBvBNqk8A4PMaxHXYKThKNNZZ51VpnhqruKrSYJye/7fd1p9qfzWilxbA8HDZOD7Ws7UskxghekP4hsCZUAi5lEAXtB338gu0/e/ncG2Uqm8MPIqKDrKGKUdJ1WZIiugSri3kSNH/qh1ZsT3J8tLDyuVUvn/hfRW8GwkRWonWPjxPXNO78jOFUzz/18HpVIqFGb7BczqvLbAKwvp5lJZasrvfvf/ABDPIJpyCa2UAAAAAElFTkSuQmCCUEsDBBQABgAIAAAAIQC6m/UV2wAAAAUBAAAPAAAAZHJzL2Rvd25yZXYueG1sTI9BSwMxEIXvgv8hjODNJu2WKNvNFhH0WLUKXtPNdLO4mcQkbVd/vdGLXgYe7/HeN816ciM7YkyDJwXzmQCG1HkzUK/g9eX+6gZYypqMHj2hgk9MsG7PzxpdG3+iZzxuc89KCaVaK7A5h5rz1Fl0Os18QCre3kenc5Gx5ybqUyl3I18IIbnTA5UFqwPeWezetwenID4+ha+NXTy8hb7aTHP5wasslbq8mG5XwDJO+S8MP/gFHdrCtPMHMomNCsoj+fcW71rIJbCdgqUUFfC24f/p228AAAD//wMAUEsDBBQABgAIAAAAIQA3J0dhzAAAACkCAAAZAAAAZHJzL19yZWxzL2Uyb0RvYy54bWwucmVsc7yRwWoCMRCG70LfIcy9m90ViohZLyJ4FfsAQzKbDW4mIYmlvr2BUqgg9eZxZvi//4PZbL/9LL4oZRdYQde0IIh1MI6tgs/T/n0FIhdkg3NgUnClDNvhbbE50oylhvLkYhaVwlnBVEpcS5n1RB5zEyJxvYwheSx1TFZG1Ge0JPu2/ZDpLwOGO6Y4GAXpYJYgTtdYm5+zwzg6TbugL564PKiQztfuCsRkqSjwZBz+LJdNZAvysUP/Gof+P4fuNQ7dr4O8e/BwAwAA//8DAFBLAQItABQABgAIAAAAIQCxgme2CgEAABMCAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhADj9If/WAAAAlAEAAAsAAAAAAAAAAAAAAAAAOwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAMVnEGL0BgAAfSoAAA4AAAAAAAAAAAAAAAAAOgIAAGRycy9lMm9Eb2MueG1sUEsBAi0ACgAAAAAAAAAhABX68BV0IwAAdCMAABQAAAAAAAAAAAAAAAAAWgkAAGRycy9tZWRpYS9pbWFnZTEucG5nUEsBAi0ACgAAAAAAAAAhAM+MBeimLgAApi4AABQAAAAAAAAAAAAAAAAAAC0AAGRycy9tZWRpYS9pbWFnZTIucG5nUEsBAi0ACgAAAAAAAAAhAK+yYhPpPQAA6T0AABQAAAAAAAAAAAAAAAAA2FsAAGRycy9tZWRpYS9pbWFnZTMucG5nUEsBAi0AFAAGAAgAAAAhALqb9RXbAAAABQEAAA8AAAAAAAAAAAAAAAAA85kAAGRycy9kb3ducmV2LnhtbFBLAQItABQABgAIAAAAIQA3J0dhzAAAACkCAAAZAAAAAAAAAAAAAAAAAPuaAABkcnMvX3JlbHMvZTJvRG9jLnhtbC5yZWxzUEsFBgAAAAAIAAgAAAIAAP6bAAAAAA==" editas="canvas" w14:anchorId="265C5F01">
+                <v:shape id="_x0000_s1195" style="position:absolute;width:44856;height:29229;visibility:visible;mso-wrap-style:square" filled="true" type="#_x0000_t75">
+                  <v:fill o:detectmouseclick="true" />
+                  <v:path o:connecttype="none" />
+                </v:shape>
+                <v:rect id="Rectangle 6" style="position:absolute;left:665;top:13214;width:10451;height:4967;visibility:visible;mso-wrap-style:square;v-text-anchor:middle" o:spid="_x0000_s1196" fillcolor="white [3201]" strokecolor="black [3200]" strokeweight="1pt" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQC77vfIxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8gRvdWML2qZugpQWBIvS1IPHR/Y1CWbfht1tEv+9WxA8DjPzDbPOR9OKnpxvLCtYzBMQxKXVDVcKjj+fjy8gfEDW2FomBRfykGeThzWm2g78TX0RKhEh7FNUUIfQpVL6siaDfm474uj9WmcwROkqqR0OEW5a+ZQkS2mw4bhQY0fvNZXn4s8osIfm0m7c677/otVpdwjJMC4/lJpNx80biEBjuIdv7a1W8LyC/y/xB8jsCgAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhALvu98jEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:textbox>
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4B569936" w14:textId="77777777">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r>
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="dark1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>Jakość oprogramowania</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:rect>
+                <v:rect id="Rectangle 12" style="position:absolute;left:18347;top:3761;width:10451;height:4968;visibility:visible;mso-wrap-style:square;v-text-anchor:middle" o:spid="_x0000_s1197" fillcolor="white [3201]" strokecolor="black [3200]" strokeweight="1pt" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQDKcWO6wAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRE/LisIwFN0L/kO4A+40HQUf1SgiDgyMKD4WLi/NnbZMc1OSTFv/3iwEl4fzXm06U4mGnC8tK/gcJSCIM6tLzhXcrl/DOQgfkDVWlknBgzxs1v3eClNtWz5Tcwm5iCHsU1RQhFCnUvqsIIN+ZGviyP1aZzBE6HKpHbYx3FRynCRTabDk2FBgTbuCsr/Lv1FgT+Wj2rrFsTnQ7P5zCknbTfdKDT667RJEoC68xS/3t1YwiWPjl/gD5PoJAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAynFjusAAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPQCAAAAAA==">
+                  <v:textbox>
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4DC02227" w14:textId="77777777">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00540146">
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="dark1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>Jakość użytkowa</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:rect>
+                <v:rect id="Rectangle 13" style="position:absolute;left:18347;top:13214;width:10451;height:4967;visibility:visible;mso-wrap-style:square;v-text-anchor:middle" o:spid="_x0000_s1198" fillcolor="white [3201]" strokecolor="black [3200]" strokeweight="1pt" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBsARzBwAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRE/LisIwFN0L/kO4A+40HREf1SgiDgyMKD4WLi/NnbZMc1OSTFv/3iwEl4fzXm06U4mGnC8tK/gcJSCIM6tLzhXcrl/DOQgfkDVWlknBgzxs1v3eClNtWz5Tcwm5iCHsU1RQhFCnUvqsIIN+ZGviyP1aZzBE6HKpHbYx3FRynCRTabDk2FBgTbuCsr/Lv1FgT+Wj2rrFsTnQ7P5zCknbTfdKDT667RJEoC68xS/3t1Ywievjl/gD5PoJAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAbAEcwcAAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPQCAAAAAA==">
+                  <v:textbox>
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7C8E5F7F" w14:textId="77777777">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00540146">
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="dark1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>Jakość zewnętrzna</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:rect>
+                <v:rect id="Rectangle 14" style="position:absolute;left:18347;top:22667;width:10451;height:4967;visibility:visible;mso-wrap-style:square;v-text-anchor:middle" o:spid="_x0000_s1199" fillcolor="white [3201]" strokecolor="black [3200]" strokeweight="1pt" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQADTblaxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvhf6H5RW81Y0itkZXkWJBUCqNHjw+ss8kNPs27G6T+O9dQfA4zMw3zGLVm1q05HxlWcFomIAgzq2uuFBwOn6/f4LwAVljbZkUXMnDavn6ssBU245/qc1CISKEfYoKyhCaVEqfl2TQD21DHL2LdQZDlK6Q2mEX4aaW4ySZSoMVx4USG/oqKf/L/o0Ce6iu9drNfto9fZx3h5B0/XSj1OCtX89BBOrDM/xob7WCyQjuX+IPkMsbAAAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAANNuVrEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:textbox>
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7DCD31E3" w14:textId="77777777">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00540146">
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="dark1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>Jakość wewnętrzna</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:rect>
+                <v:shape id="Picture 27" style="position:absolute;left:29551;top:22577;width:4968;height:4968;visibility:visible;mso-wrap-style:square" alt="MCj04339320000[1]" o:spid="_x0000_s1200" type="#_x0000_t75" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQAO7TDJxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvQv/D8gpepG6MxWrqKhJQeulBK54f2WcSkn2b7q4a/31XEHocZuYbZrnuTSuu5HxtWcFknIAgLqyuuVRw/Nm+zUH4gKyxtUwK7uRhvXoZLDHT9sZ7uh5CKSKEfYYKqhC6TEpfVGTQj21HHL2zdQZDlK6U2uEtwk0r0ySZSYM1x4UKO8orKprDxShIGpN+fOf59NjY30Ux2vWzk9srNXztN58gAvXhP/xsf2kF7yk8vsQfIFd/AAAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAA7tMMnEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:imagedata o:title="MCj04339320000[1]" r:id="rId46" />
+                </v:shape>
+                <v:shape id="Picture 28" style="position:absolute;left:29638;top:3940;width:4968;height:4968;visibility:visible;mso-wrap-style:square" alt="MCj04348880000[1]" o:spid="_x0000_s1201" type="#_x0000_t75" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQDM+aiOxQAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9BawIxFITvgv8hvEJvmm0VKatRikXw0kK1lXp7bJ6bpZuXJYm7W399Iwgeh5n5hlmseluLlnyoHCt4GmcgiAunKy4VfO03oxcQISJrrB2Tgj8KsFoOBwvMtev4k9pdLEWCcMhRgYmxyaUMhSGLYewa4uSdnLcYk/Sl1B67BLe1fM6ymbRYcVow2NDaUPG7O1sF7xM/q36O/rCfdkfzdm4vH9+Hi1KPD/3rHESkPt7Dt/ZWK5hO4Pol/QC5/AcAAP//AwBQSwECLQAUAAYACAAAACEA2+H2y+4AAACFAQAAEwAAAAAAAAAAAAAAAAAAAAAAW0NvbnRlbnRfVHlwZXNdLnhtbFBLAQItABQABgAIAAAAIQBa9CxbvwAAABUBAAALAAAAAAAAAAAAAAAAAB8BAABfcmVscy8ucmVsc1BLAQItABQABgAIAAAAIQDM+aiOxQAAANsAAAAPAAAAAAAAAAAAAAAAAAcCAABkcnMvZG93bnJldi54bWxQSwUGAAAAAAMAAwC3AAAA+QIAAAAA">
+                  <v:imagedata o:title="MCj04348880000[1]" r:id="rId47" />
+                </v:shape>
+                <v:shape id="Picture 29" style="position:absolute;left:29763;top:12384;width:5966;height:5965;visibility:visible;mso-wrap-style:square" alt="MCj04339410000[1]" o:spid="_x0000_s1202" type="#_x0000_t75" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBYBkV8wwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9BawIxFITvhf6H8ARvNWtR0dUopWLx4qGrP+C5ee4u2bwsSdT13zeC0OMwM98wq01vW3EjHxrHCsajDARx6XTDlYLTcfcxBxEissbWMSl4UIDN+v1thbl2d/6lWxErkSAcclRQx9jlUoayJoth5Dri5F2ctxiT9JXUHu8Jblv5mWUzabHhtFBjR981laa4WgWX8/RgzHZKPydTzIK5+nG1OCs1HPRfSxCR+vgffrX3WsFkAs8v6QfI9R8AAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAWAZFfMMAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPcCAAAAAA==">
+                  <v:imagedata o:title="MCj04339410000[1]" r:id="rId48" />
+                </v:shape>
+                <v:shape id="Text Box 30" style="position:absolute;left:33140;width:8122;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1203" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCMW4nqxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8oTe6sZiq0RXUSHUY6u5eHtmn0kw+zbdXWPsr+8WCh6HmfmGWax604iOnK8tKxiPEhDEhdU1lwryQ/YyA+EDssbGMim4k4fVcvC0wFTbG39Rtw+liBD2KSqoQmhTKX1RkUE/si1x9M7WGQxRulJqh7cIN418TZJ3abDmuFBhS9uKisv+ahScuumxyw4/Ltuc8s2H3Obf4TNR6nnYr+cgAvXhEf5v77SCyRv8fYk/QC5/AQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAIxbierEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:shadow />
+                  <v:textbox style="mso-fit-shape-to-text:t">
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4683313B" w14:textId="77777777">
+                        <w:pPr>
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00540146">
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="text1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>punkt widzenia</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <v:shape id="Text Box 31" style="position:absolute;left:34114;top:4767;width:7004;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1204" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQB8iRedwwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8oTe6sYiVqKrqBDssdVcvD2zzySYfRt3tzH667uFgsdhZr5hFqveNKIj52vLCsajBARxYXXNpYL8kL3NQPiArLGxTAru5GG1HLwsMNX2xt/U7UMpIoR9igqqENpUSl9UZNCPbEscvbN1BkOUrpTa4S3CTSPfk2QqDdYcFypsaVtRcdn/GAWn7uPYZYeHyzanfLOT2/wavhKlXof9eg4iUB+e4f/2p1YwmcLfl/gD5PIXAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAfIkXncMAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPcCAAAAAA==">
+                  <v:shadow />
+                  <v:textbox style="mso-fit-shape-to-text:t">
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="73DCD909" w14:textId="77777777">
+                        <w:pPr>
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00540146">
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="text1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>użytkownika</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <v:shape id="Text Box 32" style="position:absolute;left:35796;top:13689;width:7253;height:4340;visibility:visible;mso-wrap-style:square;v-text-anchor:top" o:spid="_x0000_s1205" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBKXCKHxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9fa8IwFMXfB/sO4Qq+aarWbXRGkcFEpi/qhq+X5i7t1tyUJtq6T28EYY+H8+fHmS06W4kzNb50rGA0TEAQ506XbBR8Ht4HLyB8QNZYOSYFF/KwmD8+zDDTruUdnffBiDjCPkMFRQh1JqXPC7Loh64mjt63ayyGKBsjdYNtHLeVHCfJk7RYciQUWNNbQfnv/mQjxByTqbWrrfka/4XJMf3ZLD8OSvV73fIVRKAu/Ifv7bVWkD7D7Uv8AXJ+BQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAEpcIofEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:shadow />
+                  <v:textbox>
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00A33377" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7A4C5F1D" w14:textId="3AACF3FE">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:cstheme="minorHAnsi" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00A33377">
+                          <w:rPr>
+                            <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:cstheme="minorHAnsi" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>kierownika projektu</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <v:shape id="Text Box 33" style="position:absolute;left:34519;top:23125;width:7664;height:3594;visibility:visible;mso-wrap-style:square;v-text-anchor:top" o:spid="_x0000_s1206" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQAbvsisvwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRE/LisIwFN0L/kO4ghvRVBGRahSfILMbFcHdtbm21eamNFGrXz9ZDLg8nPd0XptCPKlyuWUF/V4EgjixOudUwfGw7Y5BOI+ssbBMCt7kYD5rNqYYa/viX3rufSpCCLsYFWTel7GULsnIoOvZkjhwV1sZ9AFWqdQVvkK4KeQgikbSYM6hIcOSVhkl9/3DKNjw7bRaL4rR+efCD8r7yw93aqXarXoxAeGp9l/xv3unFQzD2PAl/AA5+wMAAP//AwBQSwECLQAUAAYACAAAACEA2+H2y+4AAACFAQAAEwAAAAAAAAAAAAAAAAAAAAAAW0NvbnRlbnRfVHlwZXNdLnhtbFBLAQItABQABgAIAAAAIQBa9CxbvwAAABUBAAALAAAAAAAAAAAAAAAAAB8BAABfcmVscy8ucmVsc1BLAQItABQABgAIAAAAIQAbvsisvwAAANsAAAAPAAAAAAAAAAAAAAAAAAcCAABkcnMvZG93bnJldi54bWxQSwUGAAAAAAMAAwC3AAAA8wIAAAAA">
+                  <v:shadow />
+                  <v:textbox style="mso-fit-shape-to-text:t">
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4D12AE3C" w14:textId="77777777">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00540146">
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="text1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>projektanta - programisty</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <v:shapetype id="_x0000_t33" coordsize="21600,21600" o:oned="true" filled="false" o:spt="33" path="m,l21600,r,21600e">
+                  <v:stroke joinstyle="miter" />
+                  <v:path fillok="false" arrowok="true" o:connecttype="none" />
+                  <o:lock v:ext="edit" shapetype="true" />
+                </v:shapetype>
+                <v:shape id="Łącznik: łamany 49" style="position:absolute;left:8634;top:3501;width:6969;height:12457;rotation:90;flip:x y;visibility:visible;mso-wrap-style:square" o:spid="_x0000_s1207" strokecolor="black [3200]" strokeweight=".5pt" o:connectortype="elbow" type="#_x0000_t33" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQC6UISyxQAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Pa8JAEMXvBb/DMkJvdddQa5u6BhFahNZD1UOPQ3ZMgtnZkN388dt3BaHHx5v3e/NW2Whr0VPrK8ca5jMFgjh3puJCw+n48fQKwgdkg7Vj0nAlD9l68rDC1LiBf6g/hEJECPsUNZQhNKmUPi/Jop+5hjh6Z9daDFG2hTQtDhFua5ko9SItVhwbSmxoW1J+OXQ2vrHPE0Xd9+m6XCRfn78qnFW91/pxOm7eQQQaw//xPb0zGp7f4LYlAkCu/wAAAP//AwBQSwECLQAUAAYACAAAACEA2+H2y+4AAACFAQAAEwAAAAAAAAAAAAAAAAAAAAAAW0NvbnRlbnRfVHlwZXNdLnhtbFBLAQItABQABgAIAAAAIQBa9CxbvwAAABUBAAALAAAAAAAAAAAAAAAAAB8BAABfcmVscy8ucmVsc1BLAQItABQABgAIAAAAIQC6UISyxQAAANsAAAAPAAAAAAAAAAAAAAAAAAcCAABkcnMvZG93bnJldi54bWxQSwUGAAAAAAMAAwC3AAAA+QIAAAAA">
+                  <v:stroke endarrow="block" />
+                </v:shape>
+                <v:shapetype id="_x0000_t32" coordsize="21600,21600" o:oned="true" filled="false" o:spt="32" path="m,l21600,21600e">
+                  <v:path fillok="false" arrowok="true" o:connecttype="none" />
+                  <o:lock v:ext="edit" shapetype="true" />
+                </v:shapetype>
+                <v:shape id="Łącznik prosty ze strzałką 50" style="position:absolute;left:11116;top:15698;width:7231;height:0;visibility:visible;mso-wrap-style:square" o:spid="_x0000_s1208" strokecolor="black [3200]" strokeweight=".5pt" o:connectortype="straight" type="#_x0000_t32" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCkAjCivQAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRE/JCsIwEL0L/kMYwZumCopWo7ggqDcXPA/N2BabSW2irX9vDoLHx9vny8YU4k2Vyy0rGPQjEMSJ1TmnCq6XXW8CwnlkjYVlUvAhB8tFuzXHWNuaT/Q++1SEEHYxKsi8L2MpXZKRQde3JXHg7rYy6AOsUqkrrEO4KeQwisbSYM6hIcOSNhklj/PLKKjR36brVfrcrLeHfTMqnuPL9ahUt9OsZiA8Nf4v/rn3WsEorA9fwg+Qiy8AAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEApAIwor0AAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPECAAAAAA==">
+                  <v:stroke joinstyle="miter" endarrow="block" />
+                </v:shape>
+                <v:shape id="Łącznik: łamany 51" style="position:absolute;left:8634;top:15437;width:6970;height:12457;rotation:90;flip:x;visibility:visible;mso-wrap-style:square" o:spid="_x0000_s1209" strokecolor="black [3200]" strokeweight=".5pt" o:connectortype="elbow" type="#_x0000_t33" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQD4ssTsxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvhf6H5Qne6iaCIURXkUBB6EGaFom3R/aZhGTfhuxW4793C4LHYWa+YTa7yfTiSqNrLSuIFxEI4srqlmsFvz+fHykI55E19pZJwZ0c7LbvbxvMtL3xN10LX4sAYZehgsb7IZPSVQ0ZdAs7EAfvYkeDPsixlnrEW4CbXi6jKJEGWw4LDQ6UN1R1xZ9RkJ/Ksu+O3T5JV+Ux/ToN3eV+Vmo+m/ZrEJ4m/wo/2wetYBXD/5fwA+T2AQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAPiyxOzEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:stroke endarrow="block" />
+                </v:shape>
+                <v:shape id="Text Box 31" style="position:absolute;left:6682;top:4291;width:10732;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1210" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCGa4dDxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Pa8JAFMTvgt9heYXedFOhraSuokKoR//k4u2ZfU2C2bdxdxujn74rFDwOM/MbZrboTSM6cr62rOBtnIAgLqyuuVSQH7LRFIQPyBoby6TgRh4W8+Fghqm2V95Rtw+liBD2KSqoQmhTKX1RkUE/ti1x9H6sMxiidKXUDq8Rbho5SZIPabDmuFBhS+uKivP+1yg4dZ/HLjvcXbY65atvuc4vYZso9frSL79ABOrDM/zf3mgF7xN4fIk/QM7/AAAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAIZrh0PEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:shadow />
+                  <v:textbox style="mso-fit-shape-to-text:t">
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4F64204B" w14:textId="77777777">
+                        <w:pPr>
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r>
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="text1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>wymagania użytkowe</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <v:shape id="Text Box 31" style="position:absolute;left:10938;top:11871;width:7409;height:3899;visibility:visible;mso-wrap-style:square;v-text-anchor:top" o:spid="_x0000_s1211" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCwvrJZwwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9LawIxFIX3Qv9DuEJ3mvFVZDSKFBTRbnQqbi+Ta2bayc0wSXX01zeFgsvDeXyc+bK1lbhS40vHCgb9BARx7nTJRsFntu5NQfiArLFyTAru5GG5eOnMMdXuxge6HoMRcYR9igqKEOpUSp8XZNH3XU0cvYtrLIYoGyN1g7c4bis5TJI3abHkSCiwpveC8u/jj40Qc04m1m4+zGn4CKPz+Gu/2mVKvXbb1QxEoDY8w//trVYwGcHfl/gD5OIXAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAsL6yWcMAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPcCAAAAAA==">
+                  <v:shadow />
+                  <v:textbox>
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="274C7A9B" w14:textId="77777777">
+                        <w:pPr>
+                          <w:jc w:val="center" />
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r>
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="text1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>wymagania zewnętrzne</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <v:shape id="Text Box 31" style="position:absolute;left:6015;top:22998;width:11900;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1212" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBmzrqsxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8oTe6sZiq0RXUSHUY6u5eHtmn0kw+zbdXWPsr+8WCh6HmfmGWax604iOnK8tKxiPEhDEhdU1lwryQ/YyA+EDssbGMim4k4fVcvC0wFTbG39Rtw+liBD2KSqoQmhTKX1RkUE/si1x9M7WGQxRulJqh7cIN418TZJ3abDmuFBhS9uKisv+ahScuumxyw4/Ltuc8s2H3Obf4TNR6nnYr+cgAvXhEf5v77SCtwn8fYk/QC5/AQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAGbOuqzEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+                  <v:shadow />
+                  <v:textbox style="mso-fit-shape-to-text:t">
+                    <w:txbxContent>
+                      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="26F64BFD" w14:textId="77777777">
+                        <w:pPr>
+                          <w:textAlignment w:val="baseline" />
+                          <w:rPr>
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                        </w:pPr>
+                        <w:r>
+                          <w:rPr>
+                            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+                            <w:color w:val="000000" w:themeColor="text1" />
+                            <w:kern w:val="24" />
+                            <w:sz w:val="16" />
+                            <w:szCs w:val="16" />
+                          </w:rPr>
+                          <w:t>wymagania wewnętrzne</w:t>
+                        </w:r>
+                      </w:p>
+                    </w:txbxContent>
+                  </v:textbox>
+                </v:shape>
+                <w10:anchorlock />
+              </v:group>
+            </w:pict>
+          </mc:Fallback>
+        </mc:AlternateContent>
+      </w:r>
+    </w:p>
+    <w:sectPr w:rsidRPr="00001019" w:rsidR="008666FE" w:rsidSect="008B4431">
+      <w:pgSz w:w="11906" w:h="16838" />
+      <w:pgMar w:top="1417" w:right="1417" w:bottom="1417" w:left="1417" w:header="708" w:footer="680" w:gutter="0" />
+      <w:cols w:space="708" />
+      <w:docGrid w:linePitch="326" />
+    </w:sectPr>
+  </w:body>
+</w:document>

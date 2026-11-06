@@ -37355,7 +37355,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -37425,7 +37429,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -37495,7 +37503,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -37565,7 +37577,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -37729,7 +37745,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -37799,7 +37819,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -37870,7 +37894,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -63303,7 +63331,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63373,7 +63405,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63443,7 +63479,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63523,7 +63563,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63584,7 +63628,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63620,7 +63668,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63656,7 +63708,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63692,7 +63748,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63728,7 +63788,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63764,7 +63828,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63800,7 +63868,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63836,7 +63908,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63913,7 +63989,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -63958,7 +64038,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -64032,7 +64116,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -64077,7 +64165,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -100949,7 +101041,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -101117,7 +101213,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -101189,7 +101289,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -101633,7 +101737,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -101705,7 +101813,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -103987,7 +104099,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -104064,7 +104180,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -104141,7 +104261,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -104218,7 +104342,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105434,7 +105562,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105501,7 +105633,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105568,7 +105704,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105635,7 +105775,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105702,7 +105846,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105769,7 +105917,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105836,7 +105988,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -105903,7 +106059,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -108169,7 +108329,11 @@
                           <a:extLst>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -108226,7 +108390,11 @@
                           <a:extLst>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -108283,7 +108451,11 @@
                           <a:extLst>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -108340,7 +108512,11 @@
                           <a:extLst>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -108397,7 +108573,11 @@
                           <a:extLst>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -108454,7 +108634,11 @@
                           <a:extLst>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156064,7 +156248,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156104,7 +156292,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156165,7 +156357,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156205,7 +156401,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156440,7 +156640,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156476,7 +156680,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156516,7 +156724,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156581,7 +156793,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156642,7 +156858,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156687,7 +156907,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156748,7 +156972,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156793,7 +157021,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156854,7 +157086,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -156899,7 +157135,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -261536,7 +261776,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -262389,7 +262633,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -262482,7 +262730,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263114,7 +263366,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263150,7 +263406,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263570,7 +263830,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263607,7 +263871,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263644,7 +263912,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263680,7 +263952,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263860,7 +264136,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263927,7 +264207,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -263963,7 +264247,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -306353,7 +306641,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -306424,7 +306716,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -306493,7 +306789,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -306562,7 +306862,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -306631,7 +306935,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -306859,7 +307167,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -306930,7 +307242,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -307001,7 +307317,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -307072,7 +307392,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -307143,7 +307467,11 @@
                               </a:ext>
                               <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                                 <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a:effectLst />
+                                  <a:effectLst>
+                                    <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                      <a:schemeClr val="bg2" />
+                                    </a:outerShdw>
+                                  </a:effectLst>
                                 </a14:hiddenEffects>
                               </a:ext>
                             </a:extLst>
@@ -307894,7 +308222,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -307930,7 +308262,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308055,7 +308391,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308100,7 +308440,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308160,7 +308504,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308196,7 +308544,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308321,7 +308673,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308366,7 +308722,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308426,7 +308786,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308462,7 +308826,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308587,7 +308955,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308632,7 +309004,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308692,7 +309068,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308728,7 +309108,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308853,7 +309237,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308898,7 +309286,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308958,7 +309350,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -308994,7 +309390,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -309031,7 +309431,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -309212,7 +309616,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -309257,7 +309665,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355131,7 +355543,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355209,7 +355625,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355301,7 +355721,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355388,7 +355812,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355424,7 +355852,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355460,7 +355892,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355505,7 +355941,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355576,7 +356016,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355647,7 +356091,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355750,7 +356198,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -355821,7 +356273,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -429661,7 +430117,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -429839,7 +430299,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -429900,7 +430364,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -429943,7 +430411,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -429988,7 +430460,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430085,7 +430561,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430180,7 +430660,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430225,7 +430709,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430295,7 +430783,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430342,7 +430834,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430581,7 +431077,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430626,7 +431126,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430691,7 +431195,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430783,7 +431291,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -430828,7 +431340,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -431543,7 +432059,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -431626,7 +432146,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -431698,7 +432222,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>
@@ -431809,7 +432337,11 @@
                             </a:ext>
                             <a:ext uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                               <a14:hiddenEffects xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                <a:effectLst />
+                                <a:effectLst>
+                                  <a:outerShdw dist="35921" dir="2700000" algn="ctr" rotWithShape="0">
+                                    <a:schemeClr val="bg2" />
+                                  </a:outerShdw>
+                                </a:effectLst>
                               </a14:hiddenEffects>
                             </a:ext>
                           </a:extLst>

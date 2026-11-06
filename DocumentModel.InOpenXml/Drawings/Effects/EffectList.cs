@@ -41,7 +41,7 @@
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
 [ChildOf(typeof(DMWD.WholeFormatting))]
-public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList, DXD.Effect>
+public partial class EffectList : ModelElement<DXD.EffectList>
 {
   /// <summary>
   /// Blur effect applied to the element.
@@ -51,8 +51,12 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
   public Blur? Blur
   {
     get => GetProperty(ref _Blur);
-    set => SetProperty(ref _Blur, value);
+    set
+    {
+      SetProperty(ref _Blur, value);
+    }
   }
+
   private Blur? _Blur;
 
   /// <summary>
@@ -138,4 +142,5 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
     set => SetProperty(ref _SoftEdge, value);
   }
   private SoftEdge? _SoftEdge;
+
 }

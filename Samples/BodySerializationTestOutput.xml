@@ -30137,7 +30137,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -30245,7 +30251,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -30353,7 +30365,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -30461,7 +30479,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -30686,7 +30710,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -30794,7 +30824,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -30902,7 +30938,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -49769,7 +49811,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -49877,7 +49925,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -49989,7 +50043,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50097,7 +50157,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50162,7 +50228,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50225,7 +50297,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50288,7 +50366,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50351,7 +50435,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50414,7 +50504,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50477,7 +50573,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50540,7 +50642,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50603,7 +50711,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50711,7 +50825,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50824,7 +50944,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -50889,7 +51015,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -51008,7 +51140,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -83501,7 +83639,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -83721,7 +83865,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -83829,7 +83979,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -84338,7 +84494,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -84446,7 +84608,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -86328,7 +86496,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -86440,7 +86614,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -86552,7 +86732,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -86676,7 +86862,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -87572,7 +87764,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -87678,7 +87876,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -87784,7 +87988,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -87890,7 +88100,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -87996,7 +88212,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -88102,7 +88324,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -88208,7 +88436,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -88314,7 +88548,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -90357,7 +90597,13 @@
                       <shapePropertiesExtensionList>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -90422,7 +90668,13 @@
                       <shapePropertiesExtensionList>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -90487,7 +90739,13 @@
                       <shapePropertiesExtensionList>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -90552,7 +90810,13 @@
                       <shapePropertiesExtensionList>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -90617,7 +90881,13 @@
                       <shapePropertiesExtensionList>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -90682,7 +90952,13 @@
                       <shapePropertiesExtensionList>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -124454,7 +124730,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -124542,7 +124824,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -124607,7 +124895,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -124695,7 +124989,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -124925,7 +125225,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -124988,7 +125294,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125076,7 +125388,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125166,7 +125484,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125231,7 +125555,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125337,7 +125667,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125402,7 +125738,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125508,7 +125850,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125573,7 +125921,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -125679,7 +126033,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -184927,7 +185287,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -186005,7 +186371,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -186126,7 +186498,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -186692,7 +187070,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -186755,7 +187139,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187182,7 +187572,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187245,7 +187641,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187308,7 +187710,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187371,7 +187779,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187578,7 +187992,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187680,7 +188100,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -187743,7 +188169,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -212719,7 +213151,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -212827,7 +213265,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -212935,7 +213379,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213043,7 +213493,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213155,7 +213611,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213453,7 +213915,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213561,7 +214029,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213669,7 +214143,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213777,7 +214257,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -213885,7 +214371,13 @@
                           </d:ShapePropertiesExtension>
                           <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                             <hiddenEffectsProperties>
-                              <effectList />
+                              <effectList>
+                                <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                  <color>
+                                    <d:SchemeColor index="Background2" />
+                                  </color>
+                                </outerShadow>
+                              </effectList>
                             </hiddenEffectsProperties>
                           </d:ShapePropertiesExtension>
                         </shapePropertiesExtensionList>
@@ -214456,7 +214948,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -214519,7 +215017,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -214675,7 +215179,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -214783,7 +215293,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -214848,7 +215364,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -214911,7 +215433,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215067,7 +215595,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215175,7 +215709,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215240,7 +215780,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215303,7 +215849,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215459,7 +216011,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215567,7 +216125,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215632,7 +216196,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215695,7 +216265,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215851,7 +216427,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -215959,7 +216541,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -216024,7 +216612,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -216087,7 +216681,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -216150,7 +216750,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -216362,7 +216968,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -216470,7 +217082,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245061,7 +245679,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245152,7 +245776,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245247,7 +245877,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245312,7 +245948,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245375,7 +246017,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245438,7 +246086,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245544,7 +246198,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245652,7 +246312,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245760,7 +246426,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -245900,7 +246572,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -246008,7 +246686,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305298,7 +305982,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305488,7 +306178,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305553,7 +306249,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305627,7 +306329,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305703,7 +306411,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305823,7 +306537,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -305941,7 +306661,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306047,7 +306773,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306123,7 +306855,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306231,7 +306969,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306476,7 +307220,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306584,7 +307334,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306680,7 +307436,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306745,7 +307507,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -306851,7 +307619,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -307614,7 +308388,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -307765,7 +308545,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -307873,7 +308659,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>
@@ -308027,7 +308819,13 @@
                         </d:ShapePropertiesExtension>
                         <d:ShapePropertiesExtension uri="{AF507438-7753-43E0-B8FC-AC1667EBCBE1}">
                           <hiddenEffectsProperties>
-                            <effectList />
+                            <effectList>
+                              <outerShadow distance="35921" direction="2700000" alignment="Center" rotateWithShape="false">
+                                <color>
+                                  <d:SchemeColor index="Background2" />
+                                </color>
+                              </outerShadow>
+                            </effectList>
                           </hiddenEffectsProperties>
                         </d:ShapePropertiesExtension>
                       </shapePropertiesExtensionList>

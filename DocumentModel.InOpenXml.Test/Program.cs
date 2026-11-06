@@ -51,7 +51,7 @@ internal class Program
     //if (!Exec(new BodyParagraphsItemsEnumerationTest(), WhichTest.All, verbose)) return;
     //if (!Exec(new BodyRunItemsEnumerationTest(), WhichTest.All, verbose)) return;
     //if (!Exec(new BodyRunTextModificationTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new BodySerializationTest(), WhichTest.All, verbose)) return;
+    if (!Exec(new BodySerializationTest(), WhichTest.All, false)) return;
 
     Console.WriteLine("All tests passed.");
     Console.WriteLine();

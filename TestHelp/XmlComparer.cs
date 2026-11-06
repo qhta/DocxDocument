@@ -145,7 +145,7 @@ public class XmlComparer
     return ok;
   }
 
-  private static int Level = 0;
+  private int Level = 0;
 
   /// <summary>
   /// Compares two XML elements and their attributes, child elements, and values recursively.
@@ -157,12 +157,19 @@ public class XmlComparer
   /// <returns>True if the XML elements are identical; otherwise, false.</returns>
   private bool CompareXmlElements(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
-    //if (_verbose)
-    //  Console.WriteLine($"{new string(' ', Level * 2)}Comparing {validElement.GetStartTag()}");
-    Level++;
-    //if (headElement == null)
-      if (validElement.Name.LocalName == "p")
-        headElement = validElement;
+    if (_verbose)
+    {
+      Console.WriteLine($"{new string(' ', Level * 2)}Comparing {validElement.GetStartTag()}");
+      Level++;
+    }
+    else
+    {
+      if (elementsChecked % 1000 == 0)
+        Console.Write(".");
+      elementsChecked++;
+    }
+    if (validElement.Name.LocalName == "p")
+      headElement = validElement;
     // ReSharper disable once ReplaceWithSingleAssignment.True
     var ok = true;
     if (!CompareAttributes(headElement, groupElement, testElement, validElement))
@@ -243,16 +250,6 @@ public class XmlComparer
   /// <returns>True if the child elements are identical; otherwise, false.</returns>
   private bool CompareChildElementsIgnoringOrder(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
-    if (groupElement == null)
-    {
-      if (!_verbose)
-      {
-        if (elementsChecked % 1000 == 0)
-          Console.Write(".");
-        elementsChecked++;
-      }
-
-    }
     bool ok = true;
     var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
     var testElementsGrouping = testElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);

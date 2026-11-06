@@ -1,0 +1,213 @@
+=== <w:p w14:paraId="0FCF5CCA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidRDefault="00DC5A5D" w:rsidP="008D0ABF"> ===
+Test file line number: 1189
+<v:shape id="Text Box 30" style="position:absolute;left:33140;width:8122;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1203" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCMW4nqxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8oTe6sZiq0RXUSHUY6u5eHtmn0kw+zbdXWPsr+8WCh6HmfmGWax604iOnK8tKxiPEhDEhdU1lwryQ/YyA+EDssbGMim4k4fVcvC0wFTbG39Rtw+liBD2KSqoQmhTKX1RkUE/si1x9M7WGQxRulJqh7cIN418TZJ3abDmuFBhS9uKisv+ahScuumxyw4/Ltuc8s2H3Obf4TNR6nnYr+cgAvXhEf5v77SCyRv8fYk/QC5/AQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAIxbierEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox style="mso-fit-shape-to-text:t">
+    <w:txbxContent>
+      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4683313B" w14:textId="77777777">
+        <w:pPr>
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r w:rsidRPr="00540146">
+          <w:rPr>
+            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+            <w:color w:val="000000" w:themeColor="text1" />
+            <w:kern w:val="24" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>punkt widzenia</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------
+Test file line number: 1215
+<v:shape id="Text Box 31" style="position:absolute;left:34114;top:4767;width:7004;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1204" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQB8iRedwwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8oTe6sYiVqKrqBDssdVcvD2zzySYfRt3tzH667uFgsdhZr5hFqveNKIj52vLCsajBARxYXXNpYL8kL3NQPiArLGxTAru5GG1HLwsMNX2xt/U7UMpIoR9igqqENpUSl9UZNCPbEscvbN1BkOUrpTa4S3CTSPfk2QqDdYcFypsaVtRcdn/GAWn7uPYZYeHyzanfLOT2/wavhKlXof9eg4iUB+e4f/2p1YwmcLfl/gD5PIXAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAfIkXncMAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPcCAAAAAA==">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox style="mso-fit-shape-to-text:t">
+    <w:txbxContent>
+      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="73DCD909" w14:textId="77777777">
+        <w:pPr>
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r w:rsidRPr="00540146">
+          <w:rPr>
+            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+            <w:color w:val="000000" w:themeColor="text1" />
+            <w:kern w:val="24" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>użytkownika</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------
+Test file line number: 1241
+<v:shape id="Text Box 32" style="position:absolute;left:35796;top:13689;width:7253;height:4340;visibility:visible;mso-wrap-style:square;v-text-anchor:top" o:spid="_x0000_s1205" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBKXCKHxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9fa8IwFMXfB/sO4Qq+aarWbXRGkcFEpi/qhq+X5i7t1tyUJtq6T28EYY+H8+fHmS06W4kzNb50rGA0TEAQ506XbBR8Ht4HLyB8QNZYOSYFF/KwmD8+zDDTruUdnffBiDjCPkMFRQh1JqXPC7Loh64mjt63ayyGKBsjdYNtHLeVHCfJk7RYciQUWNNbQfnv/mQjxByTqbWrrfka/4XJMf3ZLD8OSvV73fIVRKAu/Ifv7bVWkD7D7Uv8AXJ+BQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAEpcIofEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox>
+    <w:txbxContent>
+      <w:p w:rsidRPr="00A33377" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="7A4C5F1D" w14:textId="3AACF3FE">
+        <w:pPr>
+          <w:jc w:val="center" />
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:cstheme="minorHAnsi" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r w:rsidRPr="00A33377">
+          <w:rPr>
+            <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:cstheme="minorHAnsi" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>kierownika projektu</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------
+Test file line number: 1267
+<v:shape id="Text Box 33" style="position:absolute;left:34519;top:23125;width:7664;height:3594;visibility:visible;mso-wrap-style:square;v-text-anchor:top" o:spid="_x0000_s1206" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQAbvsisvwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRE/LisIwFN0L/kO4ghvRVBGRahSfILMbFcHdtbm21eamNFGrXz9ZDLg8nPd0XptCPKlyuWUF/V4EgjixOudUwfGw7Y5BOI+ssbBMCt7kYD5rNqYYa/viX3rufSpCCLsYFWTel7GULsnIoOvZkjhwV1sZ9AFWqdQVvkK4KeQgikbSYM6hIcOSVhkl9/3DKNjw7bRaL4rR+efCD8r7yw93aqXarXoxAeGp9l/xv3unFQzD2PAl/AA5+wMAAP//AwBQSwECLQAUAAYACAAAACEA2+H2y+4AAACFAQAAEwAAAAAAAAAAAAAAAAAAAAAAW0NvbnRlbnRfVHlwZXNdLnhtbFBLAQItABQABgAIAAAAIQBa9CxbvwAAABUBAAALAAAAAAAAAAAAAAAAAB8BAABfcmVscy8ucmVsc1BLAQItABQABgAIAAAAIQAbvsisvwAAANsAAAAPAAAAAAAAAAAAAAAAAAcCAABkcnMvZG93bnJldi54bWxQSwUGAAAAAAMAAwC3AAAA8wIAAAAA">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox style="mso-fit-shape-to-text:t">
+    <w:txbxContent>
+      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4D12AE3C" w14:textId="77777777">
+        <w:pPr>
+          <w:jc w:val="center" />
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r w:rsidRPr="00540146">
+          <w:rPr>
+            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+            <w:color w:val="000000" w:themeColor="text1" />
+            <w:kern w:val="24" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>projektanta - programisty</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------
+Test file line number: 1312
+<v:shape id="Text Box 31" style="position:absolute;left:6682;top:4291;width:10732;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1210" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCGa4dDxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Pa8JAFMTvgt9heYXedFOhraSuokKoR//k4u2ZfU2C2bdxdxujn74rFDwOM/MbZrboTSM6cr62rOBtnIAgLqyuuVSQH7LRFIQPyBoby6TgRh4W8+Fghqm2V95Rtw+liBD2KSqoQmhTKX1RkUE/ti1x9H6sMxiidKXUDq8Rbho5SZIPabDmuFBhS+uKivP+1yg4dZ/HLjvcXbY65atvuc4vYZso9frSL79ABOrDM/zf3mgF7xN4fIk/QM7/AAAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAIZrh0PEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox style="mso-fit-shape-to-text:t">
+    <w:txbxContent>
+      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="4F64204B" w14:textId="77777777">
+        <w:pPr>
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+            <w:color w:val="000000" w:themeColor="text1" />
+            <w:kern w:val="24" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>wymagania użytkowe</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------
+Test file line number: 1338
+<v:shape id="Text Box 31" style="position:absolute;left:10938;top:11871;width:7409;height:3899;visibility:visible;mso-wrap-style:square;v-text-anchor:top" o:spid="_x0000_s1211" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQCwvrJZwwAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9LawIxFIX3Qv9DuEJ3mvFVZDSKFBTRbnQqbi+Ta2bayc0wSXX01zeFgsvDeXyc+bK1lbhS40vHCgb9BARx7nTJRsFntu5NQfiArLFyTAru5GG5eOnMMdXuxge6HoMRcYR9igqKEOpUSp8XZNH3XU0cvYtrLIYoGyN1g7c4bis5TJI3abHkSCiwpveC8u/jj40Qc04m1m4+zGn4CKPz+Gu/2mVKvXbb1QxEoDY8w//trVYwGcHfl/gD5OIXAAD//wMAUEsBAi0AFAAGAAgAAAAhANvh9svuAAAAhQEAABMAAAAAAAAAAAAAAAAAAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECLQAUAAYACAAAACEAWvQsW78AAAAVAQAACwAAAAAAAAAAAAAAAAAfAQAAX3JlbHMvLnJlbHNQSwECLQAUAAYACAAAACEAsL6yWcMAAADbAAAADwAAAAAAAAAAAAAAAAAHAgAAZHJzL2Rvd25yZXYueG1sUEsFBgAAAAADAAMAtwAAAPcCAAAAAA==">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox>
+    <w:txbxContent>
+      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="274C7A9B" w14:textId="77777777">
+        <w:pPr>
+          <w:jc w:val="center" />
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+            <w:color w:val="000000" w:themeColor="text1" />
+            <w:kern w:val="24" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>wymagania zewnętrzne</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------
+Test file line number: 1365
+<v:shape id="Text Box 31" style="position:absolute;left:6015;top:22998;width:11900;height:2254;visibility:visible;mso-wrap-style:none;v-text-anchor:top" o:spid="_x0000_s1212" filled="false" fillcolor="#4472c4 [3204]" stroked="false" strokecolor="black [3213]" type="#_x0000_t202" o:gfxdata="UEsDBBQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbHyQz07DMAyH70i8Q+QralM4IITa7kDhCAiNB7ASt43WOlEcyvb2pNu4IODoPz9/n1xv9vOkForiPDdwXVagiI23jocG3rdPxR0oScgWJ8/UwIEENu3lRb09BBKV0ywNjCmFe63FjDSjlD4Q50nv44wpl3HQAc0OB9I3VXWrjedEnIq03oC27qjHjympx31un0wiTQLq4bS4shrAECZnMGVTvbD9QSnOhDInjzsyuiBXWQP0r4R18jfgnHvJr4nOknrFmJ5xzhraRtHWf3Kkpfz/yGo5S+H73hkquyhdjr3R8m2lj09svwAAAP//AwBQSwMEFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAABfcmVscy8ucmVsc2zPwWrDMAwG4Ptg72B0X5TuUMaI01uh19I+gLGVxCy2jGSy9e1nemrHjpL4P0nD4SetZiPRyNnCruvBUPYcYp4tXC/Htw8wWl0ObuVMFm6kcBhfX4Yzra62kC6xqGlKVgtLreUTUf1CyWnHhXKbTCzJ1VbKjMX5LzcTvvf9HuXRgPHJNKdgQU5hB+ZyK23zHztFL6w81c5zQp6m6P9TMfB3PtPWFCczVQtB9N4U2rp2HOA44NMz4y8AAAD//wMAUEsDBBQABgAIAAAAIQBmzrqsxAAAANsAAAAPAAAAZHJzL2Rvd25yZXYueG1sRI9Ba8JAFITvBf/D8oTe6sZiq0RXUSHUY6u5eHtmn0kw+zbdXWPsr+8WCh6HmfmGWax604iOnK8tKxiPEhDEhdU1lwryQ/YyA+EDssbGMim4k4fVcvC0wFTbG39Rtw+liBD2KSqoQmhTKX1RkUE/si1x9M7WGQxRulJqh7cIN418TZJ3abDmuFBhS9uKisv+ahScuumxyw4/Ltuc8s2H3Obf4TNR6nnYr+cgAvXhEf5v77SCtwn8fYk/QC5/AQAA//8DAFBLAQItABQABgAIAAAAIQDb4fbL7gAAAIUBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAhAFr0LFu/AAAAFQEAAAsAAAAAAAAAAAAAAAAAHwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAhAGbOuqzEAAAA2wAAAA8AAAAAAAAAAAAAAAAABwIAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAAAwADALcAAAD4AgAAAAA=">
+  <v:shadow>
+    <!--Missing attribute color="#e7e6e6 [3214]"-->
+  </v:shadow>
+  <v:textbox style="mso-fit-shape-to-text:t">
+    <w:txbxContent>
+      <w:p w:rsidRPr="00540146" w:rsidR="0082527D" w:rsidP="006201E4" w:rsidRDefault="0082527D" w14:paraId="26F64BFD" w14:textId="77777777">
+        <w:pPr>
+          <w:textAlignment w:val="baseline" />
+          <w:rPr>
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:hAnsi="Calibri" w:asciiTheme="minorHAnsi" w:cstheme="minorBidi" />
+            <w:color w:val="000000" w:themeColor="text1" />
+            <w:kern w:val="24" />
+            <w:sz w:val="16" />
+            <w:szCs w:val="16" />
+          </w:rPr>
+          <w:t>wymagania wewnętrzne</w:t>
+        </w:r>
+      </w:p>
+    </w:txbxContent>
+  </v:textbox>
+</v:shape>
+--------------------------------

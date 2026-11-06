@@ -1,0 +1,10 @@
+In Open XML SDK, ordering is handled when children are inserted, not during serialization.
+•	OpenXmlCompositeElement.WriteContentTo(...) writes children in current DOM order (foreach (ChildElements) ... WriteTo(...)).
+•	Schema-aware ordering happens via Metadata.Particle:
+•	OpenXmlCompositeElement.AddChild(...) calls Metadata.Particle.Set(this, newChild).
+•	SetElement(...) (used by many generated properties) also routes through Metadata.Particle.Set(...).
+•	Internally, ParticleCollection + CompiledParticle compute the correct position from the schema particle path and insert there.
+So:
+•	Use AddChild(...) or generated typed properties (which call SetElement(...)) to get schema-order placement.
+•	AppendChild(...) / manual inserts keep the exact manual order and do not enforce schema order automatically.
+•	Save just emits whatever order is currently in the tree.

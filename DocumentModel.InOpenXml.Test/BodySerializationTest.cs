@@ -18,14 +18,11 @@ public class BodySerializationTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    var t1 = DateTime.Now;
-    //if (!TestBodyItemsSerialization(verbose)) return false;
-    //if (!TestBodyItemsDeserialization(verbose)) return false;
+    if (!TestBodyItemsSerialization(verbose)) return false;
+    if (!TestBodyItemsDeserialization(verbose)) return false;
     if (!ValidateItemsDeserialization(verbose)) return false;
     if (!ValidateOpenXmlDocument(verbose)) return false;
 
-    var t2 = DateTime.Now;
-    Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");
     return true;
   }
 
@@ -206,6 +203,8 @@ public class BodySerializationTest : _AbstractTestClass
             Console.Write(".");
         }
         itemIndex++;
+        //if (modelElement is DMW.Paragraph paragraph && paragraph.ParagraphId== 0x0FCF5CCA)
+        //  Debug.WriteLine($"Deserialized Paragraph {paragraph.ParagraphId}");
         modelBody.Add(modelElement);
       }
       var itemsCount = modelBody.Items.Count();

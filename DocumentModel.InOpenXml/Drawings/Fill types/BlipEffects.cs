@@ -27,7 +27,15 @@
 [ChildOf(typeof(DMD.Blip))]
 public partial class BlipEffects : ModelElementCollection<Effect>
 {
+  /// <summary>
+  /// Default constructor needed for serialization
+  /// </summary>
   public BlipEffects(): base() { }
 
+  /// <summary>
+  /// Initializing constructor
+  /// </summary>
+  /// <param name="parentBlip"></param>
+  /// <param name="blipElement"></param>
   public BlipEffects(DMD.Blip parentBlip, DXD.Blip blipElement) : base(parentBlip, blipElement) { }
 }
