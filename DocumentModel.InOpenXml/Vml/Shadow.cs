@@ -78,6 +78,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
     get => GetProperty(ref _Color);
     set => SetProperty(ref _Color, value);
   }
+
   private VmlColor? _Color;
 
   /// <summary>

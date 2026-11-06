@@ -11,25 +11,29 @@ namespace DocumentModel.Vml;
 /// OpenXML-specific color representations.</remarks>
 [DataContract]
 [XmlRoot("VmlColor", Namespace = "DocumentModel.Vml")]
+[SimpleType]
 public partial class VmlColor : ModelElement
 {
   /// <summary>
   /// Initializes a new instance of the Color class.
   /// </summary>
-  public VmlColor() : base() { }
+  public VmlColor(): base()
+  {
+    Debug.WriteLine($"Creating VmlColor");
+  }
 
   /// <summary>
   /// No backstage object type can be provided.
   /// </summary>
-  public override Type? BackstageObjectType => null;
+  public override Type? BackstageObjectType => typeof(DX.StringValue);
 
-  /// <summary>
-  /// Can't create BackstageObject here
-  /// </summary>
-  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
-  {
-    return base.GetBackstageObject(false);
-  }
+  ///// <summary>
+  ///// Can't create BackstageObject here
+  ///// </summary>
+  //public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  //{
+  //  return base.GetBackstageObject(createIfNotExists, context);
+  //}
 
   /// <summary>
   /// Initializes a new instance of the Color class using the specified color string.
@@ -39,6 +43,7 @@ public partial class VmlColor : ModelElement
   /// <param name = "colorString">The color string to initialize the Color instance.</param>
   public VmlColor(string colorString)
   {
+    Debug.WriteLine($"Initializing VmlColor with colorString: {colorString}");
     Init(colorString);
   }
 
@@ -124,15 +129,6 @@ public partial class VmlColor : ModelElement
     //    }
     //    else
     //      Name = colorString; // Fallback to storing the raw string if no known format matches
-  }
-
-  /// <summary>
-  /// String representation of the Color instance, which includes the hexadecimal color value and theme color information if available.
-  /// </summary>
-  /// <returns></returns>
-  public override string? ToString()
-  {
-    return Value?.ToString();
   }
 
   /// <summary>
@@ -275,4 +271,6 @@ public partial class VmlColor : ModelElement
       return hexValue;
     return null;
   }
+
+  public override string ToString() => Value?.ToString() ?? string.Empty;
 }
