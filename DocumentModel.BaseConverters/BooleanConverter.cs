@@ -183,7 +183,9 @@ public static class BooleanConverter
   {
     if (value == null) return null;
 
-    return new DX.TrueFalseValue(value);
+    var result = new DX.TrueFalseValue(value);
+    result.InnerText = (bool)value ? "t" : "f";
+    return result;
   }
 
   #endregion
