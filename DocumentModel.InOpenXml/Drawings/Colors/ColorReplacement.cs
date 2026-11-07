@@ -1,6 +1,10 @@
 ﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Defines the color replacement effect for drawing elements.
+/// When the rendering engine processes this effect, it discards the original color information of every pixel
+/// inside the target shape or raster image and replaces it with the specified replacement color.
+/// Alpha (opacity) values are completely unaffected. If a pixel in an icon or PNG image was 100% solid, it becomes 100% solid of the new color.
+/// If it was 40% transparent, it remains 40% transparent but shifts to the new color. Fully transparent pixels stay completely invisible.
 /// </summary>
 /// <remarks>
 /// Possible child DocumentModel classes:
@@ -21,18 +25,7 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class ColorReplacement : ColorEffect<DXD.ColorReplacement>
+public partial class ColorReplacement : Effect<DXD.ColorReplacement>
 {
 
- /// <summary>
- /// List of extension elements.
- /// </summary>
- [DataMember]
- [OpenXmlElement(typeof(DXD.ExtensionList))]
- public ExtensionList? ExtensionList
- {
-   get => GetProperty(ref _ExtensionList);
-   set => SetProperty(ref _ExtensionList, value);
- }
- private ExtensionList? _ExtensionList;
 }

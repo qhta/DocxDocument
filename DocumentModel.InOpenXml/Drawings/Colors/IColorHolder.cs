@@ -79,11 +79,12 @@ public interface IColorHolder
   /// Updates the color information within the specified OpenXmlElement.
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement whose color properties will be updated. Cannot be null.</param>
+  /// <param name="color">The color data to update in the OpenXmlElement.</param>
   /// <exception cref="NotImplementedException">Thrown in all cases as the method is not yet implemented.</exception>
-  private void UpdateColorInOpenXml(DX.OpenXmlElement openXmlElement)
+  private void UpdateColorInOpenXml(DX.OpenXmlElement openXmlElement, ColorType? color)
   {
-    if (Color != null)
-      Color.UpdateColorInOpenXml(openXmlElement);
+    if (color != null)
+      color.UpdateColorInOpenXml(openXmlElement);
   }
 
   /// <summary>

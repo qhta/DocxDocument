@@ -93255,6 +93255,7 @@
               </nonVisualPictureProperties>
               <blipFill>
                 <blip embed="rId82">
+                  <grayscale />
                   <extensionList>
                     <d:BlipExtension useLocalDpi="false" uri="{28A0092B-C50C-407E-A947-70E740481C1C}" />
                   </extensionList>

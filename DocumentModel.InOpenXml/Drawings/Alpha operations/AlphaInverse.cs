@@ -1,6 +1,11 @@
 ﻿namespace DocumentModel.Drawings;
 /// <summary>
-/// Represents an alpha inverse effect, which inverts the alpha channel of an image or shape and supports various color models.
+/// Represents an alpha inverse effect, which inverts the alpha channel values of an image, shape, or color by subtracting the current opacity percentage from 100%.
+/// It can be used in two modes:
+/// <list type="bullet">
+/// <item><description>If a Color property is not specified, only the alpha channel changes. The underlying RGB or HSL color channels of the image or shape remain completely untouched.</description></item>
+/// <item><description>If a Color property is specified, the effect replaces all base colors with that single constant color value and then applies the inverted alpha mask over it.</description></item>
+/// </list>
 /// </summary>
 /// <remarks>
 /// Possible child DocumentModel classes:
@@ -21,7 +26,20 @@
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public partial class AlphaInverse : ColorEffect<DXD.AlphaInverse>
+public partial class AlphaInverse : Effect<DXD.AlphaInverse>
 {
-
+  /// <summary>
+  /// Color parameter that replaces all base colors.
+  /// </summary>
+  [DataMember]
+  [XmlIgnore]
+  [JsonIgnore]
+  [OpenXmlLoadData(nameof(IColorHolder.LoadColorFromOpenXml))]
+  [OpenXmlUpdateData(nameof(IColorHolder.UpdateColorInOpenXml))]
+  public ColorType? Color
+  {
+    get => GetProperty(ref _Color);
+    set => SetProperty(ref _Color, value);
+  }
+  private ColorType? _Color;
 }

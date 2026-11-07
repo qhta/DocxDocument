@@ -2,6 +2,11 @@
 
 /// <summary>
 /// Represents an alpha bi-level effect, which applies a threshold to the alpha channel of an image or shape.
+/// It affects only alpha (opacity) values, converting them to either fully opaque or fully transparent based on the specified threshold.
+/// <list type="bullet">
+/// <item><description>Below the threshold: If a pixel's opacity is lower than the threshold, its alpha is dropped to 0% (fully transparent).</description></item>
+/// <item><description>At or above the threshold: If a pixel's opacity meets or exceeds the threshold, its alpha is pushed to 100% (fully opaque).</description></item>
+/// </list>
 /// </summary>
 [OpenXmlType(typeof(DXD.AlphaBiLevel))]
 [DataContract]
@@ -18,10 +23,10 @@ public partial class AlphaBiLevel : Effect<DXD.AlphaBiLevel>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaBiLevel.Threshold))]
-  public Int32? Threshold
+  public Percentage? Threshold
   {
     get => GetProperty(ref _Threshold);
     set => SetProperty(ref _Threshold, value);
   }
-  private Int32? _Threshold;
+  private Percentage? _Threshold;
 }

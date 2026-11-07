@@ -1,5 +1,6 @@
 ﻿using System.Diagnostics;
 using System.Runtime.Serialization;
+using System.Xml.Linq;
 
 using TestHelp;
 
@@ -755,11 +756,10 @@ public static class TestHelper
   /// <returns>The formatted XML string.</returns>
   public static string FormatXml(this string xml, bool addLineNumbers)
   {
-    var xmlDoc = new XmlDocument();
-    using (var reader = XmlReader.Create(new StringReader(xml)))
-    {
-      xmlDoc.Load(reader);
-    }
+    var xmlDoc = XDocument.Parse(xml);
+    xmlDoc.AddSpacePreserveAttributes();
+    xmlDoc.MoveNamespacesToRoot();
+    xmlDoc.SortAttributes();
 
     var writerSettings = new XmlWriterSettings
     {
@@ -776,6 +776,7 @@ public static class TestHelper
     }
 
     var formattedXml = stringWriter.ToString();
+    //formattedXml = formattedXml.Replace(" />", "/>");
     var lines = formattedXml.Split(["\r\n", "\n", "\r"], StringSplitOptions.None);
     var builder = new StringBuilder(formattedXml.Length + lines.Length * 8);
     for (int i = 0; i < lines.Length; i++)
@@ -790,5 +791,96 @@ public static class TestHelper
     return builder.ToString();
   }
 
+  /// <summary>
+  /// Move namespace attributes from descendant elements to root element.
+  /// </summary>
+  /// <param name="doc"></param>
+  public static void MoveNamespacesToRoot(this XDocument doc)
+  {
+    var rootElement = doc.Root;
+    if (rootElement == null)
+      return;
+
+    var rootNamespaces = rootElement.Attributes()
+      .Where(attribute => attribute.IsNamespaceDeclaration)
+      .ToList();
+
+    foreach (var element in rootElement.Descendants())
+    {
+      var localNamespaces = element.Attributes()
+        .Where(attribute => attribute.IsNamespaceDeclaration)
+        .ToList();
+      foreach (var ns in localNamespaces)
+      {
+        var rootNsDecl = rootNamespaces.FirstOrDefault(rn => rn.Name == ns.Name);
+        if (rootNsDecl!=null)
+        {
+          if (rootNsDecl.Value != ns.Value)
+          {
+            throw new InvalidOperationException($"Namespace conflict: '{ns.Name}' has different values in root ({rootNsDecl.Value}) and local element ({ns.Value}).");
+          }
+        }
+        else
+        {
+          rootNamespaces.Add(ns);
+          rootElement.Add(ns);
+        }
+        ns.Remove();
+      }
+    }
+  }
+
+  /// <summary>
+  /// Add xml:space="preserve" attributes (where needed).
+  /// </summary>
+  /// <param name="doc"></param>
+  public static void AddSpacePreserveAttributes(this XDocument doc)
+  {
+    foreach (var element in doc.Descendants())
+    {
+      if (!element.HasElements)
+      {
+        var text = element.Value;
+        if (text.StartsWith(" ") || text.EndsWith(" ") || text.StartsWith("\u00A0") || text.EndsWith("\u00A0"))
+        {
+          element.SetAttributeValue(XNamespace.Xml + "space", "preserve");
+        }
+      }
+    }
+  }
+
+  /// <summary>
+  /// Remove excessive new line entities from o:gfxdata attribute.
+  /// </summary>
+  /// <param name="doc"></param>
+  public static void RemoveExcessiveLines(this XDocument doc)
+  {
+    foreach (var element in doc.Descendants())
+    {
+      XNamespace officeNs = "urn:schemas-microsoft-com:office:office";
+      XAttribute? gfxData = element.Attribute(officeNs + "gfxdata");
+      if (gfxData != null && !string.IsNullOrWhiteSpace(gfxData.Value))
+      {
+        gfxData.Value = gfxData.Value.Replace("\n", "");
+      }
+
+    }
+  }
+  /// <summary>
+  /// Sort attributes alphabetically (by names)
+  /// </summary>
+  /// <param name="doc"></param>
+  public static void SortAttributes(this XDocument doc)
+  {
+    foreach (var element in doc.Descendants())
+    {
+      var sortedAttributes = element.Attributes().OrderBy(attr => attr.Name.ToString()).ToList();
+      element.RemoveAttributes();
+      foreach (var attr in sortedAttributes)
+      {
+        element.Add(attr);
+      }
+    }
+  }
 
 }

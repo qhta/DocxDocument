@@ -17,23 +17,29 @@ public partial class VmlColor : ModelElement
   /// <summary>
   /// Initializes a new instance of the Color class.
   /// </summary>
-  public VmlColor(): base()
-  {
-    Debug.WriteLine($"Creating VmlColor");
-  }
+  public VmlColor(): base() { }
 
   /// <summary>
   /// No backstage object type can be provided.
   /// </summary>
   public override Type? BackstageObjectType => typeof(DX.StringValue);
 
-  ///// <summary>
-  ///// Can't create BackstageObject here
-  ///// </summary>
-  //public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
-  //{
-  //  return base.GetBackstageObject(createIfNotExists, context);
-  //}
+  /// <summary>
+  /// Creates a StringValue with the current value;
+  /// </summary>
+  /// <param name="createIfNotExists"></param>
+  /// <param name="context"></param>
+  /// <returns></returns>
+  public override object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  {
+    if (BackstageObject == null && createIfNotExists)
+    {
+      var backstageObject = new DX.StringValue { Value = this.Value };
+      SetBackstageObject(backstageObject);
+      return backstageObject;
+    }
+    return BackstageObject;
+  }
 
   /// <summary>
   /// Initializes a new instance of the Color class using the specified color string.
@@ -43,7 +49,6 @@ public partial class VmlColor : ModelElement
   /// <param name = "colorString">The color string to initialize the Color instance.</param>
   public VmlColor(string colorString)
   {
-    Debug.WriteLine($"Initializing VmlColor with colorString: {colorString}");
     Init(colorString);
   }
 

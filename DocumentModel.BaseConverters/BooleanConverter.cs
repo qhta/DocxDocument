@@ -247,7 +247,7 @@ public static class BooleanConverter
 
     var element = (DXW.OnOffType)Activator.CreateInstance(targetType)!;
     if (value == false)
-      element.Val = value;
+      element.SetAttribute(new DX.OpenXmlAttribute("w","val", "http://schemas.openxmlformats.org/wordprocessingml/2006/main", "0"));
     return element;
   }
 

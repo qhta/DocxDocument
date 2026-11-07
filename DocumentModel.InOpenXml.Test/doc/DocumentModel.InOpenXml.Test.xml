@@ -446,6 +446,18 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.PrepareValidFile">
+            <summary>
+            Prepares document xml file with sorted attributes and added xml:space="preserve" attribute (where needed)
+            </summary>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.PrepareValidXml(System.String)">
+            <summary>
+            Prepares formatted xml text from filename.
+            </summary>
+            <param name="filename"></param>
+            <returns></returns>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.TestBodyItemsSerialization(System.Boolean)">
             <summary>
             Tests body items serialization. Xml output is written to a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.

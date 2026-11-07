@@ -18,10 +18,10 @@ public partial class AlphaReplace : Effect<DXD.AlphaReplace>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaReplace.Alpha))]
-  public Int32? Alpha
+  public Percentage? Alpha
   {
     get => GetProperty(ref _Alpha);
     set => SetProperty(ref _Alpha, value);
   }
-  private Int32? _Alpha;
+  private Percentage? _Alpha;
 }

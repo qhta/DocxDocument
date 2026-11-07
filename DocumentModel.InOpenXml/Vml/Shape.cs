@@ -338,7 +338,12 @@ public partial class Shape : VmlElementWithProperties<DXV.Shape>, IEmbeddedObjec
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Shape.StrokeColor))]
-  public VmlColor? StrokeColor { get => GetProperty(ref _StrokeColor); set => SetProperty(ref _StrokeColor, value); }
+  public VmlColor? StrokeColor
+  {
+    get => GetProperty(ref _StrokeColor);
+    set => SetProperty(ref _StrokeColor, value);
+  }
+
   private VmlColor? _StrokeColor;
 
   /// <summary>

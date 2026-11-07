@@ -10,7 +10,7 @@ namespace DocumentModel.InOpenXml.Test;
 /// </summary>
 public class BodySerializationTest : _AbstractTestClass
 {
-  private const string SampleFilePath = @"D:\OneDrive\VS\Projects\DocxDocument\Samples\_Jakość oprogramowania2.zip";
+  private const string SampleFilePath = @"D:\OneDrive\VS\Projects\DocxDocument\Samples\_Jakość oprogramowania.zip";
 
   /// <summary>
   /// Runs all body read tests.
@@ -18,6 +18,7 @@ public class BodySerializationTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
+    PrepareValidFile();
     if (!TestBodyItemsSerialization(verbose)) return false;
     if (!TestBodyItemsDeserialization(verbose)) return false;
     if (!ValidateItemsDeserialization(verbose)) return false;
@@ -26,6 +27,52 @@ public class BodySerializationTest : _AbstractTestClass
     return true;
   }
 
+
+  /// <summary>
+  /// Prepares document xml file with sorted attributes and added xml:space="preserve" attribute (where needed)
+  /// </summary>
+  private void PrepareValidFile()
+  {
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+
+    var validFileName = Path.ChangeExtension(SampleFilePath, ".xml");
+    var validXml = PrepareValidXml(validFileName);
+    using (var writer = File.CreateText(validFileName))
+    {
+      writer.Write(validXml);
+    }
+  }
+
+  /// <summary>
+  /// Prepares formatted xml text from filename.
+  /// </summary>
+  /// <param name="filename"></param>
+  /// <returns></returns>
+  private string PrepareValidXml(string filename)
+  {
+    var xmlDoc = XDocument.Load(filename);
+    xmlDoc.AddSpacePreserveAttributes();
+    xmlDoc.MoveNamespacesToRoot();
+    xmlDoc.RemoveExcessiveLines();
+    xmlDoc.SortAttributes();
+    var writerSettings = new XmlWriterSettings
+    {
+      Indent = true,
+      NewLineHandling = NewLineHandling.Replace,
+      NewLineChars = Environment.NewLine,
+      OmitXmlDeclaration = false
+    };
+
+    using var stringWriter = new Utf8StringWriter();
+    using (var xmlWriter = XmlWriter.Create(stringWriter, writerSettings))
+    {
+      xmlDoc.Save(xmlWriter);
+    }
+
+    var formattedXml = stringWriter.ToString();
+    return formattedXml;
+  }
 
   /// <summary>
   /// Tests body items serialization. Xml output is written to a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.
@@ -148,12 +195,12 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine($"✗ Sample file not found: {SampleFilePath}");
       return false;
     }
-    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + ".docx" /*Path.GetExtension(SampleFilePath)*/);
+    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "2" + ".docx" /*Path.GetExtension(SampleFilePath)*/);
     File.Copy(SampleFilePath, tempFileName, true);
 
 
     var inputFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath)!, "BodySerializationTestOutput.xml");
-    var testFileName = Path.ChangeExtension(tempFileName, ".document.xml");
+    var testFileName = Path.ChangeExtension(tempFileName, ".xml");
 
     var t0 = DateTime.Now;
     using (var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(tempFileName, true))
@@ -230,6 +277,7 @@ public class BodySerializationTest : _AbstractTestClass
 
   }
 
+
   /// <summary>
   /// Compares the deserialized body items with the original document body items by comparing the XML files.
   /// </summary>
@@ -239,12 +287,12 @@ public class BodySerializationTest : _AbstractTestClass
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
-    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
+    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "2" + Path.GetExtension(SampleFilePath));
     File.Copy(SampleFilePath, tempFileName, true);
 
-    var testFileName = Path.ChangeExtension(tempFileName, ".document.xml");
+    var testFileName = Path.ChangeExtension(tempFileName, ".xml");
+    var validFileName = Path.ChangeExtension(SampleFilePath, ".xml");
 
-    var validFileName = Path.ChangeExtension(SampleFilePath, ".document.xml");
     var diffFileName = Path.ChangeExtension(testFileName, "diff");
     if (File.Exists(diffFileName))
       File.Delete(diffFileName);

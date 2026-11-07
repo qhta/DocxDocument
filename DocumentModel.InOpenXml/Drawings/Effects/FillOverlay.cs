@@ -1,7 +1,7 @@
 ﻿namespace DocumentModel.Drawings;
 
 /// <summary>
-///   Fill Overlay Effect.
+///   Fill Overlay Effect, which overlay an additional fill layer on top of a shape or image and blend the two layers together
 /// </summary>
 /// <remarks>
 /// Possible child DocumentModel classes:

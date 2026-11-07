@@ -2,6 +2,7 @@
 
 /// <summary>
 /// Represents an alpha modulation effect with a fixed amount, used to adjust the transparency of an image or shape.
+/// It applies a blanket opacity scale across an entire image block or complex shape stack. It is treated as an image filter.
 /// </summary>
 [OpenXmlType(typeof(DXD.AlphaModulationFixed))]
 [DataContract]
@@ -18,10 +19,10 @@ public partial class AlphaModulationFixed : Effect<DXD.AlphaModulationFixed>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaModulationFixed.Amount))]
-  public Int32? Amount
+  public Percentage? Amount
   {
     get => GetProperty(ref _Amount);
     set => SetProperty(ref _Amount, value);
   }
-  private Int32? _Amount;
+  private Percentage? _Amount;
 }

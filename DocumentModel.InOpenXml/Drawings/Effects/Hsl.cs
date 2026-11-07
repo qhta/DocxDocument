@@ -21,6 +21,7 @@ public partial class Hsl : Effect<DXD.Hsl>
     set => SetProperty(ref _Hue, value);
   }
   private Int32? _Hue;
+
   /// <summary>
   ///   Saturation component of the color.
   /// </summary>
@@ -30,6 +31,7 @@ public partial class Hsl : Effect<DXD.Hsl>
     set => SetProperty(ref _Saturation, value);
   }
   private Int32? _Saturation;
+
   /// <summary>
   ///   Luminance component of the color.
   /// </summary>
