@@ -1,4 +1,5 @@
 ﻿#nullable enable
+using System.Diagnostics;
 using System.Xml.Linq;
 using System.Xml.Serialization;
 using System.Xml.XPath;
@@ -98,6 +99,9 @@ public class XmlComparer
   /// </summary>
   public bool CheckElementsOrder { get; set; } = true;
 
+  public int HeadLevel;
+  private int Level;
+
   private XElement? TestRoot;
   private XElement? ValidRoot;
   private readonly string[] IdAttributes = ["ID", "key"];
@@ -136,7 +140,7 @@ public class XmlComparer
       ok = false;
     }
     if (ok)
-      if (!CompareXmlElements(null, null, TestRoot, ValidRoot))
+      if (!CompareXmlElements(TestRoot, null, TestRoot, ValidRoot))
         ok = false;
     if (!ok)
     {
@@ -144,8 +148,6 @@ public class XmlComparer
     }
     return ok;
   }
-
-  private int Level = 0;
 
   /// <summary>
   /// Compares two XML elements and their attributes, child elements, and values recursively.
@@ -155,12 +157,11 @@ public class XmlComparer
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="validElement">The XML element from the valid file.</param>
   /// <returns>True if the XML elements are identical; otherwise, false.</returns>
-  private bool CompareXmlElements(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
+  private bool CompareXmlElements(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
     if (_verbose)
     {
       Console.WriteLine($"{new string(' ', Level * 2)}Comparing {validElement.GetStartTag()}");
-      Level++;
     }
     else
     {
@@ -168,7 +169,9 @@ public class XmlComparer
         Console.Write(".");
       elementsChecked++;
     }
-    if (validElement.Name.LocalName == "p")
+    Level++;
+
+    if (Level==HeadLevel)
       headElement = validElement;
     // ReSharper disable once ReplaceWithSingleAssignment.True
     var ok = true;
@@ -192,13 +195,15 @@ public class XmlComparer
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="validElement">The XML element from the valid file.</param>
   /// <returns>True if the attributes are identical; otherwise, false.</returns>
-  private bool CompareAttributes(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
+  private bool CompareAttributes(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
     bool ok = true;
     if (groupElement == null)
       groupElement = testElement.Parent ?? testElement;
     var validAttributes = validElement.Attributes().ToList();
     var testAttributes = testElement.Attributes().ToList();
+    if (testElement.Name.LocalName == "tblInd")
+      Debug.Assert(true);
     foreach (var validAttribute in validAttributes)
     {
       var testAttribute = testAttributes.FirstOrDefault(a => a.Name == validAttribute.Name);
@@ -248,7 +253,7 @@ public class XmlComparer
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="validElement">The XML element from the valid file.</param>
   /// <returns>True if the child elements are identical; otherwise, false.</returns>
-  private bool CompareChildElementsIgnoringOrder(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
+  private bool CompareChildElementsIgnoringOrder(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
     bool ok = true;
     var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
@@ -360,19 +365,9 @@ public class XmlComparer
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="validElement">The XML element from the valid file.</param>
   /// <returns>True if the child elements are identical; otherwise, false.</returns>
-  private bool CompareChildElementsOrder(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
+  private bool CompareChildElementsOrder(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
-    if (groupElement == null)
-    {
-      if (!_verbose)
-      {
-        if (elementsChecked % 1000 == 0)
-          Console.Write(".");
-        elementsChecked++;
-      }
-    }
     bool ok = true;
-
     var validItems = validElement.Elements().ToArray();
     var testItems = testElement.Elements().ToList();
     for (int i = 0, j = 0; i < validItems.Count() && j < testItems.Count(); i++, j++)
@@ -401,7 +396,7 @@ public class XmlComparer
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="testItemMessage">An optional message for the test item.</param>
   /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
-  public void EmitDiffEntry(XElement? headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
+  public void EmitDiffEntry(XElement headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
   {
     //if (_verbose)
     //{

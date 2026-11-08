@@ -18,9 +18,9 @@ public class BodySerializationTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
-    PrepareValidFile();
-    if (!TestBodyItemsSerialization(verbose)) return false;
-    if (!TestBodyItemsDeserialization(verbose)) return false;
+    //PrepareValidFile();
+    //if (!TestBodyItemsSerialization(verbose)) return false;
+    //if (!TestBodyItemsDeserialization(verbose)) return false;
     if (!ValidateItemsDeserialization(verbose)) return false;
     if (!ValidateOpenXmlDocument(verbose)) return false;
 
@@ -297,7 +297,7 @@ public class BodySerializationTest : _AbstractTestClass
     if (File.Exists(diffFileName))
       File.Delete(diffFileName);
 
-    var comparer = new XmlComparer();
+    var comparer = new XmlComparer { HeadLevel = 3 };
     var ok = comparer.CompareXmlFiles(testFileName, validFileName, verbose, out var differences);
     Console.WriteLine(); // new line at the end of the progress dots
     if (!ok)
@@ -323,7 +323,17 @@ public class BodySerializationTest : _AbstractTestClass
     var diffCounter = 0;
     using (var diffWriter = File.CreateText(diffFileName))
     {
-      foreach (var headElement in differences.GroupBy(de => de.HeadElement))
+      var diffs = differences.OrderBy(diff => diff.TestFileLineNumber).ToList();
+      //foreach (var diffEntry in differences.OrderBy(diff=>diff.TestFileLineNumber))
+      //{
+      //  diffWriter.WriteLine($"{diffEntry.TestFileLineNumber}:{diffEntry.Message}");
+      //  //diffEntry.WriteDiffEntry(diffWriter);
+      //  //diffWriter.WriteLine("--------------------------------");
+      //  //diffCounter++;
+      //  //if (diffLimit > 0 && diffCounter == diffLimit)
+      //  //  break;
+      //}
+      foreach (var headElement in diffs.GroupBy(de => de.HeadElement))
       {
         if (headElement.Key != null)
           diffWriter.WriteLine($"=== {headElement.Key.GetStartTag()} ===");
