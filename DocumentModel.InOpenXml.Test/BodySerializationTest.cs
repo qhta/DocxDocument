@@ -19,8 +19,8 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(WhichTest whichTests, bool verbose)
   {
     //PrepareValidFile();
-    //if (!TestBodyItemsSerialization(verbose)) return false;
-    //if (!TestBodyItemsDeserialization(verbose)) return false;
+    if (!TestBodyItemsSerialization(verbose)) return false;
+    if (!TestBodyItemsDeserialization(verbose)) return false;
     if (!ValidateItemsDeserialization(verbose)) return false;
     if (!ValidateOpenXmlDocument(verbose)) return false;
 

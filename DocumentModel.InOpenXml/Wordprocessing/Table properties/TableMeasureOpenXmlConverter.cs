@@ -16,8 +16,12 @@ public static class TableMeasureOpenXmlConverter
   /// conversions involving TableWidth in Open XML documents.</remarks>
   public static void RegisterOpenXmlConversion()
   {
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableIndentation))] = ConvertFromOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableIndentation))] = ConvertToOpenXmlTableWidth;
     OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableWidth))] = ConvertFromOpenXmlTableWidth;
     OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableWidth))] = ConvertToOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellWidth))] = ConvertFromOpenXmlTableWidth;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellWidth))] = ConvertToOpenXmlTableWidth;
     OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellSpacing))] = ConvertFromOpenXmlTableWidth;
     OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellSpacing))] = ConvertToOpenXmlTableWidth;
 
