@@ -4,6 +4,8 @@ using System.Xml.Linq;
 using System.Xml.Serialization;
 using System.Xml.XPath;
 
+using DocumentFormat.OpenXml.Vml.Spreadsheet;
+
 namespace TestHelp;
 
 /// <summary>
@@ -194,12 +196,8 @@ public class XmlComparer
   private bool CompareAttributes(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
     bool ok = true;
-    if (groupElement == null)
-      groupElement = testElement.Parent ?? testElement;
     var validAttributes = validElement.Attributes().ToList();
     var testAttributes = testElement.Attributes().ToList();
-    if (testElement.Name.LocalName == "tblInd")
-      Debug.Assert(true);
     foreach (var validAttribute in validAttributes)
     {
       var testAttribute = testAttributes.FirstOrDefault(a => a.Name == validAttribute.Name);
@@ -207,7 +205,8 @@ public class XmlComparer
       {
         if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
-
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}",
             WhereToAdd.FirstItem);
           ok = false;
@@ -218,6 +217,8 @@ public class XmlComparer
         if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "f" || validAttribute.Value == "off")
            || (testAttribute.Value == "true" && (validAttribute.Value == "1" || validAttribute.Value == "t" || validAttribute.Value == "on"))))
         {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.FirstItem);
           ok = false;
         }
@@ -233,6 +234,8 @@ public class XmlComparer
         if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"
               || testAttribute.Value == "1" || testAttribute.Value == "on"))
         {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
           ok = false;
         }
@@ -377,15 +380,16 @@ public class XmlComparer
           ok = false;
 
         validIndex--;
-      } 
+      }
       else if (testItem.Name != validItem.Name)
       {
-        if (groupElement == null)
-          groupElement = testElement.Parent ?? testElement;
+
         var foundTestItem = FindFirstEqualElement(testItems, testIndex + 1, validItem);
         var foundValidItem = FindFirstEqualElement(validItems, validIndex + 1, testItem);
         if (foundValidItem == null)
         {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, testItem, $"Excessive element {testItem.GetStartTag()}",
             WhereToAdd.Before);
           validIndex--;
@@ -393,6 +397,8 @@ public class XmlComparer
         }
         else if (foundTestItem != null)
         {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, foundTestItem, $"Misplaced element {foundTestItem.GetStartTag()}",
             WhereToAdd.Before);
           ok = false;
@@ -400,6 +406,8 @@ public class XmlComparer
         }
         else
         {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(headElement, groupElement, testItem, $"Missing element {validItem.GetStartTag()}",
             WhereToAdd.Before);
           testIndex--;
@@ -407,23 +415,23 @@ public class XmlComparer
         }
       }
       else
-      if (!CompareXmlElements(headElement, groupElement, testItem, validItem))
-        ok = false;
+        if (!CompareXmlElements(headElement, groupElement, testItem, validItem))
+          ok = false;
     }
-    if (testIndex<testItems.Count())
+    if (testIndex < testItems.Count())
     {
       if (groupElement == null)
-        groupElement = testElement.Parent ?? testElement;
+        groupElement = testElement;
       for (int i = testIndex; i < testItems.Count(); i++)
         EmitDiffEntry(headElement, groupElement, testItems[i], $"Excessive element {testItems[i].GetStartTag()}",
           WhereToAdd.Before);
       ok = false;
     }
-    if (validIndex<validItems.Count())
+    if (validIndex < validItems.Count())
     {
       ok = false;
       if (groupElement == null)
-        groupElement = testElement.Parent ?? testElement;
+        groupElement = testElement;
       for (int i = validIndex; i < validItems.Count(); i++)
         EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItems[i].GetStartTag()}",
           WhereToAdd.LastItem);
@@ -439,7 +447,7 @@ public class XmlComparer
   /// <param name="startIndex">Start index to begin the search</param>
   /// <param name="validItem">The valid item to find</param>
   /// <returns>The first matching XElement or null if not found</returns>
-  private static XElement? FindFirstEqualElement(List<XElement> testItems, int startIndex, XElement validItem)
+  private XElement? FindFirstEqualElement(List<XElement> testItems, int startIndex, XElement validItem)
   {
     for (int k = startIndex; k < testItems.Count(); k++)
     {
@@ -461,13 +469,7 @@ public class XmlComparer
   /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
   public void EmitDiffEntry(XElement headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
   {
-    var lineNumber = GetLineNumber(groupElement);
-    //if (_verbose)
-    //{
-    //  Console.WriteLine(testItemMessage);
-    //  Console.WriteLine($"  in {groupElement.GetStartTag()}");
-    //  Console.WriteLine($"    in {headElement?.GetStartTag()}");
-    //}
+    var lineNumber = groupElement.GetLineNumber();
     var diffEntry = new DiffEntry
     {
       RootElement = TestRoot,
@@ -481,11 +483,36 @@ public class XmlComparer
     diffEntries.Add(diffEntry);
   }
 
-  private static int? GetLineNumber(XElement element)
+  public void EmitDiffFile(Differences differences, string diffFileName)
   {
-    if (element is IXmlLineInfo lineInfo && lineInfo.HasLineInfo())
-      return lineInfo.LineNumber;
-    return null;
+    using (var diffWriter = File.CreateText(diffFileName))
+    {
+      var diffs = differences.OrderBy(diff => diff.TestFileLineNumber).ToList();
+      foreach (var diffEntry in diffs)
+      {
+        diffEntry.AddMessageToTestElement();
+      }
+
+      foreach (var headGrouping in diffs.GroupBy(de => de.HeadElement))
+      {
+        var headElement = headGrouping.Key;
+        if (headElement != null)
+        {
+          diffWriter.WriteLine($"=== {headElement.GetStartTag()} ===");
+
+          var paths = new XElementPathList(headElement, headGrouping.Select(de => de.TestElement));
+          while (paths.RemoveCommonHead()) ;
+          foreach (var pathGrouping in paths.GroupBy(path => path.First()))
+          {
+            var groupElement = pathGrouping.Key;
+            diffWriter.WriteLine($"Test file line number: {groupElement.GetLineNumber()}");
+            groupElement.WriteDiffEntry(TestRoot, diffWriter);
+            diffWriter.WriteLine("--------------------------------");
+          }
+          break;
+        }
+      }
+    }
   }
 }
 
@@ -495,6 +522,14 @@ public class XmlComparer
 /// </summary>
 public static class XmlComparerTools
 {
+  public static int? GetLineNumber(this XElement element)
+  {
+    if (element is IXmlLineInfo lineInfo && lineInfo.HasLineInfo())
+      return lineInfo.LineNumber;
+
+    return null;
+  }
+
   /// <summary>
   /// Adds comment with a message to the diff entry test element based on the specified WhereToAdd value.
   /// </summary>
@@ -517,7 +552,6 @@ public static class XmlComparerTools
         break;
     }
   }
-
   /// <summary>
   /// Writes a difference entry to the diff file.
   /// </summary>
@@ -528,11 +562,36 @@ public static class XmlComparerTools
     using (var strWriter = new StringWriter())
     using (XmlWriter xmlWriter = XmlWriter.Create(strWriter,
              new XmlWriterSettings
-             { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
+               { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
     {
       if (diffEntry.RootElement != null)
         diffEntry.RootElement.CopyNamespaceAttributes(diffEntry.GroupElement);
       diffEntry.GroupElement.Save(xmlWriter);
+      xmlWriter.Flush();
+      var testString = strWriter.ToString();
+
+      testString = testString.RemoveNamespaceAttributes();
+
+      diffWriter.WriteLine($"{testString}");
+    }
+  }
+
+  /// <summary>
+  /// Writes a group element to the diff file.
+  /// </summary>
+  /// <param name="groupElement">The group XElement to list.</param>
+  /// <param name="rootElement">The root XElement to copy namespaces to group XElement.</param>
+  /// <param name="diffWriter">The TextWriter to which the difference entry will be written.</param>
+  public static void WriteDiffEntry(this XElement groupElement, XElement? rootElement, TextWriter diffWriter)
+  {
+    using (var strWriter = new StringWriter())
+    using (XmlWriter xmlWriter = XmlWriter.Create(strWriter,
+             new XmlWriterSettings
+             { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
+    {
+      if (rootElement != null)
+        rootElement.CopyNamespaceAttributes(groupElement);
+      groupElement.Save(xmlWriter);
       xmlWriter.Flush();
       var testString = strWriter.ToString();
 
@@ -636,3 +695,81 @@ public static class XmlComparerTools
     return namespaces;
   }
 }
+
+/// <summary>
+/// Helper path class as a list of XElement.
+/// </summary>
+public class XElementPath : List<XElement>
+{
+  /// <summary>
+  /// Initializing constructor.
+  /// </summary>
+  /// <param name="items"></param>
+  public XElementPath(IEnumerable<XElement> items) : base(items) { }
+}
+
+public class XElementPathList : List<XElementPath>
+{
+
+  /// <summary>
+  /// Creates a list of paths leading from common head element to all test elements contained 
+  /// </summary>
+  /// <param name="headElement">First common head element</param>
+  /// <param name="testElements">The test elements to create paths to</param>
+  /// <returns>A list of paths from the head element to each test element</returns>
+  public XElementPathList(XElement headElement, IEnumerable<XElement> testElements)
+  {
+    foreach (var testElement in testElements)
+    {
+      var head2TestPath = Head2TestPath(headElement, testElement);
+      if (head2TestPath != null)
+        Add(head2TestPath);
+    }
+  }
+
+  /// <summary>
+  /// Creates a path of elements leading from headElement to testElement (inclusively).
+  /// </summary>
+  /// <param name="headElement">First element to include in path.</param>
+  /// <param name="testElement">Last element to include in path.</param>
+  /// <returns>List of elements or null if there is no path from headElement to testElement.</returns>
+  private static XElementPath? Head2TestPath(XElement headElement, XElement testElement)
+  {
+    if (headElement == testElement)
+      return new XElementPath([headElement]);
+    foreach (var child in headElement.Elements())
+    {
+      if (child == testElement)
+        return new XElementPath([headElement, child]);
+
+      var branch = Head2TestPath(child, testElement);
+      if (branch != null)
+      {
+        branch.Insert(0, headElement);
+        return branch;
+      }
+    }
+    return null;
+  }
+
+
+  /// <summary>
+  /// Removes common head element from all paths.
+  /// </summary>
+  /// <returns>true if a list was modified and false if no common head is present.</returns>
+  public bool RemoveCommonHead()
+  {
+    var totalCount = this.Count;
+    var first = this.First().FirstOrDefault();
+    if (this.Count(path => path.FirstOrDefault() == first) == totalCount)
+    {
+      foreach (var path in this)
+      {
+        path.RemoveAt(0);
+      }
+      return true;
+    }
+    return false;
+  }
+}
+
