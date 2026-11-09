@@ -171,18 +171,14 @@ public class XmlComparer
     }
     Level++;
 
-    if (Level==HeadLevel)
+    if (Level == HeadLevel)
       headElement = validElement;
     // ReSharper disable once ReplaceWithSingleAssignment.True
     var ok = true;
     if (!CompareAttributes(headElement, groupElement, testElement, validElement))
       ok = false;
-    if (!CompareChildElementsIgnoringOrder(headElement, groupElement, testElement, validElement))
+    if (!CompareChildElementsOrder(headElement, groupElement, testElement, validElement))
       ok = false;
-    else
-      if (CheckElementsOrder)
-        if (!CompareChildElementsOrder(headElement, groupElement, testElement, validElement))
-          ok = false;
     Level--;
     return ok;
   }
@@ -245,115 +241,112 @@ public class XmlComparer
     return ok;
   }
 
-  /// <summary>
-  /// Compares child elements of two XML elements ignoring their order. Reports differences, including missing or excessive elements.
-  /// </summary>
-  /// <param name="headElement">The head element of the current comparison context.</param>
-  /// <param name="groupElement">The name of the group to which the elements belong.</param>
-  /// <param name="testElement">The XML element from the test file.</param>
-  /// <param name="validElement">The XML element from the valid file.</param>
-  /// <returns>True if the child elements are identical; otherwise, false.</returns>
-  private bool CompareChildElementsIgnoringOrder(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
-  {
-    bool ok = true;
-    var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
-    var testElementsGrouping = testElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
+  ///// <summary>
+  ///// Compares child elements of two XML elements ignoring their order. Reports differences, including missing or excessive elements.
+  ///// </summary>
+  ///// <param name="headElement">The head element of the current comparison context.</param>
+  ///// <param name="groupElement">The name of the group to which the elements belong.</param>
+  ///// <param name="testElement">The XML element from the test file.</param>
+  ///// <param name="validElement">The XML element from the valid file.</param>
+  ///// <returns>True if the child elements are identical; otherwise, false.</returns>
+  //private bool CompareChildElementsIgnoringOrder(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
+  //{
+  //  bool ok = true;
+  //  var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
+  //  var testElementsGrouping = testElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
 
-    foreach (var validElementGroup in validElementsGrouping)
-    {
-      var validItem = validElementGroup.Value.First();
+  //  foreach (var validElementGroup in validElementsGrouping)
+  //  {
+  //    var validItem = validElementGroup.Value.First();
 
-      if (!testElementsGrouping.TryGetValue(validElementGroup.Key, out var testElementsGroup))
-      {
-        //if (!(validItem.IsEmpty && validItem.Name.LocalName.StartsWith("title")))
-        //{
-        if (groupElement == null)
-          groupElement = testElement.Parent ?? testElement;
-        EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}",
-          WhereToAdd.LastItem);
-        ok = false;
-        //}
-        continue;
-      }
+  //    if (!testElementsGrouping.TryGetValue(validElementGroup.Key, out var testElementsGroup))
+  //    {
+  //      if (groupElement == null)
+  //        groupElement = testElement.Parent ?? testElement;
+  //      EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}",
+  //        WhereToAdd.Before);
+  //      ok = false;
+  //      continue;
+  //    }
 
-      var validElements = validElementGroup.Value.ToArray();
-      var testElements = testElementsGroup!.ToArray();
-      for (int i = 0; i < validElements.Count(); i++)
-      {
-        validItem = validElements[i];
-        if (i >= testElements.Count())
-        {
-          if (groupElement == null)
-            groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}", WhereToAdd.LastItem);
-          ok = false;
-          continue;
-        }
-        var testItem = testElements[i];
+  //    var validElements = validElementGroup.Value.ToArray();
+  //    var testElements = testElementsGroup!.ToArray();
+  //    for (int i = 0; i < validElements.Count(); i++)
+  //    {
+  //      validItem = validElements[i];
+  //      if (i >= testElements.Count())
+  //      {
+  //        if (groupElement == null)
+  //          groupElement = testElement.Parent ?? testElement;
+  //        EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}", WhereToAdd.LastItem);
+  //        ok = false;
+  //        continue;
+  //      }
+  //      var testItem = testElements[i];
 
-        foreach (var idAttrib in IdAttributes)
-        {
-          string? validID = validItem.Attribute(idAttrib)?.Value;
-          if (validID != null)
-          {
-            testItem = testElement.XPathSelectElement($"{validItem}[@{idAttrib}='{validID}']");
-            if (testItem == null)
-            {
-              if (groupElement == null)
-                groupElement = testElement.Parent ?? testElement;
-              EmitDiffEntry(headElement, groupElement, testElement, $"Missing element with ID={validID}", WhereToAdd.LastItem);
-              ok = false;
-            }
-            break;
-          }
-        }
+  //      foreach (var idAttrib in IdAttributes)
+  //      {
+  //        string? validID = validItem.Attribute(idAttrib)?.Value;
+  //        if (validID != null)
+  //        {
+  //          testItem = testElement.XPathSelectElement($"{validItem}[@{idAttrib}='{validID}']");
+  //          if (testItem == null)
+  //          {
+  //            if (groupElement == null)
+  //              groupElement = testElement.Parent ?? testElement;
+  //            EmitDiffEntry(headElement, groupElement, testElement, $"Missing element with ID={validID}", WhereToAdd.LastItem);
+  //            ok = false;
+  //          }
+  //          break;
+  //        }
+  //      }
 
-        if (testItem!.NodeType != validItem.NodeType)
-        {
-          if (groupElement == null)
-            groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(headElement, groupElement, testElement,
-            $"Different tag type: {testItem.GetStartTag()} should be {validItem.NodeType}", WhereToAdd.Before);
-          ok = false;
-          continue;
-        }
+  //      if (testItem!.NodeType != validItem.NodeType)
+  //      {
+  //        if (groupElement == null)
+  //          groupElement = testElement.Parent ?? testElement;
+  //        EmitDiffEntry(headElement, groupElement, testElement,
+  //          $"Different tag type: {testItem.GetStartTag()} should be {validItem.NodeType}", WhereToAdd.Before);
+  //        ok = false;
+  //        continue;
+  //      }
 
-        if (!CompareXmlElements(headElement, groupElement, testItem, validItem))
-        {
-          ok = false;
-          continue;
-        }
-      }
-      if (testElements.Count() > validElements.Count())
-      {
-        if (groupElement == null)
-          groupElement = testElement.Parent ?? testElement;
-        var firstExtraElement = testElements[validElements.Count()];
+  //      if (!CompareXmlElements(headElement, groupElement, testItem, validItem))
+  //      {
+  //        ok = false;
+  //        continue;
+  //      }
+  //    }
+  //    if (testElements.Count() > validElements.Count())
+  //    {
+  //      if (groupElement == null)
+  //        groupElement = testElement.Parent ?? testElement;
+  //      var firstExtraElement = testElements[validElements.Count()];
 
-        EmitDiffEntry(headElement, groupElement, firstExtraElement, $"Excessive element {firstExtraElement.GetStartTag()}", WhereToAdd.Before);
-        ok = false;
-      }
-      testElementsGrouping.Remove(validElementGroup.Key);
-    }
+  //      EmitDiffEntry(headElement, groupElement, firstExtraElement, $"Excessive element {firstExtraElement.GetStartTag()}", WhereToAdd.Before);
+  //      ok = false;
+  //    }
+  //    testElementsGrouping.Remove(validElementGroup.Key);
+  //  }
 
-    if (testElementsGrouping.Any())
-    {
-      var firstExtraElement = testElementsGrouping.FirstOrDefault().Value.FirstOrDefault();
-      if (firstExtraElement != null)
-      {
-        EmitDiffEntry(headElement, testElement, firstExtraElement, $"Excessive element {firstExtraElement.GetStartTag()}", WhereToAdd.Before);
-        ok = false;
-      }
-    }
+  //  if (testElementsGrouping.Any())
+  //  {
+  //    var firstExtraElement = testElementsGrouping.FirstOrDefault().Value.FirstOrDefault();
+  //    if (firstExtraElement != null)
+  //    {
+  //      EmitDiffEntry(headElement, testElement, firstExtraElement, $"Excessive element {firstExtraElement.GetStartTag()}", WhereToAdd.Before);
+  //      ok = false;
+  //    }
+  //  }
 
-    if (validElement.Nodes().FirstOrDefault()?.NodeType == XmlNodeType.Text && testElement.Value != validElement.Value)
-    {
-      EmitDiffEntry(headElement, testElement, testElement, $"{testElement.GetStartTag()} value should be {validElement.GetStartTag()}   ", WhereToAdd.Before);
-      ok = false;
-    }
+  //  if (validElement.Nodes().FirstOrDefault()?.NodeType == XmlNodeType.Text && testElement.Value != validElement.Value)
+  //  {
+  //    EmitDiffEntry(headElement, testElement, testElement, $"{testElement.GetStartTag()} value should be {validElement.GetStartTag()}   ", WhereToAdd.Before);
+  //    ok = false;
+  //  }
 
-    return ok;
-  }
+  //  return ok;
+  //}
 
 
   /// <summary>
@@ -368,24 +361,94 @@ public class XmlComparer
   private bool CompareChildElementsOrder(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
     bool ok = true;
-    var validItems = validElement.Elements().ToArray();
+    var validItems = validElement.Elements().ToList();
     var testItems = testElement.Elements().ToList();
-    for (int i = 0, j = 0; i < validItems.Count() && j < testItems.Count(); i++, j++)
+    var misplacedItems = new Dictionary<XElement, XElement>();
+    int validIndex, testIndex;
+    for (validIndex = 0, testIndex = 0; validIndex < validItems.Count() && testIndex < testItems.Count(); validIndex++, testIndex++)
     {
-      var validItem = validItems[i];
-      var testItem = testItems[j];
+      var validItem = validItems[validIndex];
+      var testItem = testItems[testIndex];
 
-      if (testItem!.Name != validItem.Name)
+      //Console.WriteLine($"Comparing {testItem.Name} with {validItem.Name}");
+      if (misplacedItems.TryGetValue(testItem, out var item))
+      {
+        if (!CompareXmlElements(headElement, groupElement, testItem, item))
+          ok = false;
+
+        validIndex--;
+      } 
+      else if (testItem.Name != validItem.Name)
       {
         if (groupElement == null)
           groupElement = testElement.Parent ?? testElement;
-        EmitDiffEntry(headElement, groupElement, testItem, $"Misplaced element {testItem.GetStartTag()}",
-          WhereToAdd.Before);
-        ok = false;
-        break;
+        var foundTestItem = FindFirstEqualElement(testItems, testIndex + 1, validItem);
+        var foundValidItem = FindFirstEqualElement(validItems, validIndex + 1, testItem);
+        if (foundValidItem == null)
+        {
+          EmitDiffEntry(headElement, groupElement, testItem, $"Excessive element {testItem.GetStartTag()}",
+            WhereToAdd.Before);
+          validIndex--;
+          ok = false;
+        }
+        else if (foundTestItem != null)
+        {
+          EmitDiffEntry(headElement, groupElement, foundTestItem, $"Misplaced element {foundTestItem.GetStartTag()}",
+            WhereToAdd.Before);
+          ok = false;
+          misplacedItems.Add(foundTestItem, validItem);
+        }
+        else
+        {
+          EmitDiffEntry(headElement, groupElement, testItem, $"Missing element {validItem.GetStartTag()}",
+            WhereToAdd.Before);
+          testIndex--;
+          ok = false;
+        }
       }
+      else
+      if (!CompareXmlElements(headElement, groupElement, testItem, validItem))
+        ok = false;
+    }
+    if (testIndex<testItems.Count())
+    {
+      if (groupElement == null)
+        groupElement = testElement.Parent ?? testElement;
+      for (int i = testIndex; i < testItems.Count(); i++)
+        EmitDiffEntry(headElement, groupElement, testItems[i], $"Excessive element {testItems[i].GetStartTag()}",
+          WhereToAdd.Before);
+      ok = false;
+    }
+    if (validIndex<validItems.Count())
+    {
+      ok = false;
+      if (groupElement == null)
+        groupElement = testElement.Parent ?? testElement;
+      for (int i = validIndex; i < validItems.Count(); i++)
+        EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItems[i].GetStartTag()}",
+          WhereToAdd.LastItem);
+
     }
     return ok;
+  }
+
+  /// <summary>
+  /// Finds, in test items, first item with the name equal to valid item. 
+  /// </summary>
+  /// <param name="testItems">List of items where to find</param>
+  /// <param name="startIndex">Start index to begin the search</param>
+  /// <param name="validItem">The valid item to find</param>
+  /// <returns>The first matching XElement or null if not found</returns>
+  private static XElement? FindFirstEqualElement(List<XElement> testItems, int startIndex, XElement validItem)
+  {
+    for (int k = startIndex; k < testItems.Count(); k++)
+    {
+      if (testItems[k].Name == validItem.Name)
+      {
+        return testItems[k];
+      }
+    }
+    return null;
   }
 
   /// <summary>
@@ -398,6 +461,7 @@ public class XmlComparer
   /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
   public void EmitDiffEntry(XElement headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
   {
+    var lineNumber = GetLineNumber(groupElement);
     //if (_verbose)
     //{
     //  Console.WriteLine(testItemMessage);
@@ -411,7 +475,7 @@ public class XmlComparer
       GroupElement = groupElement,
       TestElement = testElement,
       Message = testItemMessage,
-      TestFileLineNumber = GetLineNumber(testElement),
+      TestFileLineNumber = lineNumber,
       WhereToAdd = whereToAdd
     };
     diffEntries.Add(diffEntry);

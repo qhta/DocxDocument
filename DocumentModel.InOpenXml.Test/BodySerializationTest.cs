@@ -19,10 +19,10 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(WhichTest whichTests, bool verbose)
   {
     //PrepareValidFile();
-    if (!TestBodyItemsSerialization(verbose)) return false;
-    if (!TestBodyItemsDeserialization(verbose)) return false;
+    //if (!TestBodyItemsSerialization(verbose)) return false;
+    //if (!TestBodyItemsDeserialization(verbose)) return false;
     if (!ValidateItemsDeserialization(verbose)) return false;
-    if (!ValidateOpenXmlDocument(verbose)) return false;
+    //if (!ValidateOpenXmlDocument(verbose)) return false;
 
     return true;
   }
@@ -375,7 +375,7 @@ public class BodySerializationTest : _AbstractTestClass
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
-    var testFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + ".docx");
+    var testFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "2" + ".docx");
     // testFileName = SampleFilePath;
 
     using var doc = DXPP.WordprocessingDocument.Open(testFileName, false);

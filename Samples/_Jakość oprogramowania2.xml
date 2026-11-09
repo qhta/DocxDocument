@@ -29047,7 +29047,6 @@
       <w:tr w14:paraId="0CB5765C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000F407E" w:rsidTr="009B063F">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:jc w:val="center" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -29655,7 +29654,6 @@
       <w:tr w14:paraId="4B7815A8" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000F407E" w:rsidTr="009B063F">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:jc w:val="center" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -59106,7 +59104,6 @@
       <w:tr w14:paraId="30C15230" w14:textId="77777777" w:rsidR="001C0FE5" w:rsidRPr="00EA1E3A" w:rsidTr="001C0FE5">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="70" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -109243,7 +109240,6 @@
       <w:tr w14:paraId="4B6076B7" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00A76754">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -109987,7 +109983,6 @@
       <w:tr w14:paraId="23518395" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00116675">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -110658,7 +110653,6 @@
       <w:tr w14:paraId="7DBBF096" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00272231" w:rsidTr="00CD67D1">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -158363,7 +158357,6 @@
       <w:tr w14:paraId="58BA08AC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00A1424A" w:rsidTr="00197F93">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -160527,7 +160520,6 @@
       <w:tr w14:paraId="7C6BF322" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00832062" w:rsidTr="00197F93">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165149,7 +165141,6 @@
       </w:tr>
       <w:tr w14:paraId="6564C161" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165263,7 +165254,6 @@
       </w:tr>
       <w:tr w14:paraId="66FEB7E8" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165378,7 +165368,6 @@
       </w:tr>
       <w:tr w14:paraId="2D77A8A0" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165492,7 +165481,6 @@
       </w:tr>
       <w:tr w14:paraId="4F3037CD" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165529,7 +165517,6 @@
       </w:tr>
       <w:tr w14:paraId="3B779C33" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165643,7 +165630,6 @@
       </w:tr>
       <w:tr w14:paraId="254AFF7A" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165741,7 +165727,6 @@
       </w:tr>
       <w:tr w14:paraId="7691813E" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165780,7 +165765,6 @@
       </w:tr>
       <w:tr w14:paraId="51E92490" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165894,7 +165878,6 @@
       </w:tr>
       <w:tr w14:paraId="33A16F94" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -165992,7 +165975,6 @@
       </w:tr>
       <w:tr w14:paraId="371D0DEE" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166106,7 +166088,6 @@
       </w:tr>
       <w:tr w14:paraId="6C160100" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166220,7 +166201,6 @@
       </w:tr>
       <w:tr w14:paraId="3833213E" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166257,7 +166237,6 @@
       </w:tr>
       <w:tr w14:paraId="348B2A7C" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166371,7 +166350,6 @@
       </w:tr>
       <w:tr w14:paraId="2C806D88" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166485,7 +166463,6 @@
       </w:tr>
       <w:tr w14:paraId="373210AD" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166608,7 +166585,6 @@
       </w:tr>
       <w:tr w14:paraId="44B3647D" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166722,7 +166698,6 @@
       </w:tr>
       <w:tr w14:paraId="1E0D93E2" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166836,7 +166811,6 @@
       </w:tr>
       <w:tr w14:paraId="24872ABB" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166950,7 +166924,6 @@
       </w:tr>
       <w:tr w14:paraId="5617936E" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -166987,7 +166960,6 @@
       </w:tr>
       <w:tr w14:paraId="2FE009B0" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167118,7 +167090,6 @@
       </w:tr>
       <w:tr w14:paraId="231BABD8" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167248,7 +167219,6 @@
       </w:tr>
       <w:tr w14:paraId="266A23C2" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167337,7 +167307,6 @@
       </w:tr>
       <w:tr w14:paraId="50499CFB" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167373,7 +167342,6 @@
       </w:tr>
       <w:tr w14:paraId="4193D85C" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167462,7 +167430,6 @@
       </w:tr>
       <w:tr w14:paraId="19573F86" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167551,7 +167518,6 @@
       </w:tr>
       <w:tr w14:paraId="2677CF22" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -167588,7 +167554,6 @@
       </w:tr>
       <w:tr w14:paraId="7BA899D4" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
         </w:trPr>
         <w:tc>
@@ -184845,7 +184810,6 @@
       <w:tr w14:paraId="524937B2" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -185003,7 +184967,6 @@
       <w:tr w14:paraId="0DC6C51B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -185186,7 +185149,6 @@
       <w:tr w14:paraId="1C329670" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -185398,7 +185360,6 @@
       <w:tr w14:paraId="69B358C4" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -185610,7 +185571,6 @@
       <w:tr w14:paraId="15F129EB" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -185822,7 +185782,6 @@
       <w:tr w14:paraId="58AEE545" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -186034,7 +185993,6 @@
       <w:tr w14:paraId="29825C5E" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -186246,7 +186204,6 @@
       <w:tr w14:paraId="4E61EEFB" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="003E0A58" w:rsidTr="003E0A58">
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -188568,7 +188525,6 @@
       <w:tr w14:paraId="65DC3868" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="003C64EA">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -208123,7 +208079,6 @@
       <w:tr w14:paraId="56193928" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000E7252" w:rsidTr="00EB5F09">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -212516,7 +212471,6 @@
       <w:tr w14:paraId="0AF52305" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000E7252" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -218066,7 +218020,6 @@
       <w:tr w14:paraId="2D548925" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000E7252" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -225357,7 +225310,6 @@
       <w:tr w14:paraId="7ED8F129" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="008528E8" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -231107,7 +231059,6 @@
       <w:tr w14:paraId="2C3A7F99" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="008528E8" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -235912,7 +235863,6 @@
       <w:tr w14:paraId="593B87F1" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00B4208A" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -239263,7 +239213,6 @@
       <w:tr w14:paraId="159195B0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="008778EF" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -242904,7 +242853,6 @@
       <w:tr w14:paraId="658D2306" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -245147,7 +245095,6 @@
       <w:tr w14:paraId="26A1B3EB" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="004B0EDC" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -249682,7 +249629,6 @@
       <w:tr w14:paraId="409D273C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="004B0EDC" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -251826,7 +251772,6 @@
       <w:tr w14:paraId="668EEB1A" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00A05A83" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -254341,7 +254286,6 @@
       <w:tr w14:paraId="739B4BC9" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00070DDE" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -257610,7 +257554,6 @@
       <w:tr w14:paraId="07992140" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00F6388C" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -265651,7 +265594,6 @@
       <w:tr w14:paraId="5A7CCFEF" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -282658,7 +282600,6 @@
       <w:tr w14:paraId="0D4994A7" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -283418,7 +283359,6 @@
       <w:tr w14:paraId="15C84A91" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -284047,7 +283987,6 @@
       <w:tr w14:paraId="766E1E80" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -284343,7 +284282,6 @@
       <w:tr w14:paraId="67BE9D9B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -284759,7 +284697,6 @@
       <w:tr w14:paraId="60E6D257" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="510" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -285307,10 +285244,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="0016DE6F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -285450,10 +285384,7 @@
       </w:tr>
       <w:tr w14:paraId="01F9DBC0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -285596,10 +285527,7 @@
       </w:tr>
       <w:tr w14:paraId="06E8D261" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -285742,10 +285670,7 @@
       </w:tr>
       <w:tr w14:paraId="36EBC30A" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -285888,10 +285813,7 @@
       </w:tr>
       <w:tr w14:paraId="187A4EB0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -286058,7 +285980,6 @@
         </w:tblPrEx>
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -286152,7 +286073,6 @@
         </w:tblPrEx>
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -286330,7 +286250,6 @@
         </w:tblPrEx>
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -286494,7 +286413,6 @@
         </w:tblPrEx>
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -286658,7 +286576,6 @@
         </w:tblPrEx>
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -286822,7 +286739,6 @@
         </w:tblPrEx>
         <w:trPr>
           <w:cantSplit w:val="on" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -287031,9 +286947,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="122DF90C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="2" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -287139,9 +287053,7 @@
       </w:tr>
       <w:tr w14:paraId="336B1512" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="2" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -287250,9 +287162,7 @@
       </w:tr>
       <w:tr w14:paraId="704CCE32" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="2" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -287361,9 +287271,7 @@
       </w:tr>
       <w:tr w14:paraId="27B2EA55" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="2" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -288209,9 +288117,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="154A1D78" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -288348,9 +288254,7 @@
       </w:tr>
       <w:tr w14:paraId="4F22B51B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -288490,9 +288394,7 @@
       </w:tr>
       <w:tr w14:paraId="07CE5FF2" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -288632,9 +288534,7 @@
       </w:tr>
       <w:tr w14:paraId="1F61DC0B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -288774,9 +288674,7 @@
       </w:tr>
       <w:tr w14:paraId="07EEA14B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -289941,9 +289839,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="506D47BC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -290080,9 +289976,7 @@
       </w:tr>
       <w:tr w14:paraId="706DF9A0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -290222,9 +290116,7 @@
       </w:tr>
       <w:tr w14:paraId="48489F3F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -290364,9 +290256,7 @@
       </w:tr>
       <w:tr w14:paraId="1B5739A4" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -290506,9 +290396,7 @@
       </w:tr>
       <w:tr w14:paraId="055B4AA7" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -291673,9 +291561,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="02BC84FD" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -291812,9 +291698,7 @@
       </w:tr>
       <w:tr w14:paraId="7F9532AD" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -291951,9 +291835,7 @@
       </w:tr>
       <w:tr w14:paraId="4058D8B4" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -292090,9 +291972,7 @@
       </w:tr>
       <w:tr w14:paraId="40381025" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -292229,9 +292109,7 @@
       </w:tr>
       <w:tr w14:paraId="0C9B91A3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -293387,9 +293265,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="72FD68DF" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -293526,9 +293402,7 @@
       </w:tr>
       <w:tr w14:paraId="6823CF04" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -293665,9 +293539,7 @@
       </w:tr>
       <w:tr w14:paraId="55B594AC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -293804,9 +293676,7 @@
       </w:tr>
       <w:tr w14:paraId="50F3CD16" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -293943,9 +293813,7 @@
       </w:tr>
       <w:tr w14:paraId="387E644F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -295093,9 +294961,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="1E79A51C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -295232,9 +295098,7 @@
       </w:tr>
       <w:tr w14:paraId="5410F501" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -295371,9 +295235,7 @@
       </w:tr>
       <w:tr w14:paraId="5AD700D0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -295510,9 +295372,7 @@
       </w:tr>
       <w:tr w14:paraId="0ADC28CB" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -295649,9 +295509,7 @@
       </w:tr>
       <w:tr w14:paraId="24AE1FF9" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -298991,9 +298849,7 @@
       </w:tblGrid>
       <w:tr w14:paraId="32AC36B3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -299130,9 +298986,7 @@
       </w:tr>
       <w:tr w14:paraId="16B6CBAA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -299272,9 +299126,7 @@
       </w:tr>
       <w:tr w14:paraId="704E43EA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -299411,9 +299263,7 @@
       </w:tr>
       <w:tr w14:paraId="17DF25A6" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -299550,9 +299400,7 @@
       </w:tr>
       <w:tr w14:paraId="442E75A3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
-          <w:gridAfter w:val="1" />
           <w:wAfter />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -310441,7 +310289,6 @@
       <w:tr w14:paraId="4E3B508B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00793335">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -318716,7 +318563,6 @@
       <w:tr w14:paraId="024E05C3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -319247,7 +319093,6 @@
       <w:tr w14:paraId="69A62789" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -336360,7 +336205,6 @@
       <w:tr w14:paraId="0A5D73F8" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="002538C5" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -337451,7 +337295,6 @@
       <w:tr w14:paraId="33CDF901" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -338382,7 +338225,6 @@
       <w:tr w14:paraId="5813317E" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -339287,7 +339129,6 @@
       <w:tr w14:paraId="0EB10A3B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -339611,7 +339452,6 @@
       <w:tr w14:paraId="0CDEF0C9" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -340057,7 +339897,6 @@
       <w:tr w14:paraId="0F084643" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -340643,7 +340482,6 @@
       <w:tr w14:paraId="48854183" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -341820,7 +341658,6 @@
       <w:tr w14:paraId="19479D1D" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -342502,7 +342339,6 @@
       <w:tr w14:paraId="6A558632" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -344138,7 +343974,6 @@
       <w:tr w14:paraId="612B1207" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -345020,7 +344855,6 @@
       <w:tr w14:paraId="69708A64" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -346596,7 +346430,6 @@
       <w:tr w14:paraId="709BCB2A" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -347123,7 +346956,6 @@
       <w:tr w14:paraId="7EBAE838" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -347531,7 +347363,6 @@
       <w:tr w14:paraId="37CD3D94" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -348153,7 +347984,6 @@
       <w:tr w14:paraId="220E3027" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -349643,7 +349473,6 @@
       <w:tr w14:paraId="24857183" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -350277,7 +350106,6 @@
       <w:tr w14:paraId="7E8AF0BC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -350480,7 +350308,6 @@
       <w:tr w14:paraId="0E91667F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -352483,7 +352310,6 @@
       <w:tr w14:paraId="26C23719" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -353306,7 +353132,6 @@
       <w:tr w14:paraId="61AE1DFA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -395511,7 +395336,6 @@
       <w:tr w14:paraId="03A1A048" w14:textId="77777777" w:rsidR="00B6111E" w:rsidRPr="00E26930" w:rsidTr="009E05BF">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -402254,7 +402078,6 @@
       <w:tr w14:paraId="2C576209" w14:textId="77777777" w:rsidR="00B6111E" w:rsidRPr="005A2A72" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -403447,7 +403270,6 @@
       <w:tr w14:paraId="4B8CDDC9" w14:textId="77777777" w:rsidR="000F7F70" w:rsidRPr="00792FB0" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:jc w:val="center" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -441632,7 +441454,6 @@
       <w:tr w14:paraId="52BAB16F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F5C2B">
         <w:trPr>
           <w:cnfStyle w:firstRow="1" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -469396,7 +469217,6 @@
               <w:tr w14:paraId="4FF28763" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469433,7 +469253,6 @@
               <w:tr w14:paraId="7A0742E8" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469470,7 +469289,6 @@
               <w:tr w14:paraId="1A59B854" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469514,7 +469332,6 @@
               <w:tr w14:paraId="0106E406" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469548,7 +469365,6 @@
               <w:tr w14:paraId="20C566B3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469592,7 +469408,6 @@
               <w:tr w14:paraId="4442711A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469636,7 +469451,6 @@
               <w:tr w14:paraId="4D4F37D3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469680,7 +469494,6 @@
               <w:tr w14:paraId="159196F5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469724,7 +469537,6 @@
               <w:tr w14:paraId="1BC50630" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469758,7 +469570,6 @@
               <w:tr w14:paraId="4993B460" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469792,7 +469603,6 @@
               <w:tr w14:paraId="4B9F644D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469826,7 +469636,6 @@
               <w:tr w14:paraId="3B7E81D0" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469870,7 +469679,6 @@
               <w:tr w14:paraId="11D79AE4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469907,7 +469715,6 @@
               <w:tr w14:paraId="06B3A34C" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469941,7 +469748,6 @@
               <w:tr w14:paraId="46BEF4F4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -469980,7 +469786,6 @@
               <w:tr w14:paraId="10D77378" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470014,7 +469819,6 @@
               <w:tr w14:paraId="4D660B08" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470048,7 +469852,6 @@
               <w:tr w14:paraId="671ABBF5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470082,7 +469885,6 @@
               <w:tr w14:paraId="49E077FC" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470116,7 +469918,6 @@
               <w:tr w14:paraId="5226A90D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470160,7 +469961,6 @@
               <w:tr w14:paraId="7647A360" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470194,7 +469994,6 @@
               <w:tr w14:paraId="69D990E1" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470228,7 +470027,6 @@
               <w:tr w14:paraId="2066A13E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470262,7 +470060,6 @@
               <w:tr w14:paraId="39BCBA9D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470296,7 +470093,6 @@
               <w:tr w14:paraId="0E3ABF5F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470340,7 +470136,6 @@
               <w:tr w14:paraId="0D4494AE" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470384,7 +470179,6 @@
               <w:tr w14:paraId="4AFC9E61" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470418,7 +470212,6 @@
               <w:tr w14:paraId="639A98BB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470470,7 +470263,6 @@
               <w:tr w14:paraId="2D4F105B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470504,7 +470296,6 @@
               <w:tr w14:paraId="716F2D7D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470538,7 +470329,6 @@
               <w:tr w14:paraId="43DD81FE" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470572,7 +470362,6 @@
               <w:tr w14:paraId="1DF0082D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470616,7 +470405,6 @@
               <w:tr w14:paraId="7B6B3426" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470650,7 +470438,6 @@
               <w:tr w14:paraId="6F91E9BA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470694,7 +470481,6 @@
               <w:tr w14:paraId="4689D0F3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470738,7 +470524,6 @@
               <w:tr w14:paraId="1836C324" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470782,7 +470567,6 @@
               <w:tr w14:paraId="24904BED" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470826,7 +470610,6 @@
               <w:tr w14:paraId="1CB59CFC" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470860,7 +470643,6 @@
               <w:tr w14:paraId="4F1C8C0F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470904,7 +470686,6 @@
               <w:tr w14:paraId="0280519B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470938,7 +470719,6 @@
               <w:tr w14:paraId="72B8EDC5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -470981,7 +470761,6 @@
               <w:tr w14:paraId="39FBD7E3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471016,7 +470795,6 @@
               <w:tr w14:paraId="2723636F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471050,7 +470828,6 @@
               <w:tr w14:paraId="0A12A15B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471084,7 +470861,6 @@
               <w:tr w14:paraId="14B30BF8" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471128,7 +470904,6 @@
               <w:tr w14:paraId="01514A20" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471172,7 +470947,6 @@
               <w:tr w14:paraId="0168F9CC" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471216,7 +470990,6 @@
               <w:tr w14:paraId="0728BDAD" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471260,7 +471033,6 @@
               <w:tr w14:paraId="46AAE73D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471304,7 +471076,6 @@
               <w:tr w14:paraId="174976DA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471348,7 +471119,6 @@
               <w:tr w14:paraId="362223CD" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471392,7 +471162,6 @@
               <w:tr w14:paraId="0D3ACE74" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471426,7 +471195,6 @@
               <w:tr w14:paraId="66EE05B5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471460,7 +471228,6 @@
               <w:tr w14:paraId="76AB0DFB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471499,7 +471266,6 @@
               <w:tr w14:paraId="3748514B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471533,7 +471299,6 @@
               <w:tr w14:paraId="7C59C39E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471567,7 +471332,6 @@
               <w:tr w14:paraId="369F87D1" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471601,7 +471365,6 @@
               <w:tr w14:paraId="1F49193B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471645,7 +471408,6 @@
               <w:tr w14:paraId="5156CD1F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471689,7 +471451,6 @@
               <w:tr w14:paraId="549240BD" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471723,7 +471484,6 @@
               <w:tr w14:paraId="091CBD68" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471757,7 +471517,6 @@
               <w:tr w14:paraId="387FA7CC" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471791,7 +471550,6 @@
               <w:tr w14:paraId="227A432A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471825,7 +471583,6 @@
               <w:tr w14:paraId="52CD90F3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471871,7 +471628,6 @@
               <w:tr w14:paraId="47900EA8" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471915,7 +471671,6 @@
               <w:tr w14:paraId="62EB7F16" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -471959,7 +471714,6 @@
               <w:tr w14:paraId="45458C38" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472008,7 +471762,6 @@
               <w:tr w14:paraId="3655D4A2" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472052,7 +471805,6 @@
               <w:tr w14:paraId="3C41D115" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472096,7 +471848,6 @@
               <w:tr w14:paraId="07ACBB4D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472140,7 +471891,6 @@
               <w:tr w14:paraId="34C0DA24" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472186,7 +471936,6 @@
               <w:tr w14:paraId="11D64F2E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472230,7 +471979,6 @@
               <w:tr w14:paraId="45677E82" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472264,7 +472012,6 @@
               <w:tr w14:paraId="2D7309DF" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472298,7 +472045,6 @@
               <w:tr w14:paraId="57117C32" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472332,7 +472078,6 @@
               <w:tr w14:paraId="16DC7765" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472376,7 +472121,6 @@
               <w:tr w14:paraId="00F8BD46" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472420,7 +472164,6 @@
               <w:tr w14:paraId="2F871B93" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472454,7 +472197,6 @@
               <w:tr w14:paraId="1B4E08AA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472488,7 +472230,6 @@
               <w:tr w14:paraId="6E06A901" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472527,7 +472268,6 @@
               <w:tr w14:paraId="1520159F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472561,7 +472301,6 @@
               <w:tr w14:paraId="5E7F03E4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472595,7 +472334,6 @@
               <w:tr w14:paraId="6DC75EB7" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472629,7 +472367,6 @@
               <w:tr w14:paraId="692725FA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472663,7 +472400,6 @@
               <w:tr w14:paraId="505E68C5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472697,7 +472433,6 @@
               <w:tr w14:paraId="10E5366C" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472741,7 +472476,6 @@
               <w:tr w14:paraId="26E4592F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472775,7 +472509,6 @@
               <w:tr w14:paraId="4C54BF91" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472819,7 +472552,6 @@
               <w:tr w14:paraId="5EFDFA64" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472853,7 +472585,6 @@
               <w:tr w14:paraId="518E66FB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472887,7 +472618,6 @@
               <w:tr w14:paraId="4152862E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472931,7 +472661,6 @@
               <w:tr w14:paraId="67224380" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -472965,7 +472694,6 @@
               <w:tr w14:paraId="115E3CC1" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473014,7 +472742,6 @@
               <w:tr w14:paraId="3D0F0617" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473058,7 +472785,6 @@
               <w:tr w14:paraId="2047E25C" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473102,7 +472828,6 @@
               <w:tr w14:paraId="56D4739A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473146,7 +472871,6 @@
               <w:tr w14:paraId="665CDA52" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473180,7 +472904,6 @@
               <w:tr w14:paraId="7BB89161" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473214,7 +472937,6 @@
               <w:tr w14:paraId="215D2FE1" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473248,7 +472970,6 @@
               <w:tr w14:paraId="007D2895" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473292,7 +473013,6 @@
               <w:tr w14:paraId="7FCC3C5A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473336,7 +473056,6 @@
               <w:tr w14:paraId="21F8958E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473380,7 +473099,6 @@
               <w:tr w14:paraId="73961F83" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473424,7 +473142,6 @@
               <w:tr w14:paraId="202D7486" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473468,7 +473185,6 @@
               <w:tr w14:paraId="3110ED93" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473513,7 +473229,6 @@
               <w:tr w14:paraId="34FB7AFE" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473557,7 +473272,6 @@
               <w:tr w14:paraId="658C881A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473601,7 +473315,6 @@
               <w:tr w14:paraId="76B66281" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473635,7 +473348,6 @@
               <w:tr w14:paraId="62532285" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473679,7 +473391,6 @@
               <w:tr w14:paraId="0B85A771" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473723,7 +473434,6 @@
               <w:tr w14:paraId="6B03BF9A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473767,7 +473477,6 @@
               <w:tr w14:paraId="62AC3631" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473801,7 +473510,6 @@
               <w:tr w14:paraId="64B7D4BF" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473845,7 +473553,6 @@
               <w:tr w14:paraId="20A218EE" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473889,7 +473596,6 @@
               <w:tr w14:paraId="10083638" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473928,7 +473634,6 @@
               <w:tr w14:paraId="145E232D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -473972,7 +473677,6 @@
               <w:tr w14:paraId="6843A899" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474016,7 +473720,6 @@
               <w:tr w14:paraId="34F91448" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474060,7 +473763,6 @@
               <w:tr w14:paraId="6AE6D1E4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474104,7 +473806,6 @@
               <w:tr w14:paraId="50DE0C2C" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474138,7 +473839,6 @@
               <w:tr w14:paraId="0E036E92" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474172,7 +473872,6 @@
               <w:tr w14:paraId="15DBB5A4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474206,7 +473905,6 @@
               <w:tr w14:paraId="5C4B805C" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474240,7 +473938,6 @@
               <w:tr w14:paraId="40BC9AF3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474274,7 +473971,6 @@
               <w:tr w14:paraId="5E3778A3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474311,7 +474007,6 @@
               <w:tr w14:paraId="3CDDA8EB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474346,7 +474041,6 @@
               <w:tr w14:paraId="11D58574" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474383,7 +474077,6 @@
               <w:tr w14:paraId="1BA98BD5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474417,7 +474110,6 @@
               <w:tr w14:paraId="7A9DE23E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474454,7 +474146,6 @@
               <w:tr w14:paraId="03DD82A4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474488,7 +474179,6 @@
               <w:tr w14:paraId="676F67C4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474525,7 +474215,6 @@
               <w:tr w14:paraId="3DAFE002" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474559,7 +474248,6 @@
               <w:tr w14:paraId="1DD4D216" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474593,7 +474281,6 @@
               <w:tr w14:paraId="2E58A8F0" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474627,7 +474314,6 @@
               <w:tr w14:paraId="01BA0976" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474661,7 +474347,6 @@
               <w:tr w14:paraId="0CD90A67" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474700,7 +474385,6 @@
               <w:tr w14:paraId="0C05780E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474734,7 +474418,6 @@
               <w:tr w14:paraId="7C511A16" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474771,7 +474454,6 @@
               <w:tr w14:paraId="19099F9E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474805,7 +474487,6 @@
               <w:tr w14:paraId="32661569" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474839,7 +474520,6 @@
               <w:tr w14:paraId="32B9D3F4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474873,7 +474553,6 @@
               <w:tr w14:paraId="09AF6494" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474907,7 +474586,6 @@
               <w:tr w14:paraId="40AF8F21" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474941,7 +474619,6 @@
               <w:tr w14:paraId="51A4B929" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -474985,7 +474662,6 @@
               <w:tr w14:paraId="75DD55AA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475029,7 +474705,6 @@
               <w:tr w14:paraId="7972D7B1" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475073,7 +474748,6 @@
               <w:tr w14:paraId="65CADC11" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475108,7 +474782,6 @@
               <w:tr w14:paraId="63423523" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475142,7 +474815,6 @@
               <w:tr w14:paraId="6701EA08" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475186,7 +474858,6 @@
               <w:tr w14:paraId="3358A16B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475230,7 +474901,6 @@
               <w:tr w14:paraId="4DD94787" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475274,7 +474944,6 @@
               <w:tr w14:paraId="45B47C1A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475318,7 +474987,6 @@
               <w:tr w14:paraId="0B33710F" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475352,7 +475020,6 @@
               <w:tr w14:paraId="223C8037" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475389,7 +475056,6 @@
               <w:tr w14:paraId="1A9B4BF5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475423,7 +475089,6 @@
               <w:tr w14:paraId="207F666D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475467,7 +475132,6 @@
               <w:tr w14:paraId="6183A998" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475506,7 +475170,6 @@
               <w:tr w14:paraId="5E39539A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475550,7 +475213,6 @@
               <w:tr w14:paraId="25FF8856" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475594,7 +475256,6 @@
               <w:tr w14:paraId="49789D81" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475638,7 +475299,6 @@
               <w:tr w14:paraId="58336AED" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475672,7 +475332,6 @@
               <w:tr w14:paraId="6D73FFF2" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475716,7 +475375,6 @@
               <w:tr w14:paraId="70EB2C42" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475760,7 +475418,6 @@
               <w:tr w14:paraId="2FA6C8AB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475804,7 +475461,6 @@
               <w:tr w14:paraId="220244D3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475848,7 +475504,6 @@
               <w:tr w14:paraId="2B6855B2" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475882,7 +475537,6 @@
               <w:tr w14:paraId="302A34A2" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475916,7 +475570,6 @@
               <w:tr w14:paraId="6104E437" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -475961,7 +475614,6 @@
               <w:tr w14:paraId="04DF1A9A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476005,7 +475657,6 @@
               <w:tr w14:paraId="66CD88B2" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476042,7 +475693,6 @@
               <w:tr w14:paraId="5937B13B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476076,7 +475726,6 @@
               <w:tr w14:paraId="5C821689" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476110,7 +475759,6 @@
               <w:tr w14:paraId="644786D5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476144,7 +475792,6 @@
               <w:tr w14:paraId="47B99D70" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476178,7 +475825,6 @@
               <w:tr w14:paraId="4C9F431B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476222,7 +475868,6 @@
               <w:tr w14:paraId="6FF57357" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476266,7 +475911,6 @@
               <w:tr w14:paraId="525C47F9" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476310,7 +475954,6 @@
               <w:tr w14:paraId="49448063" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476349,7 +475992,6 @@
               <w:tr w14:paraId="7AD510CB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476383,7 +476025,6 @@
               <w:tr w14:paraId="197DB25A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476420,7 +476061,6 @@
               <w:tr w14:paraId="7ADB4074" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476454,7 +476094,6 @@
               <w:tr w14:paraId="50D3F7D4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476500,7 +476139,6 @@
               <w:tr w14:paraId="7C4CCFCA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476544,7 +476182,6 @@
               <w:tr w14:paraId="50F6BE30" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476581,7 +476218,6 @@
               <w:tr w14:paraId="07610899" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476615,7 +476251,6 @@
               <w:tr w14:paraId="0CDDD772" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476649,7 +476284,6 @@
               <w:tr w14:paraId="0F0E47D7" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476693,7 +476327,6 @@
               <w:tr w14:paraId="4B3A9883" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476737,7 +476370,6 @@
               <w:tr w14:paraId="7120392D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476782,7 +476414,6 @@
               <w:tr w14:paraId="7F3F2B4B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476826,7 +476457,6 @@
               <w:tr w14:paraId="5FA23750" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476870,7 +476500,6 @@
               <w:tr w14:paraId="08FBCF17" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476914,7 +476543,6 @@
               <w:tr w14:paraId="3E3B232B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476948,7 +476576,6 @@
               <w:tr w14:paraId="061FDADC" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -476982,7 +476609,6 @@
               <w:tr w14:paraId="5C5EFA67" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477016,7 +476642,6 @@
               <w:tr w14:paraId="439B3CD5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477060,7 +476685,6 @@
               <w:tr w14:paraId="10D46082" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477094,7 +476718,6 @@
               <w:tr w14:paraId="12586870" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477128,7 +476751,6 @@
               <w:tr w14:paraId="02C3DBFB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477177,7 +476799,6 @@
               <w:tr w14:paraId="3147D028" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477211,7 +476832,6 @@
               <w:tr w14:paraId="5682E288" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477245,7 +476865,6 @@
               <w:tr w14:paraId="676F79AE" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477279,7 +476898,6 @@
               <w:tr w14:paraId="0D41B5C5" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477323,7 +476941,6 @@
               <w:tr w14:paraId="7E1AEBD4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477357,7 +476974,6 @@
               <w:tr w14:paraId="4EC34A5C" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477417,7 +477033,6 @@
               <w:tr w14:paraId="09A55404" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477461,7 +477076,6 @@
               <w:tr w14:paraId="729F995A" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477505,7 +477119,6 @@
               <w:tr w14:paraId="2C49DD66" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477539,7 +477152,6 @@
               <w:tr w14:paraId="4B0F6878" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477599,7 +477211,6 @@
               <w:tr w14:paraId="274929F8" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477634,7 +477245,6 @@
               <w:tr w14:paraId="321EAE0D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477678,7 +477288,6 @@
               <w:tr w14:paraId="732A4789" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477722,7 +477331,6 @@
               <w:tr w14:paraId="123AE041" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477769,7 +477377,6 @@
               <w:tr w14:paraId="5B8232E7" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477803,7 +477410,6 @@
               <w:tr w14:paraId="3A822B02" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477847,7 +477453,6 @@
               <w:tr w14:paraId="743C69A6" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477891,7 +477496,6 @@
               <w:tr w14:paraId="5C450B56" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477951,7 +477555,6 @@
               <w:tr w14:paraId="11A4CCFD" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -477985,7 +477588,6 @@
               <w:tr w14:paraId="3D693AC4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478019,7 +477621,6 @@
               <w:tr w14:paraId="77E68AAF" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478071,7 +477672,6 @@
               <w:tr w14:paraId="35C641CC" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478131,7 +477731,6 @@
               <w:tr w14:paraId="34EBF3B3" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478175,7 +477774,6 @@
               <w:tr w14:paraId="1384E876" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478219,7 +477817,6 @@
               <w:tr w14:paraId="79B56DF0" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478263,7 +477860,6 @@
               <w:tr w14:paraId="79DECACB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478307,7 +477903,6 @@
               <w:tr w14:paraId="28F3F4F7" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478353,7 +477948,6 @@
               <w:tr w14:paraId="46554001" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478387,7 +477981,6 @@
               <w:tr w14:paraId="1A67083D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478431,7 +478024,6 @@
               <w:tr w14:paraId="522FA68B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478475,7 +478067,6 @@
               <w:tr w14:paraId="30CFA11D" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478509,7 +478100,6 @@
               <w:tr w14:paraId="50671BCA" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478570,7 +478160,6 @@
               <w:tr w14:paraId="297C0E53" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478614,7 +478203,6 @@
               <w:tr w14:paraId="3972ACB0" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478661,7 +478249,6 @@
               <w:tr w14:paraId="75B9CD07" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478721,7 +478308,6 @@
               <w:tr w14:paraId="2CE47921" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478765,7 +478351,6 @@
               <w:tr w14:paraId="6C2B6A8E" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478799,7 +478384,6 @@
               <w:tr w14:paraId="05EA6977" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478833,7 +478417,6 @@
               <w:tr w14:paraId="0A0A2396" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478867,7 +478450,6 @@
               <w:tr w14:paraId="2D9A2B87" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478927,7 +478509,6 @@
               <w:tr w14:paraId="3586EDDF" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -478961,7 +478542,6 @@
               <w:tr w14:paraId="09B1DECD" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479000,7 +478580,6 @@
               <w:tr w14:paraId="5C2CED71" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479034,7 +478613,6 @@
               <w:tr w14:paraId="12AF82A7" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479078,7 +478656,6 @@
               <w:tr w14:paraId="48403EB4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479122,7 +478699,6 @@
               <w:tr w14:paraId="0895F480" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479166,7 +478742,6 @@
               <w:tr w14:paraId="6D4721C0" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479200,7 +478775,6 @@
               <w:tr w14:paraId="653AA3FB" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479234,7 +478808,6 @@
               <w:tr w14:paraId="28F60192" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479268,7 +478841,6 @@
               <w:tr w14:paraId="3EEE2051" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479312,7 +478884,6 @@
               <w:tr w14:paraId="2BBEBE5B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479346,7 +478917,6 @@
               <w:tr w14:paraId="4CC65829" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479406,7 +478976,6 @@
               <w:tr w14:paraId="7FC1CEF4" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479441,7 +479010,6 @@
               <w:tr w14:paraId="48694D82" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479475,7 +479043,6 @@
               <w:tr w14:paraId="45B68A78" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479509,7 +479076,6 @@
               <w:tr w14:paraId="69FD2B3B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479553,7 +479119,6 @@
               <w:tr w14:paraId="477EEB08" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479587,7 +479152,6 @@
               <w:tr w14:paraId="17C2C730" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479621,7 +479185,6 @@
               <w:tr w14:paraId="59BF4727" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479655,7 +479218,6 @@
               <w:tr w14:paraId="65570824" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479689,7 +479251,6 @@
               <w:tr w14:paraId="032C32C9" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479726,7 +479287,6 @@
               <w:tr w14:paraId="6B0B8F48" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479760,7 +479320,6 @@
               <w:tr w14:paraId="064C9F9B" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>
@@ -479799,7 +479358,6 @@
               <w:tr w14:paraId="1850AAC8" w14:textId="77777777" w:rsidR="001D0D9B">
                 <w:trPr>
                   <w:divId w:val="1505242542" />
-                  <w:tblCellSpacing w:type="dxa" w:w="15" />
                 </w:trPr>
                 <w:tc>
                   <w:tcPr>

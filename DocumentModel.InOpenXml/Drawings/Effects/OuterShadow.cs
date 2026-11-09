@@ -22,7 +22,6 @@
 [ChildOf(typeof(EffectList))]
 public partial class OuterShadow : Effect<DXD.OuterShadow>
 {
-  public OuterShadow(): base() { }
 
   /// <summary>
   ///   Blur radius of the shadow.

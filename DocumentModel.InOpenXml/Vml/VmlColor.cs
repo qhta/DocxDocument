@@ -277,5 +277,9 @@ public partial class VmlColor : ModelElement
     return null;
   }
 
+  /// <summary>
+  /// Returns Value string or empty string.
+  /// </summary>
+  /// <returns></returns>
   public override string ToString() => Value?.ToString() ?? string.Empty;
 }

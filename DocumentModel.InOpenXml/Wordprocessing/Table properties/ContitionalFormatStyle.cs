@@ -214,6 +214,16 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
   }
 
   /// <summary>
+  /// Do not update backstage object.
+  /// </summary>
+  /// <param name="context"></param>
+  /// <returns></returns>
+  public override bool UpdateBackstageObject(object? context = null)
+  {
+    return false;
+  }
+
+  /// <summary>
   /// Updates all boolean flags (FirstRow, LastRow, FirstColumn, LastColumn, OddVerticalBand, EvenVerticalBand, OddHorizontalBand, EvenHorizontalBand, FirstRowFirstColumn, FirstRowLastColumn, LastRowFirstColumn, LastRowLastColumn)
   /// </summary>
   private void UpdateBooleanFlags()
@@ -222,6 +232,7 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
     {
       var backstageObject = GetBackstageObject(true);
       if (backstageObject != null)
+      {
         foreach (ConditionalFormatFlags flag in Enum.GetValues(typeof(ConditionalFormatFlags)))
         {
           var propertyName = FlagPropertyMap[flag];
@@ -230,11 +241,14 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
 
           var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyName);
           if (modelPropertyInfo == null)
-            throw new InvalidOperationException($"Model property '{propertyName}' not found in {this.GetType().FullName} type.");
+            throw new InvalidOperationException(
+              $"Model property '{propertyName}' not found in {this.GetType().FullName} type.");
 
           OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
             backstageObject.GetType(), value);
         }
+        //Debug.WriteLine(backstageObject.OuterXml);
+      }
     }
   }
 
