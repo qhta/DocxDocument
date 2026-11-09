@@ -220,6 +220,8 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
   /// <returns></returns>
   public override bool UpdateBackstageObject(object? context = null)
   {
+    UpdateBooleanFlags();
+    //Debug.WriteLine($"UpdateBackstageObject {this.BackstageObject?.OuterXml}");
     return false;
   }
 
@@ -230,24 +232,30 @@ public class ConditionalFormatStyle : ModelElement<DXW.ConditionalFormatStyle>
   {
     if (!IsLoading)
     {
-      var backstageObject = GetBackstageObject(true);
-      if (backstageObject != null)
+      if (!IsUpdating)
       {
-        foreach (ConditionalFormatFlags flag in Enum.GetValues(typeof(ConditionalFormatFlags)))
+        SetIsUpdating(true);
+        var backstageObject = GetBackstageObject(true);
+        if (backstageObject != null)
         {
-          var propertyName = FlagPropertyMap[flag];
+          foreach (ConditionalFormatFlags flag in Enum.GetValues(typeof(ConditionalFormatFlags)))
+          {
+            var propertyName = FlagPropertyMap[flag];
 
-          var value = FormatFlags!.Value.HasFlag(flag);
+            var value = FormatFlags!.Value.HasFlag(flag);
 
-          var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyName);
-          if (modelPropertyInfo == null)
-            throw new InvalidOperationException(
-              $"Model property '{propertyName}' not found in {this.GetType().FullName} type.");
+            var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyName);
+            if (modelPropertyInfo == null)
+              throw new InvalidOperationException(
+                $"Model property '{propertyName}' not found in {this.GetType().FullName} type.");
 
-          OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
-            backstageObject.GetType(), value);
+            OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
+              backstageObject.GetType(), value);
+          }
+
+          //Debug.WriteLine(backstageObject.OuterXml);
         }
-        //Debug.WriteLine(backstageObject.OuterXml);
+        SetIsUpdating(false);
       }
     }
   }

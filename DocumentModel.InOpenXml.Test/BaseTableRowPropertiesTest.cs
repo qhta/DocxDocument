@@ -42,7 +42,7 @@ public class BaseTableRowPropertiesTest : _AbstractModelTestClass<BaseTableRowPr
       },
       CantSplit = true,
       IsHeader = isUpdated,
-      RowAlignment = isUpdated ? TableRowAlignment.Center : TableRowAlignment.Left,
+      TableJustification = isUpdated ? TableRowAlignment.Center : TableRowAlignment.Left,
       CellSpacing = isUpdated ? new TableMeasure(120) : new TableMeasure(60),
       GlyphHidden = isUpdated,
       GridBefore = isUpdated ? 1 : 0,

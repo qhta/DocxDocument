@@ -20,7 +20,7 @@ public class BodySerializationTest : _AbstractTestClass
   {
     //PrepareValidFile();
     //if (!TestBodyItemsSerialization(verbose)) return false;
-    //if (!TestBodyItemsDeserialization(verbose)) return false;
+    if (!TestBodyItemsDeserialization(verbose)) return false;
     if (!ValidateItemsDeserialization(verbose)) return false;
     //if (!ValidateOpenXmlDocument(verbose)) return false;
 

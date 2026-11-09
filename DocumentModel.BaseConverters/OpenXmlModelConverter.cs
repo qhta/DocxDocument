@@ -832,7 +832,10 @@ public static partial class OpenXmlModelConverter
     {
       if (childElement.Parent != null && childElement.Parent!=parentElement)
         childElement.Remove();
-      parentElement.AddChild(childElement);
+      if (childElement.GetType().Name == "ConditionalFormatStyle")
+        parentElement.AddChild(childElement);
+      else
+        parentElement.AddChild(childElement);
       return true;
     }
 

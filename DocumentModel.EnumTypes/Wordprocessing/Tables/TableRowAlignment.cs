@@ -3,22 +3,22 @@ namespace DocumentModel.Wordprocessing;
 ///   Defines the TableRowAlignmentValues enumeration.
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
-[OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Wordprocessing.TableRowAlignmentValues))]
+[OpenXmlEnumType(typeof(DXW.TableRowAlignmentValues))]
 public enum TableRowAlignment
 {
   /// <summary>
-  ///   left.
+  ///   Align Left.
   /// </summary>
-  [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.TableRowAlignmentValues.Left))]
+  [OpenXmlEnumValue(typeof(DXW.TableRowAlignmentValues),nameof(DXW.TableRowAlignmentValues.Left))]
   Left,
   /// <summary>
-  ///   center.
+  ///   Align Center. 
   /// </summary>
-  [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.TableRowAlignmentValues.Center))]
+  [OpenXmlEnumValue(typeof(DXW.TableRowAlignmentValues),nameof(DXW.TableRowAlignmentValues.Center))]
   Center,
   /// <summary>
-  ///   right.
+  ///   Align Right.
   /// </summary>
-  [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.TableRowAlignmentValues.Right))]
+  [OpenXmlEnumValue(typeof(DXW.TableRowAlignmentValues),nameof(DXW.TableRowAlignmentValues.Right))]
   Right
 }

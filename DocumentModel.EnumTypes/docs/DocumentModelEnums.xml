@@ -20115,17 +20115,17 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.TableRowAlignment.Left">
             <summary>
-              left.
+              Align Left.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.TableRowAlignment.Center">
             <summary>
-              center.
+              Align Center. 
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.TableRowAlignment.Right">
             <summary>
-              right.
+              Align Right.
             </summary>
         </member>
         <member name="T:DocumentModel.Wordprocessing.TableVerticalAlignment">
