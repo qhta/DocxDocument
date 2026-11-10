@@ -195,9 +195,6 @@ public class XmlComparer
   /// <returns>True if the attributes are identical; otherwise, false.</returns>
   private bool CompareAttributes(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
-    var lineNumber = testElement.GetLineNumber();
-    if (lineNumber == 29055)
-      Debug.Assert(true);
     bool ok = true;
     var validAttributes = validElement.Attributes().ToList();
     var testAttributes = testElement.Attributes().ToList();

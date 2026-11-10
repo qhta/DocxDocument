@@ -332,9 +332,6 @@ public static class BooleanConverter
     var element = (DXM.OnOffType)Activator.CreateInstance(targetType)!;
     if (value == false)
       element.Val = DXM.BooleanValues.Zero;
-    else
-      if (value == true)
-        element.Val = DXM.BooleanValues.One;
     return element;
   }
 
@@ -369,7 +366,8 @@ public static class BooleanConverter
     if (value == null) return null;
 
     var element = (DXW.OnOffOnlyType)Activator.CreateInstance(targetType)!;
-    element.Val = new DX.EnumValue<DXW.OnOffOnlyValues>((bool)value ? DXW.OnOffOnlyValues.On : DXW.OnOffOnlyValues.Off);
+    if (value == false)
+      element.Val = DXW.OnOffOnlyValues.Off;
     return element;
   }
 

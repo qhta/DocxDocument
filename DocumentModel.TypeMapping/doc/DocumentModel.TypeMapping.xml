@@ -302,6 +302,21 @@
             Gets or sets the XML root namespace for the model type, if specified via <see cref="T:System.Xml.Serialization.XmlRootAttribute"/>.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelTypeInfo.IsEnum">
+            <summary>
+            Gets IsEnum from the backstage TypeInfo.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.Name">
+            <summary>
+            Gets the name from the backstage TypeInfo.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.DefaultValue">
+            <summary>
+            Gets or sets the default value for the model type (especially enum type)
+            </summary>
+        </member>
         <member name="M:DocumentModel.ModelTypeInfo.ToString">
             <summary>
             Gets or sets a value indicating whether the model type has <see cref="T:System.Xml.Serialization.XmlRootAttribute"/> specified.

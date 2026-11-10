@@ -68,8 +68,14 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public MergedCell? VerticalMerge
   {
     get => GetProperty(ref _VerticalMerge);
-    set => SetProperty(ref _VerticalMerge, value);
+    set
+    {
+      //Debug.WriteLine($"TableProperties {Id} setting vertical merge to {value} -> {BackstageObject?.OuterXml}");
+      SetProperty(ref _VerticalMerge, value);
+      //Debug.WriteLine($"TableProperties {Id} vertical merge set -> {BackstageObject?.OuterXml}");
+    }
   }
+
   private MergedCell? _VerticalMerge;
 
   /// <summary>

@@ -1951,10 +1951,27 @@
             Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.EnumTypeConverter"/>.
             </summary>
         </member>
+        <member name="T:DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap">
+            <summary>
+            Helper class that holds the mapping between model enum values and OpenXml enum values, along with their default values
+            (if they are declared).
+            </summary>
+        </member>
+        <member name="P:DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap.DefaultModelEnumValue">
+            <summary>
+            Default ModelEnumValue.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap.DefaultOpenXmlEnumValue">
+            <summary>
+            Default OpenXmlEnumValue.
+            </summary>
+        </member>
         <member name="F:DocumentModel.OpenXml.EnumTypeConverter.mappingEnumValues">
             <summary>
             Maps enum types to their name-value bidirectional dictionaries.
-            The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to openXmlEnumValues objects.
+            The key is the (model enum Type, OpenXml enumValues type) pair,
+            and the value is a BiDiDictionary mapping model enum values to OpenXml EnumValues objects.
             </summary>
         </member>
         <member name="F:DocumentModel.OpenXml.EnumTypeConverter.enumValuesToString">
@@ -2020,6 +2037,14 @@
             Converts an OpenXml IEnumValue to Enum.
             </summary>
             <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertDefaultFromIEnumValue(System.Type,System.Type)">
+            <summary>
+            Converts default value from an OpenXml IEnumValue to Enum.
+            </summary>
+            <param name="openXmlType">The type of the OpenXml IEnumValue.</param>
             <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
             <returns>The Enum value, or null if the element has no content.</returns>
         </member>

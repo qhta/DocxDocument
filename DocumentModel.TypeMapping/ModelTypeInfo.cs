@@ -76,6 +76,21 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public string? XmlRootNamespace { get; set; }
 
   /// <summary>
+  /// Gets IsEnum from the backstage TypeInfo.
+  /// </summary>
+  public bool IsEnum => TypeInfo.IsEnum;
+
+  /// <summary>
+  /// Gets the name from the backstage TypeInfo.
+  /// </summary>
+  public string Name => TypeInfo.Name;
+  
+  /// <summary>
+  /// Gets or sets the default value for the model type (especially enum type)
+  /// </summary>
+  public object? DefaultValue { get; set; }
+
+  /// <summary>
   /// Gets or sets a value indicating whether the model type has <see cref="XmlRootAttribute"/> specified.
   /// </summary>
   /// <returns></returns>

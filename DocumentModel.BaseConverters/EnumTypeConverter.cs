@@ -29,9 +29,6 @@ public static partial class EnumTypeConverter
     new(typeof(string), typeof(DX.EnumValue<>), nameof(ConvertFromOpenXmlEnumValueToString), nameof(ConvertToOpenXmlEnumValueFromString)),
   ];
 
-  
-  
-
   /// <summary>
   /// Initializes the conversion maps for <see cref="EnumTypeConverter"/>.
   /// </summary>
@@ -42,16 +39,33 @@ public static partial class EnumTypeConverter
   }
 
   /// <summary>
-  /// Maps enum types to their name-value bidirectional dictionaries.
-  /// The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to openXmlEnumValues objects.
+  /// Helper class that holds the mapping between model enum values and OpenXml enum values, along with their default values
+  /// (if they are declared).
   /// </summary>
-  private static readonly Dictionary<(Type, Type), BiDiDictionary<object, object>> mappingEnumValues = new();
+  public class EnumValuesMap: BiDiDictionary<object, object>
+  {
+    /// <summary>
+    /// Default ModelEnumValue.
+    /// </summary>
+    public object? DefaultModelEnumValue { get; set; }
+    /// <summary>
+    /// Default OpenXmlEnumValue.
+    /// </summary>
+    public object? DefaultOpenXmlEnumValue { get; set; }
+  }
+
+  /// <summary>
+  /// Maps enum types to their name-value bidirectional dictionaries.
+  /// The key is the (model enum Type, OpenXml enumValues type) pair,
+  /// and the value is a BiDiDictionary mapping model enum values to OpenXml EnumValues objects.
+  /// </summary>
+  private static readonly Dictionary<(Type, Type), EnumValuesMap> mappingEnumValues = new();
 
   /// <summary>
   /// Maps enum types to their name-value bidirectional dictionaries for string conversions.
   /// The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to string values.
   /// </summary>
-  private static readonly Dictionary<Type, BiDiDictionary<object, object>> enumValuesToString = new();
+  private static readonly Dictionary<Type, EnumValuesMap> enumValuesToString = new();
 
   /// <summary>
   /// Creates a mapping between model enum values and target type values.
@@ -62,14 +76,14 @@ public static partial class EnumTypeConverter
   /// <param name="targetType">The target type.</param>
   /// <returns>Mapping between model enum values and OpenXml enum values.</returns>
   /// <exception cref="InvalidOperationException"></exception>
-  private static BiDiDictionary<object, object> GetEnumValuesMap(Type modelEnumType, Type targetType)
+  private static EnumValuesMap GetEnumValuesMap(Type modelEnumType, Type targetType)
   {
     if (modelEnumType == typeof(string))
       return GetOpenXmlEnumValuesMapToString(targetType);
     if (targetType == typeof(String))
       return GetEnumValuesMapToStringType(modelEnumType);
     if (targetType.Name.StartsWith("EnumValue`"))
-      return GetEnumValuesMapToEnumValuesType(modelEnumType, targetType);
+      return GetEnumValuesMapToEnumValuesType(modelEnumType, targetType.GenericTypeArguments[0]);
     if (targetType.GetInterface("IEnumValue") != null)
       return GetEnumValuesMapToEnumValuesType(modelEnumType, targetType);
     throw new InvalidOperationException($"Unsupported target type {targetType.Name} for enum mapping.");
@@ -82,7 +96,7 @@ public static partial class EnumTypeConverter
   /// <param name="modelEnumType">The model enum type.</param>
   /// <returns>Mapping between model enum values and string values.</returns>
   /// <exception cref="InvalidOperationException"></exception>
-  private static BiDiDictionary<object, object> GetEnumValuesMapToStringType(Type modelEnumType)
+  private static EnumValuesMap GetEnumValuesMapToStringType(Type modelEnumType)
   {
     var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
     if (modelEnumFields.Length == 0)
@@ -90,7 +104,7 @@ public static partial class EnumTypeConverter
 
     if (!enumValuesToString.TryGetValue(modelEnumType, out var enumValuesMap))
     {
-      enumValuesMap = new BiDiDictionary<object, object>();
+      enumValuesMap = new EnumValuesMap();
       foreach (var modelEnumField in modelEnumFields)
       {
         var modelEnumValue = modelEnumField.GetValue(null)!;
@@ -152,7 +166,7 @@ public static partial class EnumTypeConverter
   /// <param name="openXmlEnumValuesType">The OpenXml enum values type.</param>
   /// <returns>Mapping between OpenXml enum values and strings.</returns>
   /// <exception cref="InvalidOperationException"></exception>
-  private static BiDiDictionary<object, object> GetOpenXmlEnumValuesMapToString(Type openXmlEnumValuesType)
+  private static EnumValuesMap GetOpenXmlEnumValuesMapToString(Type openXmlEnumValuesType)
   {
 
     var openXmlEnumValuesProps = openXmlEnumValuesType.GetProperties(BindingFlags.Public | BindingFlags.Static);
@@ -161,7 +175,7 @@ public static partial class EnumTypeConverter
 
     if (!enumValuesToString.TryGetValue(openXmlEnumValuesType, out var enumValuesMap))
     {
-      enumValuesMap = new BiDiDictionary<object, object>();
+      enumValuesMap = new EnumValuesMap();
       foreach (var openXmlEnumValuesProp in openXmlEnumValuesProps)
       {
         var openXmlEnumValue = openXmlEnumValuesProp.GetValue(null)!;
@@ -180,7 +194,7 @@ public static partial class EnumTypeConverter
   /// <param name="openXmlEnumValuesType">The OpenXml enum values type.</param>
   /// <returns>Mapping between model enum values and OpenXml enum values.</returns>
   /// <exception cref="InvalidOperationException"></exception>
-  private static BiDiDictionary<object, object> GetEnumValuesMapToEnumValuesType(Type modelEnumType, Type openXmlEnumValuesType)
+  private static EnumValuesMap GetEnumValuesMapToEnumValuesType(Type modelEnumType, Type openXmlEnumValuesType)
   {
     if (!mappingEnumValues.TryGetValue((modelEnumType, openXmlEnumValuesType), out var enumValuesMap))
     {
@@ -191,11 +205,13 @@ public static partial class EnumTypeConverter
       var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
       if (modelEnumFields.Length == 0)
         throw new InvalidOperationException($"Public static fields of type {modelEnumType} not found.");
-      enumValuesMap = new BiDiDictionary<object, object>();
+      enumValuesMap = new EnumValuesMap();
       foreach (var modelEnumField in modelEnumFields)
       {
         var attributes = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>(true);
-        string? mappedName = attributes?.FirstOrDefault(a => a.EnumType == null || a.EnumType == openXmlEnumValuesType)?.EnumValueName;
+        OpenXmlEnumValueAttribute? foundEnumValueAttribute = attributes?.FirstOrDefault(a => a.EnumType == null || a.EnumType == openXmlEnumValuesType);
+        bool isDefault = foundEnumValueAttribute?.IsDefault == true;
+        var mappedName = foundEnumValueAttribute?.EnumValueName;
         if (mappedName == null)
         {
           var openXmlPropertyAttribute = modelEnumField.CustomAttributes
@@ -220,6 +236,11 @@ public static partial class EnumTypeConverter
         var modelEnumValue = modelEnumField.GetValue(null)!;
         var openXmlEnumValue = openXmlProperty.GetValue(null)!;
         enumValuesMap.Add(modelEnumValue, openXmlEnumValue);
+        if (isDefault)
+        {
+          enumValuesMap.DefaultModelEnumValue = modelEnumValue;
+          enumValuesMap.DefaultOpenXmlEnumValue = openXmlEnumValue;
+        }
       }
       mappingEnumValues[(modelEnumType, openXmlEnumValuesType)] = enumValuesMap;
     }
@@ -333,6 +354,18 @@ public static partial class EnumTypeConverter
   }
 
   /// <summary>
+  /// Converts default value from an OpenXml IEnumValue to Enum.
+  /// </summary>
+  /// <param name="openXmlType">The type of the OpenXml IEnumValue.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertDefaultFromIEnumValue(Type openXmlType, Type modelEnumType)
+  {
+    var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlType);
+    return (Enum?)enumValuesMap.DefaultModelEnumValue;
+  }
+
+  /// <summary>
   /// Creates an OpenXml IEnumValue from an Enum value.
   /// </summary>
   /// <param name="value">The Enum value to convert.</param>
@@ -347,6 +380,8 @@ public static partial class EnumTypeConverter
 
     var modelEnumType = value.GetType()!;
     var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlType);
+    if (value.Equals(enumValuesMap.DefaultModelEnumValue)) // it can't be ==
+      return null;
     var result = (DX.IEnumValue)enumValuesMap.GetValue2(value);
     return result;
   }
@@ -867,8 +902,8 @@ public static partial class EnumTypeConverter
       throw new InvalidOperationException($"EnumValue of type {openXmlType} does not have a Value property");
 
     var valObject = valProp.GetValue(openXmlValue);
-    //if (valObject == null)
-    //  valObject = defaultValue;
+    if (valObject == null)
+      return (Enum?)ConvertDefaultFromIEnumValue(valProp.PropertyType.GetNotNullableType(),  modelEnumType);
     return (Enum?)ConvertFrom(valObject, modelEnumType);
   }
 
@@ -895,9 +930,6 @@ public static partial class EnumTypeConverter
       throw new InvalidOperationException($"EnumValue of type {targetInstanceType} does not have a Value property");
 
     object? targetValue = null;
-    //if (value.ToString() == defaultValue)
-    //  targetValue = null;
-    //else
     if (valueProp.PropertyType.GetInterface("IEnumValue") != null)
       targetValue = EnumTypeConverter.ConvertToIEnumValue(value, valueProp.PropertyType);
     else if (valueProp.PropertyType == typeof(string))

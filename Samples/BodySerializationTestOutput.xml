@@ -47152,7 +47152,7 @@
   <w:TableRow rsidTableRowMarkRevision="00EA1E3A" rsidTableRowAddition="001C0FE5" rsidTableRowProperties="001C0FE5" paragraphId="1E3608C9" textId="77777777">
     <tableRowProperties rowHeight="3.45pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2121" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="2121" verticalMerge="Continue" tableCellVerticalAlignment="Center">
         <shading pattern="Clear" foregroundColor="auto" backgroundColor="D9D9D9 Background1 Shade:85.0980392156863%" />
       </tableCellProperties>
       <w:Paragraph paragraphId="037AD3A2" textId="3E9E7CFB" rsidParagraphAddition="001C0FE5" rsidParagraphProperties="001C0FE5" rsidRunAdditionDefault="001C0FE5" rsidParagraphMarkRevision="00EA1E3A">
@@ -48114,7 +48114,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1276" />
+      <tableCellProperties tableCellWidth="1276" verticalMerge="Continue" />
       <w:Paragraph paragraphId="52FE5F1C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="005F0A17" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00EA1E3A">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -58120,7 +58120,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="006201E4" paragraphId="5A1A68A9" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1920" noWrap="true" tableCellVerticalAlignment="Bottom" />
+      <tableCellProperties tableCellWidth="1920" verticalMerge="Continue" noWrap="true" tableCellVerticalAlignment="Bottom" />
       <w:Paragraph paragraphId="51AEF314" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="0060650E" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -58152,7 +58152,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1280" noWrap="true" tableCellVerticalAlignment="Bottom" />
+      <tableCellProperties tableCellWidth="1280" verticalMerge="Continue" noWrap="true" tableCellVerticalAlignment="Bottom" />
       <w:Paragraph paragraphId="44140301" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="0060650E" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Right">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -92469,7 +92469,7 @@
   <w:TableRow rsidTableRowMarkRevision="00272231" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00CD67D1" paragraphId="336AD42B" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2954" hideMark="true" />
+      <tableCellProperties tableCellWidth="2954" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="6EF6AE48" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00272231" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00272231">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="20" fontSizeCS="20" />
@@ -92855,7 +92855,7 @@
   <w:TableRow rsidTableRowMarkRevision="00272231" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00CD67D1" paragraphId="5CE5FE19" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2954" hideMark="true" />
+      <tableCellProperties tableCellWidth="2954" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3D2D7590" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00272231" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00272231">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="20" fontSizeCS="20" />
@@ -115276,7 +115276,7 @@
         <w:TableRow rsidTableRowMarkRevision="00351AE6" rsidTableRowAddition="003307D4" rsidTableRowProperties="00F00736" paragraphId="28079874" textId="0F9A6AA7">
           <tableRowProperties rowHeight="103.8pt" />
           <w:TableCell>
-            <tableCellProperties tableCellWidth="2122" />
+            <tableCellProperties tableCellWidth="2122" verticalMerge="Continue" />
             <w:Paragraph paragraphId="4D806470" textId="77777777" rsidParagraphAddition="003307D4" rsidParagraphProperties="003A151F" rsidRunAdditionDefault="003307D4" rsidParagraphMarkRevision="00351AE6">
               <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" suppressOverlap="true">
                 <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -127094,7 +127094,7 @@
   <w:TableRow rsidTableRowMarkRevision="00A1424A" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00197F93" paragraphId="1F30D1F6" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2978" />
+      <tableCellProperties tableCellWidth="2978" verticalMerge="Continue" />
       <w:Paragraph paragraphId="79CDBA93" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00B35487" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00A1424A">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -127172,7 +127172,7 @@
   <w:TableRow rsidTableRowMarkRevision="00A1424A" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00197F93" paragraphId="233ADE15" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2978" />
+      <tableCellProperties tableCellWidth="2978" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4EEF403B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00B35487" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00A1424A">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -142251,7 +142251,7 @@
   <w:TableRow rsidTableRowMarkRevision="003E0A58" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="003E0A58" paragraphId="0DC6C51B" textId="77777777">
     <tableRowProperties rowHeight="1pt" cantSplit="true" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2967" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="2967" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="000000" width="8" space="0" />
           <leftBorder type="Single" color="000000" width="8" space="0" />
@@ -142266,7 +142266,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1286" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="1286" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="000000" width="8" space="0" />
           <leftBorder type="Single" color="000000" width="8" space="0" />
@@ -142344,7 +142344,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1275" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="1275" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="000000" width="8" space="0" />
           <leftBorder type="Single" color="000000" width="8" space="0" />
@@ -162521,7 +162521,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00EB5F09" paragraphId="00D3F5D8" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="2B863493" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162529,7 +162529,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="569BA95E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162573,7 +162573,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2243" hideMark="true" />
+      <tableCellProperties tableCellWidth="2243" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="76E3530C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162920,7 +162920,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00EB5F09" paragraphId="5014E099" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="38086BBC" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162928,7 +162928,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3619D46E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162936,7 +162936,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="17F73E3B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162980,7 +162980,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="382" hideMark="true" />
+      <tableCellProperties tableCellWidth="382" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="07509947" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162988,7 +162988,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1767" hideMark="true" />
+      <tableCellProperties tableCellWidth="1767" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3A14EEAB" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -162999,7 +162999,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00EB5F09" paragraphId="77AF54DA" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="4BF93C8D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163007,7 +163007,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3394C770" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163015,7 +163015,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="6DB3E1D6" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163086,7 +163086,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00EB5F09" paragraphId="4F5FA6D5" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="1C5718B2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163094,7 +163094,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="545B34E9" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163102,7 +163102,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="4A09BD17" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163146,7 +163146,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="382" hideMark="true" />
+      <tableCellProperties tableCellWidth="382" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="01481A69" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163154,7 +163154,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1767" hideMark="true" />
+      <tableCellProperties tableCellWidth="1767" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="4629DF13" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00EE5DF7" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163657,7 +163657,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="22C41880" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="00EF1C8C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163665,7 +163665,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="7026DFA7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163673,7 +163673,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="1E5EFDBC" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163681,7 +163681,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="709" hideMark="true" />
+      <tableCellProperties tableCellWidth="709" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3D38E240" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163713,7 +163713,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="357" hideMark="true" />
+      <tableCellProperties tableCellWidth="357" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="09B05C69" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163721,7 +163721,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1767" hideMark="true" />
+      <tableCellProperties tableCellWidth="1767" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="4DD5EBCE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163831,7 +163831,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="415C93B0" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3B4390AD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163839,7 +163839,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="2A1212F1" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163847,7 +163847,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="126D7614" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163891,7 +163891,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="357" hideMark="true" />
+      <tableCellProperties tableCellWidth="357" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="106B24A0" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -163899,7 +163899,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1767" hideMark="true" />
+      <tableCellProperties tableCellWidth="1767" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="7968B7B5" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -164207,7 +164207,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="4E11EDD7" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="0A9B86E1" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -164215,7 +164215,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="0B921BC4" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -164223,7 +164223,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="7F3FE040" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -165043,7 +165043,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="45B7CB21" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="416F3036" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -165051,7 +165051,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="61996A72" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -165059,7 +165059,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="559587A8" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00436BD4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167347,7 +167347,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="5564799E" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="6BC386F7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167355,7 +167355,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="471D9A1B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167363,7 +167363,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="55ADD8B2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167383,7 +167383,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="425" hideMark="true" />
+      <tableCellProperties tableCellWidth="425" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="1E3C36AE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167391,7 +167391,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2243" hideMark="true" />
+      <tableCellProperties tableCellWidth="2243" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="070A84AF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167624,7 +167624,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="29155623" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="757BFF8F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -167632,7 +167632,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="3107F488" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -168319,7 +168319,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="2DCAEC48" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="1B0D6882" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -168327,7 +168327,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="6C6F10ED" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -168335,7 +168335,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" hideMark="true" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="7BE93BCC" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -168355,7 +168355,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="425" hideMark="true" />
+      <tableCellProperties tableCellWidth="425" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="6DC65428" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -168363,7 +168363,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2243" hideMark="true" />
+      <tableCellProperties tableCellWidth="2243" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="6C9776AB" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="000E7252" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -172629,7 +172629,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="00934AAA" paragraphId="5536FCEB" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="414" hideMark="true" />
+      <tableCellProperties tableCellWidth="414" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="2B9BA385" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008579B5" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -172637,7 +172637,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1287" hideMark="true" />
+      <tableCellProperties tableCellWidth="1287" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="0CDD00E2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008579B5" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -172645,7 +172645,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1134" />
+      <tableCellProperties tableCellWidth="1134" verticalMerge="Continue" />
       <w:Paragraph paragraphId="1577903B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008579B5" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -172653,7 +172653,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="709" hideMark="true" />
+      <tableCellProperties tableCellWidth="709" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="26E4EEC4" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008579B5" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -172685,7 +172685,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="382" hideMark="true" />
+      <tableCellProperties tableCellWidth="382" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="27B58FE3" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008579B5" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties>
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" color="000000" languageEA="pl-PL" />
@@ -172693,7 +172693,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1767" hideMark="true" />
+      <tableCellProperties tableCellWidth="1767" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="7B5DB6B3" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008579B5" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" languageEA="pl-PL" />
@@ -189244,7 +189244,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="5C0D45C1" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3164BE51" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189252,7 +189252,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="00E6037F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189428,7 +189428,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1214FE79" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0439E81D" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189436,7 +189436,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3C8A62B3" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189444,7 +189444,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="23F92F6A" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189504,7 +189504,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="746362E3" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4A732985" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189539,7 +189539,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="34ACA29F" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="23D586B1" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189547,7 +189547,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="519D0140" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189628,7 +189628,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="2DD8A3D7" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5DE7886C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189663,7 +189663,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="5F8B144D" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6B123A7B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189671,7 +189671,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="355A768C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189826,7 +189826,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="37EDDFAD" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="02A48565" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -189834,7 +189834,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7C9E2F7B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190031,7 +190031,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="30452D4F" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3BAAC172" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190039,7 +190039,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="20CC04D6" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190047,7 +190047,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4DE25816" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190101,7 +190101,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="0FC7590C" textId="77777777">
     <tableRowProperties rowHeight="7.2pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="68E80950" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190109,7 +190109,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="28BA2532" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190117,7 +190117,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0831AE8F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190156,7 +190156,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="0F419794" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6DAFD655" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190191,7 +190191,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="7255A485" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6260D291" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190199,7 +190199,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="377B01A8" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190312,7 +190312,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1152C23B" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5A957854" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190320,7 +190320,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="33360BA7" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190328,7 +190328,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3B69D70A" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190376,7 +190376,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="56AD4CC2" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="2EF20523" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190411,7 +190411,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="7E8B77DE" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="51669607" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190419,7 +190419,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6796656E" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190591,7 +190591,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="6B145FA0" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4419B335" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190599,7 +190599,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="28FCCDE6" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190654,7 +190654,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="649548DB" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="07A57277" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190662,7 +190662,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="71250416" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190670,7 +190670,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="341ABD6C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190709,7 +190709,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="188B7118" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4E18E0E2" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190744,7 +190744,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1C2FE30F" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="387E5D64" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190752,7 +190752,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="62D19D98" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190899,7 +190899,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="4B19BB41" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="76DCA8BD" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -190907,7 +190907,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0A425998" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191036,7 +191036,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="29A10654" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="35319CEF" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191044,7 +191044,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4B5E3B04" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191052,7 +191052,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="790AD926" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191122,7 +191122,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="06B179F2" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="217C97EA" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191157,7 +191157,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="70218B82" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="619FDA42" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191165,7 +191165,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4C85004A" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191351,7 +191351,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="3988D885" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3281FCAB" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191359,7 +191359,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3FC6F686" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" italic="true" fontSize="16" fontSizeCS="16" />
@@ -191489,7 +191489,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="48AE7F57" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="51E74B05" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191497,7 +191497,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3135DD74" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191505,7 +191505,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7A7D6E6C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191563,7 +191563,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="59BD7C1F" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="69580C70" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191598,7 +191598,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1017D088" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="554F9D28" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191606,7 +191606,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6A4CF6F3" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191767,7 +191767,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="469159C6" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7CA7A301" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191775,7 +191775,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="46256702" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191783,7 +191783,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="23ED8521" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -191911,7 +191911,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="143C5524" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="2CF1BF89" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191946,7 +191946,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="47AB453C" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="699B0A09" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -191954,7 +191954,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7BDCF1CE" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192398,7 +192398,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="3CD6B425" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="108BD7A1" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192406,7 +192406,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5FDC043E" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192414,7 +192414,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2445" gridSpan="2" />
+      <tableCellProperties tableCellWidth="2445" gridSpan="2" verticalMerge="Continue" />
       <w:Paragraph paragraphId="169BA6AD" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -192534,7 +192534,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="624B80E3" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="13C9CD1B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192542,7 +192542,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3FCE3A3C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192550,7 +192550,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="2445" gridSpan="2" />
+      <tableCellProperties tableCellWidth="2445" gridSpan="2" verticalMerge="Continue" />
       <w:Paragraph paragraphId="659CD6D4" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -192768,7 +192768,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="37BBA723" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5DFE0646" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192776,7 +192776,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="754393BA" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192907,7 +192907,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="6F46B606" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3507C31B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192915,7 +192915,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="05D4B10A" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192923,7 +192923,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4B987206" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -192983,7 +192983,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="75BEC00C" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="06C20031" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193026,7 +193026,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="0879EDFB" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="31DA8452" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193034,7 +193034,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="27131049" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193174,7 +193174,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="7C629033" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="48AB7439" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193182,7 +193182,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="749697D4" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193190,7 +193190,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="504B9A26" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -193318,7 +193318,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="2A101C09" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5FC9D669" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193326,7 +193326,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5D336BA9" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193442,7 +193442,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="2376DE06" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="47105BBD" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193497,7 +193497,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="73267F74" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="22305CF4" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193505,7 +193505,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="346ACF23" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193605,7 +193605,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="5AAD9514" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="26F47832" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193613,7 +193613,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0BB3D961" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193621,7 +193621,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0DA70F18" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -193773,7 +193773,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="6074EF63" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="685E43BB" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193781,7 +193781,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="03595ECA" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193897,7 +193897,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="25FAAA87" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0110A25A" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193952,7 +193952,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1B255F33" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="1C6CD550" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -193960,7 +193960,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="1640107E" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194060,7 +194060,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="38B19C5A" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="03C1E114" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194068,7 +194068,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3FE45C8F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194076,7 +194076,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="36BFBECE" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -194162,7 +194162,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="59258EAC" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="10C807DC" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194197,7 +194197,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="79F99F2E" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="10DF3ABF" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194298,7 +194298,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="09A6EAC7" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5AB1D40C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194333,7 +194333,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="6BADFAF3" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="63898F2F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194341,7 +194341,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="2F46F570" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194509,7 +194509,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="59ABD595" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0C813D4F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194517,7 +194517,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5519AB15" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194525,7 +194525,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="54C524FC" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -194587,7 +194587,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1C22C9C4" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="302DA7D8" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194622,7 +194622,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="3DF337B6" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7DA31DAB" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194630,7 +194630,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="75B63589" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194798,7 +194798,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="130B9089" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="36AD0BF9" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194806,7 +194806,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="27B1148B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194814,7 +194814,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="4F6DDE1B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -194876,7 +194876,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1235373A" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3DB49B48" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -194957,7 +194957,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1652981F" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="1E945F19" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195038,7 +195038,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="153A2A6E" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="79A297C7" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195073,7 +195073,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1C645E02" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="737A788D" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195081,7 +195081,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3C6FBB13" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195213,7 +195213,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="4A42C7F7" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="51774260" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195221,7 +195221,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="673A39EF" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195229,7 +195229,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="3FCD7697" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -195357,7 +195357,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="04E6D95B" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="67F52F5F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195392,7 +195392,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="3330482B" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="272D1A74" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195400,7 +195400,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="085C95EE" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195532,7 +195532,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="673DD2A0" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5E4D758E" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195540,7 +195540,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5CA3C3EB" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195548,7 +195548,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="119FE777" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -195610,7 +195610,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="771A229A" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="49C63318" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195645,7 +195645,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1E42B3B8" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="40AE6468" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195653,7 +195653,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7D4ECA5C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195785,7 +195785,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="23D5871B" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="7FF558C8" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195793,7 +195793,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="025BE0AE" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195801,7 +195801,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="19C7159B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -195863,7 +195863,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="6CE2E3A7" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="51ACE0B0" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195898,7 +195898,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="1C01C6FD" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="57445EA0" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -195906,7 +195906,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="74EEFBC2" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196038,7 +196038,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="031F69E4" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0B3BA8D6" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196046,7 +196046,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0AC8D3D1" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196054,7 +196054,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5572A3A2" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -196116,7 +196116,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="27548B3A" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="672E119D" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" keepNext="true" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196151,7 +196151,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="21914052" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="716DEF28" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196159,7 +196159,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="217CCF7D" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196291,7 +196291,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="5FBD6DB1" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5C5D473B" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196299,7 +196299,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="01827A2E" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196307,7 +196307,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="0595DEBA" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -196435,7 +196435,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="362FCA5C" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="5BF55BD4" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196443,7 +196443,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6ED0BF4F" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196583,7 +196583,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="0039169A" rsidTableRowProperties="00DA772A" paragraphId="4EF2168A" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="409" />
+      <tableCellProperties tableCellWidth="409" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6272F227" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196591,7 +196591,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="406" />
+      <tableCellProperties tableCellWidth="406" verticalMerge="Continue" />
       <w:Paragraph paragraphId="6EC0ADFD" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="16" fontSizeCS="16" />
@@ -196599,7 +196599,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1502" />
+      <tableCellProperties tableCellWidth="1502" verticalMerge="Continue" />
       <w:Paragraph paragraphId="70DFAB5C" textId="77777777" rsidParagraphAddition="0039169A" rsidParagraphProperties="00E66351" rsidRunAdditionDefault="0039169A" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties font="Calibri" fontA="Calibri" fontCS="Calibri" fontSize="16" fontSizeCS="16" />
@@ -198365,7 +198365,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="002369C2" paragraphId="34B07244" textId="77777777">
     <tableRowProperties rowHeight="1pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1275" hideMark="true" />
+      <tableCellProperties tableCellWidth="1275" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="5AD88842" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00B33DB4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="20" />
@@ -198448,7 +198448,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1276" hideMark="true" />
+      <tableCellProperties tableCellWidth="1276" verticalMerge="Continue" hideMark="true" />
       <w:Paragraph paragraphId="4CE6289A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00B33DB4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
         <paragraphProperties paragraphStyleId="BodyText" spacingBefore="0" spacingAfter="0" justification="Center">
           <paragraphMarkRunProperties fontThemeCS="MinorHighAnsi" fontSize="20" />
@@ -206549,7 +206549,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="006201E4" paragraphId="7BC03ACA" textId="77777777">
     <tableRowProperties rowHeight="15pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1428" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="1428" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="auto" width="4" space="0" />
           <leftBorder type="Single" color="auto" width="4" space="0" />
@@ -206604,7 +206604,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="992" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="992" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="auto" width="4" space="0" />
           <leftBorder type="Single" color="auto" width="4" space="0" />
@@ -206622,7 +206622,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="006201E4" paragraphId="17BFDA8F" textId="77777777">
     <tableRowProperties rowHeight="15pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1428" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="1428" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="auto" width="4" space="0" />
           <leftBorder type="Single" color="auto" width="4" space="0" />
@@ -206737,7 +206737,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="992" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="992" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="auto" width="4" space="0" />
           <leftBorder type="Single" color="auto" width="4" space="0" />
@@ -206755,7 +206755,7 @@
   <w:TableRow rsidTableRowMarkRevision="00001019" rsidTableRowAddition="00DC5A5D" rsidTableRowProperties="006201E4" paragraphId="3D895047" textId="77777777">
     <tableRowProperties rowHeight="15pt" />
     <w:TableCell>
-      <tableCellProperties tableCellWidth="1428" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="1428" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="auto" width="4" space="0" />
           <leftBorder type="Single" color="auto" width="4" space="0" />
@@ -206870,7 +206870,7 @@
       </w:Paragraph>
     </w:TableCell>
     <w:TableCell>
-      <tableCellProperties tableCellWidth="992" hideMark="true" tableCellVerticalAlignment="Center">
+      <tableCellProperties tableCellWidth="992" verticalMerge="Continue" hideMark="true" tableCellVerticalAlignment="Center">
         <tableCellBorders>
           <topBorder type="Single" color="auto" width="4" space="0" />
           <leftBorder type="Single" color="auto" width="4" space="0" />

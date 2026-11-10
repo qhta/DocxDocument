@@ -13,12 +13,24 @@ public partial class BaseTableCellProperties<T>: ModelElement<T>
     TableMeasureOpenXmlConverter.RegisterOpenXmlConversion();
   }
 
+  public HexInt Id { get; set; } = Random.Shared.Next();
+
   /// <summary>
   /// Shading applied to the table cell, specifying background and pattern formatting.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.Shading))]
-  public Shading? Shading { get => GetProperty(ref _Shading); set => SetProperty(ref _Shading, value); }
+  public Shading? Shading
+  {
+    get => GetProperty(ref _Shading);
+    set
+    {
+      //Debug.WriteLine($"TableProperties {Id} setting shading -> {BackstageObject?.OuterXml}");
+      SetProperty(ref _Shading, value);
+      //Debug.WriteLine($"TableProperties {Id} shading set -> {BackstageObject?.OuterXml}");
+    }
+  }
+
   private Shading? _Shading;
 
   /// <summary>

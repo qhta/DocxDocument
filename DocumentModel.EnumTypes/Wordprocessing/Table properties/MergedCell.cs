@@ -9,7 +9,7 @@ public enum MergedCell
   /// <summary>
   ///   Continue Merged Region.
   /// </summary>
-  [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.MergedCellValues.Continue))]
+  [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.MergedCellValues.Continue), IsDefault = true)]
   Continue,
   /// <summary>
   ///   Start/Restart Merged Region.
