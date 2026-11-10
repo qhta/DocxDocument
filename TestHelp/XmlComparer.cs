@@ -195,6 +195,9 @@ public class XmlComparer
   /// <returns>True if the attributes are identical; otherwise, false.</returns>
   private bool CompareAttributes(XElement headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
+    var lineNumber = testElement.GetLineNumber();
+    if (lineNumber == 29055)
+      Debug.Assert(true);
     bool ok = true;
     var validAttributes = validElement.Attributes().ToList();
     var testAttributes = testElement.Attributes().ToList();
@@ -212,16 +215,12 @@ public class XmlComparer
           ok = false;
         }
       }
-      else if (testAttribute.Value.Replace("\x0A", "") != validAttribute.Value.Replace("\x0A", ""))
+      else if (testAttribute.Value != validAttribute.Value)
       {
-        if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "f" || validAttribute.Value == "off")
-           || (testAttribute.Value == "true" && (validAttribute.Value == "1" || validAttribute.Value == "t" || validAttribute.Value == "on"))))
-        {
-          if (groupElement == null)
-            groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.FirstItem);
-          ok = false;
-        }
+        if (groupElement == null)
+          groupElement = testElement.Parent ?? testElement;
+        EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.FirstItem);
+        ok = false;
       }
     }
 
@@ -230,15 +229,10 @@ public class XmlComparer
       var validAttribute = validAttributes.FirstOrDefault(a => a.Name == testAttribute.Name);
       if (validAttribute == null)
       {
-        // ignore xml:space="preserve"
-        if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"
-              || testAttribute.Value == "1" || testAttribute.Value == "on"))
-        {
-          if (groupElement == null)
-            groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
-          ok = false;
-        }
+        if (groupElement == null)
+          groupElement = testElement.Parent ?? testElement;
+        EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
+        ok = false;
       }
     }
     return ok;
@@ -562,7 +556,7 @@ public static class XmlComparerTools
     using (var strWriter = new StringWriter())
     using (XmlWriter xmlWriter = XmlWriter.Create(strWriter,
              new XmlWriterSettings
-               { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
+             { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
     {
       if (diffEntry.RootElement != null)
         diffEntry.RootElement.CopyNamespaceAttributes(diffEntry.GroupElement);
