@@ -6370,6 +6370,38 @@
             <param name="value">The tri-state value to serialize.</param>
             <returns>A new <see cref="T:DocumentFormat.OpenXml.TrueFalseBlankValue"/> instance representing the same logical state.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.TSBooleanConverter.ConvertFromOnOffType(DocumentFormat.OpenXml.Wordprocessing.OnOffType)">
+            <summary>
+            Retrieves a boolean value from the specified DXW.OnOffType element.
+            </summary>
+            <param name="openXmlElement">The OnOffType element to check.</param>
+            <returns>The boolean value, true if element exists but value is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.TSBooleanConverter.ConvertToOnOffType(System.Nullable{DocumentModel.TSBoolean},System.Type)">
+            <summary>
+            Creates a new instance of the specified DXW.OnOffType and sets its value to the provided Boolean value.
+            </summary>
+            <param name="value">The Boolean value to create the OnOffType element. If <see langword="null"/>, the method returns <see
+            langword="null"/>.</param>
+            <param name="targetType">The type of OnOffType to instantiate. Must be a type derived from DXW.OnOffType.</param>
+            <returns>A new instance of the specified OnOffType with its value set to <paramref name="value"/>; or <see
+            langword="null"/> if <paramref name="value"/> is <see langword="null"/>.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.TSBooleanConverter.ConvertFromMathOnOffType(DocumentFormat.OpenXml.Math.OnOffType)">
+            <summary>
+            Converts a <see cref="T:DocumentFormat.OpenXml.Math.OnOffType"/> into its <see cref="T:DocumentModel.TSBoolean"/> counterpart, preserving the blank state.
+            </summary>
+            <param name="openXmlElement">The DXM.OnOffType element to interpret.</param>
+            <returns>The equivalent <see cref="T:DocumentModel.TSBoolean"/> value.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.TSBooleanConverter.ConvertToMathOnOffType(System.Nullable{DocumentModel.TSBoolean},System.Type)">
+            <summary>
+            Creates a <see cref="T:DocumentFormat.OpenXml.Math.OnOffType"/> that mirrors the supplied <see cref="T:DocumentModel.TSBoolean"/> state.
+            </summary>
+            <param name="value">The tri-state value to serialize.</param>
+            <param name="targetType">The type of OnOffType to instantiate. Must be a type derived from DXM.OnOffType.</param>
+            <returns>A new instance of the specified OnOffType with its value set to <paramref name="value"/>.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.TSBooleanConverter.TSBooleanFromString(System.String)">
             <summary>
             Parses textual representations of a tri-state boolean (true/false/blank) into <see cref="T:DocumentModel.TSBoolean"/>.

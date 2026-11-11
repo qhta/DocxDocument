@@ -24,12 +24,12 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.RunProperties.Literal))]
-  public bool? Literal
+  public TSBoolean? Literal
   {
     get => GetProperty(ref _Literal);
     set => SetProperty(ref _Literal, value);
   }
-  private bool? _Literal;
+  private TSBoolean? _Literal;
 
   /// <summary>
   ///   Specifies that the run is normal text, i.e., math italics and math spacing are not applied. 
@@ -37,12 +37,12 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.NormalText))]
-  public bool? NormalText
+  public TSBoolean? NormalText
   {
     get => GetProperty(ref _NormalText);
     set => SetProperty(ref _NormalText, value);
   }
-  private bool? _NormalText;
+  private TSBoolean? _NormalText;
 
   /// <summary>
   ///  Describes the script applied to the characters in the run.

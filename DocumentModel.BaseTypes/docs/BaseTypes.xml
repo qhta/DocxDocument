@@ -6204,6 +6204,25 @@
             <param name="str">The string to convert to an object.</param>
             <returns>The object representation of the string, or null if the string is null.</returns>
         </member>
+        <member name="T:DocumentModel.ObjectToStringConverter.TSBooleanToStringConverter">
+            <summary>
+            A converter class that provides methods to convert a boolean value to a string and vice versa.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.ObjectToStringConverter.TSBooleanToStringConverter.ConvertToString(System.Object)">
+            <summary>
+            Converts a boolean val to its string representation. If the val is null, it returns null. Otherwise, it converts the boolean to a lowercase string ("true" or "false").
+            </summary>
+            <param name="val">The boolean val to convert to a string.</param>
+            <returns>The string representation of the boolean val, or null if the val is null.</returns>
+        </member>
+        <member name="M:DocumentModel.ObjectToStringConverter.TSBooleanToStringConverter.ConvertFromString(System.String)">
+            <summary>
+            Converts a string back to a boolean value. If the string is null or empty, it returns null. Otherwise, it parses the string to a boolean value.
+            </summary>
+            <param name="str">The string to convert to a boolean value.</param>
+            <returns>The boolean value represented by the string, or null if the string is null or empty.</returns>
+        </member>
         <member name="T:DocumentModel.ObjectToStringConverter.BooleanToStringConverter">
             <summary>
             A converter class that provides methods to convert a boolean value to a string and vice versa.
@@ -10821,6 +10840,77 @@
             <summary>
             Indicates an indeterminate or blank state.
             </summary>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.#ctor(System.Int32)">
+            <summary>
+            Initializing constructor.
+            </summary>
+            <param name="value"></param>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.Equals(System.Object)">
+            <summary>
+            Equalizing comparer 
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.Equals(DocumentModel.TSBoolean)">
+            <summary>
+            Indicates whether the current instance is equal to another TSBoolean instance.
+            </summary>
+            <param name="other">The TSBoolean instance to compare with the current instance.</param>
+            <returns>true if the underlying values are equal; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.GetHashCode">
+            <summary>
+            Gets hash code from value.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.op_Implicit(System.Boolean)~DocumentModel.TSBoolean">
+            <summary>
+            Conversion from boolean to TSBoolean
+            </summary>
+            <param name="value">The boolean value to convert.</param>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.op_Implicit(System.Nullable{System.Boolean})~DocumentModel.TSBoolean">
+            <summary>
+            Conversion from nullable boolean to TSBoolean
+            </summary>
+            <param name="value">The nullable boolean value to convert.</param>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.op_Implicit(System.Int32)~DocumentModel.TSBoolean">
+            <summary>
+            Conversion from ints to TSBoolean
+            </summary>
+            <param name="value">The integer value to convert.</param>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.op_Implicit(DocumentModel.TSBoolean)~System.Int32">
+            <summary>
+            Conversion from TSBoolean to int
+            </summary>
+            <param name="value">The TSBoolean value to convert.</param>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.ToString">
+            <summary>
+            Conversion to string
+            </summary>
+            <returns>"True", "False", or "Undefined"</returns>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.Parse(System.String)">
+            <summary>
+            Parses string to TSBoolean
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+        <member name="M:DocumentModel.TSBoolean.TryParse(System.String,DocumentModel.TSBoolean@)">
+            <summary>
+            Try parses string to TSBoolean
+            </summary>
+            <param name="str"></param>
+            <param name="result"></param>
+            <returns></returns>
         </member>
         <member name="T:DocumentModel.UniversalMeasure">
             <summary>

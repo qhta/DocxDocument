@@ -36,7 +36,7 @@ public static class TSBooleanTest
     Console.WriteLine($"\n✓ False value: {falseValue}");
     Console.WriteLine($"\n✓ Blank value: {blankValue}");
 
-    if (trueValue != TSBoolean.True || falseValue != TSBoolean.False || blankValue != TSBoolean.Undefined)
+    if (!trueValue.Equals(TSBoolean.True) || !falseValue.Equals(TSBoolean.False) || !blankValue.Equals(TSBoolean.Undefined))
     {
       Console.WriteLine("✗ Equality test FAILED");
       return false;
@@ -44,8 +44,8 @@ public static class TSBooleanTest
 
     Console.WriteLine("\n✓ Equality test passed");
 
-    string trueString = trueValue.ToString();
-    string falseString = falseValue.ToString();
+    string trueString = trueValue.ToString()!;
+    string falseString = falseValue.ToString()!;
     Console.WriteLine($"\n✓ ToString(): {trueString}, {falseString}");
 
     int trueInt = (int)trueValue;

@@ -14,8 +14,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlUpdateData(nameof(UpdateDataInOpenXmlElement))]
 public partial class DefaultTableCellMargin : TableCellMargin<DXW.TableCellMarginDefault>
 {
-  public DefaultTableCellMargin() { }
-
   /// <summary>
   /// Loads data from DXW.TableCellMarginDefault.
   /// It must be implemented as DXW.TableCellMarginDefault does not have LeftMargin and RightMargin properties, but StartMargin and EndMargin properties instead.

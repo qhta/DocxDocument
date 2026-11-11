@@ -271265,7 +271265,7 @@
                   <m:den>
                     <m:rad>
                       <m:radPr>
-                        <m:degHide />
+                        <m:degHide m:val="1" />
                         <m:ctrlPr>
                           <w:rPr>
                             <w:rFonts w:ascii="Cambria Math" w:cstheme="minorHAnsi" w:hAnsi="Cambria Math" />
@@ -271418,7 +271418,7 @@
                     </m:rad>
                     <m:rad>
                       <m:radPr>
-                        <m:degHide />
+                        <m:degHide m:val="1" />
                         <m:ctrlPr>
                           <w:rPr>
                             <w:rFonts w:ascii="Cambria Math" w:cstheme="minorHAnsi" w:hAnsi="Cambria Math" />
@@ -403283,7 +403283,7 @@
               </m:r>
               <m:rad>
                 <m:radPr>
-                  <m:degHide />
+                  <m:degHide m:val="1" />
                   <m:ctrlPr>
                     <w:rPr>
                       <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -415021,7 +415021,7 @@
                   <m:den>
                     <m:rad>
                       <m:radPr>
-                        <m:degHide />
+                        <m:degHide m:val="1" />
                         <m:ctrlPr>
                           <w:rPr>
                             <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -415327,7 +415327,7 @@
                   <m:den>
                     <m:rad>
                       <m:radPr>
-                        <m:degHide />
+                        <m:degHide m:val="1" />
                         <m:ctrlPr>
                           <w:rPr>
                             <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -418893,7 +418893,7 @@
           </m:f>
           <m:rad>
             <m:radPr>
-              <m:degHide />
+              <m:degHide m:val="1" />
               <m:ctrlPr>
                 <w:rPr>
                   <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -419311,7 +419311,7 @@
             <m:den>
               <m:rad>
                 <m:radPr>
-                  <m:degHide />
+                  <m:degHide m:val="1" />
                   <m:ctrlPr>
                     <w:rPr>
                       <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -419469,7 +419469,7 @@
           </m:f>
           <m:rad>
             <m:radPr>
-              <m:degHide />
+              <m:degHide m:val="1" />
               <m:ctrlPr>
                 <w:rPr>
                   <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" />
@@ -422907,8 +422907,8 @@
           <m:nary>
             <m:naryPr>
               <m:chr m:val="∑" />
-              <m:subHide />
-              <m:supHide />
+              <m:subHide m:val="1" />
+              <m:supHide m:val="1" />
               <m:ctrlPr>
                 <w:rPr>
                   <w:rFonts w:ascii="Cambria Math" w:eastAsia="Times New Roman" w:hAnsi="Cambria Math" />
@@ -422960,8 +422960,8 @@
                 <m:naryPr>
                   <m:chr m:val="∑" />
                   <m:limLoc m:val="undOvr" />
-                  <m:subHide />
-                  <m:supHide />
+                  <m:subHide m:val="1" />
+                  <m:supHide m:val="1" />
                   <m:ctrlPr>
                     <w:rPr>
                       <w:rFonts w:ascii="Cambria Math" w:eastAsia="Times New Roman" w:hAnsi="Cambria Math" />

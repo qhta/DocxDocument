@@ -50,19 +50,19 @@ public static class TSBooleanConverterTest
     var trueInput = TSBoolean.True;
     var trueOpenXml = OpenXml.TSBooleanConverter.ConvertTo(trueInput, openXmlType);
     var trueOutput = OpenXml.TSBooleanConverter.ConvertFrom(trueOpenXml!);
-    if (trueOutput != TSBoolean.True)
+    if (trueOutput.Equals(TSBoolean.True))
       return false;
 
     var falseInput = TSBoolean.False;
     var falseOpenXml = OpenXml.TSBooleanConverter.ConvertTo(falseInput, openXmlType);
     var falseOutput = OpenXml.TSBooleanConverter.ConvertFrom(falseOpenXml!);
-    if ( falseOutput != TSBoolean.False)
+    if ( falseOutput.Equals(TSBoolean.False))
       return false;
 
     var blankInput = TSBoolean.Undefined;
     var blankOpenXml = OpenXml.TSBooleanConverter.ConvertTo(blankInput, openXmlType);
     var blankOutput = OpenXml.TSBooleanConverter.ConvertFrom(blankOpenXml!);
-    if (blankOutput != TSBoolean.Undefined)
+    if (blankOutput.Equals(TSBoolean.Undefined))
       return false;
 
     return true;

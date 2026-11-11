@@ -40203,7 +40203,7 @@
           <paragraphProperties justification="Center" />
           <m:OfficeMath>
             <m:Run>
-              <mathRunProperties normalText="true" />
+              <mathRunProperties normalText="Undefined" />
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
               <m:Text text="kompletność funkcjonalna" />
             </m:Run>
@@ -40219,14 +40219,14 @@
               </fractionProperties>
               <numerator>
                 <m:Run>
-                  <mathRunProperties normalText="true" />
+                  <mathRunProperties normalText="Undefined" />
                   <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   <m:Text text="liczba zrealizowanych funkcji" />
                 </m:Run>
               </numerator>
               <denominator>
                 <m:Run>
-                  <mathRunProperties normalText="true" />
+                  <mathRunProperties normalText="Undefined" />
                   <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   <m:Text text="liczba wymaganych funkcji" />
                 </m:Run>
@@ -40690,7 +40690,7 @@
           <paragraphProperties justification="Center" />
           <m:OfficeMath>
             <m:Run>
-              <mathRunProperties normalText="true" />
+              <mathRunProperties normalText="Undefined" />
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
               <m:Text text="poprawność" />
             </m:Run>
@@ -40706,14 +40706,14 @@
               </fractionProperties>
               <numerator>
                 <m:Run>
-                  <mathRunProperties normalText="true" />
+                  <mathRunProperties normalText="Undefined" />
                   <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   <m:Text text="liczba błędnych wyników" />
                 </m:Run>
               </numerator>
               <denominator>
                 <m:Run>
-                  <mathRunProperties normalText="true" />
+                  <mathRunProperties normalText="Undefined" />
                   <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
                   <m:Text text="liczba wszystkich testów" />
                 </m:Run>
@@ -40938,7 +40938,7 @@
           <paragraphProperties justification="Center" />
           <m:OfficeMath>
             <m:Run>
-              <mathRunProperties normalText="true" />
+              <mathRunProperties normalText="Undefined" />
               <runProperties font="Cambria Math" fontA="Cambria Math" italic="true" />
               <m:Text text="y=" />
             </m:Run>
@@ -136857,14 +136857,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba zaimplementowanych funkcji" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba wymaganych funkcji" />
           </m:Run>
@@ -136916,14 +136916,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba błędnie zaimplementowanych funkcji" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba wszystkich zaimplementowanych funkcji" />
           </m:Run>
@@ -137122,14 +137122,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba wykrytych błędów" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="rozmiar produktu" />
           </m:Run>
@@ -137203,14 +137203,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="całkowity czas użytkowania" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba awarii" />
           </m:Run>
@@ -137240,14 +137240,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="sumaryczny czas między awariami" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba awarii" />
           </m:Run>
@@ -137330,14 +137330,14 @@
         </fractionProperties>
         <numerator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="liczba niedokładnych obliczeń, które otrzymują użytkownicy" />
           </m:Run>
         </numerator>
         <denominator>
           <m:Run>
-            <mathRunProperties normalText="true" />
+            <mathRunProperties normalText="Undefined" />
             <runProperties italic="true" />
             <m:Text text="czas stosowania oprogramowania" />
           </m:Run>
@@ -137375,7 +137375,7 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Run>
-        <mathRunProperties normalText="true" />
+        <mathRunProperties normalText="Undefined" />
         <runProperties italic="true" />
         <m:Text text="liczba buforów we/wy" />
       </m:Run>
@@ -140842,7 +140842,7 @@
               <m:Text text="E" />
             </m:Run>
             <m:Run>
-              <mathRunProperties literal="true" style="Plain" />
+              <mathRunProperties literal="Undefined" style="Plain" />
               <runProperties font="Cambria Math" fontA="Cambria Math" />
               <m:Text text="/" />
             </m:Run>
@@ -141782,13 +141782,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="pracochłonność" />
         </m:Run>
       </denominator>
@@ -141823,13 +141823,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="koszt" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -141864,13 +141864,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="liczba defektów" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -141900,13 +141900,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="wielkość dokumentacji" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="rozmiar kodu" />
         </m:Run>
       </denominator>
@@ -144159,13 +144159,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="FP" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="pracochłonność" />
         </m:Run>
       </denominator>
@@ -144200,13 +144200,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="koszt" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -144241,13 +144241,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="liczba defektów" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="FP" />
         </m:Run>
       </denominator>
@@ -144277,13 +144277,13 @@
       </fractionProperties>
       <numerator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="wielkość dokumentacji" />
         </m:Run>
       </numerator>
       <denominator>
         <m:Run>
-          <mathRunProperties normalText="true" />
+          <mathRunProperties normalText="Undefined" />
           <m:Text text="FP" />
         </m:Run>
       </denominator>

@@ -227,7 +227,9 @@ public static class BooleanConverter
   {
     if (openXmlElement == null) return null;
 
-    return openXmlElement.Val?.Value ?? true;
+    if (openXmlElement.Val?.HasValue == true)
+      return openXmlElement.Val!.Value ? true : false;
+    return true;
   }
 
   /// <summary>
@@ -247,6 +249,10 @@ public static class BooleanConverter
     var element = (DXW.OnOffType)Activator.CreateInstance(targetType)!;
     if (value == false)
       element.SetAttribute(new DX.OpenXmlAttribute("w","val", "http://schemas.openxmlformats.org/wordprocessingml/2006/main", "0"));
+    //else
+    //if (value == true)
+    //  element.SetAttribute(new DX.OpenXmlAttribute("w", "val", "http://schemas.openxmlformats.org/wordprocessingml/2006/main", "1"));
+
     return element;
   }
 
@@ -329,6 +335,8 @@ public static class BooleanConverter
     var element = (DXM.OnOffType)Activator.CreateInstance(targetType)!;
     if (value == false)
       element.Val = DXM.BooleanValues.Zero;
+    else
+      element.Val = DXM.BooleanValues.One;
     return element;
   }
 

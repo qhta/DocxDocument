@@ -194,12 +194,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Bold))]
   [MultiCategory("Fonts and attributes")]
-  public Boolean? Bold
+  public bool? Bold
   {
     get => GetProperty(ref _Bold);
     set => SetProperty(ref _Bold, value);
   }
-  private Boolean? _Bold;
+  private bool? _Bold;
 
   /// <summary>
   /// Separate bold property for characters in the complex script.
@@ -207,12 +207,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.BoldComplexScript))]
   [MultiCategory("Fonts and attributes")]
-  public Boolean? BoldCS
+  public bool? BoldCS
   {
     get => GetProperty(ref _BoldCS);
     set => SetProperty(ref _BoldCS, value);
   }
-  private Boolean? _BoldCS;
+  private bool? _BoldCS;
 
   /// <summary>
   /// Italic property for characters in the run.
@@ -220,12 +220,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Italic))]
   [MultiCategory("Fonts and attributes")]
-  public Boolean? Italic
+  public bool? Italic
   {
     get => GetProperty(ref _Italic);
     set => SetProperty(ref _Italic, value);
   }
-  private Boolean? _Italic;
+  private bool? _Italic;
 
   /// <summary>
   /// Separate italic property for characters in the complex script.
@@ -233,12 +233,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.ItalicComplexScript))]
   [MultiCategory("Fonts and attributes")]
-  public Boolean? ItalicCS
+  public bool? ItalicCS
   {
     get => GetProperty(ref _ItalicCS);
     set => SetProperty(ref _ItalicCS, value);
   }
-  private Boolean? _ItalicCS;
+  private bool? _ItalicCS;
 
   /// <summary>
   /// TextFormat size for the run, measured in half points.

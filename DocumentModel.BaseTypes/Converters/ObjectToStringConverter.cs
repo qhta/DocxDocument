@@ -198,6 +198,27 @@ public static class ObjectToStringConverter
   /// <summary>
   /// A converter class that provides methods to convert a boolean value to a string and vice versa.
   /// </summary>
+  public class TSBooleanToStringConverter : TypeToStringConverter
+  {
+    /// <summary>
+    /// Converts a boolean val to its string representation. If the val is null, it returns null. Otherwise, it converts the boolean to a lowercase string ("true" or "false").
+    /// </summary>
+    /// <param name="val">The boolean val to convert to a string.</param>
+    /// <returns>The string representation of the boolean val, or null if the val is null.</returns>
+    public override string? ConvertToString(object? val) => val?.ToString()?.ToLower();
+
+    /// <summary>
+    /// Converts a string back to a boolean value. If the string is null or empty, it returns null. Otherwise, it parses the string to a boolean value.
+    /// </summary>
+    /// <param name="str">The string to convert to a boolean value.</param>
+    /// <returns>The boolean value represented by the string, or null if the string is null or empty.</returns>
+    public override object? ConvertFromString(string? str) => String.IsNullOrEmpty(str) ? null : TSBoolean.Parse(str);
+  }
+
+
+  /// <summary>
+  /// A converter class that provides methods to convert a boolean value to a string and vice versa.
+  /// </summary>
   public class BooleanToStringConverter : TypeToStringConverter
   {
     /// <summary>
