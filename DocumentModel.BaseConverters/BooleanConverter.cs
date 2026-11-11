@@ -37,7 +37,6 @@ public static class BooleanConverter
     BaseConverter.RegisterConversionMethods(typeof(BooleanConverter), supportedConversions);
   }
 
-
   #region EmptyType conversion.
 
   /// <summary>
@@ -71,8 +70,6 @@ public static class BooleanConverter
   }
 
   #endregion
-
-
 
   #region OnOffValue conversion.
 

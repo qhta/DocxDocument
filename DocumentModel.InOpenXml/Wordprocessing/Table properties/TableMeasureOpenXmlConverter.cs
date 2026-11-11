@@ -7,24 +7,20 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 public static class TableMeasureOpenXmlConverter
 {
+  private static readonly ConversionMethodInfo[] supportedConversions =
+  [
+    new(typeof(TableMeasure), typeof(DXW.TableIndentation), nameof(ConvertFromOpenXmlTableWidth), nameof(ConvertToOpenXmlTableWidth)),
+    new(typeof(TableMeasure), typeof(DXW.TableWidthType), nameof(ConvertFromOpenXmlTableWidth), nameof(ConvertToOpenXmlTableWidth)),
+    new(typeof(TableMeasure), typeof(DXW.TableWidthDxaNilType), nameof(ConvertFromOpenXmlTableWidth), nameof(ConvertToOpenXmlTableWidth)),
+  ];
+
+
   /// <summary>
-  /// Registers the conversion delegates that enable conversion between the TableWidth type and its Open XML
-  /// representation.
+  /// Initializes the conversion maps for <see cref="TableMeasureOpenXmlConverter"/>.
   /// </summary>
-  /// <remarks>Call this method to ensure that TableWidth objects can be correctly converted to and from their
-  /// Open XML equivalents when working with OpenXmlModelConverter. This registration is required before performing
-  /// conversions involving TableWidth in Open XML documents.</remarks>
   public static void RegisterOpenXmlConversion()
   {
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableIndentation))] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableIndentation))] = ConvertToOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableWidth))] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableWidth))] = ConvertToOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellWidth))] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellWidth))] = ConvertToOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellSpacing))] = ConvertFromOpenXmlTableWidth;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[(typeof(TableMeasure), typeof(DXW.TableCellSpacing))] = ConvertToOpenXmlTableWidth;
-
+    BaseConverter.RegisterConversionMethods(typeof(TableMeasureOpenXmlConverter), supportedConversions);
   }
 
   /// <summary>

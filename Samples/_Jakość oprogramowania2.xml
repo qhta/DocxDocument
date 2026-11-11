@@ -71991,8 +71991,8 @@
           <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
         </w:tblBorders>
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -165159,7 +165159,7 @@
       <w:tr w14:paraId="6564C161" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165273,7 +165273,7 @@
       <w:tr w14:paraId="66FEB7E8" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165388,7 +165388,7 @@
       <w:tr w14:paraId="2D77A8A0" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165502,7 +165502,7 @@
       <w:tr w14:paraId="4F3037CD" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165539,7 +165539,7 @@
       <w:tr w14:paraId="3B779C33" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165653,7 +165653,7 @@
       <w:tr w14:paraId="254AFF7A" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165751,7 +165751,7 @@
       <w:tr w14:paraId="7691813E" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165790,7 +165790,7 @@
       <w:tr w14:paraId="51E92490" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -165904,7 +165904,7 @@
       <w:tr w14:paraId="33A16F94" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166002,7 +166002,7 @@
       <w:tr w14:paraId="371D0DEE" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166116,7 +166116,7 @@
       <w:tr w14:paraId="6C160100" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166230,7 +166230,7 @@
       <w:tr w14:paraId="3833213E" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166267,7 +166267,7 @@
       <w:tr w14:paraId="348B2A7C" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166381,7 +166381,7 @@
       <w:tr w14:paraId="2C806D88" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166495,7 +166495,7 @@
       <w:tr w14:paraId="373210AD" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166618,7 +166618,7 @@
       <w:tr w14:paraId="44B3647D" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166732,7 +166732,7 @@
       <w:tr w14:paraId="1E0D93E2" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166846,7 +166846,7 @@
       <w:tr w14:paraId="24872ABB" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166960,7 +166960,7 @@
       <w:tr w14:paraId="5617936E" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00B626EF" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -166997,7 +166997,7 @@
       <w:tr w14:paraId="2FE009B0" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167128,7 +167128,7 @@
       <w:tr w14:paraId="231BABD8" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167258,7 +167258,7 @@
       <w:tr w14:paraId="266A23C2" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167347,7 +167347,7 @@
       <w:tr w14:paraId="50499CFB" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167383,7 +167383,7 @@
       <w:tr w14:paraId="4193D85C" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167472,7 +167472,7 @@
       <w:tr w14:paraId="19573F86" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167561,7 +167561,7 @@
       <w:tr w14:paraId="2677CF22" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -167598,7 +167598,7 @@
       <w:tr w14:paraId="7BA899D4" w14:textId="77777777" w:rsidR="00911902" w:rsidRPr="00EA676E" w:rsidTr="00197F93">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="47" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -184838,8 +184838,8 @@
         <w:tblInd w:type="dxa" w:w="699" />
         <w:tblLayout w:type="fixed" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="0" />
+          <w:right w:type="dxa" w:w="0" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="0" w:firstRow="0" w:lastColumn="0" w:lastRow="0" w:noHBand="1" w:noVBand="1" w:val="0600" />
       </w:tblPr>
@@ -184868,10 +184868,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -184906,10 +184906,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -184944,10 +184944,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -184982,10 +184982,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185071,10 +185071,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185108,10 +185108,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185145,10 +185145,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185211,10 +185211,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185248,10 +185248,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185277,10 +185277,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185314,10 +185314,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185351,10 +185351,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185388,10 +185388,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185423,10 +185423,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185460,10 +185460,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185489,10 +185489,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185526,10 +185526,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185563,10 +185563,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185600,10 +185600,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185635,10 +185635,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185672,10 +185672,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185701,10 +185701,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185738,10 +185738,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185775,10 +185775,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185812,10 +185812,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185847,10 +185847,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185884,10 +185884,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185913,10 +185913,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185950,10 +185950,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -185987,10 +185987,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186024,10 +186024,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186059,10 +186059,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186096,10 +186096,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186125,10 +186125,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186162,10 +186162,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186199,10 +186199,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186236,10 +186236,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186272,10 +186272,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186309,10 +186309,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -186996,8 +186996,8 @@
         <w:tblInd w:type="dxa" w:w="699" />
         <w:tblLayout w:type="fixed" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="0" />
+          <w:right w:type="dxa" w:w="0" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="0" w:firstRow="0" w:lastColumn="0" w:lastRow="0" w:noHBand="1" w:noVBand="1" w:val="0600" />
       </w:tblPr>
@@ -187022,10 +187022,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187059,10 +187059,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187096,10 +187096,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187134,10 +187134,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187177,10 +187177,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187214,10 +187214,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187245,10 +187245,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187283,10 +187283,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187319,10 +187319,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187356,10 +187356,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187387,10 +187387,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187425,10 +187425,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187461,10 +187461,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187498,10 +187498,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187529,10 +187529,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187567,10 +187567,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187603,10 +187603,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187640,10 +187640,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187671,10 +187671,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187709,10 +187709,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187745,10 +187745,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187782,10 +187782,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187813,10 +187813,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187851,10 +187851,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -187887,10 +187887,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
           </w:tcPr>
@@ -187923,10 +187923,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
           </w:tcPr>
@@ -187953,10 +187953,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
           </w:tcPr>
@@ -187990,10 +187990,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
           </w:tcPr>
@@ -188026,10 +188026,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="DDDDDD" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -188063,10 +188063,10 @@
             </w:tcBorders>
             <w:shd w:color="auto" w:fill="FFFFFF" w:val="clear" />
             <w:tcMar>
-              <w:top />
-              <w:left />
-              <w:bottom />
-              <w:right />
+              <w:top w:type="dxa" w:w="72" />
+              <w:left w:type="dxa" w:w="144" />
+              <w:bottom w:type="dxa" w:w="72" />
+              <w:right w:type="dxa" w:w="144" />
             </w:tcMar>
             <w:vAlign w:val="center" />
             <w:hideMark />
@@ -285497,8 +285497,8 @@
         <w:tblW w:type="dxa" w:w="5060" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -285515,7 +285515,7 @@
       <w:tr w14:paraId="0016DE6F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1015" />
           <w:cantSplit />
           <w:trHeight w:val="20" />
         </w:trPr>
@@ -285658,7 +285658,7 @@
       <w:tr w14:paraId="01F9DBC0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1015" />
           <w:cantSplit />
           <w:trHeight w:val="20" />
         </w:trPr>
@@ -285804,7 +285804,7 @@
       <w:tr w14:paraId="06E8D261" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1015" />
           <w:cantSplit />
           <w:trHeight w:val="20" />
         </w:trPr>
@@ -285950,7 +285950,7 @@
       <w:tr w14:paraId="36EBC30A" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1015" />
           <w:cantSplit />
           <w:trHeight w:val="20" />
         </w:trPr>
@@ -286096,7 +286096,7 @@
       <w:tr w14:paraId="187A4EB0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1015" />
           <w:cantSplit />
           <w:trHeight w:val="20" />
         </w:trPr>
@@ -286259,8 +286259,8 @@
             <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
           </w:tblBorders>
           <w:tblCellMar>
-            <w:left />
-            <w:right />
+            <w:left w:type="dxa" w:w="28" />
+            <w:right w:type="dxa" w:w="28" />
           </w:tblCellMar>
         </w:tblPrEx>
         <w:trPr>
@@ -286353,8 +286353,8 @@
             <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
           </w:tblBorders>
           <w:tblCellMar>
-            <w:left />
-            <w:right />
+            <w:left w:type="dxa" w:w="28" />
+            <w:right w:type="dxa" w:w="28" />
           </w:tblCellMar>
         </w:tblPrEx>
         <w:trPr>
@@ -286531,8 +286531,8 @@
             <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
           </w:tblBorders>
           <w:tblCellMar>
-            <w:left />
-            <w:right />
+            <w:left w:type="dxa" w:w="28" />
+            <w:right w:type="dxa" w:w="28" />
           </w:tblCellMar>
         </w:tblPrEx>
         <w:trPr>
@@ -286695,8 +286695,8 @@
             <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
           </w:tblBorders>
           <w:tblCellMar>
-            <w:left />
-            <w:right />
+            <w:left w:type="dxa" w:w="28" />
+            <w:right w:type="dxa" w:w="28" />
           </w:tblCellMar>
         </w:tblPrEx>
         <w:trPr>
@@ -286859,8 +286859,8 @@
             <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
           </w:tblBorders>
           <w:tblCellMar>
-            <w:left />
-            <w:right />
+            <w:left w:type="dxa" w:w="28" />
+            <w:right w:type="dxa" w:w="28" />
           </w:tblCellMar>
         </w:tblPrEx>
         <w:trPr>
@@ -287023,8 +287023,8 @@
             <w:insideV w:color="auto" w:space="0" w:sz="4" w:val="single" />
           </w:tblBorders>
           <w:tblCellMar>
-            <w:left />
-            <w:right />
+            <w:left w:type="dxa" w:w="28" />
+            <w:right w:type="dxa" w:w="28" />
           </w:tblCellMar>
         </w:tblPrEx>
         <w:trPr>
@@ -287224,8 +287224,8 @@
         <w:tblW w:type="dxa" w:w="5200" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -287239,7 +287239,7 @@
       <w:tr w14:paraId="122DF90C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="2" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1000" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -287347,7 +287347,7 @@
       <w:tr w14:paraId="336B1512" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="2" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1000" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -287458,7 +287458,7 @@
       <w:tr w14:paraId="704CCE32" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="2" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1000" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -287569,7 +287569,7 @@
       <w:tr w14:paraId="27B2EA55" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="2" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1000" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -288402,8 +288402,8 @@
         <w:tblW w:type="dxa" w:w="6205" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -288417,7 +288417,7 @@
       <w:tr w14:paraId="154A1D78" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -288556,7 +288556,7 @@
       <w:tr w14:paraId="4F22B51B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -288698,7 +288698,7 @@
       <w:tr w14:paraId="07CE5FF2" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -288840,7 +288840,7 @@
       <w:tr w14:paraId="1F61DC0B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -288982,7 +288982,7 @@
       <w:tr w14:paraId="07EEA14B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -290134,8 +290134,8 @@
         <w:tblW w:type="dxa" w:w="6205" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -290149,7 +290149,7 @@
       <w:tr w14:paraId="506D47BC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -290288,7 +290288,7 @@
       <w:tr w14:paraId="706DF9A0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -290430,7 +290430,7 @@
       <w:tr w14:paraId="48489F3F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -290572,7 +290572,7 @@
       <w:tr w14:paraId="1B5739A4" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -290714,7 +290714,7 @@
       <w:tr w14:paraId="055B4AA7" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -291866,8 +291866,8 @@
         <w:tblW w:type="dxa" w:w="6205" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -291881,7 +291881,7 @@
       <w:tr w14:paraId="02BC84FD" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -292020,7 +292020,7 @@
       <w:tr w14:paraId="7F9532AD" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -292159,7 +292159,7 @@
       <w:tr w14:paraId="4058D8B4" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -292298,7 +292298,7 @@
       <w:tr w14:paraId="40381025" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -292437,7 +292437,7 @@
       <w:tr w14:paraId="0C9B91A3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -293580,8 +293580,8 @@
         <w:tblW w:type="dxa" w:w="6205" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -293595,7 +293595,7 @@
       <w:tr w14:paraId="72FD68DF" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -293734,7 +293734,7 @@
       <w:tr w14:paraId="6823CF04" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -293873,7 +293873,7 @@
       <w:tr w14:paraId="55B594AC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -294012,7 +294012,7 @@
       <w:tr w14:paraId="50F3CD16" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -294151,7 +294151,7 @@
       <w:tr w14:paraId="387E644F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -295286,8 +295286,8 @@
         <w:tblW w:type="dxa" w:w="6205" />
         <w:tblInd w:type="dxa" w:w="2547" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -295301,7 +295301,7 @@
       <w:tr w14:paraId="1E79A51C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -295440,7 +295440,7 @@
       <w:tr w14:paraId="5410F501" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -295579,7 +295579,7 @@
       <w:tr w14:paraId="5AD700D0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -295718,7 +295718,7 @@
       <w:tr w14:paraId="0ADC28CB" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -295857,7 +295857,7 @@
       <w:tr w14:paraId="24AE1FF9" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="960" />
           <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
@@ -297117,8 +297117,8 @@
         <w:tblW w:type="dxa" w:w="8363" />
         <w:tblInd w:type="dxa" w:w="704" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -299190,8 +299190,8 @@
         <w:tblW w:type="dxa" w:w="6378" />
         <w:tblInd w:type="dxa" w:w="2122" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="70" />
+          <w:right w:type="dxa" w:w="70" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -299205,7 +299205,7 @@
       <w:tr w14:paraId="32AC36B3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1118" />
           <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
@@ -299344,7 +299344,7 @@
       <w:tr w14:paraId="16B6CBAA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1118" />
           <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
@@ -299486,7 +299486,7 @@
       <w:tr w14:paraId="704E43EA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1118" />
           <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
@@ -299625,7 +299625,7 @@
       <w:tr w14:paraId="17DF25A6" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006201E4">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1118" />
           <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
@@ -299764,7 +299764,7 @@
       <w:tr w14:paraId="442E75A3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F47C9">
         <w:trPr>
           <w:gridAfter w:val="1" />
-          <w:wAfter />
+          <w:wAfter w:type="dxa" w:w="1118" />
           <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
@@ -304344,8 +304344,8 @@
         <w:tblInd w:type="dxa" w:w="704" />
         <w:tblLayout w:type="fixed" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="0" />
+          <w:right w:type="dxa" w:w="0" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -406842,8 +406842,8 @@
         <w:tblW w:type="auto" w:w="0" />
         <w:tblInd w:type="dxa" w:w="2405" />
         <w:tblCellMar>
-          <w:left />
-          <w:right />
+          <w:left w:type="dxa" w:w="85" />
+          <w:right w:type="dxa" w:w="85" />
         </w:tblCellMar>
         <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
       </w:tblPr>
@@ -469595,10 +469595,10 @@
                 <w:tblW w:type="pct" w:w="5000" />
                 <w:tblCellSpacing w:type="dxa" w:w="15" />
                 <w:tblCellMar>
-                  <w:top />
-                  <w:left />
-                  <w:bottom />
-                  <w:right />
+                  <w:top w:type="dxa" w:w="15" />
+                  <w:left w:type="dxa" w:w="15" />
+                  <w:bottom w:type="dxa" w:w="15" />
+                  <w:right w:type="dxa" w:w="15" />
                 </w:tblCellMar>
                 <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0" />
               </w:tblPr>

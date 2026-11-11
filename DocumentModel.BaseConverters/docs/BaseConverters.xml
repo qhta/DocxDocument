@@ -5033,21 +5033,6 @@
             <param name="modelValue"></param>
             <returns>true if the property was updated using the OpenXml element; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingTypeUpdateDataMethod(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
-            <summary>
-            Attempts to update the specified property of a model object using data from the provided Open XML object and type.
-            Returns a value indicating whether the update was successful.
-            </summary>
-            <remarks>This method locates and invokes an update method based on the property type and the Open XML
-            type. The update method must accept a single parameter corresponding to the Open XML object.</remarks>
-            <param name="modelObject">The instance of the model object whose property is to be updated.</param>
-            <param name="modelProperty">The property of the model object to update. Must be a valid PropertyInfo representing a writable property.</param>
-            <param name="openXmlObject">The Open XML object containing the data to use for the update operation.</param>
-            <param name="openXmlType">The type of the Open XML object, used to determine the appropriate update method.</param>
-            <param name="modelValue">The value of the model property to be used for the update.</param>
-            <returns>true if the property was successfully updated using the corresponding update method; otherwise, false.</returns>
-            <exception cref="T:System.InvalidOperationException">Thrown if the update method for the specified property does not accept exactly one parameter.</exception>
-        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingPropertyUpdateDataMethod(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
             <summary>
             Attempts to update a property of the specified model object using the provided Open XML object, if a suitable

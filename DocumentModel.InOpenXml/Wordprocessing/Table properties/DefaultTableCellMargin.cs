@@ -10,56 +10,101 @@ namespace DocumentModel.Wordprocessing;
 [ChildOf(typeof(PreviousTableCellProperties))]
 [ChildOf(typeof(StyleTableCellProperties))]
 [ChildOf(typeof(TableCellProperties))]
-public partial class DefaultTableCellMargin : ModelElement<DXW.TableCellMarginDefault>
+[OpenXmlLoadData(nameof(LoadDataFromOpenXmlElement))]
+[OpenXmlUpdateData(nameof(UpdateDataInOpenXmlElement))]
+public partial class DefaultTableCellMargin : TableCellMargin<DXW.TableCellMarginDefault>
 {
-  /// <summary>
-  ///   Table cell top margin, specifying the padding at the top edge of the cell.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXW.TopMargin), Order = 0)]
-  public TableMeasure? TopMargin { get => GetProperty(ref _TopMargin); set => SetProperty(ref _TopMargin, value); }
+  public DefaultTableCellMargin() { }
 
-  private TableMeasure? _TopMargin;
   /// <summary>
-  ///   Table cell left margin, specifying the padding at the left edge of the cell.
+  /// Loads data from DXW.TableCellMarginDefault.
+  /// It must be implemented as DXW.TableCellMarginDefault does not have LeftMargin and RightMargin properties, but StartMargin and EndMargin properties instead.
   /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXW.TableCellLeftMargin))]
-  public TableMeasure? LeftMargin { get => GetProperty(ref _LeftMargin); set => SetProperty(ref _LeftMargin, value); }
+  /// <param name="openXmlElement"></param>
+  public void LoadDataFromOpenXmlElement(DXW.TableCellMarginDefault openXmlElement)
+  {
+    foreach (var child in openXmlElement.ChildElements)
+    {
+      if (child is DXW.TopMargin topMargin)
+        TopMargin = LoadTableMeasure(topMargin);
+      else if (child is DXW.BottomMargin bottomMargin)
+        BottomMargin = LoadTableMeasure(bottomMargin);
+      else if (child is DXW.StartMargin startMargin)
+        StartMargin = LoadTableMeasure(startMargin);
+      else if (child is DXW.EndMargin endMargin)
+        EndMargin = LoadTableMeasure(endMargin);
+      else if (child is DXW.TableCellLeftMargin leftMargin)
+        LeftMargin = LoadTableMeasure2(leftMargin);
+      else if (child is DXW.TableCellRightMargin rightMargin)
+        RightMargin = LoadTableMeasure2(rightMargin);
+    }
+    TableMeasure LoadTableMeasure(DXW.TableWidthType openXmlTableWidthType)
+    {
+      return (TableMeasure)BaseConverter.ConvertFrom(openXmlTableWidthType, typeof(TableMeasure))!;
+    }
 
-  private TableMeasure? _LeftMargin;
+    TableMeasure LoadTableMeasure2(DXW.TableWidthDxaNilType openXmlTableWidthType)
+    {
+      return (TableMeasure)BaseConverter.ConvertFrom(openXmlTableWidthType, typeof(TableMeasure))!;
+    }
+  }
+
+
+
   /// <summary>
-  ///   Start margin, specifying the padding at the starting edge of the cell 
-  ///   (contextual to document direction).
+  /// Updates data in DXW.TableCellMarginDefault. 
+  /// It must be implemented as DXW.TableCellMarginDefault does not have LeftMargin and RightMargin properties, but StartMargin and EndMargin properties instead.
   /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXW.StartMargin), Order = 1)]
-  public TableMeasure? StartMargin { get => GetProperty(ref _StartMargin); set => SetProperty(ref _StartMargin, value); }
+  /// <param name="openXmlElement"></param>
+  public void UpdateDataInOpenXmlElement(DXW.TableCellMarginDefault openXmlElement)
+  {
+    UpdateTableMeasure(TopMargin, typeof(DXW.TopMargin));
+    UpdateTableMeasure(BottomMargin, typeof(DXW.BottomMargin));
+    UpdateTableMeasure(StartMargin, typeof(DXW.StartMargin));
+    UpdateTableMeasure(EndMargin, typeof(DXW.EndMargin));
+    UpdateTableMeasure(LeftMargin, typeof(DXW.TableCellLeftMargin));
+    UpdateTableMeasure(RightMargin, typeof(DXW.TableCellRightMargin));
 
-  private TableMeasure? _StartMargin;
-  /// <summary>
-  ///   Table cell bottom margin, specifying the padding at the bottom edge of the cell.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXW.BottomMargin), Order = 2)]
-  public TableMeasure? BottomMargin { get => GetProperty(ref _BottomMargin); set => SetProperty(ref _BottomMargin, value); }
+    void UpdateTableMeasure(TableMeasure? tableMeasure, Type openXmlTableWidthType)
+    {
+      var newChild = (DX.OpenXmlElement?)BaseConverter.ConvertTo(tableMeasure, openXmlTableWidthType);
+      var currentChild = openXmlElement.ChildElements.FirstOrDefault(c => c.GetType() == openXmlTableWidthType);
+      if (currentChild != null)
+      {
+        if (newChild != null)
+          openXmlElement.ReplaceChild(newChild, currentChild);
+        else
+          openXmlElement.RemoveChild(currentChild);
+      }
+      else
+      {
+        if (newChild != null)
+        {
+          var ndx = OpenXmlTableWidthTypes.IndexOf(openXmlTableWidthType);
+          for (int i=ndx+1; i < OpenXmlTableWidthTypes.Count(); i++)
+          {
+            var nextChild = openXmlElement.ChildElements.FirstOrDefault(c => c.GetType() == OpenXmlTableWidthTypes[i]);
+            if (nextChild != null)
+            {
+              openXmlElement.InsertBefore(newChild, nextChild);
+              return;
+            }
+          }
+          openXmlElement.AppendChild(newChild);
+        }
+      }
+    }
 
-  private TableMeasure? _BottomMargin;
-  /// <summary>
-  ///   Table cell right margin, specifying the padding at the right edge of the cell.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXW.TableCellRightMargin))]
-  public TableMeasure? RightMargin { get => GetProperty(ref _RightMargin); set => SetProperty(ref _RightMargin, value); }
+  }
 
-  private TableMeasure? _RightMargin;
-  /// <summary>
-  ///   End margin, specifying the padding at the ending edge of the cell 
-  ///   (contextual to document direction).
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXW.EndMargin), Order = 3)]
-  public TableMeasure? EndMargin { get => GetProperty(ref _EndMargin); set => SetProperty(ref _EndMargin, value); }
+  private static readonly List<Type> OpenXmlTableWidthTypes =
+  [
+    typeof(DXW.TopMargin),
+    typeof(DXW.TableCellLeftMargin),
+    typeof(DXW.StartMargin),
+    typeof(DXW.BottomMargin),
+    typeof(DXW.TableCellRightMargin),
+    typeof(DXW.EndMargin)
+  ];
 
-  private TableMeasure? _EndMargin;
 }

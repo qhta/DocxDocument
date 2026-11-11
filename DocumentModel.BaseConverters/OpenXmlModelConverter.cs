@@ -349,7 +349,7 @@ public static partial class OpenXmlModelConverter
     }
 
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
-    if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    //if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
@@ -549,37 +549,40 @@ public static partial class OpenXmlModelConverter
     return false;
   }
 
-  /// <summary>
-  /// Attempts to update the specified property of a model object using data from the provided Open XML object and type.
-  /// Returns a value indicating whether the update was successful.
-  /// </summary>
-  /// <remarks>This method locates and invokes an update method based on the property type and the Open XML
-  /// type. The update method must accept a single parameter corresponding to the Open XML object.</remarks>
-  /// <param name="modelObject">The instance of the model object whose property is to be updated.</param>
-  /// <param name="modelProperty">The property of the model object to update. Must be a valid PropertyInfo representing a writable property.</param>
-  /// <param name="openXmlObject">The Open XML object containing the data to use for the update operation.</param>
-  /// <param name="openXmlType">The type of the Open XML object, used to determine the appropriate update method.</param>
-  /// <param name="modelValue">The value of the model property to be used for the update.</param>
-  /// <returns>true if the property was successfully updated using the corresponding update method; otherwise, false.</returns>
-  /// <exception cref="InvalidOperationException">Thrown if the update method for the specified property does not accept exactly one parameter.</exception>
-  public static bool TryUpdateUsingTypeUpdateDataMethod
-    (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
-  {
-    var updateTypeMethod = ModelTypeMapping.GetUpdateDataMethod(modelProperty.PropertyType);
-    if (updateTypeMethod != null)
-    {
-      var targetParameters = updateTypeMethod.GetParameters();
-      if (targetParameters.Length == 1)
-      {
-        var propertyValue = modelProperty.GetValue(modelObject);
-        updateTypeMethod.InvokeDiag(propertyValue, [openXmlObject]);
-        return true;
-      }
-      throw new InvalidOperationException(
-        $"Invalid number of parameters in method {modelProperty.PropertyType}.{updateTypeMethod.Name}");
-    }
-    return false;
-  }
+  ///// <summary>
+  ///// Attempts to update the specified property of a model object using data from the provided Open XML object and type.
+  ///// Returns a value indicating whether the update was successful.
+  ///// </summary>
+  ///// <remarks>This method locates and invokes an update method based on the property type and the Open XML
+  ///// type. The update method must accept a single parameter corresponding to the Open XML object.</remarks>
+  ///// <param name="modelObject">The instance of the model object whose property is to be updated.</param>
+  ///// <param name="modelProperty">The property of the model object to update. Must be a valid PropertyInfo representing a writable property.</param>
+  ///// <param name="openXmlObject">The Open XML object containing the data to use for the update operation.</param>
+  ///// <param name="openXmlType">The type of the Open XML object, used to determine the appropriate update method.</param>
+  ///// <param name="modelValue">The value of the model property to be used for the update.</param>
+  ///// <returns>true if the property was successfully updated using the corresponding update method; otherwise, false.</returns>
+  ///// <exception cref="InvalidOperationException">Thrown if the update method for the specified property does not accept exactly one parameter.</exception>
+  //public static bool TryUpdateUsingTypeUpdateDataMethod
+  //  (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
+  //{
+  //  var updateTypeMethod = ModelTypeMapping.GetUpdateDataMethod(modelProperty.PropertyType);
+  //  if (updateTypeMethod != null)
+  //  {
+  //    var targetParameters = updateTypeMethod.GetParameters();
+  //    if (targetParameters.Length == 1)
+  //    {
+  //      var propertyValue = modelProperty.GetValue(modelObject);
+  //      if (propertyValue == null)
+  //        return false;
+
+  //      updateTypeMethod.InvokeDiag(propertyValue, [openXmlObject]);
+  //      return true;
+  //    }
+  //    throw new InvalidOperationException(
+  //      $"Invalid number of parameters in method {modelProperty.PropertyType}.{updateTypeMethod.Name}");
+  //  }
+  //  return false;
+  //}
 
   /// <summary>
   /// Attempts to update a property of the specified model object using the provided Open XML object, if a suitable
@@ -830,7 +833,7 @@ public static partial class OpenXmlModelConverter
     //  childOrder = GetOpenXmlElementOrder(parentElement.GetType(), childElement.GetType());
     if (childOrder == null)
     {
-      if (childElement.Parent != null && childElement.Parent!=parentElement)
+      if (childElement.Parent != null && childElement.Parent != parentElement)
         childElement.Remove();
       if (childElement.GetType().Name == "ConditionalFormatStyle")
         parentElement.AddChild(childElement);
