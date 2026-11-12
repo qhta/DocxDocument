@@ -31,7 +31,7 @@ public class ColorTransformationsTest : BaseThemeTest
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName}  ---");
     var discovered = GetIColorTransformationTypes();
-    var expected = colorTransformationsToTest.Select(t => t.GetType()).OrderBy(t => t.FullName).ToArray();
+    var expected = colorTransformationFactories.Select(f => f().GetType()).OrderBy(t => t.FullName).ToArray();
 
     if (!discovered.SequenceEqual(expected))
 
@@ -60,36 +60,36 @@ public class ColorTransformationsTest : BaseThemeTest
 
   ];
 
-  private readonly List<ColorTransformation> colorTransformationsToTest =
+  private readonly List<Func<ColorTransformation>> colorTransformationFactories =
   [
-    new DocumentModel.Drawings.Alpha { Value = "50%"},
-    new DocumentModel.Drawings.AlphaModulation { Value = "60%"},
-    new DocumentModel.Drawings.AlphaOffset { Value = "20%"},
-    new DocumentModel.Drawings.Blue { Value = "50%"},
-    new DocumentModel.Drawings.BlueModulation { Value = "60%"},
-    new DocumentModel.Drawings.BlueOffset { Value = "20%"},
-    new DocumentModel.Drawings.Complement(),
-    new DocumentModel.Drawings.Gamma(),
-    new DocumentModel.Drawings.Gray(),
-    new DocumentModel.Drawings.Green { Value = "50%"},
-    new DocumentModel.Drawings.GreenModulation { Value = "60%"},
-    new DocumentModel.Drawings.GreenOffset { Value = "20%"},
-    new DocumentModel.Drawings.Hue { Value = "180°"},
-    new DocumentModel.Drawings.HueModulation { Value = "60%"},
-    new DocumentModel.Drawings.HueOffset { Value = "30°"},
-    new DocumentModel.Drawings.Inverse(),
-    new DocumentModel.Drawings.InverseGamma(),
-    new DocumentModel.Drawings.Luminance { Value = "50%"},
-    new DocumentModel.Drawings.LuminanceModulation { Value = "60%"},
-    new DocumentModel.Drawings.LuminanceOffset { Value = "20%"},
-    new DocumentModel.Drawings.Red { Value = "50%"},
-    new DocumentModel.Drawings.RedModulation { Value = "60%"},
-    new DocumentModel.Drawings.RedOffset { Value = "20%"},
-    new DocumentModel.Drawings.Saturation { Value = "50%"},
-    new DocumentModel.Drawings.SaturationModulation { Value = "60%"},
-    new DocumentModel.Drawings.SaturationOffset { Value = "20%"},
-    new DocumentModel.Drawings.Shade { Value = "40%"},
-    new DocumentModel.Drawings.Tint { Value = "40%"}
+    () => new DocumentModel.Drawings.Alpha { Value = "50%"},
+    () => new DocumentModel.Drawings.AlphaModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.AlphaOffset { Value = "20%"},
+    () => new DocumentModel.Drawings.Blue { Value = "50%"},
+    () => new DocumentModel.Drawings.BlueModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.BlueOffset { Value = "20%"},
+    () => new DocumentModel.Drawings.Complement(),
+    () => new DocumentModel.Drawings.Gamma(),
+    () => new DocumentModel.Drawings.Gray(),
+    () => new DocumentModel.Drawings.Green { Value = "50%"},
+    () => new DocumentModel.Drawings.GreenModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.GreenOffset { Value = "20%"},
+    () => new DocumentModel.Drawings.Hue { Value = "180°"},
+    () => new DocumentModel.Drawings.HueModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.HueOffset { Value = "30°"},
+    () => new DocumentModel.Drawings.Inverse(),
+    () => new DocumentModel.Drawings.InverseGamma(),
+    () => new DocumentModel.Drawings.Luminance { Value = "50%"},
+    () => new DocumentModel.Drawings.LuminanceModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.LuminanceOffset { Value = "20%"},
+    () => new DocumentModel.Drawings.Red { Value = "50%"},
+    () => new DocumentModel.Drawings.RedModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.RedOffset { Value = "20%"},
+    () => new DocumentModel.Drawings.Saturation { Value = "50%"},
+    () => new DocumentModel.Drawings.SaturationModulation { Value = "60%"},
+    () => new DocumentModel.Drawings.SaturationOffset { Value = "20%"},
+    () => new DocumentModel.Drawings.Shade { Value = "40%"},
+    () => new DocumentModel.Drawings.Tint { Value = "40%"}
   ];
   /// <summary>
   /// Tests conversion between all IColor implementations by serializing and deserializing each type to XML and comparing the results.
@@ -197,7 +197,8 @@ public class ColorTransformationsTest : BaseThemeTest
 
       if (baseColor is ITransformableColor transformableColor)
       {
-        foreach (var transformation in colorTransformationsToTest)
+        var transformations = colorTransformationFactories.Select(f => f()).ToList();
+        foreach (var transformation in transformations)
         {
           transformableColor.AddTransformation(transformation);
         }

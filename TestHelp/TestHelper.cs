@@ -812,6 +812,13 @@ public static class TestHelper
         .ToList();
       foreach (var ns in localNamespaces)
       {
+        // Do not move default namespace declarations to a root element
+        // that is in a different namespace (or no namespace).
+        // Doing so can cause XmlWriter to throw when writing the root start tag.
+        var isDefaultNamespaceDeclaration = ns.Name.LocalName == "xmlns";
+        if (isDefaultNamespaceDeclaration && rootElement.Name.NamespaceName != ns.Value)
+          continue;
+
         var rootNsDecl = rootNamespaces.FirstOrDefault(rn => rn.Name == ns.Name);
         if (rootNsDecl!=null)
         {

@@ -155,19 +155,28 @@ public partial class Style : ModelElement<DXW.Style>
   {
     if (element is DXW.Style styleElement)
     {
-      if (styleElement.StyleHidden == null)
+      if (styleElement.StyleHidden == null
+          && styleElement.SemiHidden == null
+          && styleElement.UnhideWhenUsed == null)
       {
         IsHidden = null;
         return;
       }
+
+      static bool IsEnabled(DXW.OnOffOnlyType? onOffElement)
+      {
+        if (onOffElement == null)
+          return false;
+        // In OpenXml, presence of an OnOffOnly element without @w:val means "on".
+        return onOffElement.Val?.Value != DXW.OnOffOnlyValues.Off;
+      }
+
       StyleHide isHidden = 0;
-      if (styleElement.StyleHidden?.Val?.Value == DXW.OnOffOnlyValues.On)
+      if (IsEnabled(styleElement.StyleHidden))
         isHidden |= StyleHide.Hidden;
-      else
-        isHidden |= StyleHide.Hidden;
-      if (styleElement.SemiHidden?.Val?.Value == DXW.OnOffOnlyValues.On)
+      if (IsEnabled(styleElement.SemiHidden))
         isHidden |= StyleHide.SemiHidden;
-      if (styleElement.UnhideWhenUsed?.Val?.Value == DXW.OnOffOnlyValues.On)
+      if (IsEnabled(styleElement.UnhideWhenUsed))
         isHidden |= StyleHide.UnhiddenWhenUsed;
       IsHidden = isHidden;
     }
