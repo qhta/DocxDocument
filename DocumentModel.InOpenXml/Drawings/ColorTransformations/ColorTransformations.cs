@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.Drawings;
+﻿using Qhta.Conversion;
+
+namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Collection of color transformations that can be applied to drawing elements.
@@ -27,13 +29,50 @@ public class ColorTransformations : ContentItemsCollection<ColorTransformation>,
   {
     return base.GetEnumerator();
   }
+
+  /// <summary>
+  /// Finds a color transformation of the specified type (generic method).
+  /// </summary>
+  /// <typeparam name="TTrans"></typeparam>
+  /// <returns></returns>
+
+  public TTrans? Find<TTrans>() where TTrans: ColorTransformation
+  {
+    foreach (var transformation in this)
+    {
+      if (transformation is TTrans found)
+      {
+        return found;
+      }
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Finds a color transformation of the specified type (non-generic method).
+  /// </summary>
+  /// <param name="transType"></param>
+  /// <returns></returns>
+  public ColorTransformation? Find(Type transType)
+  {
+    foreach (var transformation in this)
+    {
+      if (transformation.GetType().IsEqualOrSubclassOf(transType))
+      {
+        return transformation;
+      }
+    }
+    return null;
+  }
+
   /// <summary>
   /// Overrides the Add method to prevent adding items directly to the collection. Instead, use the AddModelElement method to add model elements to the collection.
   /// </summary>
   /// <param name="modelItem"></param>
   public override void Add(ModelElement modelItem)
   {
-    AddModelElement(modelItem);// Disable adding items directly to the collection. Use AddModelElement instead.
+    if (!IsLoading)
+      AddModelElement(modelItem);// Disable adding items directly to the collection. Use AddModelElement instead.
   }
 
   /// <summary>
@@ -56,7 +95,8 @@ public class ColorTransformations : ContentItemsCollection<ColorTransformation>,
     }
     if (openXmlElement is not DXW.TextType)
       modelItem.UpdateData(openXmlElement);
-    openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue - 1);
+
+    openXmlCompositeElement.AppendChild(openXmlElement);
 
   }
 }

@@ -175,6 +175,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <returns>>true is update was performed, false if it was not needed.</returns>
   protected override bool TryUpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
+    return false;
     SetBackstageObject(openXmlCompositeElement);
 
     var currentChildren = openXmlCompositeElement.Elements().Where(AcceptSourceItem).ToArray();
@@ -211,7 +212,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
       if (openXmlElement is null)
         throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
       modelItem.UpdateData(openXmlElement);
-      openXmlCompositeElement.AddChildElement(openXmlElement);
+      openXmlCompositeElement.AppendChild(openXmlElement);
     }
     return true;
   }

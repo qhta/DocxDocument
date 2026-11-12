@@ -72,10 +72,7 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   [JsonIgnore]
   public Percentage? Shade
   {
-    get
-    {
-      return GetPercentage<DMD.Shade, DXD.Shade>();
-    }
+    get => GetPercentage<DMD.Shade, DXD.Shade>();
     set => SetPercentage<DMD.Shade, DXD.Shade>(value);
   }
 
@@ -103,16 +100,9 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   private Percentage? GetPercentage<TTrans, OpenXmlType>()
     where TTrans : PercentageTransformation<OpenXmlType>
     where OpenXmlType : DXD.PositiveFixedPercentageType
-
   {
     if (_ColorTransformations != null)
-    {
-      foreach (var transformation in _ColorTransformations)
-      {
-        if (transformation is TTrans)
-          return ((IPercentageTransformation)transformation).Value;
-      }
-    }
+      return ColorTransformations.Find<TTrans>()?.Value;
     return null;
   }
 
@@ -129,24 +119,23 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
     if (value is not null)
     {
       _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject(true));
-
-      var transformation = new TTrans();
-      ((IPercentageTransformation)transformation).Value = value.Value;
-      ColorTransformations.Add(transformation);
+      var foundTrans = ColorTransformations.Find<TTrans>();
+      if (foundTrans != null)
+      {
+        ((IPercentageTransformation)foundTrans).Value = value.Value;
+      }
+      else
+      {
+        var transformation = new TTrans();
+        ((IPercentageTransformation)transformation).Value = value.Value;
+        ColorTransformations.Add(transformation);
+      }
     }
     else
     {
       if (_ColorTransformations != null)
       {
-        ColorTransformation? transformationToRemove = null;
-        foreach (var transformation in _ColorTransformations)
-        {
-          if (transformation is TTrans)
-          {
-            transformationToRemove = transformation;
-            break;
-          }
-        }
+        var transformationToRemove = ColorTransformations.Find<TTrans>();
         if (transformationToRemove != null)
           ColorTransformations.Remove(transformationToRemove);
       }

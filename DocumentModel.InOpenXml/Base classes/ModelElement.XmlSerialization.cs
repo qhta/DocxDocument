@@ -48,7 +48,8 @@ public partial class ModelElement : IXmlSerializableObject
     {
       reader.MoveToContent();
       var localName = reader.LocalName;
-
+      //if (localName == "LuminanceModulation" || localName == "SaturationModulation" || localName == "Shade")
+      //  Debug.Assert(true);
       // Read child elements serialized as properties.
       if (reader.NodeType != XmlNodeType.EndElement)
         ReadProperties(reader, serializableProperties);
@@ -68,7 +69,7 @@ public partial class ModelElement : IXmlSerializableObject
           reader.ReadEndElement();
         }
       }
-    }    
+    }
   }
 
   /// <summary>
@@ -90,7 +91,7 @@ public partial class ModelElement : IXmlSerializableObject
         {
           var valueType = property.PropertyType;
           var value = ObjectToStringConverter.ConvertFromString(propValue, valueType);
-          
+
           property.SetValue(this, value);
         }
       } while (reader.MoveToNextAttribute());
@@ -180,14 +181,13 @@ public partial class ModelElement : IXmlSerializableObject
 
     while (reader.NodeType == XmlNodeType.Element)
     {
-      var elementName = reader.LocalName;
+      var localName = reader.LocalName;
       var prefix = reader.Prefix;
       var ns = reader.LookupNamespace(prefix);
-      var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
+      var elementType = XmlSerializationHelper.ResolveType(localName, ns);
       if (elementType == null)
         throw new InvalidOperationException(
-          $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
-
+          $"Cannot resolve type for element '{localName}' in namespace '{ns}'");
       if (!AcceptsXmlItem(elementType))
       {
         reader.Skip();
@@ -202,7 +202,9 @@ public partial class ModelElement : IXmlSerializableObject
         {
           var contentPropertyInstance = contentPropertyInfo.GetValue(this);
           if (contentPropertyInstance is IList list)
-              list.Add(item);
+          {
+            list.Add(item);
+          }
           else
           {
             throw new InvalidOperationException(
@@ -210,27 +212,11 @@ public partial class ModelElement : IXmlSerializableObject
           }
         }
         else
-        if (contentPropertyInfo != null && contentPropertyInfo.PropertyType.IsAssignableFrom(elementType))
-        {
-          try
-          {
-            contentPropertyInfo.SetValue(this, item);
-          }
-          catch (Exception e)
-          {
-            throw e.GetBaseException();
-          }
-        }
-        else
-        {
-          var addMethod =
-            addMethods.FirstOrDefault(m => m.GetParameters()[0].ParameterType.IsAssignableFrom(elementType));
-
-          if (addMethod != null)
+          if (contentPropertyInfo != null && contentPropertyInfo.PropertyType.IsAssignableFrom(elementType))
           {
             try
             {
-              addMethod.Invoke(this, BindingFlags.DoNotWrapExceptions, null, [item], null);
+              contentPropertyInfo.SetValue(this, item);
             }
             catch (Exception e)
             {
@@ -239,13 +225,29 @@ public partial class ModelElement : IXmlSerializableObject
           }
           else
           {
+            var addMethod =
+              addMethods.FirstOrDefault(m => m.GetParameters()[0].ParameterType.IsAssignableFrom(elementType));
 
+            if (addMethod != null)
             {
-              throw new InvalidOperationException(
-                $"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
+              try
+              {
+                addMethod.Invoke(this, BindingFlags.DoNotWrapExceptions, null, [item], null);
+              }
+              catch (Exception e)
+              {
+                throw e.GetBaseException();
+              }
+            }
+            else
+            {
+
+              {
+                throw new InvalidOperationException(
+                  $"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
+              }
             }
           }
-        }
       }
       else
       {
@@ -254,6 +256,27 @@ public partial class ModelElement : IXmlSerializableObject
     }
   }
 
+  public bool? CheckColorTransformations()
+  {
+    var backstageObject = BackstageObject as DX.OpenXmlCompositeElement;
+    if (backstageObject != null)
+    {
+      var childList = backstageObject.ChildElements;
+      if (childList.Count == 3)
+        if (childList[0] is DXD.LuminanceModulation lm && childList[1] is DXD.Shade sh &&
+            childList[2] is DXD.SaturationModulation sm)
+        {
+          Debug.WriteLine($"CheckColorTransformations ({backstageObject.GetType()}) OK");
+          return true;
+        }
+        else
+        {
+          Debug.WriteLine($"CheckColorTransformations ({backstageObject.GetType()}) FAILED");
+          return false;
+        }
+    }
+    return null;
+  } 
   /// <summary>
   /// Determines whether the current instance accepts an XML item of the specified type.
   /// This method can be overridden in derived classes to provide custom logic for accepting or rejecting specific item types.

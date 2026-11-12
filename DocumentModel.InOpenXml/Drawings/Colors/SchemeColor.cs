@@ -76,7 +76,7 @@
 [ChildOf(typeof(PresetShadow))]
 [ChildOf(typeof(SolidFill))]
 [ChildOf(typeof(StyleMatrixReferenceType))]
-public partial class SchemeColor: DrawingColor<DXD.SchemeColor>, IDrawingColor
+public partial class SchemeColor : DrawingColor<DXD.SchemeColor>, IDrawingColor
 {
 
   /// <summary>
@@ -86,7 +86,7 @@ public partial class SchemeColor: DrawingColor<DXD.SchemeColor>, IDrawingColor
   [OpenXmlProperty(nameof(DXD.SchemeColor.Val))]
   public SchemeColors? Index
   {
-    get => GetProperty(ref _index); 
+    get => GetProperty(ref _index);
     set => SetProperty(ref _index, value);
   }
   private SchemeColors? _index;
@@ -94,9 +94,9 @@ public partial class SchemeColor: DrawingColor<DXD.SchemeColor>, IDrawingColor
   /// <summary>
   /// Gets or sets the last known RGB color value for the scheme color.
   /// </summary>
-  public HexColor? LastColor 
-  { 
-    get => _LastColor ??= GetColorScheme(); 
+  public HexColor? LastColor
+  {
+    get => _LastColor ??= GetColorScheme();
     set => SetProperty(ref _LastColor, value);
   }
   private HexColor? _LastColor;
@@ -111,6 +111,6 @@ public partial class SchemeColor: DrawingColor<DXD.SchemeColor>, IDrawingColor
     if (this.Index is not null)
       colorScheme = (this as ModelElement)?.ParentDocument?.Theme?.ThemeElements?.ColorScheme?.GetColor(this.Index.Value);
     return (colorScheme as IColor)?.ARGB ^ 0xFF000000;
-
   }
+
 }
