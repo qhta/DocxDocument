@@ -28,47 +28,61 @@ public partial class ModelElement : IXmlSerializableObject
   /// <param name="reader"></param>
   public virtual void ReadXml(XmlReader reader)
   {
-    if (reader.NodeType == XmlNodeType.None)
-      reader.Read();
-    var isElement = reader.NodeType == XmlNodeType.Element;
-    if (!isElement)
-      throw new XmlException(
-        $"Unexpected XML node. Expected start element but {reader.NodeType} found");
-
-    var isEmptyElement = reader.IsEmptyElement;
-    var entryElement = reader.Name;
-
-    var serializableProperties = this.GetType().GetModelPropertiesInfo();
-
-    // Read attributes
-    ReadAttributes(reader, serializableProperties);
-
-    reader.ReadStartElement();
-    if (!isEmptyElement)
+    using var _ = BeginUpdateScope(ModelUpdateScope.DeserializingModel);
+    SetIsLoading(true);
+    try
     {
-      reader.MoveToContent();
-      var localName = reader.LocalName;
-      //if (localName == "LuminanceModulation" || localName == "SaturationModulation" || localName == "Shade")
-      //  Debug.Assert(true);
-      // Read child elements serialized as properties.
-      if (reader.NodeType != XmlNodeType.EndElement)
-        ReadProperties(reader, serializableProperties);
+      if (reader.NodeType == XmlNodeType.None)
+        reader.Read();
+      var isElement = reader.NodeType == XmlNodeType.Element;
+      if (!isElement)
+        throw new XmlException(
+          $"Unexpected XML node. Expected start element but {reader.NodeType} found");
 
-      // Read remaining child elements serialized as collection items.
-      if (reader.NodeType != XmlNodeType.EndElement)
-        ReadItems(reader);
+      var isEmptyElement = reader.IsEmptyElement;
+      var entryElement = reader.Name;
 
-      if (reader.NodeType != XmlNodeType.None)
+      var serializableProperties = this.GetType().GetModelPropertiesInfo();
+
+      // Read attributes
+      ReadAttributes(reader, serializableProperties);
+
+      reader.ReadStartElement();
+      if (!isEmptyElement)
       {
-        if (isElement && !isEmptyElement)
-        {
-          if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
-            throw new XmlException(
-              $"Unexpected XML node. Expected end element for '{entryElement}', but found '{reader.Name}'.");
+        reader.MoveToContent();
+        var localName = reader.LocalName;
+        //if (localName == "LuminanceModulation" || localName == "SaturationModulation" || localName == "Shade")
+        //  Debug.Assert(true);
+        // Read child elements serialized as properties.
+        if (reader.NodeType != XmlNodeType.EndElement)
+          ReadProperties(reader, serializableProperties);
 
-          reader.ReadEndElement();
+        // Read remaining child elements serialized as collection items.
+        if (reader.NodeType != XmlNodeType.EndElement)
+          ReadItems(reader);
+
+        if (reader.NodeType != XmlNodeType.None)
+        {
+          if (isElement && !isEmptyElement)
+          {
+            if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
+              throw new XmlException(
+                $"Unexpected XML node. Expected end element for '{entryElement}', but found '{reader.Name}'.");
+
+            reader.ReadEndElement();
+          }
         }
       }
+
+      // After model XML deserialization, data is in model fields but usually not yet
+      // synchronized to a backstage OpenXml object. Keep the element in "needs sync"
+      // state so the first UpdateData call materializes all attributes/elements.
+      SetIsUpdated(false);
+    }
+    finally
+    {
+      SetIsLoading(false);
     }
   }
 
@@ -256,27 +270,6 @@ public partial class ModelElement : IXmlSerializableObject
     }
   }
 
-  public bool? CheckColorTransformations()
-  {
-    var backstageObject = BackstageObject as DX.OpenXmlCompositeElement;
-    if (backstageObject != null)
-    {
-      var childList = backstageObject.ChildElements;
-      if (childList.Count == 3)
-        if (childList[0] is DXD.LuminanceModulation lm && childList[1] is DXD.Shade sh &&
-            childList[2] is DXD.SaturationModulation sm)
-        {
-          Debug.WriteLine($"CheckColorTransformations ({backstageObject.GetType()}) OK");
-          return true;
-        }
-        else
-        {
-          Debug.WriteLine($"CheckColorTransformations ({backstageObject.GetType()}) FAILED");
-          return false;
-        }
-    }
-    return null;
-  } 
   /// <summary>
   /// Determines whether the current instance accepts an XML item of the specified type.
   /// This method can be overridden in derived classes to provide custom logic for accepting or rejecting specific item types.

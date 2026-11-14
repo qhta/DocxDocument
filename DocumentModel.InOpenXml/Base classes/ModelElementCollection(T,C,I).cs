@@ -195,37 +195,39 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
     }
     else
     {
-      if (context is string contextString)
+      var contextString = context as string;
+      // For non-collection-changed updates, perform full synchronization by default.
+      // Skip only explicit initialization context.
+      if (!string.Equals(contextString, "Init", StringComparison.Ordinal))
       {
-        //Debug.WriteLine($"Context is \"{contextString}\"");
-        if (contextString != "Init")
+
+        var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
+        foreach (var child in children)
         {
-
-          var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
-          foreach (var child in children)
-          {
-            child.Remove();
-          }
-
-          foreach (var item in Items.ToArray())
-          {
-            var openXmlElement = item.BackstageObject as DX.OpenXmlElement;
-            if (openXmlElement == null)
-            {
-              openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
-              item.UpdateData(openXmlElement, context);
-            }
-            else
-              item.UpdateBackstageObject();
-            var n = openXmlCompositeElement.Elements().Count();
-            openXmlCompositeElement.AddChildElement(openXmlElement);
-            var m = openXmlCompositeElement.Elements().Count();
-            if (m-n!=1)
-              Debug.WriteLine($"Warning: Adding {openXmlElement} to {openXmlCompositeElement} did not result in exactly one new child element. Before: {n}, After: {m}");
-          }
-
-          done = true;
+          child.Remove();
         }
+
+        foreach (var item in Items.ToArray())
+        {
+          var openXmlElement = item.BackstageObject as DX.OpenXmlElement;
+          if (openXmlElement == null)
+          {
+            openXmlElement = item.GetBackstageObject(true) as DX.OpenXmlElement;
+            if (openXmlElement == null)
+              throw new InvalidOperationException(
+                $"Cannot create backstage object for item type {item.GetType().FullName} in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
+            item.UpdateData(openXmlElement, context);
+          }
+          else
+            item.UpdateBackstageObject();
+          var n = openXmlCompositeElement.Elements().Count();
+          openXmlCompositeElement.AddChildElement(openXmlElement);
+          var m = openXmlCompositeElement.Elements().Count();
+          if (m-n!=1)
+            Debug.WriteLine($"Warning: Adding {openXmlElement} to {openXmlCompositeElement} did not result in exactly one new child element. Before: {n}, After: {m}");
+        }
+
+        done = true;
       }
     }
     //if (this is DMCX.SchemaLibrary)

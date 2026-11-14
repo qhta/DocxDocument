@@ -90,6 +90,7 @@
     <Compile Remove="Wordprocessing\Settings\DivCollection.cs" />
     <Compile Remove="Wordprocessing\Styles\StyleDef.ext.cs" />
     <Compile Remove="Wordprocessing\Styles\StyleDefinition.ext.cs" />
+    <Compile Remove="Wordprocessing\Table properties\ContitionalFormatStyle.cs" />
     <Compile Remove="Wordprocessing\Table properties\TableMeasureOpenXmlConverter - Copy.cs" />
   </ItemGroup>
   <ItemGroup>

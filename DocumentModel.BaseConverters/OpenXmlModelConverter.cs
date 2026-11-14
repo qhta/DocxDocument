@@ -338,10 +338,24 @@ public static partial class OpenXmlModelConverter
       if (updatableElement.IsUpdating)
         return false;
 
-      if (updatableElement.GetBackstageObject(false) != null)
+      var shouldMaterializeNestedValue = true;
+      // Some model values are logical wrappers over a parent OpenXml element and expose
+      // an abstract backstage type (for example, FontCollectionType-based wrappers).
+      // For those values, eager materialization would attempt to instantiate an abstract type.
+      var nestedBackstageObject = updatableElement.GetBackstageObject(false);
+      if (nestedBackstageObject == null)
       {
-        updatableElement.UpdateBackstageObject();
+        var backstageTypeProperty = modelValue.GetType().GetProperty("BackstageObjectType");
+        var nestedBackstageType = backstageTypeProperty?.GetValue(modelValue) as Type;
+        if (nestedBackstageType == null || nestedBackstageType.IsAbstract)
+          shouldMaterializeNestedValue = false;
       }
+
+      // Ensure nested model values are fully materialized before wiring them into the parent.
+      // Otherwise, a first-time GetBackstageObject(true) later in property mapping can produce
+      // an empty child element (without required attributes) on the first update pass.
+      if (shouldMaterializeNestedValue)
+        updatableElement.UpdateBackstageObject();
     }
     else if (modelValue != null)
     {
@@ -458,6 +472,19 @@ public static partial class OpenXmlModelConverter
 
       }
       var currentOpenXmlValue = openXmlProperty.GetValue(openXmlObject);
+
+      // For direct-access models, preserve existing complex OpenXml child properties
+      // when model value is null and no replacement value was materialized.
+      // This prevents unintentional removal of existing nodes like w:rPr.
+      if (openXmlValue == null && modelValue == null
+          && modelObject is ILoadable loadableModel
+          && loadableModel.HasDirectAccess
+          && openXmlProperty.PropertyType.IsEqualOrSubclassOf(typeof(DX.OpenXmlElement))
+          && currentOpenXmlValue is DX.OpenXmlElement)
+      {
+        return false;
+      }
+
       if (openXmlValue != currentOpenXmlValue)
       {
         if (openXmlValue == null || openXmlProperty.PropertyType.IsInstanceOfType(openXmlValue))
@@ -484,6 +511,7 @@ public static partial class OpenXmlModelConverter
           openXmlProperty.SetValue(openXmlObject, openXmlValue);
         }
       }
+
       return true;
     }
     return false;
@@ -768,7 +796,31 @@ public static partial class OpenXmlModelConverter
     (IEnumerable modelObject, DX.OpenXmlCompositeElement openXmlElement, Type openXmlChildType)
   {
     List<object> modelElementsCollection = modelObject.Cast<object>().ToList();
-    var children = openXmlElement.ChildElements.Where(item => openXmlChildType.IsAssignableFrom(item.GetType())).ToArray();
+    var concreteOpenXmlChildTypes = modelElementsCollection
+      .Select(modelElement =>
+        ModelTypeMapping.GetOpenXmlTypeForModelType(modelElement.GetType().GetNotNullableType()) ?? openXmlChildType)
+      .Distinct()
+      .ToArray();
+
+    // For broadly-typed collections (e.g. IEnumerable<ModelElement>), openXmlChildType can be DX.OpenXmlElement.
+    // In such cases, removing all assignable children would also remove non-item children like w:rPr from w:r.
+    // Limit matching/removal to concrete child types inferred from actual model items.
+    bool broadChildType = openXmlChildType == typeof(DX.OpenXmlElement)
+                          || openXmlChildType == typeof(DX.OpenXmlCompositeElement)
+                          || openXmlChildType == typeof(object);
+
+    bool IsCollectionChild(DX.OpenXmlElement child)
+    {
+      if (broadChildType)
+      {
+        if (concreteOpenXmlChildTypes.Length == 0)
+          return false;
+        return concreteOpenXmlChildTypes.Any(t => t.IsAssignableFrom(child.GetType()));
+      }
+      return openXmlChildType.IsAssignableFrom(child.GetType());
+    }
+
+    var children = openXmlElement.ChildElements.Where(IsCollectionChild).ToArray();
     if (modelElementsCollection.Count() != children.Count())
     {
       foreach (var child in children)

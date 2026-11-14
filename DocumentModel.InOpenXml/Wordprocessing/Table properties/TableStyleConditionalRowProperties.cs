@@ -8,6 +8,18 @@ namespace DocumentModel.Wordprocessing;
 public partial class TableStyleConditionalRowProperties : ModelElement<DXW.TableStyleConditionalFormattingTableRowProperties>
 {
   /// <summary>
+  /// Conditional formatting style flags (<c>w:cnfStyle</c>) for table row scope.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXW.ConditionalFormatStyle), Order = 0)]
+  public ConditionalFormatStyle? ConditionalFormatStyle
+  {
+    get => GetProperty(ref _ConditionalFormatStyle);
+    set => SetProperty(ref _ConditionalFormatStyle, value);
+  }
+  private ConditionalFormatStyle? _ConditionalFormatStyle;
+
+  /// <summary>
   /// Indicates whether the row is hidden from view in the table.
   /// </summary>
   [DataMember]

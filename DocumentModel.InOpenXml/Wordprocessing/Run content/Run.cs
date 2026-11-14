@@ -123,6 +123,38 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   private RunProperties? _RunProperties;
 
   /// <summary>
+  /// Updates this run and ensures run properties are preserved on the target OpenXml run.
+  /// </summary>
+  /// <param name="openXmlObject">Target OpenXml object.</param>
+  /// <param name="context">Optional update context.</param>
+  /// <returns>True if any update was performed.</returns>
+  public override bool UpdateData(object openXmlObject, object? context)
+  {
+    var done = false;
+
+    // Ensure run properties are materialized first, before run content synchronization.
+    // This keeps w:rPr in place before content nodes such as mc:AlternateContent.
+    if (openXmlObject is DXW.Run openXmlRun && RunProperties != null)
+    {
+      var runPropertiesElement = RunProperties.GetBackstageObject(true);
+      if (runPropertiesElement != null)
+      {
+        // Update existing rPr in place when present to avoid reassignments that can alter child order.
+        var targetRunProperties = openXmlRun.RunProperties ?? runPropertiesElement;
+        RunProperties.UpdateData(targetRunProperties, context);
+        if (openXmlRun.RunProperties == null)
+          openXmlRun.RunProperties = targetRunProperties;
+        done = true;
+      }
+    }
+
+    if (base.UpdateData(openXmlObject, context))
+      done = true;
+
+    return done;
+  }
+
+  /// <summary>
   ///  Checks if the specified OpenXmlElement item is acceptable.
   ///  RunProperties are not accepted as items in the Run's Items collection, as they are handled separately through the RunProperties property.
   /// </summary>

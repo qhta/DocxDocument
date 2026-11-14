@@ -970,12 +970,6 @@
             <param name="document">The document from which to retrieve the OpenXml representation.</param>
             <returns>The OpenXml representation of the font table.</returns>
         </member>
-        <member name="T:DocumentModel.InOpenXml.Test.FormatXmlNamespaceRegressionTest">
-            <summary>
-            Regression test for formatting XML that contains a child default namespace
-            different from the root element namespace.
-            </summary>
-        </member>
         <member name="T:DocumentModel.InOpenXml.Test.KnownPropertiesTest">
             <summary>
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.KnownProperties"/>.

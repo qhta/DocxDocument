@@ -144,9 +144,10 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// </summary>
   public override bool UpdateBackstageObject(object? context = null)
   {
-    if (SourceOpenXmlCompositeElement != null)
+    var openXmlCollection = SourceOpenXmlCompositeElement ?? GetBackstageObject(true);
+    if (openXmlCollection != null)
     {
-      UpdateData(SourceOpenXmlCompositeElement, context);
+      UpdateData(openXmlCollection, context);
       return true;
     }
     return false;
@@ -224,6 +225,17 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   protected abstract bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection, object? context);
 
   /// <summary>
+  ///   Updates collection-level properties from this model collection to the specified OpenXml collection.
+  /// </summary>
+  /// <param name = "openXmlObject">The OpenXml collection to update.</param>
+  /// <param name="context">An optional context object for the update operation.</param>
+  /// <returns>True if at least one collection-level property was updated; otherwise, false.</returns>
+  protected virtual bool UpdateCollectionProperties(OpenXmlCollectionType openXmlObject, object? context)
+  {
+    return OpenXmlModelConverter.TryUpdateModelProperties(this, openXmlObject, openXmlObject.GetType(), this.GetType());
+  }
+
+  /// <summary>
   ///   Stores data from this model element collection to the specified OpenXml element.
   ///   Calls the abstract <see cref = "TryUpdateDataCollection"/> method for the actual mapping logic.
   /// </summary>
@@ -233,7 +245,12 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {
-      return TryUpdateDataCollection(openXmlModeledElement, context);
+      bool done = false;
+      if (UpdateCollectionProperties(openXmlModeledElement, context))
+        done = true;
+      if (TryUpdateDataCollection(openXmlModeledElement, context))
+        done = true;
+      return done;
     }
     return false;
   }

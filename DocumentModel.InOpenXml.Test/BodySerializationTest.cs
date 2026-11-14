@@ -234,6 +234,7 @@ public class BodySerializationTest : _AbstractTestClass
       modelBody.Clear();
       Console.WriteLine($"Deserializing Body from {inputFileName}");
       int itemIndex = 0;
+
       foreach (var element in root.Elements())
       {
         //if (verbose)
@@ -252,6 +253,7 @@ public class BodySerializationTest : _AbstractTestClass
         itemIndex++;
         //if (modelElement is DMW.Paragraph paragraph && paragraph.ParagraphId== 0x0FCF5CCA)
         //  Debug.WriteLine($"Deserialized Paragraph {paragraph.ParagraphId}");
+
         modelBody.Add(modelElement);
       }
       var itemsCount = modelBody.Items.Count();
@@ -259,14 +261,20 @@ public class BodySerializationTest : _AbstractTestClass
       var t4 = DateTime.Now;
       if (verbose)
         Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
-      var openXml = wordDoc.MainDocumentPart!.Document!.OuterXml;
-      var formattedOpenXml = openXml.FormatXml(false);
 
+      wordDoc.Save();
+    }
+
+    using (var reloaded = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(tempFileName, false))
+    {
+      // Generate the compare XML from the persisted package state (after Save + reload),
+      // not from the in-memory pre-save DOM snapshot.
+      var reloadedOpenXml = reloaded.MainDocumentPart?.Document?.OuterXml ?? string.Empty;
+      var formattedOpenXml = reloadedOpenXml.FormatXml(false);
       using (var outputXml = File.CreateText(testFileName))
       {
         outputXml.Write(formattedOpenXml);
       }
-      wordDoc.Save();
     }
 
     if (verbose)

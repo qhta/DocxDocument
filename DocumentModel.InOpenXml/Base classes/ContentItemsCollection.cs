@@ -176,45 +176,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   protected override bool TryUpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
     return false;
-    SetBackstageObject(openXmlCompositeElement);
-
-    var currentChildren = openXmlCompositeElement.Elements().Where(AcceptSourceItem).ToArray();
-    var requiredChildren = this.Select(modelItem => modelItem.GetBackstageObject(false)).ToArray();
-    var needsUpdate = true;
-    if (requiredChildren.Count() == currentChildren.Count())
-    {
-      needsUpdate = false;
-      for (int i = 0; i < requiredChildren.Count(); i++)
-      {
-        if (currentChildren[i] != requiredChildren[i])
-        {
-          needsUpdate = true;
-          break;
-        }
-      }
-    }
-    if (!needsUpdate)
-      return false;
-
-    foreach (var modelItem in this)
-    {
-      var modelItemType = modelItem.GetType();
-      var openXmlItemTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelItemType);
-
-      var openXmlItemType = openXmlItemTypes.First();
-      var children = openXmlCompositeElement.Elements().Where(item => item.GetType().IsEqualOrSubclassOf(openXmlItemType)).ToArray();
-      foreach (var child in children)
-      {
-        child.Remove();
-      }
-      
-      var openXmlElement = modelItem.GetBackstageObject(true) as DX.OpenXmlElement;
-      if (openXmlElement is null)
-        throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
-      modelItem.UpdateData(openXmlElement);
-      openXmlCompositeElement.AppendChild(openXmlElement);
-    }
-    return true;
   }
 
   /// <summary>
@@ -244,8 +205,34 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
         throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
       //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");
     }
-    //if (openXmlElement is not DXW.TextType)
-    //  modelItem.UpdateData(openXmlElement);
+    if (openXmlElement is not DXW.TextType
+        && (!modelItem.IsUpdated || openXmlElement.Parent == null))
+    {
+      modelItem.UpdateData(openXmlElement, "AddModelElement");
+    }
+
+    bool isAlternateContentLike =
+      openXmlElement is DX.AlternateContent
+      || string.Equals(openXmlElement.LocalName, "AlternateContent", StringComparison.Ordinal)
+      || (string.Equals(openXmlElement.LocalName, "AlternateContent", StringComparison.OrdinalIgnoreCase)
+          && openXmlElement.NamespaceUri.Contains("markup-compatibility", StringComparison.OrdinalIgnoreCase));
+
+    // Deeper ordering fix: when appending AlternateContent into a run, materialize run properties first
+    // so w:rPr is present before run content is appended.
+    if (isAlternateContentLike
+        && openXmlCompositeElement is DXW.Run openXmlRun
+        && Parent is DocumentModel.Wordprocessing.Run modelRun
+        && modelRun.RunProperties != null
+        && openXmlRun.RunProperties == null)
+    {
+      var runPropertiesElement = modelRun.RunProperties.GetBackstageObject(true);
+      if (runPropertiesElement != null)
+      {
+        modelRun.RunProperties.UpdateData(runPropertiesElement, "AddModelElement");
+        openXmlRun.RunProperties = runPropertiesElement;
+      }
+    }
+
     //openXmlCompositeElement.AddChildUsingSchemaOrder(openXmlElement, Int32.MaxValue-1);
     if (openXmlElement.Parent==null || openXmlElement.Parent!=openXmlCompositeElement)
     {

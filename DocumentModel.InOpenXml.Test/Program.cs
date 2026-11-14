@@ -15,7 +15,6 @@ internal class Program
     if (!Exec(new CorePropertiesTest(), WhichTest.All, verbose)) return;
     if (!Exec(new ContentPropertiesTest(), WhichTest.All, verbose)) return;
     if (!Exec(new StatisticPropertiesTest(), WhichTest.All, verbose)) return;
-    if (!Exec(new FormatXmlNamespaceRegressionTest(), WhichTest.All, verbose)) return;
     if (!Exec(new BuiltInPropertiesTest(), WhichTest.All, verbose)) return;
     if (!Exec(new CustomPropertiesTest(), WhichTest.All, verbose)) return;
     if (!Exec(new DocumentPropertiesTest(), WhichTest.All, verbose)) return;

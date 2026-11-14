@@ -26,4 +26,27 @@ public class SupplementalFonts : ModelElementCollection<SupplementalFont, DXD.Fo
   /// <param name="openXmlCollection">The OpenXml collection of supplemental fonts.</param>
   public SupplementalFonts(ModelElement parent, DXD.FontCollectionType? openXmlCollection) : base(parent, openXmlCollection) { }
 
+  /// <summary>
+  /// Resolves the backing OpenXml collection from the parent font collection (MajorFont/MinorFont)
+  /// instead of trying to instantiate abstract DXD.FontCollectionType.
+  /// </summary>
+  public override DXD.FontCollectionType? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  {
+    var current = base.GetBackstageObject(false, context);
+    if (current != null)
+      return current;
+
+    if (Parent is ModelElement parent)
+    {
+      var parentBackstage = parent.GetBackstageObject(createIfNotExists, context) as DXD.FontCollectionType;
+      if (parentBackstage != null)
+      {
+        base.SetBackstageObject(parentBackstage, context);
+        return parentBackstage;
+      }
+    }
+
+    return null;
+  }
+
 }

@@ -71,8 +71,7 @@ public class ColorTransformations : ContentItemsCollection<ColorTransformation>,
   /// <param name="modelItem"></param>
   public override void Add(ModelElement modelItem)
   {
-    if (!IsLoading)
-      AddModelElement(modelItem);// Disable adding items directly to the collection. Use AddModelElement instead.
+    base.Add(modelItem);
   }
 
   /// <summary>
@@ -81,22 +80,7 @@ public class ColorTransformations : ContentItemsCollection<ColorTransformation>,
   /// <param name = "modelItem">The modelItem to add.</param>
   public override void AddModelElement(ModelElement modelItem)
   {
-    var backstageElement = GetBackstageObject(true);
-    if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
-      throw new InvalidOperationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
-
-    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject(true) as DX.OpenXmlElement;
-    if (openXmlElement is null)
-    {
-      openXmlElement = modelItem.GetBackstageObject(true) as DX.OpenXmlElement;
-      if (openXmlElement is null)
-        throw new InvalidOperationException("Backstage element of modelItem must be a OpenXmlElement");
-      //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");
-    }
-    if (openXmlElement is not DXW.TextType)
-      modelItem.UpdateData(openXmlElement);
-
-    openXmlCompositeElement.AppendChild(openXmlElement);
+    base.AddModelElement(modelItem);
 
   }
 }

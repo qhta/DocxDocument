@@ -69,5 +69,55 @@ public partial class Table: ModelElementWithItems<DXW.Table>, IStoryContent, ICh
     set => SetProperty(ref _TableGrid, value);
   }
   private TableGrid? _TableGrid;
+
+  /// <summary>
+  /// Updates this table and normalizes critical child order for WordprocessingML table structure.
+  /// </summary>
+  /// <param name="openXmlObject">Target OpenXml object.</param>
+  /// <param name="context">Optional update context.</param>
+  /// <returns>True if any update was performed.</returns>
+  public override bool UpdateData(object openXmlObject, object? context)
+  {
+    var done = base.UpdateData(openXmlObject, context);
+
+    if (openXmlObject is DXW.Table tbl)
+    {
+      bool reordered = false;
+
+      var tblPr = tbl.TableProperties;
+      if (tblPr != null && !ReferenceEquals(tbl.FirstChild, tblPr))
+      {
+        tblPr.Remove();
+        tbl.PrependChild(tblPr);
+        reordered = true;
+      }
+
+      var tblGrid = tbl.TableGrid;
+      if (tblGrid != null)
+      {
+        // Ensure tblGrid is immediately after tblPr when tblPr exists; otherwise as first child.
+        var expectedPrev = (DX.OpenXmlElement?)tbl.TableProperties;
+        var currentPrev = tblGrid.PreviousSibling();
+        bool isInExpectedPosition = expectedPrev != null
+          ? ReferenceEquals(currentPrev, expectedPrev)
+          : ReferenceEquals(tbl.FirstChild, tblGrid);
+
+        if (!isInExpectedPosition)
+        {
+          tblGrid.Remove();
+          if (tbl.TableProperties != null)
+            tbl.InsertAfter(tblGrid, tbl.TableProperties);
+          else
+            tbl.PrependChild(tblGrid);
+          reordered = true;
+        }
+      }
+
+      if (reordered)
+        done = true;
+    }
+
+    return done;
+  }
 }
 

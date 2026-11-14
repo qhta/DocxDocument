@@ -12,6 +12,176 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable, ISerializationEnabling, IEmptyCheckable,
   IPropertiesProvider, IWordprocessingDocumentAware
 {
+  /// <summary>
+  /// Different update scopes
+  /// </summary>
+  [Flags]
+  protected enum ModelUpdateScope
+  {
+    /// <summary>
+    /// No scope
+    /// </summary>
+    None = 0,
+    /// <summary>
+    /// Model element is loaded from OpenXml
+    /// </summary>
+    LoadingFromOpenXml = 1,
+    /// <summary>
+    /// Model element is deserialized form XML.
+    /// </summary>
+    DeserializingModel = 2,
+    /// <summary>
+    /// Model element is edited.
+    /// </summary>
+    EditingModel = 4,
+    /// <summary>
+    /// Model element data is synchronized with OpenXml.
+    /// </summary>
+    SyncingToOpenXml = 8,
+  }
+
+  private readonly Dictionary<ModelUpdateScope, int> _updateScopeCounters = new();
+  private readonly HashSet<string> _dirtyProperties = new(StringComparer.Ordinal);
+
+  /// <summary>
+  /// Checks whether the element is in the specific scope
+  /// </summary>
+  /// <param name="scope">The specific scope to check</param>
+  /// <returns>True if the update scope counter for the specific scope is greater than 0.</returns>
+  protected bool HasUpdateScope(ModelUpdateScope scope)
+  {
+    return _updateScopeCounters.TryGetValue(scope, out var count) && count > 0;
+  }
+
+  /// <summary>
+  /// Begins specific update scope.
+  /// </summary>
+  /// <remarks>
+  /// Sets or increment update scope counter.
+  /// </remarks>
+  /// <param name="scope">The specific scope to begin</param>
+  /// <returns>The new UpdateScopeHandle.</returns>
+  protected IDisposable BeginUpdateScope(ModelUpdateScope scope)
+  {
+    if (_updateScopeCounters.TryGetValue(scope, out var count))
+      _updateScopeCounters[scope] = count + 1;
+    else
+      _updateScopeCounters[scope] = 1;
+    return new UpdateScopeHandle(this, scope);
+  }
+
+  /// <summary>
+  /// Ends specific update scope.
+  /// </summary>
+  /// <remarks>
+  ///  Decrements or removes update scope counter.
+  /// </remarks>
+  /// <param name="scope">The specific scope</param>
+  private void EndUpdateScope(ModelUpdateScope scope)
+  {
+    if (!_updateScopeCounters.TryGetValue(scope, out var count))
+      return;
+    if (count <= 1)
+      _updateScopeCounters.Remove(scope);
+    else
+      _updateScopeCounters[scope] = count - 1;
+  }
+
+  /// <summary>
+  /// Helper handle class for update scope. When disposed, it ends the update scope.
+  /// </summary>
+  private sealed class UpdateScopeHandle : IDisposable
+  {
+    private ModelElement? _owner;
+    private readonly ModelUpdateScope _scope;
+
+    /// <summary>
+    /// Default constructor.
+    /// </summary>
+    /// <param name="owner"></param>
+    /// <param name="scope"></param>
+    public UpdateScopeHandle(ModelElement owner, ModelUpdateScope scope)
+    {
+      _owner = owner;
+      _scope = scope;
+    }
+
+    public void Dispose()
+    {
+      if (_owner == null)
+        return;
+      _owner.EndUpdateScope(_scope);
+      _owner = null;
+    }
+  }
+
+  /// <summary>
+  /// Marks a property with a specific name as dirty and sets is not updated.
+  /// </summary>
+  /// <param name="propertyName">The name of the property to mark.</param>
+  protected void MarkPropertyDirty(string? propertyName)
+  {
+    if (string.IsNullOrWhiteSpace(propertyName) || propertyName == nameof(IsModified))
+      return;
+    _dirtyProperties.Add(propertyName);
+    SetIsUpdated(false);
+  }
+
+  /// <summary>
+  /// Clears a list of dirty properties.
+  /// </summary>
+  protected void ClearDirtyProperties() => _dirtyProperties.Clear();
+
+  /// <summary>
+  /// Checks whether a dirty properties list is not empty.
+  /// </summary>
+  protected bool HasDirtyProperties => _dirtyProperties.Count > 0;
+
+  /// <summary>
+  /// Checks whether a property should update backstage immediately.
+  /// </summary>
+  /// <param name="propertyName">THe name of the property to check.</param>
+  /// <returns></returns>
+  protected virtual bool ShouldUpdateBackstagePropertyImmediately(string? propertyName)
+  {
+    if (string.IsNullOrWhiteSpace(propertyName) || propertyName == nameof(IsModified))
+      return false;
+    if (IsLoading || IsUpdating)
+      return false;
+    if (HasUpdateScope(ModelUpdateScope.LoadingFromOpenXml)
+        || HasUpdateScope(ModelUpdateScope.DeserializingModel)
+        || HasUpdateScope(ModelUpdateScope.SyncingToOpenXml))
+      return false;
+    return true;
+  }
+
+  /// <summary>
+  /// Tries to sync backstage property when it is possible.
+  /// </summary>
+  /// <param name="propertyName">The name of the property.</param>
+  /// <param name="newValue">The new value of the property.</param>
+  /// <param name="context">Context passed to GetBackstageObject.</param>
+  protected void TrySyncSingleBackstageProperty(string propertyName, object? newValue, [CallerMemberName] string context = "")
+  {
+    if (!ShouldUpdateBackstagePropertyImmediately(propertyName))
+      return;
+
+    var backstageObject = GetBackstageObject(false, context);
+    if (backstageObject == null)
+      return;
+
+    var propertyInfo = this.GetType().GetProperty(propertyName);
+    if (propertyInfo == null)
+      return;
+
+    var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
+    if (modelPropertyInfo == null)
+      return;
+
+    OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
+      backstageObject.GetType(), newValue);
+  }
+
   static ModelElement()
   {
     RegisterOpenXmlConversion();
@@ -159,7 +329,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "propertyName">The name of the property that has changed. Cannot be null or empty.</param>
   public virtual void NotifyPropertyChanged(string propertyName)
   {
-    UpdatePropertyData(propertyName, new PropertyChangedEventArgs(propertyName));
+    MarkPropertyDirty(propertyName);
+    if (ShouldUpdateBackstagePropertyImmediately(propertyName))
+      UpdatePropertyData(propertyName, new PropertyChangedEventArgs(propertyName));
     if (IsNotificationEnabled)
       PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
   }
@@ -174,7 +346,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "newValue">New value of the property</param>
   public virtual void NotifyPropertyChanged(string propertyName, object? oldValue, object? newValue)
   {
-    UpdatePropertyData(propertyName, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
+    MarkPropertyDirty(propertyName);
+    if (ShouldUpdateBackstagePropertyImmediately(propertyName))
+      UpdatePropertyData(propertyName, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
     if (IsNotificationEnabled)
       PropertyChanged?.Invoke(this, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
   }

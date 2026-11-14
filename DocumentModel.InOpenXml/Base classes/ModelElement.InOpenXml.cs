@@ -319,7 +319,7 @@ public abstract partial class ModelElement
     object? newValue = value;
     if (newValue is string stringValue && stringValue.Length == 0)
       newValue = (string?)null;
-    //if (!Equals(field, newValue))
+    if (!Equals(field, newValue))
     {
       var oldValue = field;
       if (field is IChildItem oldChild && oldChild.Parent == this)
@@ -347,31 +347,8 @@ public abstract partial class ModelElement
       if (IsNotificationEnabled)
         NotifyPropertyChanged(propertyName, oldValue, newValue);
 
-      if (!IsLoading)
-      {
-        if (this is IWordprocessingDocumentAware wordprocessingDocumentAware)
-        {
-          var wordprocessingDocument = wordprocessingDocumentAware.WordprocessingDocument;
-          if (wordprocessingDocument != null)
-          {
-            wordprocessingDocumentAware.AttachAndUpdate(wordprocessingDocument);
-          }
-        }
-        var backstageObject = GetBackstageObject(false,"SetProperty");
-        if (backstageObject != null)
-        {
-          var propertyInfo = this.GetType().GetProperty(propertyName);
-          if (propertyInfo != null)
-          {
-            var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
-            if (modelPropertyInfo == null)
-              return;
-            //DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
-            OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
-              backstageObject.GetType(), newValue);
-          }
-        }
-      }
+      MarkPropertyDirty(propertyName);
+      TrySyncSingleBackstageProperty(propertyName, newValue, "SetProperty");
     }
   }
   /// <summary>
@@ -394,20 +371,8 @@ public abstract partial class ModelElement
       fieldValue = newValue;
       if (IsNotificationEnabled)
         NotifyPropertyChanged(propertyName, oldValue, newValue);
-      var backstageObject = GetBackstageObject(false,"SetProperty");
-      if (backstageObject != null)
-      {
-        var propertyInfo = this.GetType().GetProperty(propertyName);
-        if (propertyInfo != null)
-        {
-          var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
-          if (modelPropertyInfo == null)
-            return;
-          //DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
-          OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
-            backstageObject.GetType(), newValue);
-        }
-      }
+      MarkPropertyDirty(propertyName);
+      TrySyncSingleBackstageProperty(propertyName, newValue, "SetPropertyString");
     }
   }
 
@@ -459,13 +424,22 @@ public abstract partial class ModelElement
   {
     if (IsLoaded)
       return false;
+    using var _ = BeginUpdateScope(ModelUpdateScope.LoadingFromOpenXml);
     SetIsLoading(true);
-    SetIsLoaded(false);
-    SetBackstageObject(openXmlObject);
-    OpenXmlModelConverter.LoadData(this, openXmlObject);
-    SetIsLoading(false);
-    SetIsLoaded(true);
-    return true;
+    try
+    {
+      SetIsLoaded(false);
+      SetBackstageObject(openXmlObject);
+      OpenXmlModelConverter.LoadData(this, openXmlObject);
+      ClearDirtyProperties();
+      SetIsUpdated(true);
+      SetIsLoaded(true);
+      return true;
+    }
+    finally
+    {
+      SetIsLoading(false);
+    }
   }
 
   /// <summary>
@@ -516,15 +490,28 @@ public abstract partial class ModelElement
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual bool UpdateData(object openXmlObject, object? context)
   {
+    if (!IsModified && !HasDirtyProperties && IsUpdated)
+      return false;
     if (IsUpdating)
       return false;
+    using var _ = BeginUpdateScope(ModelUpdateScope.SyncingToOpenXml);
     SetIsUpdating(true);
     SetIsUpdated(false);
-    var openXmlType = openXmlObject.GetType();
-    var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
-    SetIsUpdating(false);
-    SetIsUpdated(true);
-    return result;
+    try
+    {
+      var openXmlType = openXmlObject.GetType();
+      var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
+      if (result)
+      {
+        ClearDirtyProperties();
+        SetIsUpdated(true);
+      }
+      return result;
+    }
+    finally
+    {
+      SetIsUpdating(false);
+    }
   }
 
   /// <summary>
@@ -536,7 +523,8 @@ public abstract partial class ModelElement
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual void UpdatePropertyData(string propertyName, object? context)
   {
-    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(true);
+    var createIfNotExists = HasUpdateScope(ModelUpdateScope.DeserializingModel);
+    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(createIfNotExists);
     if (updatableObject == null)
       return;
 
