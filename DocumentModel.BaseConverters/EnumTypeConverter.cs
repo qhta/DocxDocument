@@ -32,7 +32,7 @@ public static partial class EnumTypeConverter
   /// <summary>
   /// Initializes the conversion maps for <see cref="EnumTypeConverter"/>.
   /// </summary>
-  public static void Initialize()
+  public static void Init()
   {
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions);
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), stringConversions);
@@ -1090,6 +1090,7 @@ public static partial class EnumTypeConverter
   /// <returns>True if the conversion was successful; otherwise, false.</returns>
   public static bool TryConvertTo(object? value, Type targetType, out object? result)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter));
     return BaseConverter.TryConvertTo(value, targetType, out result);
   }
 
@@ -1106,6 +1107,7 @@ public static partial class EnumTypeConverter
   /// <returns>true if the conversion was successful; otherwise, false.</returns>
   public static bool TryConvertFrom(object? value, Type targetType, out object? result)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter));
     try
     {
       return BaseConverter.TryConvertFrom(value, targetType, out result);
@@ -1125,6 +1127,7 @@ public static partial class EnumTypeConverter
   /// <returns>The converted value, or null if the input is null.</returns>
   public static object? ConvertTo(object? value, Type targetType)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "object, Type");
     return BaseConverter.ConvertTo(value, targetType);
   }
 
@@ -1137,6 +1140,7 @@ public static partial class EnumTypeConverter
   /// is <see langword="null"/>.</returns>
   public static object? ConvertFrom(object? value, Type targetType)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "object, Type");
     return BaseConverter.ConvertFrom(value, targetType);
   }
 

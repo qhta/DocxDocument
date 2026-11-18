@@ -1946,7 +1946,7 @@
             input value is null.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the provided value cannot be converted to the specified model type.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.Initialize">
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.Init">
             <summary>
             Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.EnumTypeConverter"/>.
             </summary>

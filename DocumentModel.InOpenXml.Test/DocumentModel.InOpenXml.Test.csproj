@@ -38,10 +38,4 @@
     <ProjectReference Include="..\TestHelp\TestHelp.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Reference Include="DocumentModel.Interfaces">
-      <HintPath>..\DocumentModel.Interfaces\obj\Debug\net8.0\DocumentModel.Interfaces.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
 </Project>

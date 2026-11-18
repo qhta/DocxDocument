@@ -4,6 +4,46 @@ internal class Program
 {
   public static void Main(string[] args)
   {
+    try
+    {
+      RunTests();
+    }
+    finally
+    {
+      ReportEnumConverterTimings();
+    }
+  }
+
+  private static void ReportEnumConverterTimings()
+  {
+    var keys = new[]
+    {
+      "EnumTypeConverter.GetEnumValue",
+      "EnumTypeConverter.TryConvertFrom",
+      "EnumTypeConverter.TryConvertTo",
+      "EnumTypeConverter.ConvertFrom",
+      "EnumTypeConverter.ConvertTo"
+    };
+    lock (Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters)
+    {
+      Console.WriteLine();
+      foreach (var key in keys)
+      {
+        if (!Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters.TryGetValue(key, out var counter))
+        {
+          Console.WriteLine($"{key}: 0 calls, 0.000 ms.");
+          continue;
+        }
+
+        Console.WriteLine($"{key}: {counter.Count} calls, {counter.Time * 1000.0 / Stopwatch.Frequency:F3} ms total inclusive time (nested calls counted separately).");
+        foreach (var item in counter.SubCounters.Where(item => item.Key.Length > 0).OrderByDescending(item => item.Value.Time))
+          Console.WriteLine($"  {item.Key}: {item.Value.Count} calls, {item.Value.Time * 1000.0 / Stopwatch.Frequency:F3} ms inclusive.");
+      }
+    }
+  }
+
+  private static void RunTests()
+  {
     // Ensure Unicode characters display correctly
     Console.OutputEncoding = System.Text.Encoding.UTF8;
     bool verbose = true;

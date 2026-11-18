@@ -5,7 +5,6 @@
 /// </summary>
 public static partial class EnumTypeConverter
 {
-
   #region Strongly-typed conversion
 
   /// <summary>
@@ -19,7 +18,7 @@ public static partial class EnumTypeConverter
     where OpenXmlEnumType : struct, DX.IEnumValue, DX.IEnumValueFactory<OpenXmlEnumType>
     where ModelEnumType : struct, Enum
   {
-
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "OpenXmlLeafElement (generic)");
     var result = GetEnumValue(openXmlElement, typeof(ModelEnumType));
     return (ModelEnumType)result!;
   }
@@ -35,6 +34,7 @@ public static partial class EnumTypeConverter
     where OpenXmlEnumType : struct, DX.IEnumValue, DX.IEnumValueFactory<OpenXmlEnumType>
     where ModelEnumType : struct, IConvertible
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "EnumValue (generic)");
     if (element?.Value == null)
       return null;
 
@@ -53,6 +53,7 @@ public static partial class EnumTypeConverter
     where OpenXmlEnumValue : struct, DX.IEnumValue, DX.IEnumValueFactory<OpenXmlEnumValue>
     where ModelEnumType : struct, IConvertible
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "OpenXmlEnumValue (generic)");
     if (value == null)
       return null;
 
@@ -78,6 +79,7 @@ public static partial class EnumTypeConverter
     where OpenXmlEnumType : struct, DX.IEnumValue, DX.IEnumValueFactory<OpenXmlEnumType>
     where ModelEnumType : struct, Enum
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "OpenXmlElement (generic)");
     var element = new OpenXmlElementType();
     var result = ConvertTo(value, typeof(OpenXmlElementType));
     return (OpenXmlElementType)result!;
@@ -94,6 +96,7 @@ public static partial class EnumTypeConverter
     where OpenXmlEnumType : struct, DX.IEnumValue, DX.IEnumValueFactory<OpenXmlEnumType>
     where ModelEnumType : struct, Enum
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "OpenXmlEnumValue (generic)");
     var result = ConvertToEnumValue(value, typeof(OpenXmlEnumType));
     return (OpenXmlEnumType)result!;
   }
@@ -365,6 +368,7 @@ public static partial class EnumTypeConverter
   /// convertible value.</exception>
   public static Enum? GetEnumValue(object? openXmlEnumValue, Type modelType)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "object, Type");
     if (openXmlEnumValue == null) return null;
 
     var openXmlType = openXmlEnumValue.GetType();
@@ -422,6 +426,7 @@ public static partial class EnumTypeConverter
   /// retrieved from the enumeration, or if the target type is not a subclass of DX.OpenXmlElement.</exception>
   public static object? ConvertTo(Enum? enumVal, Type openXmlType)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "Enum, Type");
     if (enumVal == null) return null;
 
     if (typeof(DX.OpenXmlLeafTextElement).IsAssignableFrom(openXmlType))
@@ -471,6 +476,7 @@ public static partial class EnumTypeConverter
   /// <exception cref="InvalidOperationException">Thrown if the OpenXmlElement does not contain a 'Value' or 'Val' property, or if the property value is null.</exception>
   public static Enum? GetEnumValue(DX.OpenXmlElement? openXmlElement, Type modelType)
   {
+    using var timer = new DirectCallTimer(typeof(EnumTypeConverter), "OpenXmlElement, Type");
     if (openXmlElement == null) return null;
 
     var openXmlType = openXmlElement.GetType();
