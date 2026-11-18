@@ -333,6 +333,7 @@ public static partial class OpenXmlModelConverter
   /// <returns>True if the property was successfully updated; otherwise, false.</returns>
   public static bool TryUpdateModelProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
+    using var timer = new DirectCallTimer(typeof(OpenXmlModelConverter));
     if (modelValue is IUpdatableElement updatableElement)
     {
       if (updatableElement.IsUpdating)

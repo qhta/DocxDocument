@@ -51,9 +51,6 @@ public partial class ModelElement : IXmlSerializableObject
       if (!isEmptyElement)
       {
         reader.MoveToContent();
-        var localName = reader.LocalName;
-        //if (localName == "LuminanceModulation" || localName == "SaturationModulation" || localName == "Shade")
-        //  Debug.Assert(true);
         // Read child elements serialized as properties.
         if (reader.NodeType != XmlNodeType.EndElement)
           ReadProperties(reader, serializableProperties);

@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.InOpenXml.Test;
+﻿using System.Globalization;
+
+namespace DocumentModel.InOpenXml.Test;
 
 internal class Program
 {
@@ -10,11 +12,11 @@ internal class Program
     }
     finally
     {
-      ReportEnumConverterTimings();
+      ReportConverterTimings();
     }
   }
 
-  private static void ReportEnumConverterTimings()
+  private static void ReportConverterTimings()
   {
     var keys = new[]
     {
@@ -22,11 +24,14 @@ internal class Program
       "EnumTypeConverter.TryConvertFrom",
       "EnumTypeConverter.TryConvertTo",
       "EnumTypeConverter.ConvertFrom",
-      "EnumTypeConverter.ConvertTo"
+      "EnumTypeConverter.ConvertTo",
+      "OpenXmlModelConverter.TryUpdateModelProperty"
     };
     lock (Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters)
     {
       Console.WriteLine();
+      CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+      CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
       foreach (var key in keys)
       {
         if (!Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters.TryGetValue(key, out var counter))
@@ -34,10 +39,19 @@ internal class Program
           Console.WriteLine($"{key}: 0 calls, 0.000 ms.");
           continue;
         }
-
-        Console.WriteLine($"{key}: {counter.Count} calls, {counter.Time * 1000.0 / Stopwatch.Frequency:F3} ms total inclusive time (nested calls counted separately).");
+        var count = counter.Count;
+        var time = counter.Time * 1000.0 / Stopwatch.Frequency;
+        var mTime = time / count;
+        Console.WriteLine($"{key}: {count:N0} calls, {time:F3} ms total, {mTime:F3} ms mean time.");
         foreach (var item in counter.SubCounters.Where(item => item.Key.Length > 0).OrderByDescending(item => item.Value.Time))
-          Console.WriteLine($"  {item.Key}: {item.Value.Count} calls, {item.Value.Time * 1000.0 / Stopwatch.Frequency:F3} ms inclusive.");
+        {
+          var totalCount = item.Value.Count;
+          var totalTime = item.Value.Time * 1000.0 / Stopwatch.Frequency;
+          var meanTime = totalTime / totalCount;
+          Console.WriteLine(
+            $"  {item.Key}: {totalCount:N0} calls, {totalTime:F3} ms total, {meanTime:F3} ms mean time.");
+        }
+
       }
     }
   }
