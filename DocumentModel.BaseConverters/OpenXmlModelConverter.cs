@@ -334,6 +334,14 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateModelProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     using var timer = new DirectCallTimer(typeof(OpenXmlModelConverter));
+    var result = TryUpdateModelPropertyCore(modelObject, modelProperty, openXmlObject, openXmlType, modelValue);
+    if (result)
+      timer.Record(nameof(TryUpdateModelProperty) + "[true]");
+    return result;
+  }
+
+  private static bool TryUpdateModelPropertyCore(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
+  {
     if (modelValue is IUpdatableElement updatableElement)
     {
       if (updatableElement.IsUpdating)
@@ -364,50 +372,12 @@ public static partial class OpenXmlModelConverter
     }
 
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
-    //if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingOpenXmlAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
-    //if (TryUpdateUsingValueConversion(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     return false;
   }
-
-  //public static bool TryUpdateUsingValueConversion
-  //  (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
-  //{
-  //  PropertyInfo[] openXmlProps;
-  //  do
-  //  {
-  //    openXmlProps = openXmlType.GetProperties(BindingFlags.Instance | BindingFlags.Public | BindingFlags.DeclaredOnly);
-  //    if (openXmlProps.Length > 1)
-  //      return false;
-
-  //    if (openXmlProps.Length == 1)
-  //      break;
-
-  //    if (openXmlType.BaseType != null && openXmlType.BaseType != typeof(object))
-  //      openXmlType = openXmlType.BaseType;
-  //    else
-  //      return false;
-
-  //  } while (true);
-
-  //  if (openXmlProps.Length == 1)
-  //  {
-  //    var valProperty = openXmlProps[0];
-  //    if (valProperty.CanWrite)
-  //    {
-  //      if (SimpleValueConverter.TryConvertTo(modelValue, valProperty.PropertyType, out var openXmlValue))
-  //      {
-  //        valProperty.SetValue(openXmlObject, openXmlValue);
-  //        return true;
-  //      }
-  //    }
-  //  }
-  //  return false;
-  //}
-
   /// <summary>
   /// Attempts to update the specified Open XML object by mapping and transferring the value from a property of the
   /// provided model object.
