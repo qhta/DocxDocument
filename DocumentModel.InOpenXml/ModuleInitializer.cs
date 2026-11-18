@@ -8,6 +8,7 @@ internal static class ModuleInitializer
   [ModuleInitializer]
   internal static void Initialize()
   {
+    EnumTypeConverter.Initialize();
     ModelTypeMapping.Initialize(typeof(ModuleInitializer).Assembly);
     DMW.TableMeasureOpenXmlConverter.RegisterOpenXmlConversion();
     DMW.HeightMeasureOpenXmlConverter.RegisterOpenXmlConversion();

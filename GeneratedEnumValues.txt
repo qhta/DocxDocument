@@ -1,0 +1,18 @@
+Origin:
+Total JSON Serialization Time:      2101 ms
+Total JSON Deserialization Time:     765 ms
+Total XML Serialization Time:      19197 ms
+Total XML Deserialization Time:    20315 ms
+Total Load From OpenXml Time:      12996 ms
+Total Store In OpenXml Time:         555 ms
+Total Update In OpenXml Time:       3818 ms
+Total Validate In OpenXml Time:      109 ms
+GeneratedEnumValues:
+Total JSON Serialization Time:         0 ms
+Total JSON Deserialization Time:       0 ms
+Total XML Serialization Time:      19702 ms
+Total XML Deserialization Time:    21331 ms
+Total Load From OpenXml Time:          0 ms
+Total Store In OpenXml Time:           0 ms
+Total Update In OpenXml Time:          0 ms
+Total Validate In OpenXml Time:        0 ms

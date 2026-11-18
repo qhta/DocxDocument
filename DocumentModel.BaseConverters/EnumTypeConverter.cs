@@ -32,10 +32,81 @@ public static partial class EnumTypeConverter
   /// <summary>
   /// Initializes the conversion maps for <see cref="EnumTypeConverter"/>.
   /// </summary>
-  static EnumTypeConverter()
+  public static void Initialize()
   {
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions);
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), stringConversions);
+    PopulateEnumMappings();
+  }
+
+  /// <summary>
+  /// Pre-populates enum mappings for all discovered model enums decorated with OpenXml enum mapping attributes.
+  /// </summary>
+  private static void PopulateEnumMappings()
+  {
+    foreach (var modelEnumType in AppDomain.CurrentDomain.GetAssemblies().SelectMany(GetTypesSafe)
+               .Where(type => type.IsEnum)
+               .Where(type => type.GetCustomAttributesData().Any(attr => attr.AttributeType == typeof(OpenXmlEnumTypeAttribute))))
+    {
+      GetEnumValuesMapToStringType(modelEnumType);
+
+      foreach (var targetType in GetMappedOpenXmlEnumTypes(modelEnumType))
+      {
+        if (targetType.GetInterface("IEnumValue") == null)
+          continue;
+        //Debug.WriteLine($"Processing modelEnumType: {modelEnumType}, targetType: {targetType}");
+        GetEnumValuesMapToEnumValuesType(modelEnumType, targetType);
+        GetOpenXmlEnumValuesMapToString(targetType);
+      }
+    }
+  }
+
+  /// <summary>
+  /// Returns all available types for an assembly, skipping entries that failed to load.
+  /// </summary>
+  /// <param name="assembly">The assembly to inspect.</param>
+  /// <returns>Types that were successfully loaded.</returns>
+  private static IEnumerable<Type> GetTypesSafe(Assembly assembly)
+  {
+    if (assembly == null)
+      throw new ArgumentNullException(nameof(assembly));
+
+    try
+    {
+      return assembly.GetTypes();
+    }
+    catch (ReflectionTypeLoadException ex)
+    {
+      return ex.Types.Where(type => type != null)!;
+    }
+  }
+
+  /// <summary>
+  /// Gets OpenXml enum value types declared for a model enum via OpenXmlEnumType and OpenXmlEnumValue attributes.
+  /// </summary>
+  /// <param name="modelEnumType">The model enum type.</param>
+  /// <returns>Distinct OpenXml enum value types.</returns>
+  private static IEnumerable<Type> GetMappedOpenXmlEnumTypes(Type modelEnumType)
+  {
+    if (modelEnumType == null)
+      throw new ArgumentNullException(nameof(modelEnumType));
+
+    var openXmlTypesFromEnumAttributes = modelEnumType
+      .GetCustomAttributesData()
+      .Where(attr => attr.AttributeType == typeof(OpenXmlEnumTypeAttribute))
+      .Select(attr => attr.ConstructorArguments.FirstOrDefault().Value)
+      .OfType<Type>();
+
+    var openXmlTypesFromFieldAttributes = modelEnumType
+      .GetFields(BindingFlags.Public | BindingFlags.Static)
+      .SelectMany(field => field.GetCustomAttributes<OpenXmlEnumValueAttribute>(true))
+      .Select(attribute => attribute.EnumType)
+      .Where(type => type != null)
+      .Cast<Type>();
+
+    return openXmlTypesFromEnumAttributes
+      .Concat(openXmlTypesFromFieldAttributes)
+      .Distinct();
   }
 
   /// <summary>
@@ -108,7 +179,7 @@ public static partial class EnumTypeConverter
       foreach (var modelEnumField in modelEnumFields)
       {
         var modelEnumValue = modelEnumField.GetValue(null)!;
-        string mappedName = modelEnumField.GetCustomAttribute<OpenXmlEnumValueAttribute>()?.EnumValueName ??
+        string mappedName = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>().FirstOrDefault()?.EnumValueName ??
                             modelEnumField.Name;
         enumValuesMap.Add(modelEnumValue, mappedName);
       }

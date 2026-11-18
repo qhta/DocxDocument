@@ -1946,10 +1946,29 @@
             input value is null.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the provided value cannot be converted to the specified model type.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.#cctor">
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.Initialize">
             <summary>
             Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.EnumTypeConverter"/>.
             </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.PopulateEnumMappings">
+            <summary>
+            Pre-populates enum mappings for all discovered model enums decorated with OpenXml enum mapping attributes.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetTypesSafe(System.Reflection.Assembly)">
+            <summary>
+            Returns all available types for an assembly, skipping entries that failed to load.
+            </summary>
+            <param name="assembly">The assembly to inspect.</param>
+            <returns>Types that were successfully loaded.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetMappedOpenXmlEnumTypes(System.Type)">
+            <summary>
+            Gets OpenXml enum value types declared for a model enum via OpenXmlEnumType and OpenXmlEnumValue attributes.
+            </summary>
+            <param name="modelEnumType">The model enum type.</param>
+            <returns>Distinct OpenXml enum value types.</returns>
         </member>
         <member name="T:DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap">
             <summary>
