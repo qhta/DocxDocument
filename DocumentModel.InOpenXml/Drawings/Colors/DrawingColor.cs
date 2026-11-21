@@ -45,6 +45,7 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   /// </remarks>
   [XmlIgnore]
   [JsonIgnore]
+  [NotMapped]
   public Percentage? Tint
   {
     get => GetPercentage<DMD.Tint, DXD.Tint>();
@@ -70,6 +71,7 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   /// </remarks>
   [XmlIgnore]
   [JsonIgnore]
+  [NotMapped]
   public Percentage? Shade
   {
     get => GetPercentage<DMD.Shade, DXD.Shade>();
@@ -85,6 +87,7 @@ public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCom
   /// </remarks>
   [XmlIgnore]
   [JsonIgnore]
+  [NotMapped]
   public Percentage? Alpha
   {
     get => GetPercentage<DMD.Alpha, DXD.Alpha>();

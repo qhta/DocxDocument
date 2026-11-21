@@ -816,6 +816,9 @@ public static class ModelTypeMapping
   {
     var modelPropertyInfo = modelElementType.GetModelPropertyInfo(modelProperty.Name);
     var openXmlPropertyName = modelPropertyInfo?.OpenXmlPropertyName ?? modelProperty.Name;
+    if (openXmlType.Name == "FilePackageFeature")
+#pragma warning disable OOXML0001
+      openXmlType = typeof(PackageProperties);
     var openXmlProperty = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
     if (openXmlProperty == null) return null;
 

@@ -500,7 +500,7 @@ public abstract partial class ModelElement
     try
     {
       var openXmlType = openXmlObject.GetType();
-      var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
+      var result = OpenXmlModelConverter.TryUpdateData(this, openXmlObject, openXmlType);
       if (result)
       {
         ClearDirtyProperties();

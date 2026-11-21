@@ -130,6 +130,9 @@ public partial class SystemColor : IColor
   /// Name of the color. It may be used to specify a color by name, such as "Window", "WindowText", etc.
   /// If the color is not found in the SystemColors enumeration, the exception is raised.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public override string? Name
   {
     get

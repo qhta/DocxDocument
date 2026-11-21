@@ -93,6 +93,9 @@ public partial class SchemeColor : IColor
   /// Name of the color. It may be used to specify a color by name, such as "Accent1", "Accent2", etc.
   /// If the color is not found in the SchemeColors enumeration, the exception is raised.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public override string? Name
   {
     get

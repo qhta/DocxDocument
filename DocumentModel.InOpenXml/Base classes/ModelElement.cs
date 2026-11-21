@@ -178,8 +178,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (modelPropertyInfo == null)
       return;
 
+    var backstageType = backstageObject.GetType();
     OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
-      backstageObject.GetType(), newValue);
+      backstageType, newValue);
   }
 
   static ModelElement()

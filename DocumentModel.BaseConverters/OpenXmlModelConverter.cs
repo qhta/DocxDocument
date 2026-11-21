@@ -49,7 +49,7 @@ public static partial class OpenXmlModelConverter
       return (OpenXmlElementType?)result;
 
     var openXmlElement = Activator.CreateInstance(openXmlType)!;
-    UpdateData(modelObject, openXmlElement, openXmlType);
+    TryUpdateData(modelObject, openXmlElement, openXmlType);
     return (OpenXmlElementType?)openXmlElement;
   }
 
@@ -81,7 +81,7 @@ public static partial class OpenXmlModelConverter
       return result;
 
     var openXmlElement = Activator.CreateInstance(openXmlPropertyType)!;
-    UpdateData(modelObject, openXmlElement, openXmlPropertyType);
+    TryUpdateData(modelObject, openXmlElement, openXmlPropertyType);
     return openXmlElement;
   }
 
@@ -213,11 +213,13 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlType">The type of the Open XML element used to determine property mapping.
   /// If null then type of <paramref name="openXmlObject"/> will be used.</param>
   /// <returns>true if the <paramref name="openXmlObject"/> was successfully updated; otherwise, false.</returns>
-  public static bool UpdateData(object modelObject, object openXmlObject, Type? openXmlType = null)
+  public static bool TryUpdateData(object modelObject, object openXmlObject, Type? openXmlType = null)
   {
+    var modelType = modelObject.GetType();
+    if (modelType == typeof(string))
+      return false;
     if (openXmlType == null)
       openXmlType = openXmlObject.GetType();
-    var modelType = modelObject.GetType();
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, openXmlObject, openXmlType, modelType)) return true;
 
     bool done = false;
@@ -315,7 +317,7 @@ public static partial class OpenXmlModelConverter
   /// <returns>True if the property was successfully updated; otherwise, false.</returns>
   public static bool TryUpdateModelProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    if (modelProperty.IsNotMapped == true)
+    if (modelProperty.IsNotMapped || !modelProperty.CanWrite)
       return false;
 
     var modelValue = modelProperty.GetValue(modelObject);
@@ -340,8 +342,11 @@ public static partial class OpenXmlModelConverter
     return result;
   }
 
+  private static int n;
   private static bool TryUpdateModelPropertyCore(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
+    if (modelObject.GetType().Name=="SystemColor" && modelProperty.Name=="Name")
+      Debug.Assert(true);
     if (modelValue is IUpdatableElement updatableElement)
     {
       if (updatableElement.IsUpdating)
@@ -366,16 +371,18 @@ public static partial class OpenXmlModelConverter
       if (shouldMaterializeNestedValue)
         updatableElement.UpdateBackstageObject();
     }
-    else if (modelValue != null)
-    {
-      //Debug.WriteLine($"{modelObject.GetType().Name}.{modelProperty.Name}:{modelValue.GetType().Name}");
-    }
 
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingOpenXmlAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+
+    if (n < 50)
+    {
+      Debug.WriteLine($"{modelObject.GetType()}.{modelProperty.Name}");
+      n++;
+    }
     return false;
   }
   /// <summary>
@@ -603,6 +610,7 @@ public static partial class OpenXmlModelConverter
     if (updatePropertyMethod != null)
     {
       updatePropertyMethod.InvokeDiag(modelObject, [openXmlObject]);
+      return true;
     }
     return false;
   }
@@ -689,7 +697,7 @@ public static partial class OpenXmlModelConverter
       openXmlElement.RemoveChild(child);
     }
     AddChildUsingSchemaOrder(openXmlElement, openXmlChildElement, modelProperty.OpenXmlElementOrder);
-    return UpdateData(modelValue, openXmlChildElement);
+    return TryUpdateData(modelValue, openXmlChildElement);
   }
 
   /// <summary>

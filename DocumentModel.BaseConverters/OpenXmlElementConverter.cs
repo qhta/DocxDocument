@@ -1,6 +1,4 @@
-﻿using DocumentModel.Attributes;
-
-namespace DocumentModel.OpenXml;
+﻿namespace DocumentModel.OpenXml;
 
 
 /// <summary>
@@ -43,7 +41,7 @@ public static class OpenXmlElementConverter
 
 
     var openXmlElement = Activator.CreateInstance(openXmlType)!;
-    OpenXmlModelConverter.UpdateData(modelValue, openXmlElement, openXmlType);
+    OpenXmlModelConverter.TryUpdateData(modelValue, openXmlElement, openXmlType);
     return openXmlElement;
   }
 

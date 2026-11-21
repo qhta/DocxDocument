@@ -4911,7 +4911,7 @@
             <param name="openXmlObject">The collection of OpenXML elements to convert. Can be null.</param>
             <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateData(System.Object,System.Object,System.Type)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateData(System.Object,System.Object,System.Type)">
             <summary>
             Updates the properties of the specified model object by synchronizing their values with the corresponding Open XML
             element properties.
