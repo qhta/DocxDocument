@@ -28,6 +28,7 @@ public partial class ColorHolder<T> : ModelElement
   [DataMember]
   [JsonIgnore]
   [XmlIgnore]
+  [OpenXmlNotMapped]
   public Color? InternalColor
   {
     get => Color?.InternalColor;

@@ -95,10 +95,12 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
       foreach (var propertyInfo in propertyInfos)
       {
-        if (propertyInfo.IsNotMapped)
-          continue;
         source.AppendLine($"      [\"{Escape(propertyInfo.Name)}\"] = new GeneratedPropertyFeatures");
         source.AppendLine("      {");
+        if (propertyInfo.IsNotMapped)
+          source.AppendLine("        IsNotMapped = true,");
+        if (propertyInfo.IsOpenXmlNotMapped)
+          source.AppendLine("        IsOpenXmlNotMapped = true,");
         if (propertyInfo.IsSerializable)
           source.AppendLine($"        IsSerializable = {ToLowerInvariant(propertyInfo.IsSerializable)},");
         if (propertyInfo.IsDataMember)
@@ -161,7 +163,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("      if ((!reflectionProperty.CanWrite || reflectionProperty.SetMethod == null || !reflectionProperty.SetMethod.IsPublic) && !features.IsContentProperty)");
     source.AppendLine("        continue;");
     source.AppendLine("      var modelPropertyInfo = new global::DocumentModel.ModelPropertyInfo(reflectionProperty);");
-    source.AppendLine("      if (!features.IsNotMapped)");
     source.AppendLine("      {");
     source.AppendLine("        modelPropertyInfo.IsSerializable = features.IsSerializable;");
     source.AppendLine("        modelPropertyInfo.IsDataMember = features.IsDataMember;");
@@ -171,6 +172,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("        modelPropertyInfo.IsXmlArray = features.IsXmlArray;");
     source.AppendLine("        modelPropertyInfo.IsContentProperty = features.IsContentProperty;");
     source.AppendLine("        modelPropertyInfo.IsNotMapped = features.IsNotMapped;");
+    source.AppendLine("        modelPropertyInfo.IsOpenXmlNotMapped = features.IsOpenXmlNotMapped;");
     source.AppendLine("        modelPropertyInfo.OpenXmlPropertyName = features.OpenXmlPropertyName;");
     source.AppendLine("        modelPropertyInfo.OpenXmlPropertyDirectAccess = features.OpenXmlPropertyDirectAccess;");
     source.AppendLine("        modelPropertyInfo.OpenXmlAttributeName = features.OpenXmlAttributeName;");
@@ -274,6 +276,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    public bool IsXmlArray { get; init; }");
     source.AppendLine("    public bool IsContentProperty { get; init; }");
     source.AppendLine("    public bool IsNotMapped { get; init; }");
+    source.AppendLine("    public bool IsOpenXmlNotMapped { get; init; }");
     source.AppendLine("    public string? OpenXmlPropertyName { get; init; }");
     source.AppendLine("    public bool OpenXmlPropertyDirectAccess { get; init; }");
     source.AppendLine("    public string? OpenXmlAttributeName { get; init; }");
@@ -384,10 +387,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         Name = property.Name
       };
 
-      generated.IsNotMapped = HasPropertyAttribute(property, "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute")
-        || HasPropertyAttribute(property, "DocumentModel.OpenXmlNotMappedAttribute");
-      if (generated.IsNotMapped)
-        continue;
+      generated.IsNotMapped = HasInheritedPropertyAttribute(property, "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute");
+      generated.IsOpenXmlNotMapped = HasInheritedPropertyAttribute(property, "DocumentModel.OpenXmlNotMappedAttribute");
       generated.IsXmlIgnore = HasPropertyAttribute(property, "System.Xml.Serialization.XmlIgnoreAttribute");
       generated.IsDataMember = HasPropertyAttribute(property, "System.Runtime.Serialization.DataMemberAttribute");
       var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
@@ -664,6 +665,16 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
   /// <returns><see langword="true"/> when a matching attribute is found; otherwise, <see langword="false"/>.</returns>
   private static bool HasPropertyAttribute(IPropertySymbol property, string attributeMetadataName)
     => TryFindPropertyAttribute(property, attributeMetadataName, out _);
+
+  private static bool HasInheritedPropertyAttribute(IPropertySymbol property, string attributeMetadataName)
+  {
+    for (IPropertySymbol? current = property; current is not null; current = current.OverriddenProperty)
+    {
+      if (HasPropertyAttribute(current, attributeMetadataName))
+        return true;
+    }
+    return false;
+  }
 
   /// <summary>
   /// Tries to find an attribute on a property or its original generic definition.
@@ -1352,9 +1363,13 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     /// </summary>
     public bool IsContentProperty { get; set; }
     /// <summary>
-    /// Gets or sets a value indicating whether the property is marked as not mapped.
+    /// Gets or sets a value indicating whether the property has a NotMapped attribute.
     /// </summary>
     public bool IsNotMapped { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property has an OpenXmlNotMapped attribute.
+    /// </summary>
+    public bool IsOpenXmlNotMapped { get; set; }
     /// <summary>
     /// Gets or sets the mapped Open XML property name.
     /// </summary>

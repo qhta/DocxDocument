@@ -70,6 +70,9 @@
             </summary>
             <returns>A populated Styles object.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.TestEdgeCases(System.Boolean)">
+            <inheritdoc />
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.CreateSampleParagraphProperties(System.Boolean)">
             <summary>
             This method is used also in StyleDocDefaultsParagraphPropertiesTest.
@@ -811,6 +814,9 @@
             Creates a new instance of <see cref="T:DocumentModel.Wordprocessing.DocumentSettings"/> populated with sample test data.
             </summary>
             <returns>A <see cref="T:DocumentModel.Wordprocessing.DocumentSettings"/> instance with sample data.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.DocumentSettingsTest.TestEdgeCases(System.Boolean)">
+            <inheritdoc />
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.DocumentSettingsTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.Wordprocessing.DocumentSettings)">
             <summary>

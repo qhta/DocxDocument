@@ -261,6 +261,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     var modelType = otherInstance.GetType();
     foreach (var modelProperty in modelType.GetModelProperties(true))
     {
+      if (modelProperty.IsNotMapped)
+        continue;
+
       var otherValue = modelProperty.GetValue(otherInstance);
       if (otherValue is ModelElement otherElement)
       {

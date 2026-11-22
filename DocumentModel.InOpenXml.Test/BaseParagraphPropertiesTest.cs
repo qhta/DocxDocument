@@ -24,6 +24,83 @@ public class BaseParagraphPropertiesTest : _AbstractModelTestClass<BaseParagraph
     return CreateSampleParagraphProperties(false);
   }
 
+  /// <inheritdoc />
+  protected override bool TestEdgeCases(bool verbose)
+  {
+    if (!base.TestEdgeCases(verbose))
+      return false;
+
+    var cases = new (string Text, int? Distance, int? Chars)[]
+    {
+      ("24pt; 240 chars", 480, 240),
+      ("-1.25pt; -3 chars", -25, -3),
+      ("0; 0 chars", 0, 0),
+      ("24pt", 480, null),
+      ("240 chars", null, 240)
+    };
+    foreach (var item in cases)
+    {
+      var parsed = ParagraphIndent.Parse(item.Text);
+      if (parsed.Distance?.IntValue != item.Distance || parsed.Chars != item.Chars || parsed.ToString() != item.Text)
+      {
+        Console.WriteLine($"ParagraphIndent did not round-trip '{item.Text}'.");
+        return false;
+      }
+    }
+
+    foreach (var text in new[] { "", "24pt;", "; 240 chars", "24pt; invalid chars", "24pt; 240 chars; 1 chars", "auto; 2 chars" })
+    {
+      if (ParagraphIndent.TryParse(text, out _))
+      {
+        Console.WriteLine($"ParagraphIndent unexpectedly accepted '{text}'.");
+        return false;
+      }
+    }
+
+    if (new ParagraphIndent().ToString() != null)
+    {
+      Console.WriteLine("An empty ParagraphIndent should not have a text value.");
+      return false;
+    }
+    Console.WriteLine("ParagraphIndent text round-trips passed.");
+    return TestIndentXmlRoundTrip();
+  }
+
+  private static bool TestIndentXmlRoundTrip()
+  {
+    var source = new BaseParagraphProperties
+    {
+      StartIndent = new ParagraphIndent { Distance = new Twips(480), Chars = 240 },
+      EndIndent = new ParagraphIndent { Distance = new Twips(0), Chars = 0 },
+      HangingIndent = new ParagraphIndent { Distance = new Twips(-25) },
+      FirstLineIndent = new ParagraphIndent { Chars = -3 }
+    };
+    var serializer = XmlSerializationHelper.CreateXmlSerializer(source);
+    using var output = new StringWriter();
+    serializer.Serialize(output, source, XmlSerializationHelper.Namespaces);
+    var root = System.Xml.Linq.XDocument.Parse(output.ToString()).Root!;
+    if ((string?)root.Attribute("startIndent") != "24pt; 240 chars" ||
+        (string?)root.Attribute("endIndent") != "0; 0 chars" ||
+        (string?)root.Attribute("hangingIndent") != "-1.25pt" ||
+        (string?)root.Attribute("firstLineIndent") != "-3 chars")
+    {
+      Console.WriteLine("Paragraph indent XML attributes were not written as expected.");
+      return false;
+    }
+
+    using var input = new StringReader(output.ToString());
+    var restored = (BaseParagraphProperties?)serializer.Deserialize(input);
+    if (restored?.StartIndent?.Distance?.IntValue != 480 || restored.StartIndent.Chars != 240 ||
+        restored.EndIndent?.Distance?.IntValue != 0 || restored.EndIndent.Chars != 0 ||
+        restored.HangingIndent?.Distance?.IntValue != -25 || restored.HangingIndent.Chars != null ||
+        restored.FirstLineIndent?.Distance != null || restored.FirstLineIndent?.Chars != -3)
+    {
+      Console.WriteLine("Paragraph indent XML values were not restored correctly.");
+      return false;
+    }
+    Console.WriteLine("Paragraph indent XML round-trip passed.");
+    return true;
+  }
 
   /// <summary>
   /// This method is used also in StyleDocDefaultsParagraphPropertiesTest.

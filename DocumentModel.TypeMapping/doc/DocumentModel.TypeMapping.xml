@@ -139,7 +139,12 @@
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsNotMapped">
             <summary>
-            Gets or sets a value indicating whether the property is not mapped to any XML representation.
+            Gets or sets a value indicating whether the property has a NotMapped attribute.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.IsOpenXmlNotMapped">
+            <summary>
+            Gets or sets a value indicating whether the property has an <see cref="T:DocumentModel.OpenXmlNotMappedAttribute"/>.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyName">

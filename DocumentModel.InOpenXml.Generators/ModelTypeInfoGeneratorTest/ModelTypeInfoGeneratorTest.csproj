@@ -8,6 +8,12 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DocumentModel.InOpenXml.Generators.csproj" />
+    <ProjectReference Include="..\..\DocumentModel.BaseConverters\DocumentModel.BaseConverters.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\DocumentModel.XmlSerialization\XmlSerializationReader.cs" Link="XmlSerializationReader.cs" />
+    <Compile Include="..\..\DocumentModel.XmlSerialization\XmlSerializationWriter.cs" Link="XmlSerializationWriter.cs" />
   </ItemGroup>
 
   <ItemGroup>

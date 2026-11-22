@@ -267,8 +267,9 @@ public static class ModelTypeMapping
         .Any(attribute => attribute.AttributeType.FullName == "System.Runtime.Serialization.DataMemberAttribute");
       modelPropertyInfo.IsXmlIgnore = property.GetCustomAttributeDiag<XmlIgnoreAttribute>() != null;
 
-      modelPropertyInfo.IsNotMapped = property.GetCustomAttributes(true)
-        .Any(attribute => attribute.GetType().Name == "NotMappedAttribute");
+      modelPropertyInfo.IsNotMapped = Attribute.GetCustomAttributes(property, true)
+        .Any(attribute => attribute.GetType().FullName == "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute");
+      modelPropertyInfo.IsOpenXmlNotMapped = Attribute.IsDefined(property, typeof(OpenXmlNotMappedAttribute), true);
       modelPropertyInfo.IsSerializable = IsSerializableProperty(property, modelPropertyInfo.IsXmlIgnore, modelPropertyInfo.IsDataMember);
       if (modelPropertyInfo.IsXmlIgnore)
         continue;

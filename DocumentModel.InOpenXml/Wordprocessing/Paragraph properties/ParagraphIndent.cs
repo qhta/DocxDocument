@@ -79,23 +79,24 @@ public class ParagraphIndent: ModelElement<DXW.Indentation>
   }
 
   /// <summary>
-  /// Converts the current intent settings to a human-readable string representation, indicating whether intent is automatic, specified in characters, or specified in twentieths of a point.
+  /// Converts the indentation settings to a string, preserving both distance and characters when specified.
   /// </summary>
-  /// <returns>"{Chars} chars", "{Distance}", or null if no settings are defined.</returns>
+  /// <returns>"{Distance}; {Chars} chars", "{Chars} chars", "{Distance}", or null if no settings are defined.</returns>
   public override string? ToString()
   {
+    var distance = Distance?.ToString(MeasureUnit.Points);
     if (Chars != null)
-      return $"{Chars} chars";
-    if (Distance != null)
-      return $"{Distance.ToString(MeasureUnit.Points)}";
-
-    return null;
+    {
+      var chars = $"{Chars.Value.ToString(System.Globalization.CultureInfo.InvariantCulture)} chars";
+      return distance != null ? $"{distance}; {chars}" : chars;
+    }
+    return distance;
   }
 
   /// <summary>
-  /// Parses a string representation of paragraph intent settings and returns a corresponding ParagraphIndent instance.
+  /// Parses paragraph indentation from a distance, a character count, or both separated by a semicolon.
   /// </summary>
-  /// <param name="value">The string representation of the paragraph intent settings.</param>
+  /// <param name="value">A value such as "24pt", "240 chars", or "24pt; 240 chars".</param>
   /// <returns>A ParagraphIndent instance corresponding to the provided string.</returns>
   /// <exception cref="FormatException">Thrown if the string cannot be parsed into a valid ParagraphIndent instance.</exception>
   public static ParagraphIndent Parse(string value)
@@ -116,23 +117,35 @@ public class ParagraphIndent: ModelElement<DXW.Indentation>
     result = null;
     if (string.IsNullOrWhiteSpace(value))
       return false;
-    var intent = new ParagraphIndent();
-    if (value.EndsWith("chars", StringComparison.OrdinalIgnoreCase))
+
+    value = value.Trim();
+    var parts = value.Split(';');
+    if (parts.Length > 2)
+      return false;
+
+    var indent = new ParagraphIndent();
+    var charsPart = parts[parts.Length - 1].Trim();
+    if (charsPart.EndsWith("chars", StringComparison.OrdinalIgnoreCase))
     {
-      var linesPart = value.Substring(0, value.Length - 5).Trim();
-      if (int.TryParse(linesPart, out int chars))
+      var number = charsPart.Substring(0, charsPart.Length - 5).Trim();
+      if (!int.TryParse(number, System.Globalization.NumberStyles.Integer,
+          System.Globalization.CultureInfo.InvariantCulture, out var chars))
+        return false;
+      indent.Chars = chars;
+      if (parts.Length == 2)
       {
-        intent.Chars = chars;
-        result = intent;
-        return true;
+        if (!Twips.TryParse(parts[0].Trim(), out var distance))
+          return false;
+        indent.Distance = distance;
       }
-    }
-    if (Twips.TryParse(value, out Twips? twips))
-    {
-      intent.Distance = twips;
-      result = intent;
+      result = indent;
       return true;
     }
-    return false;
+
+    if (parts.Length != 1 || !Twips.TryParse(value, out var twips))
+      return false;
+    indent.Distance = twips;
+    result = indent;
+    return true;
   }
 }

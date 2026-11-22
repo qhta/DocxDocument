@@ -16,7 +16,6 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// Represents the name of the model element.
   /// Setting this property will raise the NameChanged event if the name changes.
   /// </summary>
-  [OpenXmlNotMapped]
   public virtual string? Name
   {
     get => _name;
@@ -31,9 +30,6 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   ///   Property identifier. Should be unique within the document properties.
   ///   In OpenXml property identifiers start from 2.
   /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [OpenXmlNotMapped]
   public virtual int? PropertyId
   {
     get => _propertyId;
@@ -114,9 +110,6 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// <see href="https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.customproperties.customdocumentproperty.linktarget"/>
   /// </para>
   /// </remarks>
-  [XmlIgnore]
-  [JsonIgnore]
-  [OpenXmlNotMapped]
   public virtual string? LinkTarget
   {
     get => _linkTarget;

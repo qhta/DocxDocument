@@ -13,15 +13,17 @@ internal class Program
     }
     finally
     {
-      ReportTotalTestTimings();
-      ReportGetCustomAttributeCounters();
-      ReportDirectCallCounters();
-      ReportConverterTimings();
-      Console.WriteLine();
+
       if (passed)
+      {
+        ReportTotalTestTimings();
+        ReportGetCustomAttributeCounters();
+        ReportDirectCallCounters();
+        ReportConverterTimings();
+        Console.WriteLine();
         Console.WriteLine("All tests passed.");
-      else
-        Console.WriteLine("Some tests failed.");
+      }
+
     }
   }
 

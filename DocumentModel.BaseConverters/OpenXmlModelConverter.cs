@@ -317,7 +317,7 @@ public static partial class OpenXmlModelConverter
   /// <returns>True if the property was successfully updated; otherwise, false.</returns>
   public static bool TryUpdateModelProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    if (modelProperty.IsNotMapped || !modelProperty.CanWrite)
+    if (modelProperty.IsNotMapped || modelProperty.IsOpenXmlNotMapped || !modelProperty.CanWrite)
       return false;
 
     var modelValue = modelProperty.GetValue(modelObject);
@@ -336,6 +336,8 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateModelProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     using var timer = new DirectCallTimer(typeof(OpenXmlModelConverter));
+    if (modelProperty.IsNotMapped || modelProperty.IsOpenXmlNotMapped)
+      return false;
     var result = TryUpdateModelPropertyCore(modelObject, modelProperty, openXmlObject, openXmlType, modelValue);
     if (result)
       timer.Record(nameof(TryUpdateModelProperty) + "[true]");
@@ -1095,10 +1097,7 @@ public static partial class OpenXmlModelConverter
     bool loaded = false;
     foreach (var modelPropertyInfo in modelTypeInfo.ModelPropertiesInfo!.Properties)
     {
-      if (!modelPropertyInfo.IsNotMapped)
-      {
-        if (LoadProperty(modelObject, modelPropertyInfo, openXmlObject)) loaded = true;
-      }
+      if (LoadProperty(modelObject, modelPropertyInfo, openXmlObject)) loaded = true;
     }
     return loaded;
   }
@@ -1112,6 +1111,7 @@ public static partial class OpenXmlModelConverter
   /// <returns>true if the property was successfully loaded; otherwise, false.</returns>
   public static bool LoadProperty(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject)
   {
+    if (modelProperty.IsNotMapped || modelProperty.IsOpenXmlNotMapped) return false;
     if (TryLoadUsingPropertyLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingTypeLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingElementAttribute(modelObject, modelProperty, openXmlObject)) return true;

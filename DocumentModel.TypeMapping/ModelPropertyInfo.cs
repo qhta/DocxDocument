@@ -89,9 +89,14 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public MethodInfo? UpdateMethod { [DebuggerStepThrough] get; set; }
 
   /// <summary>
-  /// Gets or sets a value indicating whether the property is not mapped to any XML representation.
+  /// Gets or sets a value indicating whether the property has a NotMapped attribute.
   /// </summary>
   public bool IsNotMapped { [DebuggerStepThrough] get; set; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether the property has an <see cref="OpenXmlNotMappedAttribute"/>.
+  /// </summary>
+  public bool IsOpenXmlNotMapped { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the name  of the <see cref="OpenXmlPropertyAttribute"/> associated with the model property, if any.

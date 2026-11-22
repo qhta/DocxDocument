@@ -1,10 +1,9 @@
 ﻿namespace DocumentModel;
 
 /// <summary>
-/// Determines that decorated type is not mapped to OpenXml type.
+/// Determines that decorated type or property is not mapped to OpenXml type.
 /// </summary>
-[AttributeUsage(AttributeTargets.Property |
-  AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Enum | AttributeTargets.Field, Inherited = false, AllowMultiple = false)]
+[AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Enum | AttributeTargets.Field | AttributeTargets.Property, Inherited = true, AllowMultiple = false)]
 public class OpenXmlNotMappedAttribute : Attribute
 {
 

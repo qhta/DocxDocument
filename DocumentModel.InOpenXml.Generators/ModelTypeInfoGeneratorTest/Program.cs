@@ -5,6 +5,12 @@ using DocumentModel.InOpenXml.Generators;
 using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 
+if (args.Length == 1 && args[0] == "--verify-mapping-attributes")
+{
+  MappingAttributeRegression.Run();
+  return 0;
+}
+
 const string defaultOutputPath = @"D:\OneDrive\VS\Projects\DocxDocument\DocumentModel.InOpenXml\obj\Generated\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.ModelTypeInfoGenerator\GeneratedModelTypeInfoRegistrar.g.cs";
 
 var outputPath = args.Length > 0 ? args[0] : defaultOutputPath;

@@ -1,0 +1,141 @@
+using System.Reflection;
+using System.Xml;
+using System.Xml.Linq;
+
+using DocumentModel;
+using DocumentModel.InOpenXml.Generators;
+using DocumentModel.OpenXml;
+using DocumentModel.XmlSerialization;
+
+using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis.CSharp;
+
+internal static class MappingAttributeRegression
+{
+  public static void Run()
+  {
+    const string source = """
+      using System.ComponentModel.DataAnnotations.Schema;
+      using System.Runtime.Serialization;
+      using System.Xml.Serialization;
+      using DocumentModel;
+
+      public class GeneratedModel
+      {
+        [DataMember, NotMapped] public string General { get; set; } = "general";
+        [DataMember, OpenXmlNotMapped] public string OpenOnly { get; set; } = "open";
+        [DataMember, NotMapped, OpenXmlNotMapped] public string Both { get; set; } = "both";
+        [DataMember] public string Normal { get; set; } = "normal";
+        [DataMember, XmlIgnore, OpenXmlNotMapped] public string Ignored { get; set; } = "ignored";
+        [NotMapped] public virtual string InheritedGeneral { get; set; } = "";
+        [OpenXmlNotMapped] public virtual string InheritedOpen { get; set; } = "";
+        public int Calls;
+        public void Update(object target) { Calls++; }
+        public void Load(object target) { Calls++; }
+      }
+      public class GeneratedDerived : GeneratedModel
+      {
+        public override string InheritedGeneral { get; set; } = "";
+        public override string InheritedOpen { get; set; } = "";
+      }
+      [XmlRoot("ReflectionModel")]
+      public class ReflectionModel<T> : GeneratedModel { }
+      public class ReflectionDerived<T> : GeneratedModel
+      {
+        public override string InheritedGeneral { get; set; } = "";
+        public override string InheritedOpen { get; set; } = "";
+      }
+      """;
+
+    var platformAssemblies = ((string)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES")!)
+      .Split(Path.PathSeparator);
+    var references = platformAssemblies
+      .Concat(new[] { typeof(ModelPropertyInfo).Assembly.Location, typeof(OpenXmlNotMappedAttribute).Assembly.Location })
+      .Distinct(StringComparer.OrdinalIgnoreCase)
+      .Select(path => MetadataReference.CreateFromFile(path));
+    var compilation = CSharpCompilation.Create("MappingAttributeRegressionInput",
+      [CSharpSyntaxTree.ParseText(source)], references,
+      new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary));
+    GeneratorDriver driver = CSharpGeneratorDriver.Create(new ModelTypeInfoGenerator().AsSourceGenerator());
+    driver = driver.RunGeneratorsAndUpdateCompilation(compilation, out var output, out var diagnostics);
+    using var stream = new MemoryStream();
+    var result = output.Emit(stream);
+    var errors = diagnostics.Concat(result.Diagnostics).Where(d => d.Severity == DiagnosticSeverity.Error).ToArray();
+    if (errors.Length != 0)
+      throw new InvalidOperationException(string.Join(Environment.NewLine, errors.Select(error => error.ToString())));
+
+    var assembly = Assembly.Load(stream.ToArray());
+    var generatedType = assembly.GetType("GeneratedModel", true)!;
+    var reflectedType = assembly.GetType("ReflectionModel`1", true)!.MakeGenericType(typeof(int));
+    foreach (var type in new[] { generatedType, reflectedType })
+    {
+      var info = type.GetModelPropertiesInfo();
+      CheckFlags(info, "General", true, false);
+      CheckFlags(info, "OpenOnly", false, true);
+      CheckFlags(info, "Both", true, true);
+      CheckFlags(info, "Normal", false, false);
+      CheckFlags(info, "Ignored", false, true);
+      CheckXml(type);
+      CheckConversion(type, info);
+    }
+
+    var generatedDerived = assembly.GetType("GeneratedDerived", true)!;
+    var reflectedDerived = assembly.GetType("ReflectionDerived`1", true)!.MakeGenericType(typeof(int));
+    foreach (var type in new[] { generatedDerived, reflectedDerived })
+    {
+      var info = type.GetModelPropertiesInfo();
+      CheckFlags(info, "InheritedGeneral", true, false);
+      CheckFlags(info, "InheritedOpen", false, true);
+    }
+    Console.WriteLine("Mapping attribute regression checks passed.");
+  }
+
+  private static void CheckFlags(ModelPropertiesInfo info, string name, bool notMapped, bool openXmlNotMapped)
+  {
+    if (!info.PropertiesByName.TryGetValue(name, out var property) ||
+        property.IsNotMapped != notMapped || property.IsOpenXmlNotMapped != openXmlNotMapped)
+      throw new InvalidOperationException($"Incorrect mapping flags for {name}.");
+  }
+
+  private static void CheckXml(Type type)
+  {
+    var instance = Activator.CreateInstance(type)!;
+    using var text = new StringWriter();
+    using (var writer = XmlWriter.Create(text))
+      new XmlSerializationWriter(writer).Write(instance);
+    var xml = XDocument.Parse(text.ToString());
+    var root = xml.Root!;
+    if ((string?)root.Attribute("OpenOnly") != "open" || (string?)root.Attribute("Normal") != "normal" ||
+        root.Attribute("General") != null || root.Attribute("Both") != null || root.Attribute("Ignored") != null)
+      throw new InvalidOperationException($"Incorrect XML output for {type}.");
+
+    root.SetAttributeValue("OpenOnly", "changed");
+    root.SetAttributeValue("General", "changed");
+    root.SetAttributeValue("Both", "changed");
+    using var reader = XmlReader.Create(new StringReader(xml.ToString()));
+    var restored = new XmlSerializationReader(reader).Read(type);
+    if ((string?)type.GetProperty("OpenOnly")!.GetValue(restored) != "changed" ||
+        (string?)type.GetProperty("General")!.GetValue(restored) != "general" ||
+        (string?)type.GetProperty("Both")!.GetValue(restored) != "both")
+      throw new InvalidOperationException($"Incorrect XML input for {type}.");
+  }
+
+  private static void CheckConversion(Type type, ModelPropertiesInfo info)
+  {
+    var instance = Activator.CreateInstance(type)!;
+    var target = new object();
+    foreach (var name in new[] { "General", "OpenOnly", "Both", "Normal" })
+    {
+      var property = info.PropertiesByName[name];
+      property.UpdateMethod = type.GetMethod("Update");
+      property.LoadMethod = type.GetMethod("Load");
+      var expected = name == "Normal";
+      if (OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target, typeof(object)) != expected ||
+          OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target, typeof(object), "value") != expected ||
+          OpenXmlModelConverter.LoadProperty(instance, property, target) != expected)
+        throw new InvalidOperationException($"Incorrect Open XML conversion for {type}.{name}.");
+    }
+    if ((int)type.GetField("Calls")!.GetValue(instance)! != 3)
+      throw new InvalidOperationException($"Unexpected conversion callbacks for {type}.");
+  }
+}
