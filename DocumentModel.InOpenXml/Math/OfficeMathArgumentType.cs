@@ -12,7 +12,7 @@ public abstract class OfficeMathArgumentType<OpenXmlType> : ModelElementWithItem
   ///  Specifies the properties of the argument, such as its alignment and spacing.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.Base.ArgumentProperties))]
+  [OpenXmlElement(typeof(DXM.ArgumentProperties))]
   public ArgumentProperties? ArgumentProperties
   {
     get => GetProperty(ref _ArgumentProperties);

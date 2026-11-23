@@ -19,7 +19,7 @@ public partial class PreSubSuperProperties : ModelElement<DXM.PreSubSuperPropert
   ///   Specifies formatting of pre-sub-superscript object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.PreSubSuperProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

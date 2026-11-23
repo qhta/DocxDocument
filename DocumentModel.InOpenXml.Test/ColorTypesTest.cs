@@ -44,10 +44,12 @@ public class ColorTypesTest : BaseThemeTest
 
   private static bool TestColorPropertyMapping()
   {
-    if (typeof(DocumentModel.Drawings.SchemeColor).GetModelPropertyInfo("LastColor")?.IsOpenXmlNotMapped != true ||
-        typeof(WordColor).GetModelPropertyInfo("Tint")?.IsOpenXmlNotMapped != true ||
-        typeof(WordColor).GetModelPropertyInfo("Shade")?.IsOpenXmlNotMapped != true)
-      throw new InvalidOperationException("Color convenience property mapping is incorrect.");
+    if (typeof(DocumentModel.Drawings.SchemeColor).GetModelPropertyInfo("LastColor")?.IsOpenXmlNotMapped != true)
+      throw new InvalidOperationException("DocumentModel.Drawings.SchemeColor.LastColor should have [IsOpenXmlNotMapped] attribute");
+    if (typeof(WordColor).GetModelPropertyInfo("Tint")?.IsOpenXmlNotMapped != true)
+      throw new InvalidOperationException("DocumentModel.Wordprocessing.WordColor.Tint should have [IsOpenXmlNotMapped] attribute");
+    if (typeof(WordColor).GetModelPropertyInfo("Shade")?.IsOpenXmlNotMapped != true)
+      throw new InvalidOperationException("DocumentModel.Wordprocessing.WordColor.Shade should have [IsOpenXmlNotMapped] attribute");
 
     var model = new WordColor { ThemeTint = new HexPercent((byte)128), ThemeShade = new HexPercent((byte)64) };
     var target = new DXW.Color();
@@ -75,11 +77,19 @@ public class ColorTypesTest : BaseThemeTest
       var type = model.GetType();
       var colorProperty = type.GetModelPropertyInfo("Color")!;
       var aliases = new[] { "RgbColorModelHex", "RgbColorModelPercentage", "HslColor", "SystemColor", "PresetColor", "SchemeColor" };
-      if (!colorProperty.IsXmlIgnore || colorProperty.LoadMethod == null || colorProperty.UpdateMethod == null ||
-          aliases.Any(name => type.GetModelPropertyInfo(name)?.IsOpenXmlNotMapped != true))
+      if (!colorProperty.IsXmlIgnore || colorProperty.LoadMethod == null || colorProperty.UpdateMethod == null)
       {
-        Console.WriteLine($"Color mapping metadata is incorrect for {type.Name}.");
+        Console.WriteLine($"Color mapping callbacks or XML-ignore metadata are incorrect for {type.Name}.");
         return false;
+      }
+      foreach (var alias in aliases)
+      {
+        var property = type.GetModelPropertyInfo(alias);
+        if (property != null && !property.IsOpenXmlNotMapped)
+        {
+          Console.WriteLine($"{type.Name}.{alias} must not be independently mapped to Open XML.");
+          return false;
+        }
       }
 
       colorProperty.SetValue(model, new ColorType(new RgbColorModelHex { Value = new HexColor("336699") }));

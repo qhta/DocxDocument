@@ -19,6 +19,8 @@ public sealed partial class TableGrid : BaseTableGrid<DXW.TableGrid>
   /// <summary>
   /// Change interface for the previous table grid, enabling tracking and management of grid revisions.
   /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXW.TableGridChange))]
   public TableGridChange? TableGridChange
   {
     get => GetProperty(ref _TableGridChange);

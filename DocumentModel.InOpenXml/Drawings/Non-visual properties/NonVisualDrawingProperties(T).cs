@@ -17,7 +17,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   Application defined unique identifier.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Id")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
     get => GetProperty(ref _Id);
@@ -29,7 +29,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   Name compatible with Object Model (non-unique).
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Name")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Name))]
   public string? Name
   {
     get => GetProperty(ref _Name);
@@ -41,7 +41,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   Description of the drawing element.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Description")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Description))]
   public string? Description
   {
     get => GetProperty(ref _Description);
@@ -53,7 +53,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   Flag determining to show or hide this element.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Hidden")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Hidden))]
   public bool? Hidden
   {
     get => GetProperty(ref _Hidden);
@@ -65,7 +65,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   Title
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Title")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Title))]
   public string? Title
   {
     get => GetProperty(ref _Title);
@@ -77,7 +77,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   IHyperlink associated with clicking or selecting the element..
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("HyperlinkOnClick")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
     get => GetProperty(ref _HyperlinkOnClick);
@@ -89,7 +89,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   IHyperlink associated with hovering over the element..
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("HyperlinkOnHover")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.HyperlinkOnHover))]
   public HyperlinkOnHover? HyperlinkOnHover
   {
     get => GetProperty(ref _HyperlinkOnHover);
@@ -101,7 +101,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
   ///   Future extension.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("NonVisualDrawingPropertiesExtensionList")]
+  [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
   public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
   {
     get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList);

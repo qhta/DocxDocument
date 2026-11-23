@@ -32,7 +32,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   ///   Specifies formatting of bar function argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.BarProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

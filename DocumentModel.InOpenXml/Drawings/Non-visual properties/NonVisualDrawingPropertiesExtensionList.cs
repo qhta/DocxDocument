@@ -107,15 +107,4 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   }
   private ScriptLink? _ScriptLink;
 
-  /// <summary>
-  /// Uri string associated with the extension.
-  /// </summary>
-  [DataMember]
-  [OpenXmlProperty(nameof(DXD.NonVisualDrawingPropertiesExtension.Uri))]
-  public string? Uri
-  {
-    get => GetProperty(ref _Uri);
-    set => SetProperty(ref _Uri, value);
-  }
-  private string? _Uri;
 }

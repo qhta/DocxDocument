@@ -67,6 +67,8 @@ public partial class Numerator : OfficeMathArgumentType<DXM.Numerator>
   /// <summary>
   ///   Specifies formatting of argument object.
   /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

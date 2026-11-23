@@ -29047,7 +29047,6 @@
       <w:tr w14:paraId="0CB5765C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000F407E" w:rsidTr="009B063F">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:jc w:val="center" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -29655,7 +29654,6 @@
       <w:tr w14:paraId="4B7815A8" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000F407E" w:rsidTr="009B063F">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:jc w:val="center" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -59106,7 +59104,6 @@
       <w:tr w14:paraId="30C15230" w14:textId="77777777" w:rsidR="001C0FE5" w:rsidRPr="00EA1E3A" w:rsidTr="001C0FE5">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="70" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -109247,7 +109244,6 @@
       <w:tr w14:paraId="4B6076B7" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00A76754">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -109991,7 +109987,6 @@
       <w:tr w14:paraId="23518395" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00116675">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -110662,7 +110657,6 @@
       <w:tr w14:paraId="7DBBF096" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00272231" w:rsidTr="00CD67D1">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -158370,7 +158364,6 @@
       <w:tr w14:paraId="58BA08AC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00A1424A" w:rsidTr="00197F93">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -160536,7 +160529,6 @@
       <w:tr w14:paraId="7C6BF322" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00832062" w:rsidTr="00197F93">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -188580,7 +188572,6 @@
       <w:tr w14:paraId="65DC3868" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="003C64EA">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -208135,7 +208126,6 @@
       <w:tr w14:paraId="56193928" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000E7252" w:rsidTr="00EB5F09">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -212544,7 +212534,6 @@
       <w:tr w14:paraId="0AF52305" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000E7252" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -218111,7 +218100,6 @@
       <w:tr w14:paraId="2D548925" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="000E7252" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -225414,7 +225402,6 @@
       <w:tr w14:paraId="7ED8F129" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="008528E8" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -231164,7 +231151,6 @@
       <w:tr w14:paraId="2C3A7F99" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="008528E8" w:rsidTr="00934AAA">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -235975,7 +235961,6 @@
       <w:tr w14:paraId="593B87F1" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00B4208A" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -239326,7 +239311,6 @@
       <w:tr w14:paraId="159195B0" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="008778EF" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -242967,7 +242951,6 @@
       <w:tr w14:paraId="658D2306" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -245210,7 +245193,6 @@
       <w:tr w14:paraId="26A1B3EB" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="004B0EDC" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -249745,7 +249727,6 @@
       <w:tr w14:paraId="409D273C" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="004B0EDC" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -251889,7 +251870,6 @@
       <w:tr w14:paraId="668EEB1A" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00A05A83" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -254404,7 +254384,6 @@
       <w:tr w14:paraId="739B4BC9" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00070DDE" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -257673,7 +257652,6 @@
       <w:tr w14:paraId="07992140" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00F6388C" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -265714,7 +265692,6 @@
       <w:tr w14:paraId="5A7CCFEF" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -282863,7 +282840,6 @@
       <w:tr w14:paraId="0D4994A7" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -283625,7 +283601,6 @@
       <w:tr w14:paraId="15C84A91" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -284254,7 +284229,6 @@
       <w:tr w14:paraId="766E1E80" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -284550,7 +284524,6 @@
       <w:tr w14:paraId="67BE9D9B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -284966,7 +284939,6 @@
       <w:tr w14:paraId="60E6D257" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="002369C2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="510" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -310654,7 +310626,6 @@
       <w:tr w14:paraId="4E3B508B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="00793335">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -318929,7 +318900,6 @@
       <w:tr w14:paraId="024E05C3" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -319460,7 +319430,6 @@
       <w:tr w14:paraId="69A62789" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -336573,7 +336542,6 @@
       <w:tr w14:paraId="0A5D73F8" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="002538C5" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="300" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -337664,7 +337632,6 @@
       <w:tr w14:paraId="33CDF901" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -338595,7 +338562,6 @@
       <w:tr w14:paraId="5813317E" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -339500,7 +339466,6 @@
       <w:tr w14:paraId="0EB10A3B" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -339824,7 +339789,6 @@
       <w:tr w14:paraId="0CDEF0C9" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -340270,7 +340234,6 @@
       <w:tr w14:paraId="0F084643" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -340856,7 +340819,6 @@
       <w:tr w14:paraId="48854183" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -342033,7 +341995,6 @@
       <w:tr w14:paraId="19479D1D" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -342715,7 +342676,6 @@
       <w:tr w14:paraId="6A558632" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -344351,7 +344311,6 @@
       <w:tr w14:paraId="612B1207" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -345233,7 +345192,6 @@
       <w:tr w14:paraId="69708A64" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -346809,7 +346767,6 @@
       <w:tr w14:paraId="709BCB2A" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -347336,7 +347293,6 @@
       <w:tr w14:paraId="7EBAE838" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -347744,7 +347700,6 @@
       <w:tr w14:paraId="37CD3D94" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -348366,7 +348321,6 @@
       <w:tr w14:paraId="220E3027" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -349856,7 +349810,6 @@
       <w:tr w14:paraId="24857183" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -350490,7 +350443,6 @@
       <w:tr w14:paraId="7E8AF0BC" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -350693,7 +350645,6 @@
       <w:tr w14:paraId="0E91667F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -352696,7 +352647,6 @@
       <w:tr w14:paraId="26C23719" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -353519,7 +353469,6 @@
       <w:tr w14:paraId="61AE1DFA" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -395724,7 +395673,6 @@
       <w:tr w14:paraId="03A1A048" w14:textId="77777777" w:rsidR="00B6111E" w:rsidRPr="00E26930" w:rsidTr="009E05BF">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -402467,7 +402415,6 @@
       <w:tr w14:paraId="2C576209" w14:textId="77777777" w:rsidR="00B6111E" w:rsidRPr="005A2A72" w:rsidTr="006710A2">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -403660,7 +403607,6 @@
       <w:tr w14:paraId="4B8CDDC9" w14:textId="77777777" w:rsidR="000F7F70" w:rsidRPr="00792FB0" w:rsidTr="00DA772A">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:jc w:val="center" />
         </w:trPr>
         <w:tc>
           <w:tcPr>
@@ -441845,7 +441791,6 @@
       <w:tr w14:paraId="52BAB16F" w14:textId="77777777" w:rsidR="00DC5A5D" w:rsidRPr="00001019" w:rsidTr="001F5C2B">
         <w:trPr>
           <w:cnfStyle w:evenHBand="0" w:evenVBand="0" w:firstColumn="0" w:firstRow="1" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastColumn="0" w:lastRow="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0" w:oddHBand="0" w:oddVBand="0" w:val="100000000000" />
-          <w:trHeight w:val="20" />
         </w:trPr>
         <w:tc>
           <w:tcPr>

@@ -1,6 +1,4 @@
-﻿using DocumentModel.Drawings.Office;
-
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents an extension for non-visual drawing properties, providing additional metadata and configuration options.
 /// </summary>

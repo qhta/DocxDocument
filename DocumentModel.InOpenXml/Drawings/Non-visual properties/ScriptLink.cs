@@ -8,7 +8,7 @@
 [XmlRoot("ScriptLink", Namespace = "DocumentModel.Drawings.Office.ScriptLink")]
 [ChildOf(typeof(DMD.GraphicData))]
 [ChildOf(typeof(DMD.NonVisualDrawingPropertiesExtension))]
-[ChildOf(typeof(DMD.NonVisualDrawingPropertiesExtension<>))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension<>))]
 public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
 {
   /// <summary>

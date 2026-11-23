@@ -94,6 +94,7 @@ public partial class SchemeColor : DrawingColor<DXD.SchemeColor>, IDrawingColor
   /// <summary>
   /// Gets or sets the last known RGB color value for the scheme color.
   /// </summary>
+  [OpenXmlNotMapped]
   public HexColor? LastColor
   {
     get => _LastColor ??= GetColorScheme();

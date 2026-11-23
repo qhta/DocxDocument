@@ -67,8 +67,15 @@ namespace DocumentModel.Math;
 [ChildOf(typeof(Radical))]
 public partial class Degree : OfficeMathArgumentType<DXM.Degree>
 {
- /// <summary>
- /// Specifies formatting of degree argument.
- /// </summary>
- public ControlProperties? ControlProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  /// <summary>
+  /// Specifies formatting of degree argument.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

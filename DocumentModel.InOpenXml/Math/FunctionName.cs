@@ -69,6 +69,8 @@ public partial class FunctionName : OfficeMathArgumentType<DXM.FunctionName>
   /// <summary>
   ///   Specifies formatting of argument object.
   /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

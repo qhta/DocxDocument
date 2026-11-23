@@ -106,7 +106,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// Specifies the set of conditional table style formatting properties applied to this table row.
   /// </summary>
   [DataMember]
-
+  [OpenXmlElement(typeof(DXW.ConditionalFormatStyle))]
   public ConditionalFormatFlags? ConditionalFormatFlags
   {
     get => ConditionalFormatStyle?.FormatFlags;

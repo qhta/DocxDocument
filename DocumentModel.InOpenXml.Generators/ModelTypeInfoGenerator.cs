@@ -387,10 +387,10 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         Name = property.Name
       };
 
+      generated.IsDataMember = HasPropertyAttribute(property, "System.Runtime.Serialization.DataMemberAttribute");
       generated.IsNotMapped = HasInheritedPropertyAttribute(property, "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute");
       generated.IsOpenXmlNotMapped = HasInheritedPropertyAttribute(property, "DocumentModel.OpenXmlNotMappedAttribute");
       generated.IsXmlIgnore = HasPropertyAttribute(property, "System.Xml.Serialization.XmlIgnoreAttribute");
-      generated.IsDataMember = HasPropertyAttribute(property, "System.Runtime.Serialization.DataMemberAttribute");
       var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
       generated.OpenXmlPropertyName = openXmlPropertyName;
       generated.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
@@ -405,7 +405,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       generated.OpenXmlItemTypeName = GetOpenXmlItemTypeName(property);
       generated.LoadMethodName = GetLoadMethodName(property);
       generated.UpdateMethodName = GetUpdateMethodName(property);
-
       var isSerializable = IsSerializableProperty(property, generated.IsXmlIgnore, generated.IsDataMember);
       if (contentPropertyName is not null && property.Name == contentPropertyName)
       {

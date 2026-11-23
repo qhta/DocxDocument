@@ -344,10 +344,11 @@ public static partial class OpenXmlModelConverter
     return result;
   }
 
-  private static int n;
+  private static List<string> NotUpdatedProperties = new();
+
   private static bool TryUpdateModelPropertyCore(object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
-    if (modelObject.GetType().Name=="SystemColor" && modelProperty.Name=="Name")
+    if (modelObject.GetType().Name == "Group" && modelProperty.Name == "AnchorId")
       Debug.Assert(true);
     if (modelValue is IUpdatableElement updatableElement)
     {
@@ -380,10 +381,10 @@ public static partial class OpenXmlModelConverter
     if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingOpenXmlAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
 
-    if (n < 50)
+    if (!NotUpdatedProperties.Contains($"{modelObject.GetType()}.{modelProperty.Name}"))
     {
       Debug.WriteLine($"{modelObject.GetType()}.{modelProperty.Name}");
-      n++;
+      NotUpdatedProperties.Add($"{modelObject.GetType()}.{modelProperty.Name}");
     }
     return false;
   }
@@ -417,7 +418,7 @@ public static partial class OpenXmlModelConverter
         }
       }
     }
-    return false;
+    return true;
   }
 
   /// <summary>
@@ -462,28 +463,13 @@ public static partial class OpenXmlModelConverter
           && openXmlProperty.PropertyType.IsEqualOrSubclassOf(typeof(DX.OpenXmlElement))
           && currentOpenXmlValue is DX.OpenXmlElement)
       {
-        return false;
+        return true;
       }
 
       if (openXmlValue != currentOpenXmlValue)
       {
         if (openXmlValue == null || openXmlProperty.PropertyType.IsInstanceOfType(openXmlValue))
         {
-          //if (modelProperty.OpenXmlDefaultValue != null)
-          //{
-          //  if (openXmlValue is DX.OpenXmlElement openXmlElement)
-          //  {
-          //var defaultValue = modelProperty.OpenXmlDefaultValue.ToString();
-          //if (!string.IsNullOrEmpty(defaultValue))
-          //{
-          //  var attributesToRemove = openXmlElement.GetAttributes()
-          //    .Where(a => string.Equals(a.Value, defaultValue, StringComparison.OrdinalIgnoreCase))
-          //    .ToArray();
-          //  foreach (var attribute in attributesToRemove)
-          //    openXmlElement.RemoveAttribute(attribute.LocalName, attribute.NamespaceUri);
-          //}
-          //  }
-          //}
           if ((openXmlValue is DX.OpenXmlElement openXmlElement2) && openXmlElement2.Parent != null)
           {
             openXmlElement2.Remove();

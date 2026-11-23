@@ -24,7 +24,7 @@ public class LatentStylesTest : _AbstractModelTestClass<Styles>
     {
       var property = type.GetModelPropertyInfo(name)!;
       if (!property.IsOpenXmlNotMapped || DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
-        throw new InvalidOperationException($"{name} should not be mapped to an Open XML latent style.");
+        throw new InvalidOperationException($"DocumentModel.Wordprocessing.LatentStyle.{name} should have [OpenXmlNotMapped] attribute.");
     }
     if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperties(model, target, target.GetType(), type) ||
         target.Name?.Value != "Heading 1" || target.PrimaryStyle?.Value != true ||

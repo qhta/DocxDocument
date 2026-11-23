@@ -19,7 +19,7 @@ public partial class FunctionProperties: ModelElement<DXM.FunctionProperties>
   ///   ControlProperties.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.FunctionProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

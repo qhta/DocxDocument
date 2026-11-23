@@ -81,15 +81,15 @@
 [ChildOf(typeof(Superscript))]
 public class Argument : OfficeMathArgumentType<DXM.Base>
 {
-  ///// <summary>
-  /////  Specifies the control properties of the argument.
-  ///// </summary>
-  //[DataMember]
-  //[OpenXmlProperty(nameof(DXM.ControlProperties), Order=Int32.MaxValue)]
-  //public ControlProperties? ControlProperties
-  //{
-  //  get => GetProperty(ref _ControlProperties);
-  //  set => SetProperty(ref _ControlProperties, value);
-  //}
-  //private ControlProperties? _ControlProperties;
+  /// <summary>
+  ///  Specifies the control properties of the argument.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

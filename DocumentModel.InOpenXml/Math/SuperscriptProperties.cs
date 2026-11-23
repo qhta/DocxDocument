@@ -14,15 +14,15 @@
 [ChildOf(typeof(Superscript))]
 public partial class SuperscriptProperties : ModelElement<DXM.SuperscriptProperties>
 {
- /// <summary>
- ///   Specifies formatting of Superscript object argument.
- /// </summary>
- [DataMember]
- [OpenXmlProperty(nameof(DXM.SuperscriptProperties.ControlProperties))]
- public ControlProperties? ControlProperties
- {
-   get => GetProperty(ref _ControlProperties);
-   set => SetProperty(ref _ControlProperties, value);
- }
- private ControlProperties? _ControlProperties;
+  /// <summary>
+  ///   Specifies formatting of Superscript object argument.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

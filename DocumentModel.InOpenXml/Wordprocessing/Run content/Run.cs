@@ -189,6 +189,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   /// <summary>
   /// The text value represented by this element.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Text
   {
     get => GetText();

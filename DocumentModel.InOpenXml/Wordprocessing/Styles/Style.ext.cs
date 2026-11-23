@@ -13,11 +13,13 @@ public partial class Style : IAliasedObject
   /// <summary>
   /// Indicates whether any properties are defined for this style.
   /// </summary>
+  [OpenXmlNotMapped]
   public bool? IsDefined { get; set; }
 
   /// <summary>
   /// Indicates whether suitable properties are defined for specific style types (e.g., paragraph, character, table, or numbering styles).
   /// </summary>
+  [OpenXmlNotMapped]
   public bool? IsVl { get; set; }
 
   /// <summary>

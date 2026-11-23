@@ -55,7 +55,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   ///   Specifies formatting of group-char object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.GroupCharProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

@@ -82,7 +82,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   ///   Specifies formatting of box object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.BoxProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

@@ -102,15 +102,15 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  }
  private MatrixColumns? _MatrixColumns;
 
- /// <summary>
- ///   Specifies formatting of matrix object argument.
- /// </summary>
- [DataMember]
- [OpenXmlProperty(nameof(DXM.MatrixProperties.ControlProperties))]
- public ControlProperties? ControlProperties
- {
-   get => GetProperty(ref _ControlProperties);
-   set => SetProperty(ref _ControlProperties, value);
- }
- private ControlProperties? _ControlProperties;
+  /// <summary>
+  ///   Specifies formatting of matrix object argument.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

@@ -9,6 +9,7 @@ public partial class LatentStyle
   /// <summary>
   /// Primary style name associated with the latent style exception.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? StyleName
   {
     get => GetProperty(ref _StyleName);
@@ -19,5 +20,6 @@ public partial class LatentStyle
   /// <summary>
   /// Alternate style names associated with the latent style exception.
   /// </summary>
+  [OpenXmlNotMapped]
   public List<String>? Aliases { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }

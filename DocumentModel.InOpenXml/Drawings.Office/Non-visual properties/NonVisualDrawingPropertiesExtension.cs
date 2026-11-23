@@ -9,7 +9,7 @@
 [XmlRoot("NonVisualDrawingPropertiesExtension", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(NonVisualDrawingPropertiesExtensionList))]
 public partial class
-  NonVisualDrawingPropertiesExtension : NonVisualDrawingProperties<DXD.NonVisualDrawingPropertiesExtension>, IExtension
+  NonVisualDrawingPropertiesExtension : ModelElement<DXD.NonVisualDrawingPropertiesExtension>, IExtension
 {
   /// <summary>
   ///   URI string identifying the extension type or schema for the non-visual drawing properties extension.
@@ -19,9 +19,6 @@ public partial class
   public UriString? Uri { get => GetProperty(ref _Uri); set => SetProperty(ref _Uri, value); }
 
   private UriString? _Uri;
-
-
-  //   <item><description><see cref="T:DocumentFormat.OpenXml.Office.Drawing.Y2021.ScriptLink.ScriptLink" /> <c>&lt;asl:scriptLink&gt;</c></description></item>
 
   /// <summary>
   ///   Represents a unique identifier for the creation of the drawing element, used for tracking and referencing purposes in Office documents.

@@ -89,7 +89,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   ///   Specifies formatting of n-ary object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.NaryProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

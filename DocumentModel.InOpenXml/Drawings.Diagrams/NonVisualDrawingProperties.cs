@@ -17,100 +17,100 @@
 [ChildOf(typeof(DMD.GraphicData))]
 public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties>
 {
- /// <summary>
- ///   Application defined unique identifier.
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Application defined unique identifier.
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Id))]
- public UInt32? Id
- {
-   get => GetProperty(ref _Id);
-   set => SetProperty(ref _Id, value);
- }
- private UInt32? _Id;
+  public UInt32? Id
+  {
+    get => GetProperty(ref _Id);
+    set => SetProperty(ref _Id, value);
+  }
+  private UInt32? _Id;
 
- /// <summary>
- ///   Name compatible with Object Model (non-unique).
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Name compatible with Object Model (non-unique).
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Name))]
- public string? Name
- {
-   get => GetProperty(ref _Name);
-   set => SetProperty(ref _Name, value);
- }
- private string? _Name;
+  public string? Name
+  {
+    get => GetProperty(ref _Name);
+    set => SetProperty(ref _Name, value);
+  }
+  private string? _Name;
 
- /// <summary>
- ///   Description of the drawing element.
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Description of the drawing element.
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Description))]
- public string? Description
- {
-   get => GetProperty(ref _Description);
-   set => SetProperty(ref _Description, value);
- }
- private string? _Description;
+  public string? Description
+  {
+    get => GetProperty(ref _Description);
+    set => SetProperty(ref _Description, value);
+  }
+  private string? _Description;
 
- /// <summary>
- ///   Flag determining to show or hide this element.
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Flag determining to show or hide this element.
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Hidden))]
- public bool? Hidden
- {
-   get => GetProperty(ref _Hidden);
-   set => SetProperty(ref _Hidden, value);
- }
- private bool? _Hidden;
+  public bool? Hidden
+  {
+    get => GetProperty(ref _Hidden);
+    set => SetProperty(ref _Hidden, value);
+  }
+  private bool? _Hidden;
 
- /// <summary>
- ///   Title
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Title
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Title))]
- public string? Title
- {
-   get => GetProperty(ref _Title);
-   set => SetProperty(ref _Title, value);
- }
- private string? _Title;
+  public string? Title
+  {
+    get => GetProperty(ref _Title);
+    set => SetProperty(ref _Title, value);
+  }
+  private string? _Title;
 
- /// <summary>
- ///   IHyperlink associated with clicking or selecting the element..
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   IHyperlink associated with clicking or selecting the element..
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.HyperlinkOnClick))]
- public HyperlinkOnClick? HyperlinkOnClick
- {
-   get => GetProperty(ref _HyperlinkOnClick);
-   set => SetProperty(ref _HyperlinkOnClick, value);
- }
- private HyperlinkOnClick? _HyperlinkOnClick;
+  public HyperlinkOnClick? HyperlinkOnClick
+  {
+    get => GetProperty(ref _HyperlinkOnClick);
+    set => SetProperty(ref _HyperlinkOnClick, value);
+  }
+  private HyperlinkOnClick? _HyperlinkOnClick;
 
- /// <summary>
- ///   IHyperlink associated with hovering over the element..
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   IHyperlink associated with hovering over the element..
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.HyperlinkOnHover))]
- public HyperlinkOnHover? HyperlinkOnHover
- {
-   get => GetProperty(ref _HyperlinkOnHover);
-   set => SetProperty(ref _HyperlinkOnHover, value);
- }
- private HyperlinkOnHover? _HyperlinkOnHover;
+  public HyperlinkOnHover? HyperlinkOnHover
+  {
+    get => GetProperty(ref _HyperlinkOnHover);
+    set => SetProperty(ref _HyperlinkOnHover, value);
+  }
+  private HyperlinkOnHover? _HyperlinkOnHover;
 
- /// <summary>
- ///   Future extension.
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Future extension.
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
- public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
- {
-   get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList);
-   set => SetProperty(ref _NonVisualDrawingPropertiesExtensionList, value);
- }
- private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
+  public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
+  {
+    get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList);
+    set => SetProperty(ref _NonVisualDrawingPropertiesExtensionList, value);
+  }
+  private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }
 

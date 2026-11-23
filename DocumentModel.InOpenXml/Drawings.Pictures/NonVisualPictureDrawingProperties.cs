@@ -13,7 +13,7 @@
 [DataContract]
 [XmlRoot("NonVisualPictureDrawingProperties", Namespace = "DocumentModel.Drawings.Pictures")]
 [ChildOf(typeof(NonVisualPictureProperties))]
-public partial class NonVisualPictureDrawingProperties : NonVisualDrawingProperties<DXDP.NonVisualPictureDrawingProperties>
+public partial class NonVisualPictureDrawingProperties : ModelElement<DXDP.NonVisualPictureDrawingProperties>
 {
   /// <summary>
   /// Specifies whether the picture should be resized relative to its original dimensions or not.

@@ -67,7 +67,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   ///   Specifies formatting of equation array object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

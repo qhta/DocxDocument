@@ -38,6 +38,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// Gets or sets the RGB color model in hexadecimal format.
   /// </summary>
+  [OpenXmlNotMapped]
   public RgbColorModelHex? RgbColorModelHex
   {
     get => InternalColor as RgbColorModelHex;
@@ -47,6 +48,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// Gets or sets the RGB color model in percentage format.
   /// </summary>
+  [OpenXmlNotMapped]
   public RgbColorModelPercentage? RgbColorModelPercentage
   {
     get => InternalColor as RgbColorModelPercentage;
@@ -56,6 +58,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// Gets or sets the HSL color model.
   /// </summary>
+  [OpenXmlNotMapped]
   public HslColor? HslColor
   {
     get => InternalColor as HslColor;
@@ -65,6 +68,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// Gets or sets the system color model.
   /// </summary>
+  [OpenXmlNotMapped]
   public SystemColor? SystemColor
   {
     get => InternalColor as SystemColor;
@@ -74,6 +78,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// Gets or sets the preset color model.
   /// </summary>
+  [OpenXmlNotMapped]
   public PresetColor? PresetColor
   {
     get => InternalColor as PresetColor;
@@ -83,6 +88,7 @@ public partial class ColorHolder<T> : ModelElement
   /// <summary>
   /// Gets or sets the scheme color model.
   /// </summary>
+  [OpenXmlNotMapped]
   public SchemeColor? SchemeColor
   {
     get => InternalColor as SchemeColor;
@@ -110,20 +116,13 @@ public partial class ColorHolder<T> : ModelElement
   /// <param name="openXmlElement">The OpenXmlElement to load the color information from.</param>
   public ColorType? LoadColorFromOpenXml(DX.OpenXmlElement openXmlElement)
   {
-    foreach (var element in openXmlElement.ChildElements)
-    {
-      ColorType? color = ColorType.LoadColorFromOpenXmlStatic(element);
-      if (color != null)
-        return color;
-    }
-    return null;
+    return Color = ColorType.LoadColorFromOpenXmlStatic(openXmlElement);
   }
   /// <summary>
   /// Updates the color information within the specified OpenXmlElement.
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement whose color properties will be updated. Cannot be null.</param>
-  /// <exception cref="NotImplementedException">Thrown in all cases as the method is not yet implemented.</exception>
-  private void UpdateColorInOpenXml(DX.OpenXmlElement openXmlElement)
+  protected void UpdateColorInOpenXml(DX.OpenXmlElement openXmlElement)
   {
     if (Color != null)
       Color.UpdateColorInOpenXml(openXmlElement);

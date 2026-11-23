@@ -32,15 +32,15 @@ public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
  }
  private bool? _HideDegree;
 
- /// <summary>
- ///   Specifies formatting of radical object argument.
- /// </summary>
- [DataMember]
- [OpenXmlProperty(nameof(DXM.RadicalProperties.ControlProperties))]
- public ControlProperties? ControlProperties
- {
-   get => GetProperty(ref _ControlProperties);
-   set => SetProperty(ref _ControlProperties, value);
- }
- private ControlProperties? _ControlProperties;
+  /// <summary>
+  ///   Specifies formatting of radical object argument.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

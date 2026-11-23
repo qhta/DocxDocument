@@ -66,8 +66,15 @@
 public partial class Limit : OfficeMathArgumentType<DXM.Limit>
 {
 
- /// <summary>
- ///   Specifies formatting of argument object.
- /// </summary>
- public ControlProperties? ControlProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  /// <summary>
+  ///   Specifies formatting of argument object.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties);
+    set => SetProperty(ref _ControlProperties, value);
+  }
+  private ControlProperties? _ControlProperties;
 }

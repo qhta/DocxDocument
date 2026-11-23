@@ -48,6 +48,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font name for the run characters in High ANSI code.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public string? Font
   {
@@ -64,6 +65,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font name for the run characters in Ascii code.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public string? FontA
   {
@@ -80,6 +82,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font name for the run characters in East Asian scripts.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public string? FontEA
   {
@@ -96,6 +99,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font name for the run characters in Complex Script.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public string? FontCS
   {
@@ -112,6 +116,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font theme for the run characters in High ANSI code.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public ThemeFont? FontTheme
   {
@@ -128,6 +133,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font theme for the run characters in Ascii code.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public ThemeFont? FontThemeA
   {
@@ -144,6 +150,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font theme for the run characters in East Asian scripts.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public ThemeFont? FontThemeEA
   {
@@ -160,6 +167,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font theme for the run characters in Complex Script.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public ThemeFont? FontThemeCS
   {
@@ -176,6 +184,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Font hint for the run, which helps to resolve ambiguous script characters.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Fonts and attributes")]
   public FontTypeHint? FontTypeHint
   {
@@ -531,6 +540,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Normal language ID for the run, used for spell checking and grammar. This property is a shortcut to the Val property of the Languages element.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Languages and proofing")]
   public string? Language
   {
@@ -547,6 +557,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Language ID for East Asian scripts for the run, used for spell checking and grammar. This property is a shortcut to the EastAsia property of the Languages element.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Languages and proofing")]
   public string? LanguageEA
   {
@@ -563,6 +574,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Language ID for bidirectional scripts for the run, used for spell checking and grammar. This property is a shortcut to the Bidi property of the Languages element.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   [MultiCategory("Languages and proofing")]
   public string? LanguageBidi
   {

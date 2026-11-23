@@ -107,7 +107,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   ///   Specifies formatting of phantom object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.PhantomProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

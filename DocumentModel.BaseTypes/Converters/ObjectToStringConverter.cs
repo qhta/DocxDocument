@@ -212,7 +212,7 @@ public static class ObjectToStringConverter
     /// </summary>
     /// <param name="str">The string to convert to a boolean value.</param>
     /// <returns>The boolean value represented by the string, or null if the string is null or empty.</returns>
-    public override object? ConvertFromString(string? str) => String.IsNullOrEmpty(str) ? null : TSBoolean.Parse(str);
+    public override object? ConvertFromString(string? str) => String.IsNullOrEmpty(str) ? null : TSBoolean.Parse(str!);
   }
 
 

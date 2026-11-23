@@ -19,7 +19,7 @@ public partial class LimitLowerProperties: ModelElement<DXM.LimitLowerProperties
   ///   ControlProperties.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.LimitLowerProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

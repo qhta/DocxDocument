@@ -84,6 +84,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <summary>
   /// Implements the Tint property from the WordColorBase class
   /// </summary>
+  [OpenXmlNotMapped]
   public override Percentage? Tint
   {
     get => ThemeTint;
@@ -107,6 +108,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <summary>
   /// Implements the Shade property from the WordColorBase class
   /// </summary>
+  [OpenXmlNotMapped]
   public override Percentage? Shade
   {
     get => ThemeShade;

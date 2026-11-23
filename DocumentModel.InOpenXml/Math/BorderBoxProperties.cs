@@ -115,7 +115,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   ///   Specifies formatting of border-box object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.BorderBoxProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);

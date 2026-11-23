@@ -35,7 +35,7 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   ///   Specifies formatting of SubSuperscript object argument.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.ControlProperties))]
+  [OpenXmlElement(typeof(DXM.ControlProperties))]
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties);
