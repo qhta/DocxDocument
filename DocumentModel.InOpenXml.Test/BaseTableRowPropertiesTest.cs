@@ -11,8 +11,53 @@ public class BaseTableRowPropertiesTest : _AbstractModelTestClass<BaseTableRowPr
   /// </summary>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
+    if (whichTests.HasFlag(WhichTest.OtherTests) && !TestConditionalFormatAndJustificationRoundTrip())
+      return false;
     whichTests &= WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases;
     return base.Run(whichTests, verbose);
+  }
+
+  private static bool TestConditionalFormatAndJustificationRoundTrip()
+  {
+    foreach (var value in new[] { "left", "center", "right" })
+    {
+      var source = new DXW.TableRowProperties(
+        $"<w:trPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:cnfStyle w:val=\"100000000000\" w:firstRow=\"1\"/><w:jc w:val=\"{value}\"/></w:trPr>");
+      var model = new TableRowProperties();
+      model.SetBackstageObject(source);
+      var xml = XmlSerializationHelper.SerializeObjectToXml(model);
+      var restored = new TableRowProperties();
+      using (var reader = XmlReader.Create(new StringReader(xml)))
+        restored.ReadXml(reader);
+      var expected = Enum.Parse<TableRowAlignment>(value, true);
+      if (restored.TableJustification != expected || restored.ConditionalFormatFlags != ConditionalFormatFlags.FirstRow)
+        throw new InvalidOperationException($"Row properties did not survive model XML serialization: {xml}");
+
+      var result = new DXW.TableRowProperties();
+      for (var i = 0; i < 2; i++)
+      {
+        DM.OpenXml.OpenXmlModelConverter.TryUpdateData(restored, result);
+        var children = result.ChildElements.ToArray();
+        if (children.Length != 2 || children[0] is not DXW.ConditionalFormatStyle conditional ||
+            conditional.Val?.Value != "100000000000" || children[1] is not DXW.TableJustification justification ||
+            justification.Val?.InnerText != value)
+          throw new InvalidOperationException($"Row properties did not survive Open XML update: {result.OuterXml}");
+      }
+    }
+
+    var sourceBody = new DXW.Body("<w:body xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tbl><w:tblPr/><w:tblGrid/><w:tr><w:trPr><w:cnfStyle w:val=\"100000000000\" w:firstRow=\"1\"/><w:jc w:val=\"center\"/></w:trPr><w:tc><w:p/></w:tc></w:tr></w:tbl></w:body>");
+    var body = new Body(sourceBody);
+    var tableXml = XmlSerializationHelper.SerializeObjectToXml(body.Items.Single());
+    var table = new Table();
+    using (var reader = System.Xml.Linq.XElement.Parse(tableXml).CreateReader())
+      table.ReadXml(reader);
+    var targetBody = new DXW.Body();
+    new Body(targetBody).Add(table);
+    var rowProperties = targetBody.Descendants<DXW.TableRowProperties>().Single();
+    if (rowProperties.ChildElements.Count != 2 || rowProperties.FirstChild is not DXW.ConditionalFormatStyle ||
+        rowProperties.GetFirstChild<DXW.TableJustification>()?.Val?.InnerText != "center")
+      throw new InvalidOperationException($"Body serialization lost row justification: {targetBody.OuterXml}");
+    return true;
   }
 
   /// <summary>
