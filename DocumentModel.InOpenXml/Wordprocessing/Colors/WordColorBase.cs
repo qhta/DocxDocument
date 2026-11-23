@@ -15,14 +15,12 @@ public abstract partial class WordColorBase<T> : AnyColor<T> where T : DX.OpenXm
   /// Represents an abstract property to mix a color with white.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.Color.ThemeTint))]
   public abstract Percentage? Tint { get; set; }
 
   /// <summary>
   /// Represents an abstract property to mix a color with black.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.Color.ThemeShade))]
   public abstract Percentage? Shade { get; set; }
 
 }

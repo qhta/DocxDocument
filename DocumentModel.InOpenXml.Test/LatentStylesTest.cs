@@ -5,6 +5,38 @@
 /// </summary>
 public class LatentStylesTest : _AbstractModelTestClass<Styles>
 {
+  /// <summary>
+  /// Runs the selected latent style tests.
+  /// </summary>
+  public override bool Run(WhichTest whichTests, bool verbose)
+  {
+    if (whichTests.HasFlag(WhichTest.OtherTests) && !TestLatentStyleMapping())
+      return false;
+    return base.Run(whichTests, verbose);
+  }
+
+  private static bool TestLatentStyleMapping()
+  {
+    var model = new LatentStyle { Name = "Heading 1", StyleName = "Local name", Aliases = new List<string> { "Alias" }, PrimaryStyle = true };
+    var target = new DXW.LatentStyleExceptionInfo();
+    var type = typeof(LatentStyle);
+    foreach (var name in new[] { nameof(LatentStyle.StyleName), nameof(LatentStyle.Aliases) })
+    {
+      var property = type.GetModelPropertyInfo(name)!;
+      if (!property.IsOpenXmlNotMapped || DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
+        throw new InvalidOperationException($"{name} should not be mapped to an Open XML latent style.");
+    }
+    if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperties(model, target, target.GetType(), type) ||
+        target.Name?.Value != "Heading 1" || target.PrimaryStyle?.Value != true ||
+        model.StyleName != "Local name" || model.Aliases?.Single() != "Alias")
+      throw new InvalidOperationException("Latent style property mapping failed.");
+
+    var loaded = new LatentStyle();
+    if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(loaded, type.GetModelPropertyInfo(nameof(LatentStyle.Name))!, target) ||
+        loaded.Name != "Heading 1" || loaded.StyleName != null || loaded.Aliases != null)
+      throw new InvalidOperationException("Latent style name did not round-trip correctly.");
+    return true;
+  }
 
   /// <summary>
   /// Creates a sample Styles object with various property types.

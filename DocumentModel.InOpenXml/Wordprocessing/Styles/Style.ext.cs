@@ -14,10 +14,12 @@ public partial class Style : IAliasedObject
   /// Indicates whether any properties are defined for this style.
   /// </summary>
   public bool? IsDefined { get; set; }
+
   /// <summary>
   /// Indicates whether suitable properties are defined for specific style types (e.g., paragraph, character, table, or numbering styles).
   /// </summary>
   public bool? IsVl { get; set; }
+
   /// <summary>
   /// Collection of alternative names (aliases) for this style, supporting style lookup and mapping.
   /// </summary>

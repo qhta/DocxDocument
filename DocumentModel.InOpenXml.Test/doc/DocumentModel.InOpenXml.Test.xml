@@ -1008,6 +1008,11 @@
             Comprehensive test for DocumentModel.Styles.
             </summary>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.LatentStylesTest.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
+            <summary>
+            Runs the selected latent style tests.
+            </summary>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.LatentStylesTest.CreateSampleData">
             <summary>
             Creates a sample Styles object with various property types.

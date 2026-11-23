@@ -5,7 +5,7 @@ namespace DocumentModel.InOpenXml.Test;
 /// </summary>
 public class BodyRunTextModificationTest : _AbstractTestClass
 {
-  private const string SampleFilePath = @"D:\OneDrive\VS\Projects\DocxDocument\Samples\_Jakość oprogramowania2.zip";
+  private const string SampleFilePath = @"D:\OneDrive\VS\Projects\DocxDocument\Samples\_Jakość oprogramowania.zip";
 
   /// <summary>
   /// Runs all body read tests.
@@ -46,7 +46,7 @@ public class BodyRunTextModificationTest : _AbstractTestClass
       return false;
     }
 
-    var TempFilePath = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
+    var TempFilePath = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "2" + Path.GetExtension(SampleFilePath));
     File.Copy(SampleFilePath, TempFilePath, true);
     Console.WriteLine($"Temporary file created: {TempFilePath}");
     var t0 = DateTime.Now;
@@ -182,7 +182,7 @@ public class BodyRunTextModificationTest : _AbstractTestClass
       return false;
     }
 
-    var TempFilePath = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
+    var TempFilePath = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "2" + Path.GetExtension(SampleFilePath));
     if (verbose)
       Console.WriteLine($"Temporary file read: {TempFilePath}");
 

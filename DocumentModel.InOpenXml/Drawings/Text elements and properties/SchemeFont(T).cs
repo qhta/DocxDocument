@@ -61,12 +61,13 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   /// <param name="openXmlElement"></param>
   public void UpdateSupplementalFonts(DX.OpenXmlElement openXmlElement)
   {
+    var fonts = SupplementalFonts?.ToArray();
     openXmlElement.RemoveAllChildren<DXD.SupplementalFont>();
-    if (SupplementalFonts == null)
+    if (fonts == null)
       return;
-    if (SupplementalFonts.Count > 0)
+    if (fonts.Length > 0)
     {
-      foreach (var modelItem in SupplementalFonts)
+      foreach (var modelItem in fonts)
       {
         var openXmlItem = OpenXmlModelConverter.ConvertTo(modelItem, typeof(DXD.SupplementalFont));
         if (openXmlItem is DXD.SupplementalFont supplementalFont)
@@ -76,20 +77,18 @@ public abstract partial class SchemeFont<T> : ModelElement<T> where T : DXD.Font
   }
 
   /// <summary>
-  /// Loads the supplemental fonts collection from the specified OpenXml element, populating the SupplementalFonts property in the model based on the child elements of type DXD.SupplementalFont found in the OpenXml element. This method is called during the loading process to synchronize the model with the underlying OpenXml representation.
+  /// Creates a supplemental font collection from the children of the specified Open XML element.
   /// </summary>
-  /// <param name="openXmlElement"></param>
+  /// <param name="openXmlElement">The font collection element to load.</param>
   public object? LoadSupplementalFonts(DX.OpenXmlElement openXmlElement)
   {
-    SupplementalFonts?.Clear();
-    var openXmlItems = openXmlElement.Elements<DXD.SupplementalFont>();
-    foreach (var openXmlItem in openXmlItems)
+    var fonts = new SupplementalFonts();
+    foreach (var openXmlItem in openXmlElement.Elements<DXD.SupplementalFont>())
     {
-      var modelItem = OpenXmlModelConverter.ConvertTo(openXmlItem, typeof(DMD.SupplementalFont));
-      if (modelItem is DMD.SupplementalFont supplementalFont)
-        SupplementalFonts?.Add(supplementalFont);
+      var supplementalFont = (DMD.SupplementalFont)OpenXmlModelConverter.ConvertFrom(openXmlItem.CloneNode(true), typeof(DMD.SupplementalFont))!;
+      fonts.Add(supplementalFont);
     }
-    return SupplementalFonts;
+    return fonts;
   }
   /// <summary>
   ///   List of extension elements for the scheme font, supporting extensibility and application-specific font data.

@@ -128,9 +128,9 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement whose color properties will be updated. Cannot be null.</param>
   /// <exception cref="NotImplementedException">Thrown in all cases as the method is not yet implemented.</exception>
-  private void UpdateColorInOpenXml(DX.OpenXmlElement openXmlElement)
+  private new void UpdateColorInOpenXml(DX.OpenXmlElement openXmlElement)
   {
-    ColorType.UpdateColorInOpenXmlStatic(Color, openXmlElement);
+    ColorType.UpdateColorInOpenXmlStatic(Color?.InternalColor, openXmlElement);
   }
 
   /// <summary>

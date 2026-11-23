@@ -18,7 +18,7 @@ internal class Program
       {
         ReportTotalTestTimings();
         ReportGetCustomAttributeCounters();
-        ReportDirectCallCounters();
+        //ReportDirectCallCounters();
         ReportConverterTimings();
         Console.WriteLine();
         Console.WriteLine("All tests passed.");

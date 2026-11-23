@@ -15,6 +15,7 @@ public partial class LatentStyle
     set => SetProperty(ref _StyleName, value);
   }
   private string? _StyleName;
+
   /// <summary>
   /// Alternate style names associated with the latent style exception.
   /// </summary>

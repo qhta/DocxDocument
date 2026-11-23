@@ -27,6 +27,10 @@ internal static class MappingAttributeRegression
         [DataMember, NotMapped, OpenXmlNotMapped] public string Both { get; set; } = "both";
         [DataMember] public string Normal { get; set; } = "normal";
         [DataMember, XmlIgnore, OpenXmlNotMapped] public string Ignored { get; set; } = "ignored";
+        [DataMember, XmlIgnore, OpenXmlLoadData(nameof(Load)), OpenXmlUpdateData(nameof(Update))]
+        public string XmlIgnoredMapped { get; set; } = "mapped";
+        [DataMember, XmlIgnore, OpenXmlProperty("ActualValue")]
+        public string XmlIgnoredProperty { get; set; } = "mapped property";
         [NotMapped] public virtual string InheritedGeneral { get; set; } = "";
         [OpenXmlNotMapped] public virtual string InheritedOpen { get; set; } = "";
         public int Calls;
@@ -75,6 +79,17 @@ internal static class MappingAttributeRegression
       CheckFlags(info, "Both", true, true);
       CheckFlags(info, "Normal", false, false);
       CheckFlags(info, "Ignored", false, true);
+      var xmlIgnored = info.PropertiesByName["XmlIgnoredMapped"];
+      if (!xmlIgnored.IsXmlIgnore || xmlIgnored.IsSerializable || xmlIgnored.LoadMethod == null || xmlIgnored.UpdateMethod == null)
+        throw new InvalidOperationException($"XML ignore suppressed Open XML callbacks for {type}.");
+      var xmlIgnoredProperty = info.PropertiesByName["XmlIgnoredProperty"];
+      if (!xmlIgnoredProperty.IsXmlIgnore || xmlIgnoredProperty.OpenXmlPropertyName != "ActualValue")
+        throw new InvalidOperationException($"XML ignore suppressed Open XML property mapping for {type}.");
+      var callbackModel = Activator.CreateInstance(type)!;
+      if (!OpenXmlModelConverter.TryUpdateModelProperty(callbackModel, xmlIgnored, new object(), typeof(object)) ||
+          !OpenXmlModelConverter.LoadProperty(callbackModel, xmlIgnored, new object()) ||
+          (int)type.GetField("Calls")!.GetValue(callbackModel)! != 2)
+        throw new InvalidOperationException($"XML-ignored Open XML callbacks failed for {type}.");
       CheckXml(type);
       CheckConversion(type, info);
     }
@@ -106,7 +121,8 @@ internal static class MappingAttributeRegression
     var xml = XDocument.Parse(text.ToString());
     var root = xml.Root!;
     if ((string?)root.Attribute("OpenOnly") != "open" || (string?)root.Attribute("Normal") != "normal" ||
-        root.Attribute("General") != null || root.Attribute("Both") != null || root.Attribute("Ignored") != null)
+        root.Attribute("General") != null || root.Attribute("Both") != null || root.Attribute("Ignored") != null ||
+        root.Attribute("XmlIgnoredMapped") != null)
       throw new InvalidOperationException($"Incorrect XML output for {type}.");
 
     root.SetAttributeValue("OpenOnly", "changed");

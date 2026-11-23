@@ -27,6 +27,7 @@ public static class SimpleValueConverter
     { typeof(HexColor), typeof(HexColorConverter) },
     { typeof(HexInt), typeof(HexIntConverter) },
     { typeof(HexLong), typeof(HexLongConverter) },
+    { typeof(HexPercent), typeof(HexPercentConverter) },
     { typeof(HalfPoints), typeof(HalfPointsConverter) },
     { typeof(Int32), typeof(Int32Converter) },
     { typeof(Int64), typeof(Int64Converter) },

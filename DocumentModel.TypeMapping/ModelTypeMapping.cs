@@ -271,6 +271,22 @@ public static class ModelTypeMapping
         .Any(attribute => attribute.GetType().FullName == "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute");
       modelPropertyInfo.IsOpenXmlNotMapped = Attribute.IsDefined(property, typeof(OpenXmlNotMappedAttribute), true);
       modelPropertyInfo.IsSerializable = IsSerializableProperty(property, modelPropertyInfo.IsXmlIgnore, modelPropertyInfo.IsDataMember);
+      var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
+      if (!string.IsNullOrEmpty(loadMethodName))
+        modelPropertyInfo.LoadMethod = aType.GetMethod(loadMethodName,
+          BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+      var updateMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlUpdateDataAttribute");
+      if (!string.IsNullOrEmpty(updateMethodName))
+        modelPropertyInfo.UpdateMethod = aType.GetMethod(updateMethodName,
+          BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+      var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
+      modelPropertyInfo.OpenXmlPropertyName = openXmlPropertyName;
+      modelPropertyInfo.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
+      var (openXmlAttributeName, openXmlAttributeDirectAccess, openXmlAttributeType) = GetOpenXmlAttributeInfo(property);
+      modelPropertyInfo.OpenXmlAttributeName = openXmlAttributeName;
+      modelPropertyInfo.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
+      modelPropertyInfo.OpenXmlAttributeType = openXmlAttributeType;
+      modelPropertyInfo.DefaultValue = property.GetCustomAttributeDiag<System.ComponentModel.DefaultValueAttribute>()?.Value;
       if (modelPropertyInfo.IsXmlIgnore)
         continue;
       if (property.Name == contentPropertyName)
@@ -306,24 +322,6 @@ public static class ModelTypeMapping
               }
             }
           }
-
-          var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
-          modelPropertyInfo.OpenXmlPropertyName = openXmlPropertyName;
-          modelPropertyInfo.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
-          var (openXmlAttributeName, openXmlAttributeDirectAccess, openXmlAttributeType) = GetOpenXmlAttributeInfo(property);
-          modelPropertyInfo.OpenXmlAttributeName = openXmlAttributeName;
-          modelPropertyInfo.OpenXmlAttributeDirectAccess = openXmlAttributeDirectAccess;
-          modelPropertyInfo.OpenXmlAttributeType = openXmlAttributeType;
-          modelPropertyInfo.DefaultValue = property.GetCustomAttributeDiag<System.ComponentModel.DefaultValueAttribute>()?.Value;
-          var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
-          if (!string.IsNullOrEmpty(loadMethodName))
-            modelPropertyInfo.LoadMethod = aType.GetMethod(loadMethodName,
-              BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-
-          var updateMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlUpdateDataAttribute");
-          if (!string.IsNullOrEmpty(updateMethodName))
-            modelPropertyInfo.UpdateMethod = aType.GetMethod(updateMethodName,
-              BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
 
           if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
           {

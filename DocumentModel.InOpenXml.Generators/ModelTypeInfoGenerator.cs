@@ -403,6 +403,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       generated.OpenXmlElementOrder = GetOpenXmlElementOrder(property);
       generated.OpenXmlElementCollectionTypeName = GetOpenXmlElementCollectionTypeName(property);
       generated.OpenXmlItemTypeName = GetOpenXmlItemTypeName(property);
+      generated.LoadMethodName = GetLoadMethodName(property);
+      generated.UpdateMethodName = GetUpdateMethodName(property);
 
       var isSerializable = IsSerializableProperty(property, generated.IsXmlIgnore, generated.IsDataMember);
       if (contentPropertyName is not null && property.Name == contentPropertyName)
@@ -416,8 +418,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       if (generated.IsSerializable && !generated.IsXmlIgnore && !generated.IsContentProperty)
       {
         generated.MeasureUnitValue = GetMeasureUnitValue(property);
-        generated.LoadMethodName = GetLoadMethodName(property);
-        generated.UpdateMethodName = GetUpdateMethodName(property);
 
         if (TryGetXmlAttributeName(property, out var xmlAttributeName))
         {

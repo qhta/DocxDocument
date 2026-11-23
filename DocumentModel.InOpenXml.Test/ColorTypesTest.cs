@@ -24,6 +24,10 @@ public class ColorTypesTest : BaseThemeTest
       if (!TestColorModelsConversion(verbose)) return false;
     if (whichTests.HasFlag(WhichTest.OtherTests))
       if (!TestColorAccessors(verbose)) return false;
+    if (whichTests.HasFlag(WhichTest.OtherTests))
+      if (!TestColorHolderMapping()) return false;
+    if (whichTests.HasFlag(WhichTest.OtherTests))
+      if (!TestColorPropertyMapping()) return false;
 
     if (whichTests.HasFlag(WhichTest.XmlSerialization))
       if (!TestXmlSerialization(verbose)) return false;
@@ -35,6 +39,107 @@ public class ColorTypesTest : BaseThemeTest
       if (!TestStoreThemeInDocument(verbose)) return false;
     if (whichTests.HasFlag(WhichTest.UpdateInOpenXml))
       if (!TestChangeColorsInDocument(verbose)) return false;
+    return true;
+  }
+
+  private static bool TestColorPropertyMapping()
+  {
+    if (typeof(DocumentModel.Drawings.SchemeColor).GetModelPropertyInfo("LastColor")?.IsOpenXmlNotMapped != true ||
+        typeof(WordColor).GetModelPropertyInfo("Tint")?.IsOpenXmlNotMapped != true ||
+        typeof(WordColor).GetModelPropertyInfo("Shade")?.IsOpenXmlNotMapped != true)
+      throw new InvalidOperationException("Color convenience property mapping is incorrect.");
+
+    var model = new WordColor { ThemeTint = new HexPercent((byte)128), ThemeShade = new HexPercent((byte)64) };
+    var target = new DXW.Color();
+    foreach (var name in new[] { "ThemeTint", "ThemeShade" })
+    {
+      var property = typeof(WordColor).GetModelPropertyInfo(name)!;
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
+        throw new InvalidOperationException($"Failed to update {name}.");
+    }
+    if (target.ThemeTint?.Value != "80" || target.ThemeShade?.Value != "40")
+      throw new InvalidOperationException($"Incorrect color transformations: {target.OuterXml}");
+    var loaded = new WordColor();
+    foreach (var name in new[] { "ThemeTint", "ThemeShade" })
+      if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(loaded, typeof(WordColor).GetModelPropertyInfo(name)!, target))
+        throw new InvalidOperationException($"Failed to load {name}.");
+    if (loaded.ThemeTint?.Value != 128 || loaded.ThemeShade?.Value != 64)
+      throw new InvalidOperationException("Color transformations did not round-trip.");
+    return true;
+  }
+
+  private static bool TestColorHolderMapping()
+  {
+    foreach (var model in new DM.ModelElement[] { new SchemeColorDef(), new ColorHolder<DXD.Accent1Color>() })
+    {
+      var type = model.GetType();
+      var colorProperty = type.GetModelPropertyInfo("Color")!;
+      var aliases = new[] { "RgbColorModelHex", "RgbColorModelPercentage", "HslColor", "SystemColor", "PresetColor", "SchemeColor" };
+      if (!colorProperty.IsXmlIgnore || colorProperty.LoadMethod == null || colorProperty.UpdateMethod == null ||
+          aliases.Any(name => type.GetModelPropertyInfo(name)?.IsOpenXmlNotMapped != true))
+      {
+        Console.WriteLine($"Color mapping metadata is incorrect for {type.Name}.");
+        return false;
+      }
+
+      colorProperty.SetValue(model, new ColorType(new RgbColorModelHex { Value = new HexColor("336699") }));
+      var target = new DXD.Accent1Color();
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, colorProperty, target, target.GetType()) ||
+          target.Elements<DXD.RgbColorModelHex>().SingleOrDefault()?.Val?.Value != "336699")
+      {
+        Console.WriteLine($"Color property update failed for {type.Name}.");
+        return false;
+      }
+
+      var loaded = (DM.ModelElement)Activator.CreateInstance(type)!;
+      if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(loaded, colorProperty, target) ||
+          colorProperty.GetValue(loaded) is not ColorType { InternalColor: RgbColorModelHex rgb } ||
+          rgb.Value?.ToString() != "336699")
+      {
+        Console.WriteLine($"Color property load failed for {type.Name}.");
+        return false;
+      }
+
+      colorProperty.SetValue(model, new ColorType(new DocumentModel.Drawings.SchemeColor { Index = SchemeColors.Accent1 }));
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, colorProperty, target, target.GetType()) ||
+          target.ChildElements.Count != 1 || target.GetFirstChild<DXD.SchemeColor>()?.Val?.InnerText != "accent1")
+      {
+        Console.WriteLine($"Color replacement failed for {type.Name}.");
+        return false;
+      }
+
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateData(model, target) ||
+          target.ChildElements.Count != 1 || target.GetFirstChild<DXD.SchemeColor>()?.Val?.InnerText != "accent1")
+      {
+        Console.WriteLine($"Type-level color update failed for {type.Name}.");
+        return false;
+      }
+      var loadedByType = (DM.ModelElement)Activator.CreateInstance(type)!;
+      if (!DM.OpenXml.OpenXmlModelConverter.LoadData(loadedByType, target) ||
+          colorProperty.GetValue(loadedByType) is not ColorType { InternalColor: DocumentModel.Drawings.SchemeColor scheme } ||
+          scheme.Index != SchemeColors.Accent1)
+      {
+        Console.WriteLine($"Type-level color load failed for {type.Name}.");
+        return false;
+      }
+    }
+
+    var custom = new DocumentModel.Drawings.CustomColor { Color = new ColorType(new RgbColorModelHex { Value = new HexColor("123456") }) };
+    var customTarget = new DXD.CustomColor();
+    if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateData(custom, customTarget) ||
+        customTarget.GetFirstChild<DXD.RgbColorModelHex>()?.Val?.Value != "123456")
+    {
+      Console.WriteLine("Custom color update failed.");
+      return false;
+    }
+    var loadedCustom = new DocumentModel.Drawings.CustomColor();
+    if (!DM.OpenXml.OpenXmlModelConverter.LoadData(loadedCustom, customTarget) ||
+        loadedCustom.Color?.InternalColor is not RgbColorModelHex customRgb || customRgb.Value?.ToString() != "123456")
+    {
+      Console.WriteLine("Custom color load failed.");
+      return false;
+    }
+    Console.WriteLine("Color holder Open XML mapping passed.");
     return true;
   }
 

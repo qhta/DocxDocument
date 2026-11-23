@@ -16,10 +16,45 @@ public class ThemeTest : _AbstractTestClass
   /// <returns>True if all tests pass; otherwise, false.</returns>
   public override bool Run(WhichTest whichTests, bool verbose)
   {
+    if (whichTests.HasFlag(WhichTest.OtherTests))
+      if (!TestSupplementalFontMapping()) return false;
     if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
     {
       if (!StoreThemeInDocument(verbose)) return false;
     }
+    return true;
+  }
+
+  private static bool TestSupplementalFontMapping()
+  {
+    var source = new DXD.MajorFont(
+      new DXD.SupplementalFont { Script = "Arab", Typeface = "Font One" },
+      new DXD.SupplementalFont { Script = "Jpan", Typeface = "Font Two" });
+    var original = source.OuterXml;
+    var model = new MajorFont();
+    var property = typeof(MajorFont).GetModelPropertyInfo("SupplementalFonts")!;
+    if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(model, property, source) || source.OuterXml != original ||
+        model.SupplementalFonts?.Count != 2 || model.SupplementalFonts[0].Script != "Arab" ||
+        model.SupplementalFonts[1].Typeface != "Font Two")
+      throw new InvalidOperationException("Supplemental fonts did not load correctly or changed their source.");
+
+    var target = new DXD.MajorFont();
+    for (var i = 0; i < 2; i++)
+    {
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
+        throw new InvalidOperationException("Supplemental fonts did not update.");
+      var items = target.Elements<DXD.SupplementalFont>().ToArray();
+      if (items.Length != 2 || items[0].Script?.Value != "Arab" || items[0].Typeface?.Value != "Font One" ||
+          items[1].Script?.Value != "Jpan" || items[1].Typeface?.Value != "Font Two" || source.OuterXml != original)
+        throw new InvalidOperationException("Supplemental fonts did not round-trip correctly.");
+    }
+    var attached = new MajorFont();
+    attached.SetBackstageObject(source);
+    attached.UpdateSupplementalFonts(source);
+    var attachedItems = source.Elements<DXD.SupplementalFont>().ToArray();
+    if (attachedItems.Length != 2 || attachedItems[0].Script?.Value != "Arab" ||
+        attachedItems[1].Typeface?.Value != "Font Two")
+      throw new InvalidOperationException("Updating lazily loaded supplemental fonts lost source data.");
     return true;
   }
 
