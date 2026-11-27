@@ -85,7 +85,7 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
     this.Clear();
     foreach (var style in styleElements)
     {
-      var styleDef = OpenXmlElementConverter.ConvertFrom(style, typeof(DMW.Style)) as DMW.Style;
+      var styleDef = OpenXmlModelConverter.ConvertFrom(style, typeof(DMW.Style)) as DMW.Style;
       this.Add(styleDef!);
     }
 

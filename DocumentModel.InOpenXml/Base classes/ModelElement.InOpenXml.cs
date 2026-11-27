@@ -151,30 +151,6 @@ public abstract partial class ModelElement
     return result;
   }
 
-  /// <summary>
-  /// Gets or creates the first element of the specified OpenXmlType from OpenXmlCompositeElement and converts it to ModelType.
-  /// </summary>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <typeparam name="OpenXmlType">Type of the OpenXml element to find.</typeparam>
-  /// <param name="openXmlParentElement">Composite element to search for the specified OpenXmlType.</param>
-  /// <returns>The element of the specified OpenXmlType converted to ModelType.</returns>
-  protected ModelType GetOrCreateElement<ModelType, OpenXmlType>(DX.OpenXmlCompositeElement? openXmlParentElement)
-    where ModelType : ModelElement<OpenXmlType>
-    where OpenXmlType : DX.OpenXmlElement
-  {
-    var openXmlElement = openXmlParentElement?.Elements<OpenXmlType>().FirstOrDefault();
-    if (openXmlElement == null)
-    {
-      openXmlElement = Activator.CreateInstance<OpenXmlType>();
-      openXmlParentElement?.AppendChild(openXmlElement);
-    }
-    var modelValue = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlElement)!;
-    if (modelValue is ModelElement modelElement)
-      modelElement.Parent = this;
-    if (modelValue is IUpdatableElement updatable)
-      updatable.SetBackstageObject(openXmlElement);
-    return modelValue;
-  }
 
   /// <summary>
   /// Gets a property of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
@@ -430,7 +406,7 @@ public abstract partial class ModelElement
     {
       SetIsLoaded(false);
       SetBackstageObject(openXmlObject);
-      OpenXmlModelConverter.LoadData(this, openXmlObject);
+      OpenXmlModelConverter.TryLoadData(this, openXmlObject);
       ClearDirtyProperties();
       SetIsUpdated(true);
       SetIsLoaded(true);
@@ -537,7 +513,7 @@ public abstract partial class ModelElement
     if (openXmlProperty == null)
       return;
 
-    OpenXmlModelConverter.TryUpdateOpenXmlProperty(this, modelProperty, updatableObject, openXmlProperty);
+    OpenXmlModelConverter.TryUpdateModelProperty(this, modelProperty, updatableObject, openXmlType);
   }
 
   /// <summary>

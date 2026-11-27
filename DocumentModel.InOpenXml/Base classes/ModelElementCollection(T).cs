@@ -222,7 +222,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         var openXmlItem = sourceArray[i];
         var modelItemType = GetTargetModelItemType(openXmlItem);
         Debug.Assert(modelItemType != null, "modelItemType should not be null");
-        var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
+        var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
         if (modelItem is not ItemType item)
           throw new InvalidOperationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
 

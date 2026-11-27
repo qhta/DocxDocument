@@ -32,7 +32,7 @@ public class LatentStylesTest : _AbstractModelTestClass<Styles>
       throw new InvalidOperationException("Latent style property mapping failed.");
 
     var loaded = new LatentStyle();
-    if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(loaded, type.GetModelPropertyInfo(nameof(LatentStyle.Name))!, target) ||
+    if (!DM.OpenXml.OpenXmlModelConverter.TryLoadProperty(loaded, type.GetModelPropertyInfo(nameof(LatentStyle.Name))!, target) ||
         loaded.Name != "Heading 1" || loaded.StyleName != null || loaded.Aliases != null)
       throw new InvalidOperationException("Latent style name did not round-trip correctly.");
     return true;

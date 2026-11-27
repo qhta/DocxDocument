@@ -93,7 +93,6 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   ///   Leader lines configuration for the data labels.
   /// </summary>
   [DataMember]
-  [OpenXmlIndirectElement(typeof(DXO13DC.LeaderLines), typeof(DXDC.ChartShapeProperties))]
   [OpenXmlElement(typeof(DXO13DC.LeaderLines))]
   public ChartShapeProperties? LeaderLines
   {

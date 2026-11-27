@@ -169,7 +169,7 @@ public abstract partial class ModelElement<OpenXmlElementType>: ModelElement
       if (nextElement != null)
       {
         var modelItemType = GetTargetModelItemType(nextElement);
-        return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, modelItemType);
+        return (ModelElement?)OpenXmlModelConverter.ConvertFrom(nextElement, modelItemType);
       }
     }
 
@@ -183,7 +183,7 @@ public abstract partial class ModelElement<OpenXmlElementType>: ModelElement
         {
           var modelItemType = parentElement.GetTargetModelItemType(nextElement);
           Debug.Assert(modelItemType != null, "modelItemType should not be null");
-          return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, modelItemType);
+          return (ModelElement?)OpenXmlModelConverter.ConvertFrom(nextElement, modelItemType);
         }
       }
 

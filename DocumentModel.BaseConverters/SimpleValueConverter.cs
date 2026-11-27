@@ -37,7 +37,6 @@ public static class SimpleValueConverter
     { typeof(SByte), typeof(SByteConverter) },
     { typeof(Single), typeof(SingleConverter) },
     { typeof(String), typeof(StringConverter) },
-    { typeof(String), typeof(StringConverter) },
     { typeof(StringList), typeof(StringListConverter) },
     { typeof(TSBoolean), typeof(TSBooleanConverter) },
     { typeof(Twips), typeof(TwipsConverter) },

@@ -1,6 +1,9 @@
 ﻿
 // ReSharper disable ConvertToExtensionBlock
 // ReSharper disable InvokeAsExtensionMember
+
+using System.Collections.Concurrent;
+
 namespace DocumentModel;
 
 /// <summary>
@@ -791,7 +794,7 @@ public static class ModelTypeMapping
     if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(string)
         && attr.ConstructorArguments[0].Value is string constructorName && !string.IsNullOrEmpty(constructorName))
       return constructorName;
-    if (attr.NamedArguments != null)
+    if (attr.NamedArguments.Count()!=0)
     {
       foreach (var namedArgument in attr.NamedArguments)
       {
@@ -824,4 +827,74 @@ public static class ModelTypeMapping
     var result = new OpenXmlPropertyInfo(openXmlProperty);
     return result;  
   }
+
+  private static readonly ConcurrentDictionary<Type, Dictionary<Type, int>> OpenXmlChildOrderByParentType = new();
+
+  /// <summary>
+  /// Gets child OpenXml element order in parent OpenXml element.
+  /// </summary>
+  /// <param name="parentOpenXmlType"></param>
+  /// <param name="childOpenXmlType"></param>
+  /// <returns></returns>
+  public static int? GetOpenXmlElementOrder(Type parentOpenXmlType, Type childOpenXmlType)
+  {
+    var orderMap = OpenXmlChildOrderByParentType.GetOrAdd(parentOpenXmlType, BuildOpenXmlChildOrderMap);
+    if (orderMap.TryGetValue(childOpenXmlType, out var directOrder))
+      return directOrder;
+
+    foreach (var entry in orderMap)
+    {
+      if (entry.Key.IsAssignableFrom(childOpenXmlType))
+        return entry.Value;
+    }
+
+    return null;
+  }
+
+  private static Dictionary<Type, int> BuildOpenXmlChildOrderMap(Type parentOpenXmlType)
+  {
+    var result = new Dictionary<Type, int>();
+
+    Type? parentModelType;
+    try
+    {
+      parentModelType = OpenXmlElementMapper.GetModelElementType(parentOpenXmlType, false);
+    }
+    catch
+    {
+      parentModelType = null;
+    }
+
+    if (parentModelType == null)
+      return result;
+
+    foreach (var modelProperty in parentModelType.GetModelPropertiesInfo())
+    {
+      var elementTypes = modelProperty.OpenXmlElementTypes;
+      var elementOrder = modelProperty.OpenXmlElementOrder;
+      if (elementTypes == null || elementOrder == null)
+        continue;
+
+      var normalizedOrder = NormalizeOpenXmlElementOrder(elementOrder);
+
+      if (normalizedOrder == null)
+        continue;
+
+      foreach (var elementType in elementTypes)
+      {
+        if (!result.TryGetValue(elementType, out var existingOrder) || normalizedOrder.Value < existingOrder)
+          result[elementType] = normalizedOrder.Value;
+      }
+    }
+
+    return result;
+  }
+
+  private static int? NormalizeOpenXmlElementOrder(int? order)
+  {
+    if (!order.HasValue || order.Value < 0)
+      return null;
+    return order.Value;
+  }
+
 }

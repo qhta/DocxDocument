@@ -78,7 +78,6 @@ internal class Program
       "EnumTypeConverter.ConvertFrom",
       "EnumTypeConverter.ConvertTo",
       "OpenXmlModelConverter.TryUpdateModelProperty",
-      "OpenXmlModelConverter.TryUpdateModelProperty[true]"
     };
     lock (Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters)
     {

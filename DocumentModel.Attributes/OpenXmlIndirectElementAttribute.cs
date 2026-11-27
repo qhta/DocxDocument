@@ -5,7 +5,7 @@
 /// and this child element is not directly contained in the parent element,
 /// but is instead contained within another element.
 /// </summary>
-[AttributeUsage(AttributeTargets.Property | AttributeTargets.Class, Inherited = true, AllowMultiple = false)]
+[AttributeUsage(AttributeTargets.Property, Inherited = true, AllowMultiple = false)]
 public class OpenXmlIndirectElementAttribute(Type outerElementType, Type innerElementType) : Attribute
 {
 

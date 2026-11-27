@@ -123,43 +123,23 @@ public partial class ColorType : ModelElement
   {
     foreach (var element in openXmlElement.ChildElements)
     {
+      Color color;
       if (element is DXD.RgbColorModelPercentage rgbPercentage)
-      {
-        var color = new DMD.RgbColorModelPercentage();
-        OpenXmlModelConverter.TryLoadModelProperties(color, element, color.GetType(), element.GetType());
-        return new ColorType(internalColor: color);
-      }
-      if (element is DXD.RgbColorModelHex rgbHex)
-      {
-        var color = new DMD.RgbColorModelHex();
-        OpenXmlModelConverter.TryLoadModelProperties(color, element, color.GetType(), element.GetType());
-        return new ColorType(internalColor: color);
-      }
-      if (element is DXD.HslColor hslColor)
-      {
-        var color = new DMD.HslColor();
-        OpenXmlModelConverter.TryLoadModelProperties(color, element, color.GetType(), element.GetType());
-        return new ColorType(internalColor: color);
-      }
-      if (element is DXD.SystemColor systemColor)
-      {
-        var color = new DMD.SystemColor();
-        OpenXmlModelConverter.TryLoadModelProperties(color, element, color.GetType(), element.GetType());
-        return new ColorType(internalColor: color);
-
-      }
-      if (element is DXD.PresetColor presetColor)
-      {
-        var color = new DMD.PresetColor();
-        OpenXmlModelConverter.TryLoadModelProperties(color, element, color.GetType(), element.GetType());
-        return new ColorType(internalColor: color);
-      }
-      if (element is DXD.SchemeColor schemeColor)
-      {
-        var color = new DMD.SchemeColor();
-        OpenXmlModelConverter.TryLoadModelProperties(color, element, color.GetType(), element.GetType());
-        return new ColorType(internalColor: color);
-      }
+        color = new DMD.RgbColorModelPercentage();
+      else if (element is DXD.RgbColorModelHex rgbHex)
+        color = new DMD.RgbColorModelHex();
+      else if (element is DXD.HslColor hslColor)
+        color = new DMD.HslColor();
+      else if (element is DXD.SystemColor systemColor)
+        color = new DMD.SystemColor();
+      else if (element is DXD.PresetColor presetColor)
+        color = new DMD.PresetColor();
+      else if (element is DXD.SchemeColor schemeColor)
+        color = new DMD.SchemeColor();
+      else
+        return null;
+      OpenXmlModelConverter.TryLoadModelProperties(color, color.GetType().GetModelTypeInfo(), element);
+      return new ColorType(internalColor: color);
     }
     return null;
   }

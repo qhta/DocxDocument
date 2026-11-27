@@ -211,7 +211,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   protected virtual bool LoadCollectionProperties(OpenXmlCollectionType openXmlObject, object? context)
   {
     SetIsLoaded(true);
-    var ok = OpenXmlModelConverter.TryLoadModelProperties(this, openXmlObject, this.GetType(), openXmlObject.GetType());
+    var ok = OpenXmlModelConverter.TryLoadModelProperties(this, this.GetType().GetModelTypeInfo(), openXmlObject);
     SetIsLoaded(false);
     return ok;
   }

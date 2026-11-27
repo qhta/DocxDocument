@@ -63,7 +63,7 @@ public class ColorTypesTest : BaseThemeTest
       throw new InvalidOperationException($"Incorrect color transformations: {target.OuterXml}");
     var loaded = new WordColor();
     foreach (var name in new[] { "ThemeTint", "ThemeShade" })
-      if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(loaded, typeof(WordColor).GetModelPropertyInfo(name)!, target))
+      if (!DM.OpenXml.OpenXmlModelConverter.TryLoadProperty(loaded, typeof(WordColor).GetModelPropertyInfo(name)!, target))
         throw new InvalidOperationException($"Failed to load {name}.");
     if (loaded.ThemeTint?.Value != 128 || loaded.ThemeShade?.Value != 64)
       throw new InvalidOperationException("Color transformations did not round-trip.");
@@ -102,7 +102,7 @@ public class ColorTypesTest : BaseThemeTest
       }
 
       var loaded = (DM.ModelElement)Activator.CreateInstance(type)!;
-      if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(loaded, colorProperty, target) ||
+      if (!DM.OpenXml.OpenXmlModelConverter.TryLoadProperty(loaded, colorProperty, target) ||
           colorProperty.GetValue(loaded) is not ColorType { InternalColor: RgbColorModelHex rgb } ||
           rgb.Value?.ToString() != "336699")
       {
@@ -125,7 +125,7 @@ public class ColorTypesTest : BaseThemeTest
         return false;
       }
       var loadedByType = (DM.ModelElement)Activator.CreateInstance(type)!;
-      if (!DM.OpenXml.OpenXmlModelConverter.LoadData(loadedByType, target) ||
+      if (!DM.OpenXml.OpenXmlModelConverter.TryLoadData(loadedByType, target) ||
           colorProperty.GetValue(loadedByType) is not ColorType { InternalColor: DocumentModel.Drawings.SchemeColor scheme } ||
           scheme.Index != SchemeColors.Accent1)
       {
@@ -143,7 +143,7 @@ public class ColorTypesTest : BaseThemeTest
       return false;
     }
     var loadedCustom = new DocumentModel.Drawings.CustomColor();
-    if (!DM.OpenXml.OpenXmlModelConverter.LoadData(loadedCustom, customTarget) ||
+    if (!DM.OpenXml.OpenXmlModelConverter.TryLoadData(loadedCustom, customTarget) ||
         loadedCustom.Color?.InternalColor is not RgbColorModelHex customRgb || customRgb.Value?.ToString() != "123456")
     {
       Console.WriteLine("Custom color load failed.");

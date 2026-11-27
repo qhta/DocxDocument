@@ -103,7 +103,7 @@ public class Sections : ModelElementCollection<Section>
         var modelItemType = GetTargetModelItemType(openXmlItem);
         Debug.Assert(modelItemType != null, "modelItemType should not be null");
         //Debug.WriteLine($"TryLazyLoad {openXmlItem.LocalName}, {modelItemType}, {justLoading}");
-        var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
+        var modelItem = OpenXmlModelConverter.ConvertFrom(openXmlItem, modelItemType);
         if (modelItem is Section item)
         {
           Add(item);

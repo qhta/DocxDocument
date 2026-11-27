@@ -90,7 +90,7 @@ public class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.Abstra
     this.Clear();
     foreach (var openXmlElement in levelElements)
     {
-      var numLevel = OpenXmlElementConverter.ConvertFrom(openXmlElement, typeof(DMW.NumberingLevel)) as DMW.NumberingLevel;
+      var numLevel = OpenXmlModelConverter.ConvertFrom(openXmlElement, typeof(DMW.NumberingLevel)) as DMW.NumberingLevel;
       this.Add(numLevel!);
     }
     SetIsLoading(false);

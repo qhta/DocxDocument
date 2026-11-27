@@ -208,7 +208,7 @@ public static class WordprocessingHelper
     if (documentVariables == null)
     {
       documentVariables = new DXW.DocumentVariables();
-      settings.AddChildUsingSchemaOrder(documentVariables);
+      settings.AddChildUsingModelElementOrder(documentVariables);
     }
     return documentVariables;
   }
@@ -231,7 +231,7 @@ public static class WordprocessingHelper
     if (rsids == null && createIfNotExists)
     {
       rsids = new DXW.Rsids();
-      settings.AddChildUsingSchemaOrder(rsids);
+      settings.AddChildUsingModelElementOrder(rsids);
     }
     return rsids;
   }

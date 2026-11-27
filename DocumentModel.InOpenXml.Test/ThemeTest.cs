@@ -33,7 +33,7 @@ public class ThemeTest : _AbstractTestClass
     var original = source.OuterXml;
     var model = new MajorFont();
     var property = typeof(MajorFont).GetModelPropertyInfo("SupplementalFonts")!;
-    if (!DM.OpenXml.OpenXmlModelConverter.LoadProperty(model, property, source) || source.OuterXml != original ||
+    if (!DM.OpenXml.OpenXmlModelConverter.TryLoadProperty(model, property, source) || source.OuterXml != original ||
         model.SupplementalFonts?.Count != 2 || model.SupplementalFonts[0].Script != "Arab" ||
         model.SupplementalFonts[1].Typeface != "Font Two")
       throw new InvalidOperationException("Supplemental fonts did not load correctly or changed their source.");

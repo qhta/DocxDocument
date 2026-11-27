@@ -556,6 +556,14 @@
             <param name="openXmlType">The OpenXml type from which to retrieve the property.</param>
             <returns>The OpenXmlPropertyInfo for the specified model property and OpenXml type, or null if not found.</returns>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.GetOpenXmlElementOrder(System.Type,System.Type)">
+            <summary>
+            Gets child OpenXml element order in parent OpenXml element.
+            </summary>
+            <param name="parentOpenXmlType"></param>
+            <param name="childOpenXmlType"></param>
+            <returns></returns>
+        </member>
         <member name="T:DocumentModel.PrecomputedModelTypeInfo">
             <summary>
             Contains precomputed serializable property names for a model type.

@@ -7,6 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="ChildElementInfoAttribute.cs" />
+    <Compile Remove="OpenXmlFormat.cs" />
+    <Compile Remove="OpenXmlIndirectElementAttribute.cs" />
+    <Compile Remove="OpenXmlSetMethodAttribute.cs" />
     <Compile Remove="SpecificClassAttribute.cs" />
   </ItemGroup>
 

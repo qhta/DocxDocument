@@ -113,61 +113,6 @@ public partial class CoreProperties : BaseBuiltInProperties
   public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject(true)!, context);
 
   /// <summary>
-  /// Populates the properties of the current instance with values from the specified Open XML element.
-  /// </summary>
-  /// <remarks>This method matches properties by name between the Open XML element and the current instance.
-  /// Only writable properties are set. Type conversion is performed if the property types do not match
-  /// exactly.</remarks>
-  /// <param name = "openXmlObject">The Open XML element containing property values to load. Must be an instance of the expected Open XML type.</param>
-  /// <param name="context">An optional context object for the load operation.</param>
-  public override bool LoadData(object openXmlObject, object? context)
-  {
-    SetIsLoading(true);
-    var currentType = GetType();
-    var openXmlType = typeof(DXPP.IPackageProperties);
-    foreach (var openXmlProperty in openXmlType.GetOpenXmlProperties())
-    {
-      var modelProperty = currentType.GetProperty(openXmlProperty.Name);
-      if (modelProperty != null && modelProperty.CanWrite)
-      {
-        var openXmlValue = openXmlProperty.GetValue(openXmlObject);
-        if (!modelProperty.PropertyType.IsInstanceOfType(openXmlValue))
-          openXmlValue = OpenXmlModelConverter.ConvertTo(openXmlValue, modelProperty.PropertyType.GetNotNullableType());
-        modelProperty.SetValue(this, openXmlValue);
-      }
-    }
-    SetIsLoading(false);
-    return true;
-  }
-
-  /// <summary>
-  /// Updates the specified Open XML element with the current property values of this instance.
-  /// </summary>
-  /// <remarks>This method maps the public instance properties of the current object to properties of the Open
-  /// XML element with matching names. Only properties that exist and are writable on the Open XML element are updated.
-  /// Property values are converted to the appropriate Open XML types as needed.</remarks>
-  /// <param name = "openXmlObject">The Open XML element to update. Must be an instance of the expected Open XML type that supports writable
-  ///   properties corresponding to this model.</param>
-  /// <param name="context">An optional context object for the update operation.</param>
-  public override bool UpdateData(object openXmlObject, object? context)
-  {
-    var modelType = GetType();
-    var openXmlType = typeof(DXPP.IPackageProperties);
-    foreach (var modelProperty in modelType.GetModelProperties())
-    {
-      var openXmlProperty = openXmlType.GetProperty(modelProperty.Name);
-      if (openXmlProperty != null && openXmlProperty.CanWrite)
-      {
-        var modelValue = modelProperty.GetValue(this);
-        if (!openXmlProperty.PropertyType.IsInstanceOfType(modelValue))
-          modelValue = OpenXmlModelConverter.ConvertTo(modelValue, openXmlProperty.PropertyType);
-        openXmlProperty.SetValue(openXmlObject, modelValue);
-      }
-    }
-    return true; 
-  }
-
-  /// <summary>
   /// Updates the corresponding Open XML property with the current value of the specified model property.
   /// </summary>
   /// <remarks>If the property value is not directly compatible with the Open XML property type, it will be
