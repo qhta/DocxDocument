@@ -475,8 +475,7 @@ public abstract partial class ModelElement
     SetIsUpdated(false);
     try
     {
-      var openXmlType = openXmlObject.GetType();
-      var result = OpenXmlModelConverter.TryUpdateData(this, openXmlObject, openXmlType);
+      var result = OpenXmlModelConverter.TryUpdateData(this, openXmlObject);
       if (result)
       {
         ClearDirtyProperties();

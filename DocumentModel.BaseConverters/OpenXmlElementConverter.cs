@@ -41,7 +41,7 @@ public static class OpenXmlElementConverter
 
 
     var openXmlElement = Activator.CreateInstance(openXmlType)!;
-    OpenXmlModelConverter.TryUpdateData(modelValue, openXmlElement, openXmlType);
+    OpenXmlModelConverter.TryUpdateData(modelValue, openXmlElement);
     return openXmlElement;
   }
 

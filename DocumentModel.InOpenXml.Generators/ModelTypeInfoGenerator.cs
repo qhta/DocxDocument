@@ -74,6 +74,14 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var (openXmlItemAttributeCount, openXmlItemTypeName) = GetTypeOpenXmlItemInfo(typeSymbol);
       var openXmlTypeName = GetTypeOpenXmlTypeName(typeSymbol);
       var knownTypeTypeNames = GetTypeKnownTypeNames(typeSymbol);
+      var collectionInterfaces = typeSymbol.AllInterfaces.Where(i =>
+        i.OriginalDefinition.ToDisplayString() == "System.Collections.Generic.ICollection<T>").ToArray();
+      var modelItemType = collectionInterfaces.FirstOrDefault()?.TypeArguments[0];
+      var modelItemTypeInitialized = collectionInterfaces.Length <= 1 &&
+                                     (modelItemType == null || CanReferenceType(modelItemType));
+      var modelItemTypeName = modelItemTypeInitialized
+        ? modelItemType?.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat)
+        : null;
 
       var hasTypeLevelMetadata = hasDirectAccess ||
                                  isLazyLoad ||
@@ -84,13 +92,14 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
                                   knownTypeTypeNames.Length > 0 ||
                                  openXmlItemAttributeCount > 0 ||
                                  !string.IsNullOrEmpty(openXmlItemTypeName) ||
-                                 !string.IsNullOrEmpty(openXmlTypeName);
+                                 !string.IsNullOrEmpty(openXmlTypeName) ||
+                                 modelItemType != null;
 
       if (propertyInfos.Length == 0 && !hasTypeLevelMetadata)
         continue;
 
       var fullyQualifiedTypeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
-      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {ToLowerInvariant(hasProperties)}, {ToStringArrayLiteral(knownTypeTypeNames)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, {ToTypeOfLiteral(openXmlTypeName)}, new Dictionary<string, GeneratedPropertyFeatures>(System.StringComparer.Ordinal)");
+      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {ToLowerInvariant(hasProperties)}, {ToStringArrayLiteral(knownTypeTypeNames)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, {ToTypeOfLiteral(openXmlTypeName)}, {ToTypeOfLiteral(modelItemTypeName)}, {ToLowerInvariant(modelItemTypeInitialized)}, new Dictionary<string, GeneratedPropertyFeatures>(System.StringComparer.Ordinal)");
       source.AppendLine("    {");
 
       foreach (var propertyInfo in propertyInfos)
@@ -150,7 +159,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
     source.AppendLine("  }");
     source.AppendLine();
-    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, bool hasProperties, string[] knownTypeTypeNames, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, global::System.Type? openXmlType, Dictionary<string, GeneratedPropertyFeatures> featuresByName)");
+    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, bool hasProperties, string[] knownTypeTypeNames, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, global::System.Type? openXmlType, global::System.Type? modelItemType, bool modelItemTypeInitialized, Dictionary<string, GeneratedPropertyFeatures> featuresByName)");
     source.AppendLine("  {");
     source.AppendLine("    var reflectionProperties = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance);");
     source.AppendLine("    var modelProperties = new List<global::DocumentModel.ModelPropertyInfo>(reflectionProperties.Length);");
@@ -233,7 +242,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("      if (knownType != null)");
     source.AppendLine("        knownTypes.Add(knownType);");
     source.AppendLine("    }");
-    source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, hasProperties, knownTypes.ToArray(), openXmlItemAttributeCount, openXmlItemType, openXmlType);");
+    source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, hasProperties, knownTypes.ToArray(), openXmlItemAttributeCount, openXmlItemType, openXmlType, modelItemType, modelItemTypeInitialized);");
     source.AppendLine("  }");
     source.AppendLine();
     source.AppendLine("  private static global::System.Type? ResolveType(string typeName, global::System.Type modelType)");
@@ -529,6 +538,16 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     }
 
     return true;
+  }
+
+  private static bool CanReferenceType(ITypeSymbol type)
+  {
+    if (type is IArrayTypeSymbol arrayType)
+      return CanReferenceType(arrayType.ElementType);
+    if (type is not INamedTypeSymbol namedType || !IsTypeAccessible(namedType))
+      return false;
+    return namedType.TypeArguments.All(CanReferenceType) &&
+           (namedType.ContainingType == null || CanReferenceType(namedType.ContainingType));
   }
 
   /// <summary>

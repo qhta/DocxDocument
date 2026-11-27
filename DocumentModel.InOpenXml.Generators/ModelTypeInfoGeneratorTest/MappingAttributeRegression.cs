@@ -87,7 +87,7 @@ internal static class MappingAttributeRegression
         throw new InvalidOperationException($"XML ignore suppressed Open XML property mapping for {type}.");
       var callbackModel = Activator.CreateInstance(type)!;
       if (!OpenXmlModelConverter.TryUpdateModelProperty(callbackModel, xmlIgnored, new object(), typeof(object)) ||
-          !OpenXmlModelConverter.LoadProperty(callbackModel, xmlIgnored, new object()) ||
+          !OpenXmlModelConverter.TryLoadProperty(callbackModel, xmlIgnored, new object()) ||
           (int)type.GetField("Calls")!.GetValue(callbackModel)! != 2)
         throw new InvalidOperationException($"XML-ignored Open XML callbacks failed for {type}.");
       CheckXml(type);
@@ -148,7 +148,7 @@ internal static class MappingAttributeRegression
       var expected = name == "Normal";
       if (OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target, typeof(object)) != expected ||
           OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target, typeof(object), "value") != expected ||
-          OpenXmlModelConverter.LoadProperty(instance, property, target) != expected)
+          OpenXmlModelConverter.TryLoadProperty(instance, property, target) != expected)
         throw new InvalidOperationException($"Incorrect Open XML conversion for {type}.{name}.");
     }
     if ((int)type.GetField("Calls")!.GetValue(instance)! != 3)

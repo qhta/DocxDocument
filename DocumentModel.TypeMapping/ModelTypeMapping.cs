@@ -467,6 +467,9 @@ public static class ModelTypeMapping
       modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo());
       if (ModelTypeRegistry.TryGet(modelType, out var precomputed))
       {
+        modelTypeInfo.ModelItemType = precomputed.ModelItemTypeInitialized
+          ? precomputed.ModelItemType
+          : GetCollectionItemType(modelType);
         modelTypeInfo.XmlRootName = precomputed.XmlRootName;
         modelTypeInfo.XmlRootNamespace = precomputed.XmlRootNamespace;
         modelTypeInfo.HasDirectAccess = precomputed.HasDirectAccess;
@@ -484,6 +487,7 @@ public static class ModelTypeMapping
       }
       else
       {
+        modelTypeInfo.ModelItemType = GetCollectionItemType(modelType);
         var (xmlRootName, xmlRootNamespace) = GetXmlRootInfo(modelType);
         modelTypeInfo.XmlRootName = xmlRootName;
         modelTypeInfo.XmlRootNamespace = xmlRootNamespace;
@@ -517,6 +521,13 @@ public static class ModelTypeMapping
     }
 
     return modelTypeInfo;
+  }
+
+  private static Type? GetCollectionItemType(Type modelType)
+  {
+    return modelType.GetInterfaces()
+      .FirstOrDefault(i => i.IsGenericType && i.GetGenericTypeDefinition() == typeof(ICollection<>))
+      ?.GetGenericArguments().FirstOrDefault();
   }
 
   /// <summary>

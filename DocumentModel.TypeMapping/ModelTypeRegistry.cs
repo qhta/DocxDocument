@@ -8,6 +8,19 @@ namespace DocumentModel;
 public class PrecomputedModelTypeInfo
 {
   /// <summary>
+  /// Initializes a new instance without precomputed collection item metadata.
+  /// </summary>
+  public PrecomputedModelTypeInfo(
+    ModelPropertyInfo[] modelProperties, string? xmlRootName, string? xmlRootNamespace,
+    string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad,
+    bool hasProperties, Type[] knownTypes, int openXmlItemAttributeCount, Type? openXmlItemType, Type? openXmlType)
+    : this(modelProperties, xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName,
+      hasDirectAccess, isLazyLoad, hasProperties, knownTypes, openXmlItemAttributeCount,
+      openXmlItemType, openXmlType, null, false)
+  {
+  }
+
+  /// <summary>
   /// Initializes a new instance of the <see cref="PrecomputedModelTypeInfo"/> class.
   /// </summary>
   public PrecomputedModelTypeInfo(
@@ -22,7 +35,9 @@ public class PrecomputedModelTypeInfo
     Type[] knownTypes,
     int openXmlItemAttributeCount,
     Type? openXmlItemType,
-    Type? openXmlType)
+    Type? openXmlType,
+    Type? modelItemType,
+    bool modelItemTypeInitialized)
   {
     ModelProperties = modelProperties;
     XmlRootName = xmlRootName;
@@ -36,6 +51,8 @@ public class PrecomputedModelTypeInfo
     OpenXmlItemAttributeCount = openXmlItemAttributeCount;
     OpenXmlItemType = openXmlItemType;
     OpenXmlType = openXmlType;
+    ModelItemType = modelItemType;
+    ModelItemTypeInitialized = modelItemTypeInitialized;
   }
 
   /// <summary>
@@ -97,6 +114,16 @@ public class PrecomputedModelTypeInfo
   /// Gets the mapped OpenXml type from <see cref="OpenXmlTypeAttribute"/>, if any.
   /// </summary>
   public Type? OpenXmlType { get; }
+
+  /// <summary>
+  /// Gets the model collection item type, if any.
+  /// </summary>
+  public Type? ModelItemType { get; }
+
+  /// <summary>
+  /// Gets whether the model collection item type was determined at generation time.
+  /// </summary>
+  public bool ModelItemTypeInitialized { get; }
 }
 
 /// <summary>
@@ -115,6 +142,19 @@ public static class ModelTypeRegistry
   }
 
   /// <summary>
+  /// Registers metadata from a registrar without collection item metadata.
+  /// </summary>
+  public static void Register(
+    Type type, ModelPropertyInfo[] modelProperties, string? xmlRootName, string? xmlRootNamespace,
+    string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad,
+    bool hasProperties, Type[]? knownTypes, int openXmlItemAttributeCount, Type? openXmlItemType, Type? openXmlType)
+  {
+    Register(type, modelProperties, xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName,
+      hasDirectAccess, isLazyLoad, hasProperties, knownTypes, openXmlItemAttributeCount,
+      openXmlItemType, openXmlType, null, false);
+  }
+
+  /// <summary>
   /// Registers precomputed serializable metadata for a model type.
   /// </summary>
   public static void Register(
@@ -130,13 +170,15 @@ public static class ModelTypeRegistry
     Type[]? knownTypes,
     int openXmlItemAttributeCount,
     Type? openXmlItemType,
-    Type? openXmlType)
+    Type? openXmlType,
+    Type? modelItemType,
+    bool modelItemTypeInitialized)
   {
     knownTypes ??= Array.Empty<Type>();
     PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
       loadMethodName, updateMethodName,
       hasDirectAccess, isLazyLoad, hasProperties, knownTypes,
-      openXmlItemAttributeCount, openXmlItemType, openXmlType);
+      openXmlItemAttributeCount, openXmlItemType, openXmlType, modelItemType, modelItemTypeInitialized);
   }
 
   /// <summary>

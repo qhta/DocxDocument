@@ -101,7 +101,7 @@ public static partial class OpenXmlModelConverter
       return result;
 
     var openXmlElement = Activator.CreateInstance(openXmlType)!;
-    TryUpdateData(modelObject, openXmlElement, openXmlType);
+    TryUpdateData(modelObject, openXmlElement);
     return openXmlElement;
   }
 

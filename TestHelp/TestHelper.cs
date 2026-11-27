@@ -464,10 +464,6 @@ public static class TestHelper
       {
         prop.SetValue(instance, null);
       }
-      //else if (propType == typeof(DigitalSignature))
-      //{
-      //  prop.SetValue(instance, new DMDP.DigitalSignature([0x01,0x02,0x03,0x04]));
-      //}
       else if (propType.IsClass)
       {
         if (!propType.IsAbstract && propType != typeof(string))

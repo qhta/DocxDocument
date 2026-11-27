@@ -51,6 +51,11 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public Type? OpenXmlItemType { get; set; }
 
   /// <summary>
+  /// Gets or sets the item type of the model's generic collection, if any.
+  /// </summary>
+  public Type? ModelItemType { get; set; }
+
+  /// <summary>
   /// Gets or sets the mapped OpenXml type from <see cref="OpenXmlTypeAttribute"/>, if any.
   /// </summary>
   public Type? OpenXmlType { get; set; }
