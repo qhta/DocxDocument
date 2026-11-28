@@ -36,8 +36,11 @@ public static partial class EnumTypeConverter
   {
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions);
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), stringConversions);
+    RegisterGeneratedEnumValues();
     PopulateEnumMappings();
   }
+
+  static partial void RegisterGeneratedEnumValues();
 
   /// <summary>
   /// Pre-populates enum mappings for all discovered model enums decorated with OpenXml enum mapping attributes.

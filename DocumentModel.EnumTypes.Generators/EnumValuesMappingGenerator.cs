@@ -24,6 +24,7 @@ public sealed class EnumValuesMappingGenerator : IIncrementalGenerator
 
     var source = new StringBuilder();
     source.AppendLine("#nullable enable");
+    source.AppendLine("#pragma warning disable CS0612, CS0618");
     source.AppendLine();
     source.AppendLine("namespace DocumentModel.OpenXml;");
     source.AppendLine();

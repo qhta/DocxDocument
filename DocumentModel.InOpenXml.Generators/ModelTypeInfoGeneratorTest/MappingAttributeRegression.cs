@@ -153,13 +153,13 @@ internal static class MappingAttributeRegression
       throw new InvalidOperationException($"Runtime target property mapping failed for {type}.");
     if (!counters.TryGetValue(counterName, out var counter) || counter.Count != previousCount + 1)
       throw new InvalidOperationException("Property update timing counter was not recorded.");
-    if (!OpenXmlModelConverter.TryUpdateModelPropertyWithValue(instance, property, target, "override") ||
+    if (!OpenXmlModelConverter.TryUpdateModelPropertyValue(instance, property, target, "override") ||
         derivedTarget.ActualValue != "override" || (string?)property.GetValue(instance) != "mapped property")
       throw new InvalidOperationException($"Explicit property value mapping failed for {type}.");
-    if (!OpenXmlModelConverter.TryUpdateModelPropertyWithValue(instance, property, target, null) ||
+    if (!OpenXmlModelConverter.TryUpdateModelPropertyValue(instance, property, target, null) ||
         derivedTarget.ActualValue != null)
       throw new InvalidOperationException($"Explicit null property mapping failed for {type}.");
-    if (!OpenXmlModelConverter.TryUpdateModelProperties(instance, target, type) ||
+    if (!OpenXmlModelConverter.TryUpdateModelProperties(instance, type.GetModelTypeInfo(), target) ||
         derivedTarget.ActualValue != "mapped property")
       throw new InvalidOperationException($"Bulk runtime target property mapping failed for {type}.");
   }
@@ -181,7 +181,7 @@ internal static class MappingAttributeRegression
       property.LoadMethod = type.GetMethod("Load");
       var expected = name == "Normal";
       if (OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target) != expected ||
-          OpenXmlModelConverter.TryUpdateModelPropertyWithValue(instance, property, target, "value") != expected ||
+          OpenXmlModelConverter.TryUpdateModelPropertyValue(instance, property, target, "value") != expected ||
           OpenXmlModelConverter.TryLoadProperty(instance, property, target) != expected)
         throw new InvalidOperationException($"Incorrect Open XML conversion for {type}.{name}.");
     }

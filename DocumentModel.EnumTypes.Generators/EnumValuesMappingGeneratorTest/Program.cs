@@ -1,0 +1,169 @@
+using System.Reflection;
+
+using DocumentModel;
+using DocumentModel.GenerateEnumValuesMapping;
+
+using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis.CSharp;
+
+var source = """
+  using System;
+  using System.Collections.Generic;
+  using DocumentModel;
+
+  namespace OpenXmlFixture
+  {
+    public sealed class SampleValues
+    {
+      public static readonly object Alpha = "alpha";
+      public static readonly object Beta = "beta";
+    }
+  }
+
+  namespace DocumentModel.OpenXml
+  {
+    public static partial class EnumTypeConverter
+    {
+      public sealed class EnumValuesMap
+      {
+        private readonly Dictionary<object, object> values = new();
+        public object? DefaultModelEnumValue { get; set; }
+        public object? DefaultOpenXmlEnumValue { get; set; }
+        public int Count => values.Count;
+        public void Add(object modelValue, object openXmlValue) => values.Add(modelValue, openXmlValue);
+        public bool TryGetValue(object modelValue, out object? openXmlValue) => values.TryGetValue(modelValue, out openXmlValue);
+      }
+
+      private static readonly Dictionary<(Type, Type), EnumValuesMap> mappingEnumValues = new();
+      static partial void RegisterGeneratedEnumValues();
+      public static EnumValuesMap GetMap(Type modelType, Type openXmlType)
+      {
+        RegisterGeneratedEnumValues();
+        return mappingEnumValues[(modelType, openXmlType)];
+      }
+    }
+  }
+
+  namespace Fixture
+  {
+    [OpenXmlEnumType(typeof(OpenXmlFixture.SampleValues))]
+    public enum SampleEnum
+    {
+      [OpenXmlEnumValue("Alpha", IsDefault = true)] First,
+      [OpenXmlEnumValue(typeof(OpenXmlFixture.SampleValues), "Beta")] Second,
+      [OpenXmlEnumValue("Missing")] Unmapped
+    }
+  }
+  """;
+
+var trustedAssemblies = ((string)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES")!)
+  .Split(Path.PathSeparator);
+var references = trustedAssemblies
+  .Where(path => !Path.GetFileName(path).StartsWith("DocumentModel", StringComparison.OrdinalIgnoreCase))
+  .Concat(new[] { typeof(OpenXmlEnumTypeAttribute).Assembly.Location })
+  .Distinct(StringComparer.OrdinalIgnoreCase)
+  .Select(path => MetadataReference.CreateFromFile(path));
+var compilation = CSharpCompilation.Create("EnumValuesMappingGeneratorTestInput",
+  [CSharpSyntaxTree.ParseText(source)], references,
+  new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary));
+GeneratorDriver driver = CSharpGeneratorDriver.Create(new EnumValuesMappingGenerator().AsSourceGenerator());
+driver = driver.RunGeneratorsAndUpdateCompilation(compilation, out var output, out var diagnostics);
+
+var runResult = driver.GetRunResult();
+var generatedSource = runResult.Results
+  .SelectMany(result => result.GeneratedSources)
+  .FirstOrDefault(item => item.HintName == "GeneratedEnumValuesMapping.g.cs")
+  .SourceText
+  ?.ToString();
+if (string.IsNullOrEmpty(generatedSource))
+  throw new InvalidOperationException("GeneratedEnumValuesMapping.g.cs was not produced.");
+
+if (!generatedSource.Contains("enumValuesMap.DefaultModelEnumValue = global::Fixture.SampleEnum.First;", StringComparison.Ordinal) ||
+    !generatedSource.Contains("enumValuesMap.DefaultOpenXmlEnumValue = global::OpenXmlFixture.SampleValues.Alpha;", StringComparison.Ordinal) ||
+    generatedSource.Contains("SampleEnum.Unmapped", StringComparison.Ordinal))
+  throw new InvalidOperationException("Generated enum mappings do not contain the expected entries and default values.");
+
+using var stream = new MemoryStream();
+var emitResult = output.Emit(stream);
+var errors = diagnostics.Concat(emitResult.Diagnostics)
+  .Where(diagnostic => diagnostic.Severity == DiagnosticSeverity.Error)
+  .ToArray();
+if (errors.Length != 0)
+  throw new InvalidOperationException(string.Join(Environment.NewLine, errors.Select(error => error.ToString())));
+
+var assembly = Assembly.Load(stream.ToArray());
+var modelEnumType = assembly.GetType("Fixture.SampleEnum", true)!;
+var openXmlEnumType = assembly.GetType("OpenXmlFixture.SampleValues", true)!;
+var converterType = assembly.GetType("DocumentModel.OpenXml.EnumTypeConverter", true)!;
+var map = converterType.GetMethod("GetMap", BindingFlags.Public | BindingFlags.Static)!
+  .Invoke(null, [modelEnumType, openXmlEnumType])!;
+var mapType = map.GetType();
+var firstValue = Enum.Parse(modelEnumType, "First");
+var secondValue = Enum.Parse(modelEnumType, "Second");
+var alpha = openXmlEnumType.GetField("Alpha")!.GetValue(null);
+var beta = openXmlEnumType.GetField("Beta")!.GetValue(null);
+var count = (int)mapType.GetProperty("Count")!.GetValue(map)!;
+var defaultModelValue = mapType.GetProperty("DefaultModelEnumValue")!.GetValue(map);
+var defaultOpenXmlValue = mapType.GetProperty("DefaultOpenXmlEnumValue")!.GetValue(map);
+var tryGetValue = mapType.GetMethod("TryGetValue")!;
+var firstArguments = new[] { firstValue, null };
+var secondArguments = new[] { secondValue, null };
+
+if (count != 2 || !Equals(defaultModelValue, firstValue) || !Equals(defaultOpenXmlValue, alpha) ||
+    !(bool)tryGetValue.Invoke(map, firstArguments)! || !Equals(firstArguments[1], alpha) ||
+    !(bool)tryGetValue.Invoke(map, secondArguments)! || !Equals(secondArguments[1], beta))
+  throw new InvalidOperationException("Generated enum mappings were not registered with the expected values.");
+
+var realConverterType = typeof(DocumentModel.OpenXml.EnumTypeConverter);
+var mappingField = realConverterType.GetField("mappingEnumValues", BindingFlags.NonPublic | BindingFlags.Static)!;
+var registeredMappings = (Dictionary<(Type, Type), DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap>)mappingField.GetValue(null)!;
+var key = (typeof(DocumentModel.Drawings.Wordprocessing.VerticalAlignment),
+  typeof(DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues));
+realConverterType.GetMethod("RegisterGeneratedEnumValues", BindingFlags.NonPublic | BindingFlags.Static)!.Invoke(null, null);
+if (!registeredMappings.ContainsKey(key))
+  throw new InvalidOperationException("Real enum mapping was not generated.");
+registeredMappings.Clear();
+DocumentModel.OpenXml.EnumTypeConverter.Init();
+if (!registeredMappings.ContainsKey(key))
+  throw new InvalidOperationException("Real enum mapping was not registered during initialization.");
+
+var reflectionFactory = realConverterType.GetMethod("GetEnumValuesMapToEnumValuesType", BindingFlags.NonPublic | BindingFlags.Static)!;
+foreach (var entry in registeredMappings.ToArray())
+{
+  if (!typeof(DocumentFormat.OpenXml.IEnumValue).IsAssignableFrom(entry.Key.Item2))
+    continue;
+  registeredMappings.Remove(entry.Key);
+  var reflected = (DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap)reflectionFactory.Invoke(null, [entry.Key.Item1, entry.Key.Item2])!;
+  var generated = entry.Value;
+  if (generated.Count != reflected.Count || !Equals(generated.DefaultModelEnumValue, reflected.DefaultModelEnumValue) ||
+      !Equals(generated.DefaultOpenXmlEnumValue, reflected.DefaultOpenXmlEnumValue) ||
+      generated.Any(pair => !reflected.TryGetValue2(pair.Key, out var value) || !Equals(value, pair.Value) ||
+        !Equals(generated.GetValue1(pair.Value), reflected.GetValue1(pair.Value))))
+    throw new InvalidOperationException($"Generated and reflection mappings differ for {entry.Key}.");
+  registeredMappings[entry.Key] = generated;
+}
+
+var converted = DocumentModel.OpenXml.EnumTypeConverter.ConvertTo(
+  DocumentModel.Drawings.Wordprocessing.VerticalAlignment.Center,
+  typeof(DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues));
+if (!Equals(converted, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Center) ||
+    !Equals(DocumentModel.OpenXml.EnumTypeConverter.ConvertFrom(converted, key.Item1),
+      DocumentModel.Drawings.Wordprocessing.VerticalAlignment.Center))
+  throw new InvalidOperationException("Real enum mapping conversion failed.");
+
+var fallbackKey = (typeof(FallbackAlignment), key.Item2);
+if (registeredMappings.ContainsKey(fallbackKey))
+  throw new InvalidOperationException("Unexpected generated mapping for a runtime-only enum.");
+var fallback = DocumentModel.OpenXml.EnumTypeConverter.ConvertTo(FallbackAlignment.Center, key.Item2);
+if (!Equals(fallback, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Center) ||
+    !Equals(DocumentModel.OpenXml.EnumTypeConverter.ConvertFrom(fallback, typeof(FallbackAlignment)), FallbackAlignment.Center) ||
+    !registeredMappings.ContainsKey(fallbackKey))
+  throw new InvalidOperationException("Reflection fallback for runtime-only enums failed.");
+
+Console.WriteLine("Enum values mapping generator checks passed.");
+
+internal enum FallbackAlignment
+{
+  Top,
+  Center
+}

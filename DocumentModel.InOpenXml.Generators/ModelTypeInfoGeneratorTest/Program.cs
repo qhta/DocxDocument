@@ -23,6 +23,14 @@ if (args.Length == 1 && args[0] == "--verify-data-contract-flags")
   return 0;
 }
 
+if (args.Length == 1 && (args[0] == "--verify-document-model-mapping" ||
+                         args[0] == "--verify-document-model-mappings" ||
+                         args[0] == "--verify-mapping-generation"))
+{
+  DocumentModel2OpenXmlMappingRegression.Run();
+  return 0;
+}
+
 const string defaultOutputPath = @"D:\OneDrive\VS\Projects\DocxDocument\DocumentModel.InOpenXml\obj\Generated\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.ModelTypeInfoGenerator\GeneratedModelTypeInfoRegistrar.g.cs";
 
 var outputPath = args.Length > 0 ? args[0] : defaultOutputPath;
