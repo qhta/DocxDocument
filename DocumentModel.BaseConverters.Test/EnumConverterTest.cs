@@ -52,6 +52,7 @@ public static class EnumConverterTest
   /// <returns>True if the conversion is correct; otherwise, false.</returns>
   public static bool TestEnumConversion(Type modelType, Type openXmlType)
   {
+    EnumTypeConverter.RegisterEnumType(modelType);
     var testValues = Enum.GetValues(modelType);
     if (modelType.GetCustomAttributeDiag<FlagsAttribute>() != null)
     {

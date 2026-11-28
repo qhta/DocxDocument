@@ -32,6 +32,7 @@ public static partial class EnumTypeConverter
   /// <summary>
   /// Initializes the conversion maps for <see cref="EnumTypeConverter"/>.
   /// </summary>
+  /// <remarks>Call before converting enums from known model assemblies. Register additional enum types with <see cref="RegisterEnumType"/>.</remarks>
   public static void Init()
   {
     BaseConverter.RegisterConversionMethods(typeof(EnumTypeConverter), supportedConversions);
@@ -43,22 +44,26 @@ public static partial class EnumTypeConverter
   static partial void RegisterGeneratedEnumValues();
 
   /// <summary>
-  /// Pre-populates enum mappings for all discovered model enums decorated with OpenXml enum mapping attributes.
+  /// Pre-populates enum mappings for registered enums decorated with OpenXml enum mapping attributes.
   /// </summary>
   private static void PopulateEnumMappings()
   {
-    foreach (var modelEnumType in AppDomain.CurrentDomain.GetAssemblies().SelectMany(GetTypesSafe)
-               .Where(type => type.IsEnum)
-               .Where(type => type.GetCustomAttributesData().Any(attr => attr.AttributeType == typeof(OpenXmlEnumTypeAttribute))))
+    foreach (var entry in enumMetadata.ToArray())
     {
-      GetEnumValuesMapToStringType(modelEnumType);
+      if (entry.Value.OpenXmlTypes.Length == 0)
+        continue;
 
-      foreach (var targetType in GetMappedOpenXmlEnumTypes(modelEnumType))
+      GetEnumValuesMapToStringType(entry.Key);
+      var targetTypes = entry.Value.OpenXmlTypes.Concat(entry.Value.Fields.Values
+        .SelectMany(field => field.Values)
+        .Select(attribute => attribute.OpenXmlType)
+        .Where(type => type != null)
+        .Cast<Type>()).Distinct();
+      foreach (var targetType in targetTypes)
       {
         if (targetType.GetInterface("IEnumValue") == null)
           continue;
-        //Debug.WriteLine($"Processing modelEnumType: {modelEnumType}, targetType: {targetType}");
-        GetEnumValuesMapToEnumValuesType(modelEnumType, targetType);
+        GetEnumValuesMapToEnumValuesType(entry.Key, targetType);
         GetOpenXmlEnumValuesMapToString(targetType);
       }
     }
@@ -84,32 +89,73 @@ public static partial class EnumTypeConverter
     }
   }
 
+  private static readonly System.Collections.Concurrent.ConcurrentDictionary<Type, EnumMetadata> enumMetadata = new();
+
   /// <summary>
-  /// Gets OpenXml enum value types declared for a model enum via OpenXmlEnumType and OpenXmlEnumValue attributes.
+  /// Registers an enum whose assembly was not known when the converter was generated.
+  /// Registration reads its mapping attributes once, before conversion.
   /// </summary>
-  /// <param name="modelEnumType">The model enum type.</param>
-  /// <returns>Distinct OpenXml enum value types.</returns>
-  private static IEnumerable<Type> GetMappedOpenXmlEnumTypes(Type modelEnumType)
+  /// <param name="modelEnumType">The enum type to register.</param>
+  public static void RegisterEnumType(Type modelEnumType)
   {
     if (modelEnumType == null)
       throw new ArgumentNullException(nameof(modelEnumType));
+    if (!modelEnumType.IsEnum)
+      throw new ArgumentException("The type must be an enum.", nameof(modelEnumType));
 
-    var openXmlTypesFromEnumAttributes = modelEnumType
-      .GetCustomAttributesData()
-      .Where(attr => attr.AttributeType == typeof(OpenXmlEnumTypeAttribute))
-      .Select(attr => attr.ConstructorArguments.FirstOrDefault().Value)
-      .OfType<Type>();
+    lock (enumMetadata)
+    {
+      if (!enumMetadata.ContainsKey(modelEnumType))
+        enumMetadata.TryAdd(modelEnumType, new EnumMetadata(modelEnumType));
+    }
+  }
 
-    var openXmlTypesFromFieldAttributes = modelEnumType
-      .GetFields(BindingFlags.Public | BindingFlags.Static)
-      .SelectMany(field => field.GetCustomAttributes<OpenXmlEnumValueAttribute>(true))
-      .Select(attribute => attribute.OpenXmlType)
-      .Where(type => type != null)
-      .Cast<Type>();
+  private static void RegisterEnumAssembly(Assembly assembly)
+  {
+    foreach (var type in GetTypesSafe(assembly).Where(type => type.IsEnum))
+      RegisterEnumType(type);
+  }
 
-    return openXmlTypesFromEnumAttributes
-      .Concat(openXmlTypesFromFieldAttributes)
-      .Distinct();
+  private static EnumMetadata GetEnumMetadata(Type modelEnumType)
+  {
+    if (!enumMetadata.TryGetValue(modelEnumType, out var metadata))
+      throw new InvalidOperationException($"Enum type {modelEnumType} is not registered. Call EnumTypeConverter.RegisterEnumType before conversion.");
+    return metadata;
+  }
+
+  private sealed class EnumMetadata
+  {
+    public EnumMetadata(Type type)
+    {
+      IsFlags = type.IsDefined(typeof(FlagsAttribute), false);
+      OpenXmlTypes = type.GetCustomAttributes<OpenXmlEnumTypeAttribute>().Select(attribute => attribute.OpenXmlType).ToArray();
+      Fields = type.GetFields(BindingFlags.Public | BindingFlags.Static).ToDictionary(field => field.Name, field => new EnumFieldMetadata(field));
+    }
+
+    public bool IsFlags { get; }
+    public Type[] OpenXmlTypes { get; }
+    public Dictionary<string, EnumFieldMetadata> Fields { get; }
+  }
+
+  private sealed class EnumFieldMetadata
+  {
+    public EnumFieldMetadata(FieldInfo field)
+    {
+      Field = field;
+      Values = field.GetCustomAttributes<OpenXmlEnumValueAttribute>(true).ToArray();
+      var property = field.CustomAttributes.FirstOrDefault(attribute => attribute.AttributeType.FullName == "DocumentModel.OpenXmlPropertyAttribute");
+      if (property != null)
+      {
+        if (property.ConstructorArguments.Count == 1 && property.ConstructorArguments[0].ArgumentType == typeof(string))
+          PropertyName = property.ConstructorArguments[0].Value as string;
+        else if (property.ConstructorArguments.Count >= 2 && property.ConstructorArguments[1].ArgumentType == typeof(string))
+          PropertyName = property.ConstructorArguments[1].Value as string;
+      }
+    }
+
+    public FieldInfo Field { get; }
+    public OpenXmlEnumValueAttribute[] Values { get; }
+    public string? PropertyName { get; }
   }
 
   /// <summary>
@@ -172,7 +218,10 @@ public static partial class EnumTypeConverter
   /// <exception cref="InvalidOperationException"></exception>
   private static EnumValuesMap GetEnumValuesMapToStringType(Type modelEnumType)
   {
-    var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
+    var metadata = GetEnumMetadata(modelEnumType);
+    if (enumValuesToString.TryGetValue(modelEnumType, out var cachedMap))
+      return cachedMap;
+    var modelEnumFields = metadata.Fields.Values.Select(field => field.Field).ToArray();
     if (modelEnumFields.Length == 0)
       throw new InvalidOperationException($"Public static fields of type {modelEnumType} not found.");
 
@@ -182,11 +231,11 @@ public static partial class EnumTypeConverter
       foreach (var modelEnumField in modelEnumFields)
       {
         var modelEnumValue = modelEnumField.GetValue(null)!;
-        string mappedName = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>().FirstOrDefault()?.EnumValueName ??
+        string mappedName = metadata.Fields[modelEnumField.Name].Values.FirstOrDefault()?.EnumValueName ??
                             modelEnumField.Name;
         enumValuesMap.Add(modelEnumValue, mappedName);
       }
-      if (modelEnumType.GetCustomAttribute<FlagsAttribute>() != null)
+      if (metadata.IsFlags)
       {
         var existingValues = new HashSet<long>(modelEnumFields
           .Select(value => Convert.ToInt64(value.GetValue(null))));
@@ -270,36 +319,23 @@ public static partial class EnumTypeConverter
   /// <exception cref="InvalidOperationException"></exception>
   private static EnumValuesMap GetEnumValuesMapToEnumValuesType(Type modelEnumType, Type openXmlEnumValuesType)
   {
+    var metadata = GetEnumMetadata(modelEnumType);
     if (!mappingEnumValues.TryGetValue((modelEnumType, openXmlEnumValuesType), out var enumValuesMap))
     {
       var openXmlEnumProperties = openXmlEnumValuesType.GetProperties(BindingFlags.Public | BindingFlags.Static)
         .ToDictionary(prop => prop.Name, prop => prop);
       if (openXmlEnumProperties.Count == 0)
         throw new InvalidOperationException($"Public static properties of type {openXmlEnumValuesType} not found.");
-      var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
+      var modelEnumFields = metadata.Fields.Values.ToArray();
       if (modelEnumFields.Length == 0)
         throw new InvalidOperationException($"Public static fields of type {modelEnumType} not found.");
       enumValuesMap = new EnumValuesMap();
-      foreach (var modelEnumField in modelEnumFields)
+      foreach (var field in modelEnumFields)
       {
-        var attributes = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>(true);
-        OpenXmlEnumValueAttribute? foundEnumValueAttribute = attributes?.FirstOrDefault(a => a.OpenXmlType == null || a.OpenXmlType == openXmlEnumValuesType);
+        var modelEnumField = field.Field;
+        var foundEnumValueAttribute = field.Values.FirstOrDefault(a => a.OpenXmlType == null || a.OpenXmlType == openXmlEnumValuesType);
         bool isDefault = foundEnumValueAttribute?.IsDefault == true;
-        var mappedName = foundEnumValueAttribute?.EnumValueName;
-        if (mappedName == null)
-        {
-          var openXmlPropertyAttribute = modelEnumField.CustomAttributes
-            .FirstOrDefault(a => a.AttributeType.FullName == "DocumentModel.OpenXmlPropertyAttribute");
-          if (openXmlPropertyAttribute != null)
-          {
-            if (openXmlPropertyAttribute.ConstructorArguments.Count == 1 &&
-                openXmlPropertyAttribute.ConstructorArguments[0].ArgumentType == typeof(string))
-              mappedName = openXmlPropertyAttribute.ConstructorArguments[0].Value as string;
-            else if (openXmlPropertyAttribute.ConstructorArguments.Count >= 2 &&
-                     openXmlPropertyAttribute.ConstructorArguments[1].ArgumentType == typeof(string))
-              mappedName = openXmlPropertyAttribute.ConstructorArguments[1].Value as string;
-          }
-        }
+        var mappedName = foundEnumValueAttribute?.EnumValueName ?? field.PropertyName;
         if (mappedName == null || mappedName == string.Empty)
           mappedName = modelEnumField.Name;
         if (!openXmlEnumProperties.TryGetValue(mappedName, out var openXmlProperty))
@@ -854,27 +890,25 @@ public static partial class EnumTypeConverter
   }
 
   /// <summary>
-  /// Returns the OpenXml name for an Enum value, based on the OpenXmlEnumTypeAttribute on the enum type.
-  /// If no OpenXmlEnumTypeAttribute is present, the method returns the enum value's name as a string.
+  /// Returns the name from the matching OpenXmlEnumValueAttribute, or the enum value's name if no attribute matches.
   /// </summary>
   /// <param name="value">The Enum value to get the OpenXml name for.</param>
-  /// <param name="openXmlType">A type to search in OpenXmlEmnType attributes.</param>
+  /// <param name="openXmlType">The target type used to select a mapping.</param>
   /// <returns>The OpenXml name, or null if the input is null.</returns>
   private static String? GetEnumOpenXmlName(Enum? value, Type openXmlType)
   {
     if (value == null) return null;
 
-    var modelEnumType = value.GetType()!;
-    var modelEnumField = modelEnumType.GetField(value.ToString());
-    if (modelEnumField != null)
+    var name = value.ToString();
+    var metadata = GetEnumMetadata(value.GetType());
+    if (metadata.Fields.TryGetValue(name, out var field))
     {
-      var attribute = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>()
-        .FirstOrDefault(item => item.OpenXmlType == null || item.OpenXmlType == openXmlType);
+      var attribute = field.Values.FirstOrDefault(item => item.OpenXmlType == null || item.OpenXmlType == openXmlType);
       if (attribute != null)
         return attribute.EnumValueName;
     }
 
-    return value.ToString();
+    return name;
   }
 
   /// <summary>
@@ -885,13 +919,6 @@ public static partial class EnumTypeConverter
   private static String? ConvertToString(Enum? value)
   {
     if (value == null) return null;
-
-    var modelEnumType = value.GetType()!;
-    if (modelEnumType.GetCustomAttribute<OpenXmlEnumTypeAttribute>()?.OpenXmlType == typeof(Int32))
-    {
-      var intValue = Convert.ToInt32(value);
-      return intValue.ToString();
-    }
 
     var result = Convert.ToInt32(value);
     return result.ToString();

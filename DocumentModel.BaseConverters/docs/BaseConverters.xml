@@ -1950,10 +1950,11 @@
             <summary>
             Initializes the conversion maps for <see cref="T:DocumentModel.OpenXml.EnumTypeConverter"/>.
             </summary>
+            <remarks>Call before converting enums from known model assemblies. Register additional enum types with <see cref="M:DocumentModel.OpenXml.EnumTypeConverter.RegisterEnumType(System.Type)"/>.</remarks>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.PopulateEnumMappings">
             <summary>
-            Pre-populates enum mappings for all discovered model enums decorated with OpenXml enum mapping attributes.
+            Pre-populates enum mappings for registered enums decorated with OpenXml enum mapping attributes.
             </summary>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetTypesSafe(System.Reflection.Assembly)">
@@ -1963,12 +1964,12 @@
             <param name="assembly">The assembly to inspect.</param>
             <returns>Types that were successfully loaded.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetMappedOpenXmlEnumTypes(System.Type)">
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.RegisterEnumType(System.Type)">
             <summary>
-            Gets OpenXml enum value types declared for a model enum via OpenXmlEnumType and OpenXmlEnumValue attributes.
+            Registers an enum whose assembly was not known when the converter was generated.
+            Registration reads its mapping attributes once, before conversion.
             </summary>
-            <param name="modelEnumType">The model enum type.</param>
-            <returns>Distinct OpenXml enum value types.</returns>
+            <param name="modelEnumType">The enum type to register.</param>
         </member>
         <member name="T:DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap">
             <summary>
@@ -2236,11 +2237,10 @@
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetEnumOpenXmlName(System.Enum,System.Type)">
             <summary>
-            Returns the OpenXml name for an Enum value, based on the OpenXmlEnumTypeAttribute on the enum type.
-            If no OpenXmlEnumTypeAttribute is present, the method returns the enum value's name as a string.
+            Returns the name from the matching OpenXmlEnumValueAttribute, or the enum value's name if no attribute matches.
             </summary>
             <param name="value">The Enum value to get the OpenXml name for.</param>
-            <param name="openXmlType">A type to search in OpenXmlEmnType attributes.</param>
+            <param name="openXmlType">The target type used to select a mapping.</param>
             <returns>The OpenXml name, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToString(System.Enum)">

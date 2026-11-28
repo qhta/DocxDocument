@@ -131,6 +131,8 @@ public static class SimpleValueConverterTest
 
   public static bool TestValueConversion(Type modelType, Type otherType)
   {
+    if (modelType.IsEnum)
+      DocumentModel.OpenXml.EnumTypeConverter.RegisterEnumType(modelType);
     if (!TestSimpleValueConversion(modelType, otherType))
       return false;
 

@@ -33,6 +33,16 @@ public sealed class EnumValuesMappingGenerator : IIncrementalGenerator
     source.AppendLine("  static partial void RegisterGeneratedEnumValues()");
     source.AppendLine("  {");
 
+    var assemblies = new List<IAssemblySymbol> { compilation.Assembly };
+    assemblies.AddRange(compilation.SourceModule.ReferencedAssemblySymbols.Where(item => item.Name.StartsWith("DocumentModel", StringComparison.Ordinal)));
+    foreach (var assembly in assemblies)
+    {
+      var representative = EnumerateEnumSymbols(assembly.GlobalNamespace)
+        .FirstOrDefault(symbol => compilation.IsSymbolAccessibleWithin(symbol, compilation.Assembly) && !HasGenericContainingType(symbol));
+      if (representative != null)
+        source.AppendLine($"    RegisterEnumAssembly(typeof({representative.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat)}).Assembly);");
+    }
+
     foreach (var grouped in mappings.GroupBy(item => new { item.ModelEnumTypeName, item.OpenXmlEnumTypeName }))
     {
       source.AppendLine("    {");
@@ -54,6 +64,16 @@ public sealed class EnumValuesMappingGenerator : IIncrementalGenerator
     source.AppendLine("  }");
     source.AppendLine("}");
     return source.ToString();
+  }
+
+  private static bool HasGenericContainingType(INamedTypeSymbol symbol)
+  {
+    for (var containingType = symbol.ContainingType; containingType != null; containingType = containingType.ContainingType)
+    {
+      if (containingType.IsGenericType)
+        return true;
+    }
+    return false;
   }
 
   private static IReadOnlyList<GeneratedEnumValuesMapItem> GetGeneratedEnumValuesMappings(Compilation compilation)

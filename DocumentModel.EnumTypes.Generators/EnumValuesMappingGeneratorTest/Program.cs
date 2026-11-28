@@ -35,6 +35,7 @@ var source = """
       }
 
       private static readonly Dictionary<(Type, Type), EnumValuesMap> mappingEnumValues = new();
+      private static void RegisterEnumAssembly(System.Reflection.Assembly assembly) { }
       static partial void RegisterGeneratedEnumValues();
       public static EnumValuesMap GetMap(Type modelType, Type openXmlType)
       {
@@ -154,16 +155,67 @@ if (!Equals(converted, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAli
 var fallbackKey = (typeof(FallbackAlignment), key.Item2);
 if (registeredMappings.ContainsKey(fallbackKey))
   throw new InvalidOperationException("Unexpected generated mapping for a runtime-only enum.");
+try
+{
+  DocumentModel.OpenXml.EnumTypeConverter.ConvertTo(FallbackAlignment.Center, key.Item2);
+  throw new InvalidOperationException("An unregistered enum was accepted.");
+}
+catch (InvalidOperationException exception) when (exception.Message.Contains("is not registered", StringComparison.Ordinal))
+{
+}
+DocumentModel.OpenXml.EnumTypeConverter.RegisterEnumType(typeof(FallbackAlignment));
+var attributeReads = CountingEnumValueAttribute.Constructions;
+if (attributeReads != 1)
+  throw new InvalidOperationException("Enum attributes were not read during registration.");
+DocumentModel.OpenXml.EnumTypeConverter.RegisterEnumType(typeof(FallbackAlignment));
 var fallback = DocumentModel.OpenXml.EnumTypeConverter.ConvertTo(FallbackAlignment.Center, key.Item2);
-if (!Equals(fallback, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Center) ||
+if (!Equals(fallback, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Inside) ||
     !Equals(DocumentModel.OpenXml.EnumTypeConverter.ConvertFrom(fallback, typeof(FallbackAlignment)), FallbackAlignment.Center) ||
     !registeredMappings.ContainsKey(fallbackKey))
-  throw new InvalidOperationException("Reflection fallback for runtime-only enums failed.");
+  throw new InvalidOperationException("Registered runtime-only enum mapping failed.");
+var stringFactory = realConverterType.GetMethod("GetEnumValuesMapToStringType", BindingFlags.NonPublic | BindingFlags.Static)!;
+var stringMap = (DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap)stringFactory.Invoke(null, [typeof(FallbackAlignment)])!;
+var nameMethod = realConverterType.GetMethod("GetEnumOpenXmlName", BindingFlags.NonPublic | BindingFlags.Static)!;
+if (!Equals(stringMap.GetValue2(FallbackAlignment.Center), "Inside") ||
+    !Equals(nameMethod.Invoke(null, [FallbackAlignment.Center, key.Item2]), "Inside") ||
+    !Equals(registeredMappings[fallbackKey].DefaultModelEnumValue, FallbackAlignment.Center) ||
+    !Equals(registeredMappings[fallbackKey].DefaultOpenXmlEnumValue, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Inside) ||
+    CountingEnumValueAttribute.Constructions != attributeReads)
+  throw new InvalidOperationException("Enum conversion reread attribute metadata or produced an incorrect name or default.");
+
+var propertyValue = DocumentModel.OpenXml.EnumTypeConverter.ConvertToValueType(FallbackAlignment.Other, key.Item2);
+if (!Equals(propertyValue, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Outside))
+  throw new InvalidOperationException("Registered OpenXmlProperty mapping failed.");
+
+DocumentModel.OpenXml.EnumTypeConverter.RegisterEnumType(typeof(FallbackFlags));
+var flagsMap = (DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap)stringFactory.Invoke(null, [typeof(FallbackFlags)])!;
+if (!Equals(flagsMap.GetValue2(FallbackFlags.First | FallbackFlags.Second), "First, Second"))
+  throw new InvalidOperationException("Registered flags combination mapping failed.");
 
 Console.WriteLine("Enum values mapping generator checks passed.");
 
 internal enum FallbackAlignment
 {
   Top,
-  Center
+  [CountingEnumValue("Inside", IsDefault = true)]
+  Center,
+  [OpenXmlProperty("Outside")]
+  Other
+}
+
+[Flags]
+internal enum FallbackFlags
+{
+  First = 1,
+  Second = 2
+}
+
+internal sealed class CountingEnumValueAttribute : OpenXmlEnumValueAttribute
+{
+  public static int Constructions { get; private set; }
+
+  public CountingEnumValueAttribute(string name) : base(name)
+  {
+    Constructions++;
+  }
 }
