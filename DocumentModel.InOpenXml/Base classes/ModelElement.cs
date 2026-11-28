@@ -8,9 +8,10 @@ namespace DocumentModel;
 /// <summary>
 /// Base class for all model elements, providing property change notification support.
 /// </summary>
-public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<ModelElement>,/* IChildItem,*/
-  ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable, ISerializationEnabling, IEmptyCheckable,
-  IPropertiesProvider, IWordprocessingDocumentAware
+public abstract partial class ModelElement: INotifyPropertyChanged,
+  IEquatable<ModelElement>, /* IChildItem,*/
+  ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable,
+  ISerializationEnabling, IEmptyCheckable, IPropertiesProvider, IWordprocessingDocumentAware
 {
   /// <summary>
   /// Different update scopes
@@ -22,18 +23,22 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     /// No scope
     /// </summary>
     None = 0,
+
     /// <summary>
     /// Model element is loaded from OpenXml
     /// </summary>
     LoadingFromOpenXml = 1,
+
     /// <summary>
     /// Model element is deserialized form XML.
     /// </summary>
     DeserializingModel = 2,
+
     /// <summary>
     /// Model element is edited.
     /// </summary>
     EditingModel = 4,
+
     /// <summary>
     /// Model element data is synchronized with OpenXml.
     /// </summary>
@@ -81,6 +86,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     if (!_updateScopeCounters.TryGetValue(scope, out var count))
       return;
+
     if (count <= 1)
       _updateScopeCounters.Remove(scope);
     else
@@ -90,7 +96,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Helper handle class for update scope. When disposed, it ends the update scope.
   /// </summary>
-  private sealed class UpdateScopeHandle : IDisposable
+  private sealed class UpdateScopeHandle: IDisposable
   {
     private ModelElement? _owner;
     private readonly ModelUpdateScope _scope;
@@ -110,6 +116,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       if (_owner == null)
         return;
+
       _owner.EndUpdateScope(_scope);
       _owner = null;
     }
@@ -123,6 +130,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     if (string.IsNullOrWhiteSpace(propertyName) || propertyName == nameof(IsModified))
       return;
+
     _dirtyProperties.Add(propertyName);
     SetIsUpdated(false);
   }
@@ -148,10 +156,11 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       return false;
     if (IsLoading || IsUpdating)
       return false;
-    if (HasUpdateScope(ModelUpdateScope.LoadingFromOpenXml)
-        || HasUpdateScope(ModelUpdateScope.DeserializingModel)
-        || HasUpdateScope(ModelUpdateScope.SyncingToOpenXml))
+    if (HasUpdateScope(ModelUpdateScope.LoadingFromOpenXml) ||
+        HasUpdateScope(ModelUpdateScope.DeserializingModel) ||
+        HasUpdateScope(ModelUpdateScope.SyncingToOpenXml))
       return false;
+
     return true;
   }
 
@@ -161,7 +170,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="propertyName">The name of the property.</param>
   /// <param name="newValue">The new value of the property.</param>
   /// <param name="context">Context passed to GetBackstageObject.</param>
-  protected void TrySyncSingleBackstageProperty(string propertyName, object? newValue, [CallerMemberName] string context = "")
+  protected void TrySyncSingleBackstageProperty
+    (string propertyName, object? newValue, [CallerMemberName] string context = "")
   {
     if (!ShouldUpdateBackstagePropertyImmediately(propertyName))
       return;
@@ -178,9 +188,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (modelPropertyInfo == null)
       return;
 
-    var backstageType = backstageObject.GetType();
-    OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
-      backstageType, newValue);
+    OpenXmlModelConverter.TryUpdateModelPropertyValue(this, modelPropertyInfo,
+      backstageObject, newValue);
   }
 
   static ModelElement()
@@ -222,14 +231,15 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="parent"></param>
   /// <param name="openXmlElement"></param>
-  protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement = null) : this()
+  protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement = null): this()
   {
     Parent = parent;
-    if (this is IWordprocessingDocumentAware wordprocessingDocumentAware
-        && parent is IWordprocessingDocumentAware parentWordprocessingDocumentAware)
+    if (this is IWordprocessingDocumentAware wordprocessingDocumentAware &&
+        parent is IWordprocessingDocumentAware parentWordprocessingDocumentAware)
     {
       if (parentWordprocessingDocumentAware.WordprocessingDocument != null)
-        wordprocessingDocumentAware.Attach(parentWordprocessingDocumentAware.WordprocessingDocument);
+        wordprocessingDocumentAware.Attach(parentWordprocessingDocumentAware
+          .WordprocessingDocument);
     }
   }
 
@@ -248,6 +258,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         return document;
       if (Parent != null)
         return (Parent as ModelElement)?.ParentDocument;
+
       return null;
     }
   }
@@ -271,21 +282,18 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         if (thisValue == null)
         {
           var newElement = (ModelElement)Activator.CreateInstance(otherValue.GetType())!;
-
           newElement.CopyFrom(otherElement);
           modelProperty.SetValue(this, newElement);
         }
-        else
-          if (thisValue is ModelElement thisElement)
-          {
-            thisElement.CopyFrom(otherElement);
-          }
-      }
-      else
-        if (otherValue != null)
+        else if (thisValue is ModelElement thisElement)
         {
-          modelProperty.SetValue(this, otherValue);
+          thisElement.CopyFrom(otherElement);
         }
+      }
+      else if (otherValue != null)
+      {
+        modelProperty.SetValue(this, otherValue);
+      }
     }
     if (otherInstance is IEnumerable otherEnumerable)
     {
@@ -294,7 +302,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       {
         if (otherInstanceItem is ModelElement otherElementItem)
         {
-          var newElementItem = (ModelElement)Activator.CreateInstance(otherElementItem.GetType())!;
+          var newElementItem =
+            (ModelElement)Activator.CreateInstance(otherElementItem.GetType())!;
           newElementItem.CopyFrom(otherElementItem);
           if (this is IList thisList)
           {
@@ -348,13 +357,16 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "propertyName">The name of the property that has changed. Cannot be null or empty.</param>
   /// <param name = "oldValue">Old value of the property</param>
   /// <param name = "newValue">New value of the property</param>
-  public virtual void NotifyPropertyChanged(string propertyName, object? oldValue, object? newValue)
+  public virtual void NotifyPropertyChanged
+    (string propertyName, object? oldValue, object? newValue)
   {
     MarkPropertyDirty(propertyName);
     if (ShouldUpdateBackstagePropertyImmediately(propertyName))
-      UpdatePropertyData(propertyName, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
+      UpdatePropertyData(propertyName,
+        new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
     if (IsNotificationEnabled)
-      PropertyChanged?.Invoke(this, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
+      PropertyChanged?.Invoke(this,
+        new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
   }
 
   /// <summary>
@@ -379,7 +391,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "newValue">New value of the property</param>
   public void OnPropertyChanged(string propertyName, object? oldValue, object? newValue)
   {
-    PropertyChanged?.Invoke(this, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
+    PropertyChanged?.Invoke(this,
+      new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
   }
 
   #region INotificationSource implementation
@@ -401,8 +414,10 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [NotMapped]
   public bool IsNotificationEnabled
   {
-    get => _IsNotificationEnabled ?? Parent is INotificationSource parentSource && parentSource.IsNotificationEnabled ||
-      Collection is INotificationSource collectionSource && collectionSource.IsNotificationEnabled;
+    get => _IsNotificationEnabled ??
+           Parent is INotificationSource parentSource && parentSource.IsNotificationEnabled ||
+           Collection is INotificationSource collectionSource &&
+           collectionSource.IsNotificationEnabled;
     set => _IsNotificationEnabled = value;
   }
 
@@ -467,7 +482,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       return false;
     if (ReferenceEquals(this, obj))
       return true;
+
     return false;
+
     //if (obj.GetType() != GetType())
     //  return false;
 
@@ -512,8 +529,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       var modelType = this.GetType();
       var knownProperties =
-        modelType.GetProperty("KnownProperties", BindingFlags.Public | BindingFlags.Static)?.GetValue(null) as
-          KnownProperties;
+        modelType.GetProperty("KnownProperties", BindingFlags.Public | BindingFlags.Static)
+          ?.GetValue(null) as KnownProperties;
       if (knownProperties == null)
         knownProperties = new KnownProperties(modelType);
       _knownProperties = new KnownProperties();
@@ -527,6 +544,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     }
     return _knownProperties;
   }
+
   private KnownProperties? _knownProperties;
 
   /// <summary>
@@ -557,8 +575,10 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [NotMapped]
   public virtual object? BackstageObject
   {
-    [DebuggerStepThrough] get => _BackstageObject;
+    [DebuggerStepThrough]
+    get => _BackstageObject;
   }
+
   private object? _BackstageObject;
 
   /// <summary>
@@ -573,14 +593,18 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       if (_BackstageObjectType != null)
         return _BackstageObjectType;
+
       var modelItemType = this.GetType();
       var openXmlItemTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelItemType);
       if (openXmlItemTypes.Length > 1)
-        throw new InvalidOperationException($"Multiple OpenXml element types found for model element type {modelItemType}.");
+        throw new InvalidOperationException(
+          $"Multiple OpenXml element types found for model element type {modelItemType}.");
+
       var openXmlItemType = openXmlItemTypes.FirstOrDefault();
       return openXmlItemType;
     }
   }
+
   private Type? _BackstageObjectType;
 
   /// <summary>
@@ -607,19 +631,22 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.
   /// </summary>
-  public virtual object? GetBackstageObject(bool createIfNotExists, [CallerMemberName] string context = "")
+  public virtual object? GetBackstageObject
+    (bool createIfNotExists, [CallerMemberName] string context = "")
   {
     if (_BackstageObject == null && createIfNotExists)
     {
       var backstageObjectType = BackstageObjectType;
       if (backstageObjectType == null)
         return null;
-        //throw new InvalidOperationException($"BackstageObjectType is null " + 
-        //       $"when attempting to create a new backstage object for {this}.");
 
+      //throw new InvalidOperationException($"BackstageObjectType is null " + 
+      //       $"when attempting to create a new backstage object for {this}.");
       if (backstageObjectType.IsAbstract)
-        throw new InvalidOperationException($"BackstageObjectType ({backstageObjectType}) is abstract " +
-               $"when attempting to create a new backstage object for {this}.");
+        throw new InvalidOperationException(
+          $"BackstageObjectType ({backstageObjectType}) is abstract " +
+          $"when attempting to create a new backstage object for {this}.");
+
       var backstageObject = Activator.CreateInstance(backstageObjectType);
       SetBackstageObject(backstageObject);
       return backstageObject;
@@ -633,7 +660,12 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public object? Parent { [DebuggerStepThrough] get; private set; }
+  public object? Parent
+  {
+    [DebuggerStepThrough]
+    get;
+    private set;
+  }
 
   /// <summary>
   /// Sets the parent object that contains this item. This method is used to establish a parent-child relationship between model elements. The parent can be any object, and it is typically another model element or a collection that contains this item.
@@ -667,6 +699,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     _Collection = collection;
   }
+
   private object? _Collection;
 
   /// <summary>
@@ -700,7 +733,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       }
       else
       {
-        foreach (var prop in this.GetType().GetProperties(BindingFlags.Public | BindingFlags.Instance))
+        foreach (var prop in this.GetType()
+                   .GetProperties(BindingFlags.Public | BindingFlags.Instance))
         {
           try
           {
@@ -725,7 +759,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public bool IsLoading => _IsLoading ?? (Parent is ILoadable loadableParent && loadableParent.IsLoading);
+  public bool IsLoading =>
+    _IsLoading ?? (Parent is ILoadable loadableParent && loadableParent.IsLoading);
 
   private bool? _IsLoading;
 
@@ -765,6 +800,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual bool IsEmpty()
   {
     return false;
+
     //foreach (var modelPropertyInfo in this.GetType().GetModelPropertiesInfo().Properties)
     //{
     //  if (modelPropertyInfo.IsDataMember || modelPropertyInfo.IsContentProperty)

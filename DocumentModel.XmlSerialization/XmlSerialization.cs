@@ -206,7 +206,7 @@ public static class XmlSerialization
     List<Type> dataContractTypes = new();
     foreach (Assembly assembly in assemblies) {
       dataContractTypes.AddRange(assembly.GetTypes()
-        .Where(t => t.GetCustomAttributeDiag<DataContractAttribute>() != null).ToList());
+        .Where(t => t.IsDataContract()).ToList());
     }
     return dataContractTypes.Distinct().ToArray();
   }

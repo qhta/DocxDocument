@@ -173,7 +173,7 @@ public partial class ColorHolder<T> : ModelElement
           throw new InvalidOperationException($"Unsupported color model: {color.GetType()}");
         updatableColor.SetBackstageObject(updatableElement);
         openXmlElement.Append(updatableElement!);
-        OpenXmlModelConverter.TryUpdateModelProperties(color, updatableElement, updatableElement.GetType(), color.GetType());
+        OpenXmlModelConverter.TryUpdateModelProperties(color, color.GetType().GetModelTypeInfo(), updatableElement);
       }
       else
       {

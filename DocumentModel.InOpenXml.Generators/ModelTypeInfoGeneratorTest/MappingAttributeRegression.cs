@@ -14,6 +14,9 @@ internal static class MappingAttributeRegression
 {
   public static void Run()
   {
+    if (typeof(OpenXmlModelConverter).GetMethods().Any(method =>
+          method.Name == nameof(OpenXmlModelConverter.TryUpdateModelProperty) && method.GetParameters().Length != 3))
+      throw new InvalidOperationException("Legacy property update overload could silently accept an Open XML type as a value.");
     const string source = """
       using System.ComponentModel.DataAnnotations.Schema;
       using System.Runtime.Serialization;
@@ -86,12 +89,13 @@ internal static class MappingAttributeRegression
       if (!xmlIgnoredProperty.IsXmlIgnore || xmlIgnoredProperty.OpenXmlPropertyName != "ActualValue")
         throw new InvalidOperationException($"XML ignore suppressed Open XML property mapping for {type}.");
       var callbackModel = Activator.CreateInstance(type)!;
-      if (!OpenXmlModelConverter.TryUpdateModelProperty(callbackModel, xmlIgnored, new object(), typeof(object)) ||
+      if (!OpenXmlModelConverter.TryUpdateModelProperty(callbackModel, xmlIgnored, new object()) ||
           !OpenXmlModelConverter.TryLoadProperty(callbackModel, xmlIgnored, new object()) ||
           (int)type.GetField("Calls")!.GetValue(callbackModel)! != 2)
         throw new InvalidOperationException($"XML-ignored Open XML callbacks failed for {type}.");
       CheckXml(type);
       CheckConversion(type, info);
+      CheckRuntimeTargetMapping(type, xmlIgnoredProperty);
     }
 
     var generatedDerived = assembly.GetType("GeneratedDerived", true)!;
@@ -136,6 +140,36 @@ internal static class MappingAttributeRegression
       throw new InvalidOperationException($"Incorrect XML input for {type}.");
   }
 
+  private static void CheckRuntimeTargetMapping(Type type, ModelPropertyInfo property)
+  {
+    var instance = Activator.CreateInstance(type)!;
+    BaseTarget target = new DerivedTarget();
+    var derivedTarget = (DerivedTarget)target;
+    const string counterName = "OpenXmlModelConverter.TryUpdateModelProperty";
+    var counters = Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters;
+    var previousCount = counters.TryGetValue(counterName, out var previousCounter) ? previousCounter.Count : 0;
+    if (!OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target) ||
+        derivedTarget.ActualValue != "mapped property")
+      throw new InvalidOperationException($"Runtime target property mapping failed for {type}.");
+    if (!counters.TryGetValue(counterName, out var counter) || counter.Count != previousCount + 1)
+      throw new InvalidOperationException("Property update timing counter was not recorded.");
+    if (!OpenXmlModelConverter.TryUpdateModelPropertyWithValue(instance, property, target, "override") ||
+        derivedTarget.ActualValue != "override" || (string?)property.GetValue(instance) != "mapped property")
+      throw new InvalidOperationException($"Explicit property value mapping failed for {type}.");
+    if (!OpenXmlModelConverter.TryUpdateModelPropertyWithValue(instance, property, target, null) ||
+        derivedTarget.ActualValue != null)
+      throw new InvalidOperationException($"Explicit null property mapping failed for {type}.");
+    if (!OpenXmlModelConverter.TryUpdateModelProperties(instance, target, type) ||
+        derivedTarget.ActualValue != "mapped property")
+      throw new InvalidOperationException($"Bulk runtime target property mapping failed for {type}.");
+  }
+
+  private class BaseTarget { }
+  private sealed class DerivedTarget : BaseTarget
+  {
+    public string? ActualValue { get; set; }
+  }
+
   private static void CheckConversion(Type type, ModelPropertiesInfo info)
   {
     var instance = Activator.CreateInstance(type)!;
@@ -146,8 +180,8 @@ internal static class MappingAttributeRegression
       property.UpdateMethod = type.GetMethod("Update");
       property.LoadMethod = type.GetMethod("Load");
       var expected = name == "Normal";
-      if (OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target, typeof(object)) != expected ||
-          OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target, typeof(object), "value") != expected ||
+      if (OpenXmlModelConverter.TryUpdateModelProperty(instance, property, target) != expected ||
+          OpenXmlModelConverter.TryUpdateModelPropertyWithValue(instance, property, target, "value") != expected ||
           OpenXmlModelConverter.TryLoadProperty(instance, property, target) != expected)
         throw new InvalidOperationException($"Incorrect Open XML conversion for {type}.{name}.");
     }

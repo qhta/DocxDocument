@@ -200,7 +200,7 @@ public partial class ColorType : ModelElement
 
         updatableColor.UpdateBackstageObject(updatableElement);
         openXmlElement.Append(updatableElement!);
-        OpenXmlModelConverter.TryUpdateModelProperties(color, updatableElement, updatableElement.GetType(), color.GetType());
+        OpenXmlModelConverter.TryUpdateModelProperties(color, color.GetType().GetModelTypeInfo(), updatableElement);
       }
       else
       {

@@ -34,7 +34,7 @@ public static class OpenXmlElementMapper
       var openXmlTypeAttributes = modelType.GetCustomAttributes<OpenXmlTypeAttribute>().ToArray();
       if (openXmlTypeAttributes.Any())
       {
-        var openXmlTypes = openXmlTypeAttributes.Select(attr => attr.Type).ToArray();
+        var openXmlTypes = openXmlTypeAttributes.Select(attr => attr.OpenXmlType).ToArray();
         foreach (var openXmlType in openXmlTypes)
         {
           if (!OpenXml2ModelElementTypeMapping.TryGetValue(openXmlType, out var existingModelTypes))

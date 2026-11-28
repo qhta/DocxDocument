@@ -232,7 +232,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// <returns>True if at least one collection-level property was updated; otherwise, false.</returns>
   protected virtual bool UpdateCollectionProperties(OpenXmlCollectionType openXmlObject, object? context)
   {
-    return OpenXmlModelConverter.TryUpdateModelProperties(this, openXmlObject, openXmlObject.GetType(), this.GetType());
+    return OpenXmlModelConverter.TryUpdateModelProperties(this, this.GetType().GetModelTypeInfo(), openXmlObject);
   }
 
   /// <summary>

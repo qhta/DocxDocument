@@ -38,6 +38,20 @@ public class PrecomputedModelTypeInfo
     Type? openXmlType,
     Type? modelItemType,
     bool modelItemTypeInitialized)
+    : this(modelProperties, xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName,
+      hasDirectAccess, isLazyLoad, hasProperties, knownTypes, openXmlItemAttributeCount,
+      openXmlItemType, openXmlType, modelItemType, modelItemTypeInitialized, null)
+  {
+  }
+
+  /// <summary>
+  /// Initializes precomputed metadata including the DataContract flag, when available.
+  /// </summary>
+  public PrecomputedModelTypeInfo(
+    ModelPropertyInfo[] modelProperties, string? xmlRootName, string? xmlRootNamespace,
+    string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad,
+    bool hasProperties, Type[] knownTypes, int openXmlItemAttributeCount, Type? openXmlItemType,
+    Type? openXmlType, Type? modelItemType, bool modelItemTypeInitialized, bool? isDataContract)
   {
     ModelProperties = modelProperties;
     XmlRootName = xmlRootName;
@@ -53,6 +67,7 @@ public class PrecomputedModelTypeInfo
     OpenXmlType = openXmlType;
     ModelItemType = modelItemType;
     ModelItemTypeInitialized = modelItemTypeInitialized;
+    IsDataContract = isDataContract;
   }
 
   /// <summary>
@@ -124,6 +139,11 @@ public class PrecomputedModelTypeInfo
   /// Gets whether the model collection item type was determined at generation time.
   /// </summary>
   public bool ModelItemTypeInitialized { get; }
+
+  /// <summary>
+  /// Gets the generated DataContract flag, or null for older registrations.
+  /// </summary>
+  public bool? IsDataContract { get; }
 }
 
 /// <summary>
@@ -174,11 +194,25 @@ public static class ModelTypeRegistry
     Type? modelItemType,
     bool modelItemTypeInitialized)
   {
+    Register(type, modelProperties, xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName,
+      hasDirectAccess, isLazyLoad, hasProperties, knownTypes, openXmlItemAttributeCount,
+      openXmlItemType, openXmlType, modelItemType, modelItemTypeInitialized, null);
+  }
+
+  /// <summary>
+  /// Registers precomputed metadata including the DataContract flag.
+  /// </summary>
+  public static void Register(
+    Type type, ModelPropertyInfo[] modelProperties, string? xmlRootName, string? xmlRootNamespace,
+    string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad,
+    bool hasProperties, Type[]? knownTypes, int openXmlItemAttributeCount, Type? openXmlItemType,
+    Type? openXmlType, Type? modelItemType, bool modelItemTypeInitialized, bool? isDataContract)
+  {
     knownTypes ??= Array.Empty<Type>();
     PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
       loadMethodName, updateMethodName,
       hasDirectAccess, isLazyLoad, hasProperties, knownTypes,
-      openXmlItemAttributeCount, openXmlItemType, openXmlType, modelItemType, modelItemTypeInitialized);
+      openXmlItemAttributeCount, openXmlItemType, openXmlType, modelItemType, modelItemTypeInitialized, isDataContract);
   }
 
   /// <summary>

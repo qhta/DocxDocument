@@ -31,6 +31,11 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public bool HasProperties { get; set; }
 
   /// <summary>
+  /// Gets or sets whether the model type has a DataContract attribute.
+  /// </summary>
+  public bool IsDataContract { get; set; }
+
+  /// <summary>
   /// Gets or sets the <see cref="MethodInfo"/> for the load method associated with the model type.
   /// </summary>
   public MethodInfo? LoadMethod { get; set; }

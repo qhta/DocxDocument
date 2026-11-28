@@ -262,6 +262,11 @@
             Gets or sets a value indicating whether the model type exposes any mapped model properties.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelTypeInfo.IsDataContract">
+            <summary>
+            Gets or sets whether the model type has a DataContract attribute.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelTypeInfo.LoadMethod">
             <summary>
             Gets or sets the <see cref="T:System.Reflection.MethodInfo"/> for the load method associated with the model type.
@@ -359,6 +364,11 @@
             Initializes the model type mapping by scanning the specified assembly for OpenXml type mappings. This method should be called once during application startup to ensure that all model types are properly mapped to their corresponding OpenXml types.
             </summary>
             <param name="assembly">The assembly to scan for OpenXml type mappings.</param>
+        </member>
+        <member name="M:DocumentModel.ModelTypeMapping.IsDataContract(System.Type)">
+            <summary>
+            Gets whether the type has a DataContract attribute, using generated metadata when available.
+            </summary>
         </member>
         <member name="M:DocumentModel.ModelTypeMapping.GetModelTypeInfo(System.Type)">
             <summary>
@@ -584,6 +594,11 @@
             Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedModelTypeInfo"/> class.
             </summary>
         </member>
+        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Type[],System.Int32,System.Type,System.Type,System.Type,System.Boolean,System.Nullable{System.Boolean})">
+            <summary>
+            Initializes precomputed metadata including the DataContract flag, when available.
+            </summary>
+        </member>
         <member name="P:DocumentModel.PrecomputedModelTypeInfo.ModelProperties">
             <summary>
             Gets property names considered serializable.
@@ -654,6 +669,11 @@
             Gets whether the model collection item type was determined at generation time.
             </summary>
         </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.IsDataContract">
+            <summary>
+            Gets the generated DataContract flag, or null for older registrations.
+            </summary>
+        </member>
         <member name="T:DocumentModel.ModelTypeRegistry">
             <summary>
             Registry for precomputed serializable metadata generated at build time.
@@ -667,6 +687,11 @@
         <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Type[],System.Int32,System.Type,System.Type,System.Type,System.Boolean)">
             <summary>
             Registers precomputed serializable metadata for a model type.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean,System.Type[],System.Int32,System.Type,System.Type,System.Type,System.Boolean,System.Nullable{System.Boolean})">
+            <summary>
+            Registers precomputed metadata including the DataContract flag.
             </summary>
         </member>
         <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type,System.Type)">

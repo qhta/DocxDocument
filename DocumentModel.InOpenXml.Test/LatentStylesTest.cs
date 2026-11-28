@@ -23,10 +23,10 @@ public class LatentStylesTest : _AbstractModelTestClass<Styles>
     foreach (var name in new[] { nameof(LatentStyle.StyleName), nameof(LatentStyle.Aliases) })
     {
       var property = type.GetModelPropertyInfo(name)!;
-      if (!property.IsOpenXmlNotMapped || DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
+      if (!property.IsOpenXmlNotMapped || DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target))
         throw new InvalidOperationException($"DocumentModel.Wordprocessing.LatentStyle.{name} should have [OpenXmlNotMapped] attribute.");
     }
-    if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperties(model, target, target.GetType(), type) ||
+    if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperties(model, type.GetModelTypeInfo(), target) ||
         target.Name?.Value != "Heading 1" || target.PrimaryStyle?.Value != true ||
         model.StyleName != "Local name" || model.Aliases?.Single() != "Alias")
       throw new InvalidOperationException("Latent style property mapping failed.");

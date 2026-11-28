@@ -56,7 +56,7 @@ public class ColorTypesTest : BaseThemeTest
     foreach (var name in new[] { "ThemeTint", "ThemeShade" })
     {
       var property = typeof(WordColor).GetModelPropertyInfo(name)!;
-      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target))
         throw new InvalidOperationException($"Failed to update {name}.");
     }
     if (target.ThemeTint?.Value != "80" || target.ThemeShade?.Value != "40")
@@ -94,7 +94,7 @@ public class ColorTypesTest : BaseThemeTest
 
       colorProperty.SetValue(model, new ColorType(new RgbColorModelHex { Value = new HexColor("336699") }));
       var target = new DXD.Accent1Color();
-      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, colorProperty, target, target.GetType()) ||
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, colorProperty, target) ||
           target.Elements<DXD.RgbColorModelHex>().SingleOrDefault()?.Val?.Value != "336699")
       {
         Console.WriteLine($"Color property update failed for {type.Name}.");
@@ -111,7 +111,7 @@ public class ColorTypesTest : BaseThemeTest
       }
 
       colorProperty.SetValue(model, new ColorType(new DocumentModel.Drawings.SchemeColor { Index = SchemeColors.Accent1 }));
-      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, colorProperty, target, target.GetType()) ||
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, colorProperty, target) ||
           target.ChildElements.Count != 1 || target.GetFirstChild<DXD.SchemeColor>()?.Val?.InnerText != "accent1")
       {
         Console.WriteLine($"Color replacement failed for {type.Name}.");

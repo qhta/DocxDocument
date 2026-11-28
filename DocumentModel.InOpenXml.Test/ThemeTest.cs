@@ -41,7 +41,7 @@ public class ThemeTest : _AbstractTestClass
     var target = new DXD.MajorFont();
     for (var i = 0; i < 2; i++)
     {
-      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target, target.GetType()))
+      if (!DM.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(model, property, target))
         throw new InvalidOperationException("Supplemental fonts did not update.");
       var items = target.Elements<DXD.SupplementalFont>().ToArray();
       if (items.Length != 2 || items[0].Script?.Value != "Arab" || items[0].Typeface?.Value != "Font One" ||

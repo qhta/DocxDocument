@@ -23,11 +23,11 @@ public class OpenXmlEnumValueAttribute: Attribute
   /// <summary>
   /// Specifies the Open XML EnumValues static property name to associate with an Enum field for mapping purposes.
   /// </summary>
-  /// <param name="enumType">The Open XML Enum type to be associated with the target Enum field.</param>
+  /// <param name="openXmlType">The Open XML Enum type to be associated with the target Enum field.</param>
   /// <param name="enumValueName">The name of the Open XML EnumValues static property to be associated with the target Enum field.</param>
-  public OpenXmlEnumValueAttribute(Type enumType, string enumValueName)
+  public OpenXmlEnumValueAttribute(Type openXmlType, string enumValueName)
   {
-    EnumType = enumType;
+    OpenXmlType = openXmlType;
     EnumValueName = enumValueName;
   }
 
@@ -45,18 +45,18 @@ public class OpenXmlEnumValueAttribute: Attribute
   /// <summary>
   /// Specifies the Open XML Enum integer value to associate with an Enum field for mapping purposes.
   /// </summary>
-  /// <param name="enumType">The Open XML Enum type to be associated with the target Enum field.</param>
+  /// <param name="openXmlType">The Open XML Enum type to be associated with the target Enum field.</param>
   /// <param name="enumValue">The Open XML Enum integer value to be associated with the target Enum field.</param>
-  public OpenXmlEnumValueAttribute(Type enumType, int enumValue)
+  public OpenXmlEnumValueAttribute(Type openXmlType, int enumValue)
   {
-    EnumType = enumType;
+    OpenXmlType = openXmlType;
     EnumValue = enumValue;
   }
 
   /// <summary>
   /// The Open XML Enum Type associated with the decorated member.
   /// </summary>
-  public Type? EnumType
+  public Type? OpenXmlType
   {
     [DebuggerStepThrough]
     get;

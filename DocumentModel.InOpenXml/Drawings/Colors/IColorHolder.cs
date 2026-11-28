@@ -133,8 +133,7 @@ public interface IColorHolder
 
         updatableColor.SetBackstageObject(updatableElement);
         openXmlElement.Append(updatableElement!);
-        OpenXmlModelConverter.TryUpdateModelProperties(color, updatableElement, updatableElement.GetType(),
-          color.GetType());
+        OpenXmlModelConverter.TryUpdateModelProperties(color, color.GetType().GetModelTypeInfo(), updatableElement);
       }
       else
       {

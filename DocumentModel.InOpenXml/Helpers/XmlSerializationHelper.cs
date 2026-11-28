@@ -271,9 +271,9 @@ public static class XmlSerializationHelper
   private static Type[] GetModelTypes()
   {
     var dataContractTypes = typeof(DocumentModel.Wordprocessing.Document).Assembly.GetTypes()
-      .Where(t => t.GetCustomAttributeDiag<DataContractAttribute>() != null).ToList();
+      .Where(t => t.IsDataContract()).ToList();
     dataContractTypes.AddRange(typeof(DocumentModel.Base64Binary).Assembly.GetTypes()
-      .Where(t => t.GetCustomAttributeDiag<DataContractAttribute>() != null).ToList());
+      .Where(t => t.IsDataContract()).ToList());
     return dataContractTypes.Distinct().ToArray();
   }
 

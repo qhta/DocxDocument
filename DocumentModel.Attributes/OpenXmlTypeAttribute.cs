@@ -15,16 +15,14 @@ public class OpenXmlTypeAttribute: Attribute
   /// <remarks>Apply this attribute to a property or class to indicate its corresponding OpenXml type, which can be
   /// used by libraries or tools that process OpenXml documents. This attribute is intended for use in scenarios where
   /// type information is required for reflection or code generation.</remarks>
-  public OpenXmlTypeAttribute(Type type)
+  public OpenXmlTypeAttribute(Type openXmlType)
   {
-    if (!type.FullName?.StartsWith("DocumentFormat.OpenXml") ?? false)
-      throw new ArgumentException($"Type {type.FullName} must be an OpenXml type.");
-    Type = type;
+    OpenXmlType = openXmlType;
   }
 
   /// <summary>
   /// The OpenXml type associated with the decorated member.
   /// </summary>
-  public Type Type { [DebuggerStepThrough] get; }
+  public Type OpenXmlType { [DebuggerStepThrough] get; }
 
 }

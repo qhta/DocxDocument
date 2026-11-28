@@ -52,9 +52,9 @@ public interface ILoadable
   /// <summary>
   /// Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
   /// </summary>
-  /// <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
+  /// <param name="element">The Open XML element (or value) to load data from.</param>
   /// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public bool LoadData(object openXmlElement, object? context);
+  public bool LoadData(object element, object? context);
 
 }

@@ -5091,39 +5091,37 @@
             <param name="modelTypeInfo">The type of the model object, which is checked for the presence of the OpenXmlItemAttribute.</param>
             <returns>true if the <paramref name="openXmlObject  "/> was successfully updated; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateModelProperties(System.Object,System.Object,System.Type,System.Type)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateModelProperties(System.Object,DocumentModel.ModelTypeInfo,System.Object)">
             <summary>
             Attempts to update the properties of a model object by synchronizing them with the corresponding properties of an Open XML
             </summary>
+            <remarks>Property mappings use the runtime type of <paramref name="openXmlObject"/>.</remarks>
             <param name="modelObject">The model object whose properties will be updated based on the Open XML element. Cannot be null.</param>
+            <param name="modelTypeInfo">The model information on the model object.</param>
             <param name="openXmlObject">The Open XML element or other object containing the data to synchronize with the model object. Cannot be null.</param>
-            <param name="openXmlType">The type of the Open XML element used to determine property mapping.
-            If null then type of <paramref name="openXmlObject"/> will be used.</param>
-            <param name="modelType">The type of the model object, used to retrieve the corresponding update method.</param>
             <returns>true if any properties or the <paramref name="openXmlObject"/> were successfully updated; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(System.Object,DocumentModel.ModelPropertyInfo,System.Object)">
             <summary>
             Updates an Open XML element's property with the value from a model object's property.
             </summary>
+            <remarks>Property mappings use the runtime type of <paramref name="openXmlObject"/>.</remarks>
             <param name="modelObject">The source model object.</param>
             <param name="modelPropertyInfo">The property from the model object.</param>
             <param name="openXmlObject">The target Open XML element or other object.</param>
-            <param name="openXmlType">The type of the Open XML element.</param>
             <returns>True if the property was successfully updated; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateModelProperty(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateModelPropertyValue(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Object)">
             <summary>
             Updates an Open XML element's property with the modelValue from a model object's property.
             </summary>
             <param name="modelObject">The source model object.</param>
             <param name="modelPropertyInfo">The property from the model object.</param>
             <param name="openXmlObject">The target Open XML element or other object.</param>
-            <param name="openXmlType">The type of the Open XML element.</param>
             <param name="modelValue">The modelValue to be used for the update.</param>
             <returns>True if the property was successfully updated; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingOpenXmlAttribute(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingOpenXmlAttribute(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Object)">
             <summary>
             Attempts to update the specified Open XML object by mapping and transferring the value from a property of the
             provided model object.
@@ -5132,11 +5130,10 @@
             <param name="modelProperty">The property information from the model object whose value will be used for the update. Must be a valid property
             of the model object.</param>
             <param name="openXmlObject">The target Open XML object to be updated with the mapped property value. Cannot be null.</param>
-            <param name="openXmlType">The type of the Open XML object, used to determine the appropriate property mapping.</param>
             <param name="modelValue">The value of the model property to be used for the update.</param>
             <returns>true if the Open XML object was successfully updated with the mapped property value; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingPropertyMapping(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Type,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateUsingPropertyMapping(System.Object,DocumentModel.ModelPropertyInfo,System.Object,System.Object)">
             <summary>
             Attempts to update the specified Open XML object by mapping and transferring the value from a property of the
             provided model object.
@@ -5149,7 +5146,6 @@
             <param name="modelProperty">The property information from the model object whose value will be used for the update. Must be a valid property
             of the model object.</param>
             <param name="openXmlObject">The target Open XML object to be updated with the mapped property value. Cannot be null.</param>
-            <param name="openXmlType">The type of the Open XML object, used to determine the appropriate property mapping.</param>
             <param name="modelValue">The value of the model property to be used for the update.</param>
             <returns>true if the Open XML object was successfully updated with the mapped property value; otherwise, false.</returns>
         </member>
@@ -5176,7 +5172,6 @@
             <param name="modelObject">The object whose property is to be updated with data from the OpenXml element.</param>
             <param name="modelPropertyInfo">The property of the model object to update. Must have OpenXmlElementTypes not null to be processed.</param>
             <param name="openXmlObject">The OpenXml element containing the data to update the model property.</param>
-            <param name="openXmlType">The type of the OpenXml element being processed.</param>
             <param name="modelValue"></param>
             <returns>true if the property was updated using the OpenXml element; otherwise, false.</returns>
         </member>
@@ -5193,7 +5188,7 @@
             <returns>true if the property was successfully updated; otherwise, false.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the update method has an invalid number of parameters.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateChildElement(System.Object,DocumentModel.ModelPropertyInfo,DocumentFormat.OpenXml.OpenXmlCompositeElement,System.Type,System.Type,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryUpdateChildElement(System.Object,DocumentModel.ModelPropertyInfo,DocumentFormat.OpenXml.OpenXmlCompositeElement,System.Type,System.Object)">
             <summary>
             Updates a child element of an Open XML element based on the value of a model object's property.
             </summary>
@@ -5203,7 +5198,6 @@
             <param name="modelObject">The source model object.</param>
             <param name="modelPropertyInfo">The property from the model object.</param>
             <param name="openXmlElement">The target Open XML element.</param>
-            <param name="openXmlType">The type of the Open XML` element.</param>
             <param name="openXmlChildType">The type of the Open XML child element.</param>
             <param name="modelValue"></param>
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
@@ -5216,8 +5210,6 @@
             <param name="modelObject">The source model object.</param>
             <param name="modelPropertyInfo">The property from the model object.</param>
             <param name="openXmlElement">The target Open XML element.</param>
-            <param name="openXmlType">The type of the Open XML element.</param>
-            <param name="modelValue">The value of the model property to be used for the update.</param>
             <returns>true if the child elements were successfully updated; otherwise, false.</returns>
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
         </member>
@@ -7961,7 +7953,7 @@
             <summary>
             Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
             </summary>
-            <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
+            <param name="element">The Open XML element (or value) to load data from.</param>
             <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
             <returns>True if the data was successfully loaded; otherwise, false.</returns>
         </member>

@@ -38,6 +38,18 @@ public static class ModelTypeMapping
   }
 
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
+  private static readonly ConcurrentDictionary<Type, bool> DataContractFlags = new();
+
+  /// <summary>
+  /// Gets whether the type has a DataContract attribute, using generated metadata when available.
+  /// </summary>
+  public static bool IsDataContract(this Type type)
+  {
+    if (ModelTypeRegistry.TryGet(type, out var precomputed) && precomputed.IsDataContract.HasValue)
+      return precomputed.IsDataContract.Value;
+    return DataContractFlags.GetOrAdd(type, t =>
+      Attribute.IsDefined(t, typeof(System.Runtime.Serialization.DataContractAttribute), inherit: true));
+  }
 
   private const string OpenXmlItemAttributeTypeName = "DocumentModel.OpenXmlItemAttribute";
   private const string OpenXmlTypeAttributeTypeName = "DocumentModel.OpenXmlTypeAttribute";
@@ -464,7 +476,10 @@ public static class ModelTypeMapping
   {
     if (!_modelTypeInfoCache.TryGetValue(modelType, out var modelTypeInfo))
     {
-      modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo());
+      modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo())
+      {
+        IsDataContract = modelType.IsDataContract()
+      };
       if (ModelTypeRegistry.TryGet(modelType, out var precomputed))
       {
         modelTypeInfo.ModelItemType = precomputed.ModelItemTypeInitialized

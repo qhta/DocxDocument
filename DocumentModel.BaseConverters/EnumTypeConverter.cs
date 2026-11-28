@@ -100,7 +100,7 @@ public static partial class EnumTypeConverter
     var openXmlTypesFromFieldAttributes = modelEnumType
       .GetFields(BindingFlags.Public | BindingFlags.Static)
       .SelectMany(field => field.GetCustomAttributes<OpenXmlEnumValueAttribute>(true))
-      .Select(attribute => attribute.EnumType)
+      .Select(attribute => attribute.OpenXmlType)
       .Where(type => type != null)
       .Cast<Type>();
 
@@ -280,7 +280,7 @@ public static partial class EnumTypeConverter
       foreach (var modelEnumField in modelEnumFields)
       {
         var attributes = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>(true);
-        OpenXmlEnumValueAttribute? foundEnumValueAttribute = attributes?.FirstOrDefault(a => a.EnumType == null || a.EnumType == openXmlEnumValuesType);
+        OpenXmlEnumValueAttribute? foundEnumValueAttribute = attributes?.FirstOrDefault(a => a.OpenXmlType == null || a.OpenXmlType == openXmlEnumValuesType);
         bool isDefault = foundEnumValueAttribute?.IsDefault == true;
         var mappedName = foundEnumValueAttribute?.EnumValueName;
         if (mappedName == null)
@@ -866,7 +866,7 @@ public static partial class EnumTypeConverter
     if (modelEnumField != null)
     {
       var attribute = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>()
-        .FirstOrDefault(item => item.EnumType == null || item.EnumType == openXmlType);
+        .FirstOrDefault(item => item.OpenXmlType == null || item.OpenXmlType == openXmlType);
       if (attribute != null)
         return attribute.EnumValueName;
     }
@@ -884,7 +884,7 @@ public static partial class EnumTypeConverter
     if (value == null) return null;
 
     var modelEnumType = value.GetType()!;
-    if (modelEnumType.GetCustomAttribute<OpenXmlEnumTypeAttribute>()?.TargetTypeName == typeof(Int32).FullName)
+    if (modelEnumType.GetCustomAttribute<OpenXmlEnumTypeAttribute>()?.OpenXmlType == typeof(Int32))
     {
       var intValue = Convert.ToInt32(value);
       return intValue.ToString();

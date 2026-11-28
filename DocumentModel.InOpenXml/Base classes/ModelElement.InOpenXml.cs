@@ -512,7 +512,7 @@ public abstract partial class ModelElement
     if (openXmlProperty == null)
       return;
 
-    OpenXmlModelConverter.TryUpdateModelProperty(this, modelProperty, updatableObject, openXmlType);
+    OpenXmlModelConverter.TryUpdateModelProperty(this, modelProperty, updatableObject);
   }
 
   /// <summary>
