@@ -12,6 +12,7 @@ public static class EnumValueUtils
   /// <typeparam name="OpenXmlEnumType">The source OpenXml Enum type.</typeparam>
   /// <param name="enumValue">The OpenXml EnumValue to convert.</param>
   /// <returns>The converted Enum value, or null if conversion fails.</returns>
+  /// <remarks>Uses registered enum mappings when available, including generated mappings after <see cref="EnumTypeConverter.Init"/>; otherwise uses name-based conversion.</remarks>
   public static EnumType? EnumValueToEnumType<EnumType, OpenXmlEnumType>(this DX.EnumValue<OpenXmlEnumType> enumValue) where EnumType : struct
     where OpenXmlEnumType : struct, DX.IEnumValue, DX.IEnumValueFactory<OpenXmlEnumType>
   {
@@ -27,6 +28,9 @@ public static class EnumValueUtils
       }
       else
       {
+        if (EnumTypeConverter.TryGetMappedEnumValue(typeof(EnumType), openXmlEnumType, value, out var mappedValue))
+          return (EnumType)mappedValue;
+
         var property = openXmlEnumType.GetEnumProperties().FirstOrDefault(prop => value.Equals(prop.GetValue(null)));
         if (property != null)
         {

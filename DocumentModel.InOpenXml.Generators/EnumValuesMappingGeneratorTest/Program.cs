@@ -117,12 +117,28 @@ if (count != 2 || !Equals(defaultModelValue, firstValue) || !Equals(defaultOpenX
 
 var realConverterType = typeof(DocumentModel.OpenXml.EnumTypeConverter);
 var mappingField = realConverterType.GetField("mappingEnumValues", BindingFlags.NonPublic | BindingFlags.Static)!;
-var registeredMappings = (Dictionary<(Type, Type), DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap>)mappingField.GetValue(null)!;
+var registeredMappings = (System.Collections.Concurrent.ConcurrentDictionary<(Type, Type), DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap>)mappingField.GetValue(null)!;
 var key = (typeof(DocumentModel.Drawings.Wordprocessing.VerticalAlignment),
   typeof(DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues));
+var fallbackBeforeInit = new DocumentFormat.OpenXml.EnumValue<DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(
+  DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Top);
+if (DocumentModel.OpenXml.EnumValueUtils.EnumValueToEnumType<FallbackAlignment, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(fallbackBeforeInit) != FallbackAlignment.Top)
+  throw new InvalidOperationException("Name-based enum conversion before initialization failed.");
 DocumentModel.OpenXml.EnumTypeConverter.Init();
 if (!registeredMappings.ContainsKey(key))
   throw new InvalidOperationException("Real enum mapping was not registered during initialization.");
+
+var width = new DocumentFormat.OpenXml.EnumValue<DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues>(
+  DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues.Dxa);
+if (DocumentModel.OpenXml.EnumValueUtils.EnumValueToEnumType<DocumentModel.TableMeasureType, DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues>(width) != DocumentModel.TableMeasureType.Absolute ||
+    DocumentModel.OpenXml.EnumTypeConverter.GetEnumValue<DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues, DocumentModel.TableMeasureType>(width) != DocumentModel.TableMeasureType.Absolute ||
+    DocumentModel.OpenXml.EnumTypeConverter.ConvertFrom<DocumentModel.TableMeasureType, DocumentFormat.OpenXml.Wordprocessing.TableWidthUnitValues>(width.Value) != DocumentModel.TableMeasureType.Absolute)
+  throw new InvalidOperationException("Generated mapping was not used for generic enum conversion.");
+var unmapped = new DocumentFormat.OpenXml.EnumValue<DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(
+  DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Top);
+if (DocumentModel.OpenXml.EnumValueUtils.EnumValueToEnumType<FallbackAlignment, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(unmapped) != FallbackAlignment.Top ||
+    DocumentModel.OpenXml.EnumValueUtils.EnumValueToEnumType<DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(unmapped) != null)
+  throw new InvalidOperationException("Generic enum conversion fallback changed.");
 
 foreach (var value in new[] { DocumentModel.Wordprocessing.CaptionPosition.Above, DocumentModel.Wordprocessing.CaptionPosition.Below })
 {
@@ -141,7 +157,7 @@ foreach (var entry in registeredMappings.ToArray())
 {
   if (!typeof(DocumentFormat.OpenXml.IEnumValue).IsAssignableFrom(entry.Key.Item2))
     continue;
-  registeredMappings.Remove(entry.Key);
+  registeredMappings.TryRemove(entry.Key, out _);
   var reflected = (DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap)reflectionFactory.Invoke(null, [entry.Key.Item1, entry.Key.Item2])!;
   var generated = entry.Value;
   if (generated.Count != reflected.Count || !Equals(generated.DefaultModelEnumValue, reflected.DefaultModelEnumValue) ||
@@ -181,6 +197,10 @@ if (!Equals(fallback, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlig
     !Equals(DocumentModel.OpenXml.EnumTypeConverter.ConvertFrom(fallback, typeof(FallbackAlignment)), FallbackAlignment.Center) ||
     !registeredMappings.ContainsKey(fallbackKey))
   throw new InvalidOperationException("Registered runtime-only enum mapping failed.");
+var runtimeValue = new DocumentFormat.OpenXml.EnumValue<DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(
+  DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues.Inside);
+if (DocumentModel.OpenXml.EnumValueUtils.EnumValueToEnumType<FallbackAlignment, DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues>(runtimeValue) != FallbackAlignment.Center)
+  throw new InvalidOperationException("Generic conversion did not use a mapping registered after initialization.");
 var stringFactory = realConverterType.GetMethod("GetEnumValuesMapToStringType", BindingFlags.NonPublic | BindingFlags.Static)!;
 var stringMap = (DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap)stringFactory.Invoke(null, [typeof(FallbackAlignment)])!;
 var nameMethod = realConverterType.GetMethod("GetEnumOpenXmlName", BindingFlags.NonPublic | BindingFlags.Static)!;

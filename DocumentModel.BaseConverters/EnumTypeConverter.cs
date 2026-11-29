@@ -179,7 +179,17 @@ public static partial class EnumTypeConverter
   /// The key is the (model enum Type, OpenXml enumValues type) pair,
   /// and the value is a BiDiDictionary mapping model enum values to OpenXml EnumValues objects.
   /// </summary>
-  private static readonly Dictionary<(Type, Type), EnumValuesMap> mappingEnumValues = new();
+  private static readonly System.Collections.Concurrent.ConcurrentDictionary<(Type, Type), EnumValuesMap> mappingEnumValues = new();
+
+  internal static bool TryGetMappedEnumValue(Type modelType, Type openXmlType, object openXmlValue, out object modelValue)
+  {
+    if (mappingEnumValues.TryGetValue((modelType, openXmlType), out var map) &&
+        map.TryGetValue1(openXmlValue, out modelValue))
+      return true;
+
+    modelValue = null!;
+    return false;
+  }
 
   /// <summary>
   /// Maps enum types to their name-value bidirectional dictionaries for string conversions.
