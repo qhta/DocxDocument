@@ -18,6 +18,7 @@ public partial class Zoom : IXmlSerializableObject
   /// <param name="writer">The <see cref="XmlWriter"/> to write XML content to.</param>
   public override void WriteXml(XmlWriter writer)
   {
+    using var timer = new DirectCallTimer(typeof(ModelElement), GetType().FullName ?? GetType().Name);
     if (Preset != null)
       writer.WriteString(Preset.ToString());
     else if (Percent is not null)
@@ -29,6 +30,7 @@ public partial class Zoom : IXmlSerializableObject
   /// <param name="reader">The <see cref="XmlReader"/> to read XML content from.</param>
   public override void ReadXml(XmlReader reader)
   {
+    using var timer = new DirectCallTimer(typeof(ModelElement), GetType().FullName ?? GetType().Name);
     var content = reader.ReadElementContentAsString();
     if (content.EndsWith("%"))
     {

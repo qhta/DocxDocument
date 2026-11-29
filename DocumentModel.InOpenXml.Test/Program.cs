@@ -6,6 +6,13 @@ internal class Program
 {
   public static void Main(string[] args)
   {
+    if (args.Length == 1 && args[0] == "--serialization-timing-test")
+    {
+      SerializationTimingTest.Run();
+      ReportSerializationTimings();
+      return;
+    }
+
     bool passed = false;
     try
     {
@@ -20,6 +27,7 @@ internal class Program
         ReportGetCustomAttributeCounters();
         //ReportDirectCallCounters();
         ReportConverterTimings();
+        ReportSerializationTimings();
         Console.WriteLine();
         Console.WriteLine("All tests passed.");
       }
@@ -106,8 +114,29 @@ internal class Program
     }
   }
 
+  private static void ReportSerializationTimings()
+  {
+    lock (Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters)
+    {
+      Console.WriteLine();
+      Console.WriteLine("ModelElement XML timings (inclusive of nested elements):");
+      foreach (var method in new[] { nameof(ModelElement.WriteXml), nameof(ModelElement.ReadXml) })
+      {
+        var key = $"{nameof(ModelElement)}.{method}";
+        if (!Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters.TryGetValue(key, out var counter))
+          continue;
+        foreach (var item in counter.SubCounters.OrderByDescending(item => item.Value.Time))
+        {
+          var milliseconds = item.Value.Time * 1000.0 / Stopwatch.Frequency;
+          Console.WriteLine($"  {method} {item.Key}: {item.Value.Count:N0} calls, {milliseconds:F3} ms total, {milliseconds / item.Value.Count:F3} ms mean.");
+        }
+      }
+    }
+  }
+
   private static bool RunTests()
   {
+    SerializationTimingTest.Run();
     // Ensure Unicode characters display correctly
     Console.OutputEncoding = System.Text.Encoding.UTF8;
     CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;

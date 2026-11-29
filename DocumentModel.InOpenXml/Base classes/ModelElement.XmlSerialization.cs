@@ -25,9 +25,11 @@ public partial class ModelElement : IXmlSerializableObject
   /// <summary>
   /// Reads the XML representation of the current instance from the specified <see cref="XmlReader"/>.
   /// </summary>
+  /// <remarks>Direct call timings are inclusive of nested elements and grouped by runtime type.</remarks>
   /// <param name="reader"></param>
   public virtual void ReadXml(XmlReader reader)
   {
+    using var timer = new DirectCallTimer(typeof(ModelElement), GetType().FullName ?? GetType().Name);
     using var _ = BeginUpdateScope(ModelUpdateScope.DeserializingModel);
     SetIsLoading(true);
     try
@@ -295,9 +297,11 @@ public partial class ModelElement : IXmlSerializableObject
   /// <summary>
   /// Writes the XML representation of the current instance to the specified <see cref="XmlWriter"/>.
   /// </summary>
+  /// <remarks>Direct call timings are inclusive of nested elements and grouped by runtime type.</remarks>
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>
   public virtual void WriteXml(XmlWriter writer)
   {
+    using var timer = new DirectCallTimer(typeof(ModelElement), GetType().FullName ?? GetType().Name);
     var modelProperties = this.GetType().GetModelPropertiesInfo();
     WriteAttributes(writer, modelProperties.AttributeProperties, out var extraElementProperties);
 #pragma warning disable IDE0028
