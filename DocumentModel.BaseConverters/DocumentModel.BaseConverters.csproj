@@ -58,7 +58,7 @@
     <ProjectReference Include="..\DocumentModel.Attributes\DocumentModel.Attributes.csproj" />
     <ProjectReference Include="..\DocumentModel.BaseTypes\DocumentModel.BaseTypes.csproj" />
     <ProjectReference Include="..\DocumentModel.EnumTypes\DocumentModel.EnumTypes.csproj" />
-    <ProjectReference Include="..\DocumentModel.EnumTypes.Generators\DocumentModel.GenerateEnumValuesMapping.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\EnumValuesMappingGenerator\EnumValuesMappingGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
     <ProjectReference Include="..\DocumentModel.TypeMapping\DocumentModel.TypeMapping.csproj" />
   </ItemGroup>
 

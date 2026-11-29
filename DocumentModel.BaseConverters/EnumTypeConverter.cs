@@ -41,7 +41,7 @@ public static partial class EnumTypeConverter
     PopulateEnumMappings();
   }
 
-  static partial void RegisterGeneratedEnumValues();
+  private static partial void RegisterGeneratedEnumValues();
 
   /// <summary>
   /// Pre-populates enum mappings for registered enums decorated with OpenXml enum mapping attributes.

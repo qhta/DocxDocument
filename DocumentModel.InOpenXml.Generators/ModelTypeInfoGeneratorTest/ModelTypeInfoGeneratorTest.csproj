@@ -7,8 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators.csproj" />
     <ProjectReference Include="..\..\DocumentModel.BaseConverters\DocumentModel.BaseConverters.csproj" />
+    <ProjectReference Include="..\ModelTypeInfoGenerator\ModelTypeInfoGenerator.csproj" />
   </ItemGroup>
 
   <ItemGroup>

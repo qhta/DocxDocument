@@ -13,13 +13,13 @@ public static class EnumConverterTest
   /// </summary>
   public static (Type modelType, Type openXmlType)[] TestData { get; } =
   [
-    (typeof(DocumentModel.PresetColors), typeof(DX.EnumValue<DXD.PresetColorValues>)),
-    (typeof(DocumentModel.Vml.FillMethod), typeof(DX.EnumValue<DXV.FillMethodValues>)),
-    (typeof(DocumentModel.Math.RowSpacingRule), typeof(DXM.RowSpacingRule)),
-    (typeof(DocumentModel.DocumentSecurity), typeof(DXEP.DocumentSecurity)),
-    (typeof(DocumentModel.Wordprocessing.SourceType), typeof(DXB.SourceType)),
-    (typeof(DocumentModel.Wordprocessing.FontCharset), typeof(DXW.FontCharSet)),
-    (typeof(DocumentModel.Wordprocessing.TableMeasureType), typeof(DXW.TableWidthUnitValues)),
+    (typeof(Data.PresetColors), typeof(DX.EnumValue<DXD.PresetColorValues>)),
+    (typeof(Data.FillMethod), typeof(DX.EnumValue<DXV.FillMethodValues>)),
+    (typeof(Data.RowSpacingRule), typeof(DXM.RowSpacingRule)),
+    (typeof(Data.DocumentSecurity), typeof(DXEP.DocumentSecurity)),
+    (typeof(Data.SourceType), typeof(DXB.SourceType)),
+    (typeof(Data.FontCharset), typeof(DXW.FontCharSet)),
+    (typeof(Data.TableMeasureType), typeof(DXW.TableWidthUnitValues)),
   ];
 
   /// <summary>

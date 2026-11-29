@@ -7,9 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DocumentModel.GenerateEnumValuesMapping.csproj" />
     <ProjectReference Include="..\..\DocumentModel.Attributes\DocumentModel.Attributes.csproj" />
     <ProjectReference Include="..\..\DocumentModel.BaseConverters\DocumentModel.BaseConverters.csproj" />
+    <ProjectReference Include="..\EnumValuesMappingGenerator\EnumValuesMappingGenerator.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -8,7 +8,6 @@
     <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="ModeTypeInfoGeneratorTest\**\*.cs" />
     <Compile Remove="ModelTypeInfoGeneratorTest\**\*.cs" />
   </ItemGroup>
 

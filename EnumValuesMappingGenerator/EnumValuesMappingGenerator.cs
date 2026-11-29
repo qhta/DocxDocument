@@ -135,7 +135,8 @@ public sealed class EnumValuesMappingGenerator : IIncrementalGenerator
 
     foreach (var attribute in enumSymbol.GetAttributes())
     {
-      if (!IsAttributeMatch(attribute, "DocumentModel.OpenXmlEnumTypeAttribute") &&
+      if (!IsAttributeMatch(attribute, "DocumentModel.OpenXmlEnumTypeAttribute") 
+          &&
           !IsAttributeMatch(attribute, "DocumentModel.OpenXmlTypeAttribute"))
         continue;
 

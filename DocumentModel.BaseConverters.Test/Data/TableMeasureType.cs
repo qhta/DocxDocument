@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.BaseConverters.Test.Data;
 
 /// <summary>
 ///   Defines the TableWidthUnitValues enumeration.

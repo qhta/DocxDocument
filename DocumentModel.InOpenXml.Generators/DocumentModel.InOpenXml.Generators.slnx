@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="DocumentModel.InOpenXml.Generators.csproj" />
+  <Project Path="ModelTypeInfoGenerator\ModelTypeInfoGenerator.csproj" />
   <Project Path="ModelTypeInfoGeneratorTest/ModelTypeInfoGeneratorTest.csproj" />
 </Solution>

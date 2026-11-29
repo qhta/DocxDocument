@@ -1,4 +1,4 @@
-﻿namespace DocumentModel;
+﻿namespace DocumentModel.BaseConverters.Test.Data;
 
 /// <summary>
 /// Specifies the security features or restrictions that can be applied to a document.

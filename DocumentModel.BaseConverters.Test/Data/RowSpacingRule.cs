@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Math;
+﻿namespace DocumentModel.BaseConverters.Test.Data;
 /// <summary>
 /// Enum type defined basing on RowSpacingRule element.
 /// </summary>

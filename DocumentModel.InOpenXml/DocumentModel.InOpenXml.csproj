@@ -6,8 +6,6 @@
     <RootNamespace>DocumentModel</RootNamespace>
     <AppDesignerFolder>Properties and settings</AppDesignerFolder>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
-    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
-    <CompilerGeneratedFilesOutputPath>obj\Generated</CompilerGeneratedFilesOutputPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
     <NoWarn>1701;1702;0659;0612;1574</NoWarn>
@@ -27,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\ModelTypeInfoGenerator\ModelTypeInfoGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
   </ItemGroup>
 
   <PropertyGroup>
@@ -129,9 +127,7 @@
     <ProjectReference Include="..\DocumentModel.BaseTypes\DocumentModel.BaseTypes.csproj" />
     <ProjectReference Include="..\DocumentModel.EnumTypes\DocumentModel.EnumTypes.csproj" />
   </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
-  </ItemGroup>
+
   <ItemGroup>
     <None Update="Resources\Symbol.enc">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

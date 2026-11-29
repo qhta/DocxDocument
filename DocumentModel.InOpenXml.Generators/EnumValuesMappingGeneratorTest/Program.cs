@@ -36,7 +36,7 @@ var source = """
 
       private static readonly Dictionary<(Type, Type), EnumValuesMap> mappingEnumValues = new();
       private static void RegisterEnumAssembly(System.Reflection.Assembly assembly) { }
-      static partial void RegisterGeneratedEnumValues();
+      private static partial void RegisterGeneratedEnumValues();
       public static EnumValuesMap GetMap(Type modelType, Type openXmlType)
       {
         RegisterGeneratedEnumValues();
@@ -120,13 +120,21 @@ var mappingField = realConverterType.GetField("mappingEnumValues", BindingFlags.
 var registeredMappings = (Dictionary<(Type, Type), DocumentModel.OpenXml.EnumTypeConverter.EnumValuesMap>)mappingField.GetValue(null)!;
 var key = (typeof(DocumentModel.Drawings.Wordprocessing.VerticalAlignment),
   typeof(DocumentFormat.OpenXml.Drawing.Wordprocessing.VerticalAlignmentValues));
-realConverterType.GetMethod("RegisterGeneratedEnumValues", BindingFlags.NonPublic | BindingFlags.Static)!.Invoke(null, null);
-if (!registeredMappings.ContainsKey(key))
-  throw new InvalidOperationException("Real enum mapping was not generated.");
-registeredMappings.Clear();
 DocumentModel.OpenXml.EnumTypeConverter.Init();
 if (!registeredMappings.ContainsKey(key))
   throw new InvalidOperationException("Real enum mapping was not registered during initialization.");
+
+foreach (var value in new[] { DocumentModel.Wordprocessing.CaptionPosition.Above, DocumentModel.Wordprocessing.CaptionPosition.Below })
+{
+  var openXmlValue = DocumentModel.OpenXml.EnumTypeConverter.ConvertToValueType(value,
+    typeof(DocumentFormat.OpenXml.Wordprocessing.CaptionPositionValues));
+  var expected = value == DocumentModel.Wordprocessing.CaptionPosition.Above
+    ? DocumentFormat.OpenXml.Wordprocessing.CaptionPositionValues.Above
+    : DocumentFormat.OpenXml.Wordprocessing.CaptionPositionValues.Below;
+  if (!Equals(openXmlValue, expected) ||
+      !Equals(DocumentModel.OpenXml.EnumTypeConverter.ConvertFromValueType(openXmlValue, typeof(DocumentModel.Wordprocessing.CaptionPosition)), value))
+    throw new InvalidOperationException($"Caption position conversion failed for {value}.");
+}
 
 var reflectionFactory = realConverterType.GetMethod("GetEnumValuesMapToEnumValuesType", BindingFlags.NonPublic | BindingFlags.Static)!;
 foreach (var entry in registeredMappings.ToArray())

@@ -1,0 +1,1 @@
+﻿// EnumTypeConverter not present in this compilation.

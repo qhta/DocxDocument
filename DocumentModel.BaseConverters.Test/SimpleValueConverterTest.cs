@@ -67,7 +67,7 @@ public static class SimpleValueConverterTest
     (typeof(DocumentModel.HexChar), typeof(DX.HexBinaryValue)),
     (typeof(DocumentModel.StringList), typeof(DX.StringValue)),
     (typeof(DocumentModel.HexColor), typeof(DXW.Color)),
-    (typeof(DocumentModel.PresetColors), typeof(DXD.PresetColorValues)),
+    (typeof(Data.PresetColors), typeof(DXD.PresetColorValues)),
     (typeof(DocumentModel.BytePercent), typeof(DXW.SummaryLength)),
 
   ];
@@ -310,8 +310,8 @@ public static class SimpleValueConverterTest
       return [new DocumentModel.StringList([]), new DocumentModel.StringList(["One", "Two", "Three"])];
     if (testedType == typeof(DocumentModel.HexColor))
       return [new DocumentModel.HexColor(), new DocumentModel.HexColor("ABCDEF")];
-    if (testedType == typeof(DocumentModel.PresetColors))
-      return [new DocumentModel.PresetColors()];
+    if (testedType == typeof(Data.PresetColors))
+      return [new Data.PresetColors()];
     if (testedType == typeof(DocumentModel.BytePercent))
       return [new DocumentModel.BytePercent("50%")];
     throw new NotSupportedException($"No test data defined for type {testedType.Name}");

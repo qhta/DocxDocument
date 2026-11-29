@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EnumValuesMappingGenerator/EnumValuesMappingGenerator.csproj" />
+  <Project Path="EnumValuesMappingGeneratorTest/EnumValuesMappingGeneratorTest.csproj" />
+</Solution>
