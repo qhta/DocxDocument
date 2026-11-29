@@ -7,6 +7,8 @@ namespace DocumentModel;
 /// </summary>
 public partial class ModelElement : IXmlSerializableObject
 {
+  private static readonly System.Collections.Concurrent.ConcurrentDictionary<Type, MethodInfo[]> XmlAddMethods = new();
+
   /// <summary>
   /// Checks if the instance is empty and should be serialized.
   /// </summary>
@@ -99,7 +101,7 @@ public partial class ModelElement : IXmlSerializableObject
         var propName = reader.LocalName;
         var propValue = reader.Value;
         var property =
-          modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
+          modelProperties.PropertiesByName.Values.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
         if (property != null && property.CanWrite)
         {
           var valueType = property.PropertyType;
@@ -125,7 +127,7 @@ public partial class ModelElement : IXmlSerializableObject
       var propName = reader.LocalName;
       if (Char.IsUpper(propName.First()))
         break;
-      var property = modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
+      var property = modelProperties.PropertiesByName.Values.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
       if (property == null)
         break;
 
@@ -189,8 +191,8 @@ public partial class ModelElement : IXmlSerializableObject
   protected virtual void ReadItems(XmlReader reader)
   {
     var thisType = this.GetType();
-    var addMethods = thisType.GetMethods(BindingFlags.Public | BindingFlags.Instance)
-      .Where(m => m.Name.StartsWith("Add") && m.GetParameters().Length == 1).ToArray();
+    var addMethods = XmlAddMethods.GetOrAdd(thisType, type => type.GetMethods(BindingFlags.Public | BindingFlags.Instance)
+      .Where(m => m.Name.StartsWith("Add") && m.GetParameters().Length == 1).ToArray());
 
     while (reader.NodeType == XmlNodeType.Element)
     {

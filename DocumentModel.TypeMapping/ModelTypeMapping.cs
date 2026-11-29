@@ -39,6 +39,7 @@ public static class ModelTypeMapping
 
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
   private static readonly ConcurrentDictionary<Type, bool> DataContractFlags = new();
+  private static readonly ConcurrentDictionary<Type, string> ContentPropertyNames = new();
 
   /// <summary>
   /// Gets whether the type has a DataContract attribute, using generated metadata when available.
@@ -154,11 +155,12 @@ public static class ModelTypeMapping
     if (modelPropertiesInfo.ContentProperty != null)
       return;
 
-    var contentPropertyName = modelType.GetCustomAttribute<ContentPropertyAttribute>(inherit: true)?.PropertyName;
+    var contentPropertyName = ContentPropertyNames.GetOrAdd(modelType,
+      type => type.GetCustomAttribute<ContentPropertyAttribute>(inherit: true)?.PropertyName ?? string.Empty);
     if (string.IsNullOrEmpty(contentPropertyName))
       return;
 
-    if (!modelPropertiesInfo.PropertiesByName.TryGetValue(contentPropertyName!, out var contentProperty))
+    if (!modelPropertiesInfo.PropertiesByName.TryGetValue(contentPropertyName, out var contentProperty))
       contentProperty = modelPropertiesInfo.Properties
         .FirstOrDefault(p => p.Name.Equals(contentPropertyName, StringComparison.OrdinalIgnoreCase));
 

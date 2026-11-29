@@ -47,7 +47,7 @@ public record ModelPropertiesInfo: IEnumerable<ModelPropertyInfo>
   /// <summary>
   /// Gets the property that should be serialized as the content of the XML element, if any.
   /// </summary>
-  public ModelPropertyInfo? ContentProperty => Properties.FirstOrDefault(p => p.IsContentProperty);
+  public ModelPropertyInfo? ContentProperty => PropertiesByName.Values.FirstOrDefault(p => p.IsContentProperty);
 
   /// <summary>
   /// Enumerates all model properties.

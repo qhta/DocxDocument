@@ -6,6 +6,12 @@ internal class Program
 {
   public static void Main(string[] args)
   {
+    if (args.Length == 1 && args[0] == "--serialization-benchmark")
+    {
+      SerializationTimingTest.Benchmark();
+      return;
+    }
+
     if (args.Length == 1 && args[0] == "--serialization-timing-test")
     {
       SerializationTimingTest.Run();
