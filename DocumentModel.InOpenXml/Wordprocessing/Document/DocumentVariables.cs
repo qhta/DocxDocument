@@ -13,7 +13,7 @@
 [DataContract]
 [XmlRoot("DocumentVariables", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
-public sealed class DocumentVariables : ModelElementCollection<DocumentVariable, DXW.DocumentVariables, DXW.DocumentVariable>
+public sealed partial class DocumentVariables : ModelElementCollection<DocumentVariable, DXW.DocumentVariables, DXW.DocumentVariable>
 {
   /// <summary>
   /// Default constructor.

@@ -8,6 +8,6 @@
 [XmlRoot("MoveFrom", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(ParagraphMarkRunProperties))]
 [ChildOf(typeof(PreviousParagraphMarkRunProperties))]
-public class MoveFrom : TrackChangeType<DXW.MoveFrom>
+public partial class MoveFrom : TrackChangeType<DXW.MoveFrom>
 {
 }

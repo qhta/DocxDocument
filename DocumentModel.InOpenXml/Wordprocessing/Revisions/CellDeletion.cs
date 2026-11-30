@@ -10,6 +10,6 @@
 [ChildOf(typeof(CurrentTableCellProperties<>))]
 [ChildOf(typeof(PreviousTableCellProperties))]
 [ChildOf(typeof(TableCellProperties))]
-public class CellDeletion : TrackChangeType<DXW.CellDeletion>
+public partial class CellDeletion : TrackChangeType<DXW.CellDeletion>
 {
 }

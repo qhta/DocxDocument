@@ -51,7 +51,7 @@ public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlEl
 [ChildOf(typeof(SeriesAxis))]
 [ChildOf(typeof(TrendlineLabel))]
 [ChildOf(typeof(ValueAxis))]
-public class NumberingFormat : NumberingFormat<DXDC.NumberingFormat>
+public partial class NumberingFormat : NumberingFormat<DXDC.NumberingFormat>
 {
 }
 
@@ -66,6 +66,6 @@ public class NumberingFormat : NumberingFormat<DXDC.NumberingFormat>
 [ChildOf(typeof(SerAxExtension))]
 [ChildOf(typeof(ValAxExtension))]
 [ChildOf(typeof(DMD.GraphicData))]
-public class NumberingFormat3 : NumberingFormat<DXO13DC.NumberingFormat>
+public partial class NumberingFormat3 : NumberingFormat<DXO13DC.NumberingFormat>
 {
 }

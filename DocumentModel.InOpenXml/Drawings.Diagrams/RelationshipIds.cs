@@ -8,7 +8,7 @@
 [DataContract]
 [XmlRoot("RelationshipIds", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class RelationshipIds: ModelElement<DXDD.RelationshipIds>
+public partial class RelationshipIds: ModelElement<DXDD.RelationshipIds>
 {
   /// <summary>
   /// Explicit Relationship to Diagram Data Part

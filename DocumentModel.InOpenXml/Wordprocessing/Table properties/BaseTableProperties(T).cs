@@ -61,7 +61,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
 /// </summary>
 [DataContract]
 [XmlRoot("BaseTableProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseTableProperties : BaseTableProperties<DXW.TableProperties>
+public partial class BaseTableProperties : BaseTableProperties<DXW.TableProperties>
 {
   /// <summary>
   /// Initializes a new instance of the BaseTableProperties class.

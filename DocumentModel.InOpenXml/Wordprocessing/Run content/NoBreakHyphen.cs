@@ -8,6 +8,6 @@
 [XmlRoot("NoBreakHyphen", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class NoBreakHyphen : ModelElement<DXW.NoBreakHyphen>, IChildItem<Run>
+public partial class NoBreakHyphen : ModelElement<DXW.NoBreakHyphen>, IChildItem<Run>
 {
 }

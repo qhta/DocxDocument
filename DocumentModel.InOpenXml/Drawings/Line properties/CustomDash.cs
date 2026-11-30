@@ -13,6 +13,6 @@
 [XmlRoot("CustomDash", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(HiddenLineProperties))]
 [ChildOf(typeof(Outline))]
-public class CustomDash : ModelElementCollection<DashStop, DXD.CustomDash, DXD.DashStop>
+public partial class CustomDash : ModelElementCollection<DashStop, DXD.CustomDash, DXD.DashStop>
 {
 }

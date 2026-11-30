@@ -36,6 +36,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class CustomXmlConflictInsertionRangeEnd : MarkupEndRangeElement<DXO10W.CustomXmlConflictInsertionRangeEnd, DXO10W.CustomXmlConflictInsertionRangeStart>
+public partial class CustomXmlConflictInsertionRangeEnd : MarkupEndRangeElement<DXO10W.CustomXmlConflictInsertionRangeEnd, DXO10W.CustomXmlConflictInsertionRangeStart>
 {
 }

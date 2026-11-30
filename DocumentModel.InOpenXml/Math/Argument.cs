@@ -79,7 +79,7 @@
 [ChildOf(typeof(Subscript))]
 [ChildOf(typeof(SubSuperscript))]
 [ChildOf(typeof(Superscript))]
-public class Argument : OfficeMathArgumentType<DXM.Base>
+public partial class Argument : OfficeMathArgumentType<DXM.Base>
 {
   /// <summary>
   ///  Specifies the control properties of the argument.

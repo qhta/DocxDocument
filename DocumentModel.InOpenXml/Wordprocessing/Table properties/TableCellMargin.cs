@@ -94,7 +94,7 @@ public abstract partial class TableCellMargin<T>: ModelElement<T>
 [ChildOf(typeof(PreviousTableCellProperties))]
 [ChildOf(typeof(StyleTableCellProperties))]
 [ChildOf(typeof(TableCellProperties))]
-public class TableCellMargin: TableCellMargin<DXW.TableCellMargin>
+public partial class TableCellMargin: TableCellMargin<DXW.TableCellMargin>
 {
 
 }

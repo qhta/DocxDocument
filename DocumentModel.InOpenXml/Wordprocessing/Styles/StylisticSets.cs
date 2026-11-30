@@ -17,7 +17,7 @@
 [ChildOf(typeof(PreviousRunProperties))]
 [ChildOf(typeof(RunProperties))]
 [ChildOf(typeof(TableStyleRunProperties))]
-public class StylisticSets : ModelElementCollection<StyleSet, DXO10W.StylisticSets, DXO10W.StyleSet>
+public partial class StylisticSets : ModelElementCollection<StyleSet, DXO10W.StylisticSets, DXO10W.StyleSet>
 {
 
 }

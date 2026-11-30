@@ -16,6 +16,6 @@ namespace DocumentModel.Drawings.ChartDrawings;
 /// </remarks>
 [DataContract]
 [XmlRoot("Copyrights", Namespace = "DocumentModel.Drawings.ChartDrawings")]
-public class Copyrights : StringList
+public partial class Copyrights : StringList
 {
 }

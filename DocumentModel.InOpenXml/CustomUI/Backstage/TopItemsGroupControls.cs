@@ -40,6 +40,6 @@
 [DataContract]
 [XmlRoot("TopItemsGroupControls", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(BackstageGroup))]
-public class TopItemsGroupControls : ModelElement<DXO10CUI.TopItemsGroupControls>
+public partial class TopItemsGroupControls : ModelElement<DXO10CUI.TopItemsGroupControls>
 {
 }

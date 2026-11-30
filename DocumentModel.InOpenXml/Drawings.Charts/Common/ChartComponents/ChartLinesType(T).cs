@@ -30,6 +30,6 @@ public partial class ChartLinesType<T> : ModelElement<T> where T : DXDC.ChartLin
 [OpenXmlType(typeof(DXDC.ChartLinesType))]
 [DataContract]
 [XmlRoot("ChartLinesType", Namespace = "DocumentModel.Drawings.Charts")]
-public class ChartLinesType : ModelElement<DXDC.ChartLinesType>
+public partial class ChartLinesType : ModelElement<DXDC.ChartLinesType>
 {
 }

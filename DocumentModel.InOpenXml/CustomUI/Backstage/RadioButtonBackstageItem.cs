@@ -8,6 +8,6 @@
 [DataContract]
 [XmlRoot("RadioButtonBackstageItem", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(RadioGroup))]
-public class RadioButtonBackstageItem : ModelElement<DXO10CUI.RadioButtonBackstageItem>
+public partial class RadioButtonBackstageItem : ModelElement<DXO10CUI.RadioButtonBackstageItem>
 {
 }

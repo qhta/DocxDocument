@@ -7,6 +7,6 @@
 [XmlRoot("MonthLong", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class MonthLong : RunDate<DXW.MonthLong>
+public partial class MonthLong : RunDate<DXW.MonthLong>
 {
 }

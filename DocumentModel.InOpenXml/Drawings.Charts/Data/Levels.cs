@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("Levels", Namespace = "DocumentModel.Drawings.Charts")]
-public class Levels : ModelElementCollection<Level>
+public partial class Levels : ModelElementCollection<Level>
 {
 }

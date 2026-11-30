@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("PivotFormats", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(Chart))]
-public class PivotFormats : ModelElementCollection<PivotFormat, DXDC.PivotFormats, DXDC.PivotFormat>
+public partial class PivotFormats : ModelElementCollection<PivotFormat, DXDC.PivotFormats, DXDC.PivotFormat>
 {
 }

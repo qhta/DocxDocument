@@ -39,6 +39,6 @@
 [XmlRoot("CustomXmlRow", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(CustomXmlRow))]
 [ChildOf(typeof(Table))]
-public class CustomXmlRow : ModelElement<DXW.CustomXmlRow>, IChildItem<Table>, ISdtRowContent
+public partial class CustomXmlRow : ModelElement<DXW.CustomXmlRow>, IChildItem<Table>, ISdtRowContent
 {
 }

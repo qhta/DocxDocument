@@ -17,7 +17,7 @@
 [DataContract]
 [XmlRoot("WebExtension", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class WebExtension : DMD.Extension
+public partial class WebExtension : DMD.Extension
 {
  /// <summary>
  /// Specifies the extension identifier.

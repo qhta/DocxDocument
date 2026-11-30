@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Endnote", Namespace = "DocumentModel.Wordprocessing")]
-public class Endnote : FootnoteEndnoteType
+public partial class Endnote : FootnoteEndnoteType
 {
 }

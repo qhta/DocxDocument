@@ -18,6 +18,6 @@
 [DataContract]
 [XmlRoot("PreviousTableCellProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(TableCellPropertiesChange))]
-public class PreviousTableCellProperties : CurrentTableCellProperties<DXW.PreviousTableCellProperties>
+public partial class PreviousTableCellProperties : CurrentTableCellProperties<DXW.PreviousTableCellProperties>
 {
 }

@@ -7,7 +7,7 @@
 [OpenXmlType(typeof(DXD.Underline))]
 [DataContract]
 [XmlRoot("Underline", Namespace = "DocumentModel.Drawings")]
-public class Underline : LineProperties<DXD.Underline>
+public partial class Underline : LineProperties<DXD.Underline>
 {
 
 }

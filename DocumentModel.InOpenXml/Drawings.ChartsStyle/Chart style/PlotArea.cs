@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("PlotArea", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class PlotArea : StyleEntry
+public partial class PlotArea : StyleEntry
 {
 }

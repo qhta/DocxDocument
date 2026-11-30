@@ -34,6 +34,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class CustomXmlMoveFromRangeEnd : MarkupEndRangeElement<DXW.CustomXmlMoveFromRangeEnd, DXW.CustomXmlMoveFromRangeStart>
+public partial class CustomXmlMoveFromRangeEnd : MarkupEndRangeElement<DXW.CustomXmlMoveFromRangeEnd, DXW.CustomXmlMoveFromRangeStart>
 {
 }

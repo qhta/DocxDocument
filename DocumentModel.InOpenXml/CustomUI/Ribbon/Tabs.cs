@@ -20,6 +20,6 @@
 [DataContract]
 [XmlRoot("Tabs", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(Ribbon))]
-public class Tabs : ModelElement<DXO10CUI.Tabs>
+public partial class Tabs : ModelElement<DXO10CUI.Tabs>
 {
 }

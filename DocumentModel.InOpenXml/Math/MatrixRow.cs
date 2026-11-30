@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("MatrixRow", Namespace = "DocumentModel.Math")]
 [ChildOf(typeof(Matrix))]
-public class MatrixRow : ModelElement<DXM.MatrixRow>, IArgumentCollection, ICollectionItem
+public partial class MatrixRow : ModelElement<DXM.MatrixRow>, IArgumentCollection, ICollectionItem
 {
 }

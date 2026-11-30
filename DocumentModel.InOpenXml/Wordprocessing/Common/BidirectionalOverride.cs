@@ -70,6 +70,6 @@
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(RunTrackChangeType))]
 [ChildOf(typeof(SimpleField))]
-public class BidirectionalOverride : BidirectionalElement<DXW.BidirectionalOverride>
+public partial class BidirectionalOverride : BidirectionalElement<DXW.BidirectionalOverride>
 {
 }

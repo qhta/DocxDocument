@@ -31,6 +31,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class PermEnd : MarkupEndRangeElement<DXW.PermEnd, DXW.PermStart>
+public partial class PermEnd : MarkupEndRangeElement<DXW.PermEnd, DXW.PermStart>
 {
 }

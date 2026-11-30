@@ -8,6 +8,6 @@
 [XmlRoot("CommentReference", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class CommentReference : MarkupElement<DXW.CommentReference>, IMarkupElement, IChildItem<Run>
+public partial class CommentReference : MarkupElement<DXW.CommentReference>, IMarkupElement, IChildItem<Run>
 {
 }

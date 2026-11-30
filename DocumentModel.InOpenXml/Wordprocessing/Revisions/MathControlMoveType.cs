@@ -15,6 +15,6 @@
 [OpenXmlType(typeof(DXW.MathControlMoveType))]
 [DataContract]
 [XmlRoot("MathControlMoveType", Namespace = "DocumentModel.Wordprocessing")]
-public class MathControlMoveType : IdentifiedChange<DXW.MathControlMoveType>
+public partial class MathControlMoveType : IdentifiedChange<DXW.MathControlMoveType>
 {
 }

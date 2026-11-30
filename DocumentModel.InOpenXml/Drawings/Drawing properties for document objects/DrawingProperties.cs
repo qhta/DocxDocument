@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings;
 /// </summary>
 [DataContract]
 [XmlRoot("DrawingProperties", Namespace = "DocumentModel.Drawings")]
-public class DrawingProperties : ElementCollection<IDrawingProperty>
+public partial class DrawingProperties : ElementCollection<IDrawingProperty>
 {
 }

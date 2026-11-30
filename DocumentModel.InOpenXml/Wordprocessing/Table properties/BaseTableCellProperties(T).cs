@@ -64,4 +64,4 @@ public partial class BaseTableCellProperties<T>: ModelElement<T>
 /// </summary>
 [DataContract]
 [XmlRoot("BaseTableCellProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseTableCellProperties: BaseTableCellProperties<DXW.TableCellProperties> { }
+public partial class BaseTableCellProperties: BaseTableCellProperties<DXW.TableCellProperties> { }

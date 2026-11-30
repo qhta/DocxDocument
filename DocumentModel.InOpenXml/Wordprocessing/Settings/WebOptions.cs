@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("WebOptions", Namespace = "DocumentModel.Wordprocessing")]
-public class WebOptions
+public partial class WebOptions
 {
 }

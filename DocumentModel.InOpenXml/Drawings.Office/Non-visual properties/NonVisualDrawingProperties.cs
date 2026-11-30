@@ -15,6 +15,6 @@
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Drawings.Office")]
 [ChildOf(typeof(GroupShapeNonVisualProperties))]
 [ChildOf(typeof(ShapeNonVisualProperties))]
-public class NonVisualDrawingProperties : DMD.NonVisualDrawingProperties<DXOD.NonVisualDrawingProperties>
+public partial class NonVisualDrawingProperties : DMD.NonVisualDrawingProperties<DXOD.NonVisualDrawingProperties>
 {
 }

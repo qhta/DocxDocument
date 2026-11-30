@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.DocPart))]
 [DataContract]
 [XmlRoot("DocParts", Namespace = "DocumentModel.Wordprocessing")]
-public class DocParts : ModelElementCollection<DocPart, DXW.DocParts, DXW.DocPart>
+public partial class DocParts : ModelElementCollection<DocPart, DXW.DocParts, DXW.DocPart>
 {
 }

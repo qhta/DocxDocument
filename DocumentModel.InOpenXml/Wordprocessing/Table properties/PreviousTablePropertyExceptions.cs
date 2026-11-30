@@ -16,6 +16,6 @@
 [DataContract]
 [XmlRoot("PreviousTablePropertyExceptions", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(TablePropertyExceptionsChange))]
-public class PreviousTablePropertyExceptions : CurrentTableProperties<DXW.PreviousTablePropertyExceptions>
+public partial class PreviousTablePropertyExceptions : CurrentTableProperties<DXW.PreviousTablePropertyExceptions>
 {
 }

@@ -5,6 +5,6 @@ namespace DocumentModel.Drawings.Diagrams;
 /// </summary>
 [DataContract]
 [XmlRoot("StyleLabelDescriptions", Namespace = "DocumentModel.Drawings.Diagrams")]
-public class StyleLabelDescriptions : ModelElementCollection<StyleLabelDescription>
+public partial class StyleLabelDescriptions : ModelElementCollection<StyleLabelDescription>
 {
 }

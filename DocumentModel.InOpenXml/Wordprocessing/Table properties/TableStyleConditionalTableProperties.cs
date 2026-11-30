@@ -14,6 +14,6 @@
 [DataContract]
 [XmlRoot("TableStyleConditionalTableProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(TableStyleProperties))]
-public class TableStyleConditionalTableProperties : BaseTableProperties<DXW.TableStyleConditionalFormattingTableProperties>
+public partial class TableStyleConditionalTableProperties : BaseTableProperties<DXW.TableStyleConditionalFormattingTableProperties>
 {
 }

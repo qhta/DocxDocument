@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("CustomXmlRuby", Namespace = "DocumentModel.Wordprocessing")]
-public class CustomXmlRuby : CustomXmlRun, IRubyContent
+public partial class CustomXmlRuby : CustomXmlRun, IRubyContent
 {
 }

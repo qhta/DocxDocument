@@ -16,7 +16,7 @@
 [ChildOf(typeof(DMW.DocumentSettings))]
 [DirectAccess(false)]
 [MaxCount(1)]
-public class SchemaLibrary : ModelElementCollection<Schema, DXCXSR.SchemaLibrary, DXCXSR.Schema>
+public partial class SchemaLibrary : ModelElementCollection<Schema, DXCXSR.SchemaLibrary, DXCXSR.Schema>
 {
 
 }

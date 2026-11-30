@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.ListEntryFormField))]
 [DataContract]
 [XmlRoot("ListEntryFormField", Namespace = "DocumentModel.Wordprocessing")]
-public class ListEntryFormField : ElementCollection<ListEntryFormField>
+public partial class ListEntryFormField : ElementCollection<ListEntryFormField>
 {
 }

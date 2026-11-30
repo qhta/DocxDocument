@@ -15,6 +15,6 @@
 [ChildOf(typeof(DiagramChooseIf))]
 [ChildOf(typeof(ForEach))]
 [ChildOf(typeof(LayoutNode))]
-public class Constraints : ModelElementCollection<Constraint, DXDD.Constraints, DXDD.Constraint>
+public partial class Constraints : ModelElementCollection<Constraint, DXDD.Constraints, DXDD.Constraint>
 {
 }

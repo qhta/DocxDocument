@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("StyleParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class StyleParagraphProperties : ParagraphProperties
+public partial class StyleParagraphProperties : ParagraphProperties
 {
 }

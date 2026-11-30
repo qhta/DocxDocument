@@ -13,6 +13,6 @@
 [DataContract]
 [XmlRoot("People", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class People : ModelElementCollection<Person, DXO13W.People, DXB.Person>
+public partial class People : ModelElementCollection<Person, DXO13W.People, DXB.Person>
 {
 }

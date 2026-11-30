@@ -12,6 +12,6 @@
 [OpenXmlType(typeof(DXOW.MailMergeRecipients))]
 [DataContract]
 [XmlRoot("MailMergeRecipients", Namespace = "DocumentModel.Wordprocessing")]
-public class MailMergeRecipients : ModelElementCollection<SingleDataSourceRecord, DXOW.MailMergeRecipients, DXOW.SingleDataSourceRecord>
+public partial class MailMergeRecipients : ModelElementCollection<SingleDataSourceRecord, DXOW.MailMergeRecipients, DXOW.SingleDataSourceRecord>
 {
 }

@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("ErrorBar", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class ErrorBar : StyleEntry
+public partial class ErrorBar : StyleEntry
 {
 }

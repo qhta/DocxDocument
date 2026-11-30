@@ -7,7 +7,7 @@
 [DataContract]
 [XmlRoot("WebExtensionProperty", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(WebExtensionPropertyBag))]
-public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
+public partial class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
 {
   /// <summary>
   /// Specifies the property name.

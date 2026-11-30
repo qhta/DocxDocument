@@ -22,7 +22,7 @@
 [ChildOf(typeof(RoundRectangle))]
 [ChildOf(typeof(Shape))]
 [ChildOf(typeof(ShapeType))]
-public class Formulas : ModelElementCollection<Formula, DXV.Formulas, DXV.Formula>
+public partial class Formulas : ModelElementCollection<Formula, DXV.Formulas, DXV.Formula>
 {
   /// <summary>
   /// Initializes a new instance of the Formulas class with default settings.

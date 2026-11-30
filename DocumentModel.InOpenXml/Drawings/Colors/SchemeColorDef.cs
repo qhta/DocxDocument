@@ -15,7 +15,7 @@
 [DataContract]
 [XmlRoot("SchemeColorDef", Namespace = "DocumentModel.Drawings")]
 [OpenXmlType(typeof(DXD.Color2Type))]
-public class SchemeColorDef : ColorHolder<DXD.Color2Type>
+public partial class SchemeColorDef : ColorHolder<DXD.Color2Type>
 {
   /// <summary>
   /// Default constructor

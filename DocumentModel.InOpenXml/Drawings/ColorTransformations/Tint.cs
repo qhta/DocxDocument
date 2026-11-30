@@ -11,7 +11,7 @@
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Tint : PercentageTransformation<DXD.Tint>
+public partial class Tint : PercentageTransformation<DXD.Tint>
 {
   /// <summary>
   /// Transforms the given color by applying the tint transformation based on the specified value.

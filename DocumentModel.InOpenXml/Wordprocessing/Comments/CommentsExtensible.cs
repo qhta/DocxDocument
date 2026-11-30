@@ -12,6 +12,6 @@
 [OpenXmlType(typeof(DXO21WCE.CommentsExtensible))]
 [DataContract]
 [XmlRoot("CommentsExtensible", Namespace = "DocumentModel.Wordprocessing")]
-public class CommentsExtensible : ModelElementCollection<CommentExtensible, DXO21WCE.CommentsExtensible, DXO21WCE.CommentExtensible> //IElementCollection<CollectionItem>
+public partial class CommentsExtensible : ModelElementCollection<CommentExtensible, DXO21WCE.CommentsExtensible, DXO21WCE.CommentExtensible> //IElementCollection<CollectionItem>
 {
 }

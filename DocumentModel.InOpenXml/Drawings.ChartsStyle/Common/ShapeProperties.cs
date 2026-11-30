@@ -27,6 +27,6 @@
 [ChildOf(typeof(DMD.Charts.DataLabelExtension))]
 [ChildOf(typeof(DMD.Charts.DataLabelsExtension))]
 [ChildOf(typeof(DMD.GraphicData))]
-public class ShapeProperties : DocumentModel.Drawings.ShapeProperties
+public partial class ShapeProperties : DocumentModel.Drawings.ShapeProperties
 {
 }

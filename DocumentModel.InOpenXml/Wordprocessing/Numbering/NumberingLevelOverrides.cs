@@ -5,7 +5,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.LevelOverride))]
 [DataContract]
 [XmlRoot("NumberingLevelOverrides", Namespace = "DocumentModel.Wordprocessing")]
-public class NumberingLevelOverrides : ModelElementCollection<NumberingLevelOverride, DXW.NumberingInstance, DXW.LevelOverride>
+public partial class NumberingLevelOverrides : ModelElementCollection<NumberingLevelOverride, DXW.NumberingInstance, DXW.LevelOverride>
 {
   /// <summary>
   /// Default constructor.

@@ -8,7 +8,7 @@
 [OpenXmlType(typeof(DXW.DeletedText))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class DeletedText : TextualElement<DXW.DeletedText>
+public partial class DeletedText : TextualElement<DXW.DeletedText>
 {
   /// <summary>
   /// Gets the text content of this Text element.

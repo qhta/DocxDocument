@@ -7,6 +7,6 @@
 [XmlRoot("YearShort", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class YearShort : RunDate<DXW.YearShort>
+public partial class YearShort : RunDate<DXW.YearShort>
 {
 }

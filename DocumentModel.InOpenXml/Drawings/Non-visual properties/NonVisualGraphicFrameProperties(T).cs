@@ -43,6 +43,6 @@ public abstract partial class NonVisualGraphicFrameProperties<T> : ModelElement<
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameProperties", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(DMWD.GraphicFrame))]
-public class NonVisualGraphicFrameProperties : NonVisualGraphicFrameProperties<DXD.NonVisualGraphicFrameProperties>
+public partial class NonVisualGraphicFrameProperties : NonVisualGraphicFrameProperties<DXD.NonVisualGraphicFrameProperties>
 {
 }

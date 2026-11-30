@@ -13,6 +13,6 @@
 [DataContract]
 [XmlRoot("MinorFont", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(FontScheme))]
-public class MinorFont : SchemeFont<DXD.MinorFont>
+public partial class MinorFont : SchemeFont<DXD.MinorFont>
 {
 }

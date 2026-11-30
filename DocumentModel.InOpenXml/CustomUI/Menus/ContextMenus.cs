@@ -20,6 +20,6 @@
 [DataContract]
 [XmlRoot("ContextMenus", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(CustomUI))]
-public class ContextMenus : ModelElement<DXO10CUI.ContextMenus>
+public partial class ContextMenus : ModelElement<DXO10CUI.ContextMenus>
 {
 }

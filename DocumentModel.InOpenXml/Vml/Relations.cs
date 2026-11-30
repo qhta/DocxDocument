@@ -4,6 +4,6 @@ namespace DocumentModel.Vml;
 /// </summary>
 [DataContract]
 [XmlRoot("Relations", Namespace = "DocumentModel.Vml")]
-public class Relations : ElementCollection<Relation>
+public partial class Relations : ElementCollection<Relation>
 {
 }

@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.HeaderFooterReferenceType))]
 [DataContract]
 [XmlRoot("HeaderFooterReferences", Namespace = "DocumentModel.Wordprocessing")]
-public class HeaderFooterReferences : ModelElementCollection<HeaderFooterReference, DXW.SectionProperties, DXW.HeaderFooterReferenceType>
+public partial class HeaderFooterReferences : ModelElementCollection<HeaderFooterReference, DXW.SectionProperties, DXW.HeaderFooterReferenceType>
 {
   /// <summary>
   /// Initializes a new instance of the <see cref = "HeaderFooterReferences"/> class, representing a collection of header and footer reference elements in a WordprocessingML document.

@@ -5,6 +5,6 @@ namespace DocumentModel.WebExtensions.UI;
 /// </summary>
 [DataContract]
 [XmlRoot("TaskPanes", Namespace = "DocumentModel.WebExtensions.UI")]
-public class TaskPanes : ElementCollection<WebExtensionTaskPane>
+public partial class TaskPanes : ElementCollection<WebExtensionTaskPane>
 {
 }

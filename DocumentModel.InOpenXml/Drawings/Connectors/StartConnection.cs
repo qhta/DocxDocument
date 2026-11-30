@@ -6,7 +6,7 @@
 [DataContract]
 [OpenXmlType(typeof(DXD.StartConnection))]
 [XmlRoot("StartConnection", Namespace = "DocumentModel.Drawings")]
-public class StartConnection: ConnectionType<DXD.StartConnection>
+public partial class StartConnection: ConnectionType<DXD.StartConnection>
 {
   
 }

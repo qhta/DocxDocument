@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("WebExtensionReferenceList", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(WebExtension))]
-public class WebExtensionReferenceList : ModelElementCollection<WebExtensionStoreReference, DXO13WE.WebExtensionReferenceList, DXO13WE.WebExtensionStoreReference>
+public partial class WebExtensionReferenceList : ModelElementCollection<WebExtensionStoreReference, DXO13WE.WebExtensionReferenceList, DXO13WE.WebExtensionStoreReference>
 {
 }

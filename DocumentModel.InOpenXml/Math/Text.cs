@@ -6,7 +6,7 @@
 [DataContract]
 [XmlRoot("Text", Namespace = "DocumentModel.Math")]
 [ChildOf(typeof(Run))]
-public class Text : DMW.TextualElement<DXM.Text>
+public partial class Text : DMW.TextualElement<DXM.Text>
 {
   /// <summary>
   /// Gets the text content of this Text element.

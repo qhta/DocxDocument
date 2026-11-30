@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("SeriesAxis", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class SeriesAxis : StyleEntry
+public partial class SeriesAxis : StyleEntry
 {
 }

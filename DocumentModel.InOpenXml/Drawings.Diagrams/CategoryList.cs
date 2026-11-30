@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("CategoryList", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(LayoutDefinition))]
-public class CategoryList : ModelElementCollection<Category, DXDD.CategoryList, DXDD.Category>
+public partial class CategoryList : ModelElementCollection<Category, DXDD.CategoryList, DXDD.Category>
 {
 }

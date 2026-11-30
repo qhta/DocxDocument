@@ -7,6 +7,6 @@
 [DataContract]
 [XmlRoot("Endnotes", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class Endnotes : ModelElementCollection<Endnote, DXW.Endnotes, DXW.Endnote>
+public partial class Endnotes : ModelElementCollection<Endnote, DXW.Endnotes, DXW.Endnote>
 {
 }

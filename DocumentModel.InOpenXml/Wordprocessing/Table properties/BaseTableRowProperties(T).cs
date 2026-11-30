@@ -193,4 +193,4 @@ public abstract partial class BaseTableRowProperties<T>: ModelElement<T>
 /// </summary>
 [DataContract]
 [XmlRoot("BaseTableRowProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseTableRowProperties: BaseTableRowProperties<DXW.TableRowProperties> { }
+public partial class BaseTableRowProperties: BaseTableRowProperties<DXW.TableRowProperties> { }

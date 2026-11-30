@@ -36,6 +36,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class CommentRangeStart : MarkupStartRangeElement<DXW.CommentRangeStart, DXW.CommentRangeEnd>
+public partial class CommentRangeStart : MarkupStartRangeElement<DXW.CommentRangeStart, DXW.CommentRangeEnd>
 {
 }

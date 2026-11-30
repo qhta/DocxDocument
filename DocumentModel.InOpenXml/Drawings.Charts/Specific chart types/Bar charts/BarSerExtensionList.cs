@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("BarSerExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
-public class BarSerExtensionList : ModelElementCollection<BarSerExtension>
+public partial class BarSerExtensionList : ModelElementCollection<BarSerExtension>
 {
 }

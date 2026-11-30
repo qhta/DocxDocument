@@ -67,7 +67,7 @@
 [ChildOf(typeof(DMWD.NonVisualGraphicFrameDrawingProperties))]
 [ChildOf(typeof(DMWD.NonVisualGraphicFrameProperties))]
 [ChildOf(typeof(DMWD.TextBodyProperties))]
-public class ExtensionList : ExtensionList<Extension, DXD.ExtensionList, DXD.Extension>
+public partial class ExtensionList : ExtensionList<Extension, DXD.ExtensionList, DXD.Extension>
 {
 
 }

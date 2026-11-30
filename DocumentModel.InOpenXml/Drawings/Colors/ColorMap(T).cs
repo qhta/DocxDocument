@@ -163,6 +163,6 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
 [DataContract]
 [XmlRoot("ColorMap", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(ExtraColorScheme))]
-public class ColorMap : ColorMap<DXD.ColorMap>
+public partial class ColorMap : ColorMap<DXD.ColorMap>
 {
 }

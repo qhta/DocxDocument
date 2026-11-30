@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("ToAnchor", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 [ChildOf(typeof(RelativeAnchorSize))]
-public class ToAnchor : MarkerType<DXDCD.ToAnchor>
+public partial class ToAnchor : MarkerType<DXDCD.ToAnchor>
 {
 }

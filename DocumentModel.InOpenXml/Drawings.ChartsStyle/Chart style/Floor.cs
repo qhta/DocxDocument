@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("IFloor", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class IFloor : StyleEntry
+public partial class IFloor : StyleEntry
 {
 }

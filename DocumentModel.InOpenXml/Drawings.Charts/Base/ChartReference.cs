@@ -7,7 +7,7 @@
 [DataContract]
 [XmlRoot("ChartReference", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class ChartReference: ModelElement<DXDC.ChartReference>
+public partial class ChartReference: ModelElement<DXDC.ChartReference>
 {
   /// <summary>
   /// Identifier of the chart being referenced. This ID is used to link the chart reference to the actual chart data and properties within the document.

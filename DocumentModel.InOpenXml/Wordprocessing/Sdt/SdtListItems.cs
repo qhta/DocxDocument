@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("SdtListItems", Namespace = "DocumentModel.Wordprocessing")]
-public class SdtListItems : ElementCollection<SdtListItem>
+public partial class SdtListItems : ElementCollection<SdtListItem>
 {
 }

@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("GradientStopList", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(GradientFill))]
-public class GradientStopList : ModelElementCollection<GradientStop, DXD.GradientStopList, DXD.GradientStop>
+public partial class GradientStopList : ModelElementCollection<GradientStop, DXD.GradientStopList, DXD.GradientStop>
 {
 }

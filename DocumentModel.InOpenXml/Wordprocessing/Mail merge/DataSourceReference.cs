@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("DataSourceReference", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(MailMerge))]
-public class DataSourceReference : RelationshipType<DXW.DataSourceReference>
+public partial class DataSourceReference : RelationshipType<DXW.DataSourceReference>
 {
 }

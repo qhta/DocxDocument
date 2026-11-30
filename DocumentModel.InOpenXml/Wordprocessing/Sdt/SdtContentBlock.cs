@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [OpenXmlType(typeof(DXW.SdtContentBlock))]
 [XmlRoot("SdtContentBlock", Namespace = "DocumentModel.Wordprocessing")]
-public class SdtContentBlock : ModelElementWithItems<DXW.SdtContentBlock>
+public partial class SdtContentBlock : ModelElementWithItems<DXW.SdtContentBlock>
 {
 }

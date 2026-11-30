@@ -34,6 +34,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class CustomXmlDelRangeEnd : MarkupEndRangeElement<DXW.CustomXmlDelRangeEnd, DXW.CustomXmlDelRangeStart>
+public partial class CustomXmlDelRangeEnd : MarkupEndRangeElement<DXW.CustomXmlDelRangeEnd, DXW.CustomXmlDelRangeStart>
 {
 }

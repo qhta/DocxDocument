@@ -7,7 +7,7 @@
 [XmlRoot("ActiveWritingStyles", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
 [DirectAccess(false)]
-public class ActiveWritingStyles : ModelElementCollection<ActiveWritingStyle, DXW.Settings, DXW.ActiveWritingStyle>
+public partial class ActiveWritingStyles : ModelElementCollection<ActiveWritingStyle, DXW.Settings, DXW.ActiveWritingStyle>
 {
   /// <summary>
   /// Default constructor. Initializes an empty collection of active writing styles.

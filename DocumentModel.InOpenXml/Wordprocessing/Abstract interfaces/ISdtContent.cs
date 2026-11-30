@@ -4,6 +4,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("ISdtContent", Namespace = "DocumentModel.Wordprocessing")]
-public class ISdtContent : ModelElement //<DXW.SdtContent>
+public partial class ISdtContent : ModelElement //<DXW.SdtContent>
 {
 }

@@ -21,6 +21,6 @@ namespace DocumentModel.Wordprocessing;
 [ChildOf(typeof(Hyperlink))]
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(SimpleField))]
-public class Hyperlink : Hyperlink<DXW.Hyperlink>
+public partial class Hyperlink : Hyperlink<DXW.Hyperlink>
 {
 }

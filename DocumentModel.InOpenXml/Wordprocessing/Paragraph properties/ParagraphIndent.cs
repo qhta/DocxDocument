@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("ParagraphIndent", Namespace = "DocumentModel.Wordprocessing")]
 [SimpleType]
-public class ParagraphIndent: ModelElement<DXW.Indentation>
+public partial class ParagraphIndent: ModelElement<DXW.Indentation>
 {
   /// <summary>
   /// Raw copy fields.

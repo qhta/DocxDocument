@@ -6,7 +6,7 @@
 [OpenXmlType(typeof(DXD.ChildOffset))]
 [DataContract]
 [XmlRoot("ChildOffset", Namespace = "DocumentModel.Drawings")] 
-public class ChildOffset: Point2DType<DXD.ChildOffset>
+public partial class ChildOffset: Point2DType<DXD.ChildOffset>
 {
   
 }

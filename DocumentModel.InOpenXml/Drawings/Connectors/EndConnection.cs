@@ -6,7 +6,7 @@
 [DataContract]
 [OpenXmlType(typeof(DXD.EndConnection))]
 [XmlRoot("EndConnection", Namespace = "DocumentModel.Drawings")]
-public class EndConnection: ConnectionType<DXD.EndConnection>
+public partial class EndConnection: ConnectionType<DXD.EndConnection>
 {
   
 }

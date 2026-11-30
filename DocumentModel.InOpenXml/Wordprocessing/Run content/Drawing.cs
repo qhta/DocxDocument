@@ -21,7 +21,7 @@
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(EmbeddedObject))]
 [ChildOf(typeof(Run))]
-public class Drawing : ModelElement<DXW.Drawing>, IChildItem<Run>
+public partial class Drawing : ModelElement<DXW.Drawing>, IChildItem<Run>
 {
   /// <summary>
   /// Anchor of the drawing, which determines how the drawing is positioned relative to the text. 

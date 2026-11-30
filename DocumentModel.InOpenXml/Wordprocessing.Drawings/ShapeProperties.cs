@@ -9,7 +9,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [DataContract]
 [OpenXmlType(typeof(DXO10WDS.ShapeProperties))]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public class ShapeProperties: DocumentModel.Drawings.ShapeProperties<DXO10WDS.ShapeProperties>
+public partial class ShapeProperties: DocumentModel.Drawings.ShapeProperties<DXO10WDS.ShapeProperties>
 {
   /// <summary>
   /// Extension list for additional shape properties. This property allows for the inclusion of custom or extended attributes that are not part of the standard shape properties.

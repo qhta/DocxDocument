@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.Div))]
 [DataContract]
 [XmlRoot("Divs", Namespace = "DocumentModel.Wordprocessing")]
-public class Divs : ModelElementCollection<Div>
+public partial class Divs : ModelElementCollection<Div>
 {
 }

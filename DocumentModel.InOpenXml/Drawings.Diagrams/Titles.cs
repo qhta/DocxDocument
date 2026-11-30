@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Diagrams;
 /// </summary>
 [DataContract]
 [XmlRoot("Titles", Namespace = "DocumentModel.Drawings.Diagrams")]
-public class Titles : ModelElementCollection<Title>
+public partial class Titles : ModelElementCollection<Title>
 {
 }

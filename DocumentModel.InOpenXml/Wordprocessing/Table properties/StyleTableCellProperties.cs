@@ -15,6 +15,6 @@
 [XmlRoot("StyleTableCellProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(Style))]
 [ChildOf(typeof(StyleDefinitions))]
-public class StyleTableCellProperties : BaseTableCellProperties<DXW.StyleTableProperties>
+public partial class StyleTableCellProperties : BaseTableCellProperties<DXW.StyleTableProperties>
 {
 }

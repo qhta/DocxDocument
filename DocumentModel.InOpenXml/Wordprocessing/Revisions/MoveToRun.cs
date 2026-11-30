@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("MoveToRun", Namespace = "DocumentModel.Wordprocessing")]
-public class MoveToRun : RunTrackChangeType
+public partial class MoveToRun : RunTrackChangeType
 {
 }

@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [OpenXmlType(typeof(DXW.TextBoxContent))]
 [XmlRoot("TextBoxContent", Namespace = "DocumentModel.Wordprocessing")]
-public class TextBoxContent : ModelElementWithItems<DXW.TextBoxContent>
+public partial class TextBoxContent : ModelElementWithItems<DXW.TextBoxContent>
 {
 
 }

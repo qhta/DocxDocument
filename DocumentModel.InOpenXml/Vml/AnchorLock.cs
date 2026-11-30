@@ -19,7 +19,7 @@
 [ChildOf(typeof(DMV.RoundRectangle))]
 [ChildOf(typeof(DMV.Shape))]
 [ChildOf(typeof(DMV.ShapeType))]
-public class AnchorLock: ModelElement<DXVW.AnchorLock>
+public partial class AnchorLock: ModelElement<DXVW.AnchorLock>
 {
   
 }

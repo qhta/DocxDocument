@@ -21,7 +21,7 @@ namespace DocumentModel;
 /// </remarks>
 [DataContract]
 [XmlRoot("AlternateContentChoiceCollection", Namespace = "DocumentModel")]
-public class AlternateContentChoiceCollection : ContentItemsCollection<AlternateContentChoice>
+public partial class AlternateContentChoiceCollection : ContentItemsCollection<AlternateContentChoice>
 {
   /// <summary>
   /// Constructs a new instance of the <see cref = "AlternateContentChoiceCollection"/> class with the specified parent <see cref = "AlternateContent"/>.``

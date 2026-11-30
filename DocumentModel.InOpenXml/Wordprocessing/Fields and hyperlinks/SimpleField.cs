@@ -20,6 +20,6 @@
 [ChildOf(typeof(Hyperlink))]
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(SimpleField))]
-public class SimpleField : SimpleField<DXW.SimpleField>
+public partial class SimpleField : SimpleField<DXW.SimpleField>
 {
 }

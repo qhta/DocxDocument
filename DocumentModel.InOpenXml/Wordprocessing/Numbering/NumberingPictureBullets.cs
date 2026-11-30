@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.NumberingPictureBullet))]
 [DataContract]
 [XmlRoot("NumberingPictureBullets", Namespace = "DocumentModel.Wordprocessing")]
-public class NumberingPictureBullets : ElementCollection<NumberingPictureBullet>
+public partial class NumberingPictureBullets : ElementCollection<NumberingPictureBullet>
 {
 }

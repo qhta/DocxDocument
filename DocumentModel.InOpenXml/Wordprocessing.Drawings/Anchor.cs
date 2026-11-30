@@ -21,7 +21,7 @@
 [OpenXmlType(typeof(DXDW.Anchor))]
 [ChildOf(typeof(DMD.GraphicData))]
 [ChildOf(typeof(DMW.Drawing))]
-public class Anchor : ModelElement<DXDW.Anchor>
+public partial class Anchor : ModelElement<DXDW.Anchor>
 {
 
 }

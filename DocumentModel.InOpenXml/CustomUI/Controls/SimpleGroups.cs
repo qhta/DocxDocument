@@ -22,6 +22,6 @@
 [DataContract]
 [XmlRoot("SimpleGroups", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(BackstageTab))]
-public class SimpleGroups : ModelElement<DXO10CUI.SimpleGroups>
+public partial class SimpleGroups : ModelElement<DXO10CUI.SimpleGroups>
 {
 }

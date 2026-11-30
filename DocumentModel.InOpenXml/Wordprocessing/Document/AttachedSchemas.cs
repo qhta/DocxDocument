@@ -10,7 +10,7 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("AttachedSchemas", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
 [DirectAccess(false)]
-public class AttachedSchemas : ModelElementCollection<AttachedSchema, DXW.Settings, DXW.AttachedSchema>
+public partial class AttachedSchemas : ModelElementCollection<AttachedSchema, DXW.Settings, DXW.AttachedSchema>
 {
   /// <summary>
   /// Default constructor.

@@ -9,6 +9,6 @@
 [ChildOf(typeof(BaseTableRowProperties<>))]
 [ChildOf(typeof(ParagraphMarkRunProperties))]
 [ChildOf(typeof(PreviousParagraphMarkRunProperties))]
-public class ConflictInsertion : TrackChangeType<DXO10W.ConflictInsertion>
+public partial class ConflictInsertion : TrackChangeType<DXO10W.ConflictInsertion>
 {
 }

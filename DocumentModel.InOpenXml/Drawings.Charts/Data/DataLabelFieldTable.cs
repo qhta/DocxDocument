@@ -16,6 +16,6 @@
 [ChildOf(typeof(DataLabelExtension))]
 [ChildOf(typeof(DataLabelsExtension))]
 [ChildOf(typeof(DMD.GraphicData))]
-public class DataLabelFieldTable : ModelElementCollection<DataLabelFieldTableEntry, DXO13DC.DataLabelFieldTable, DXO13DC.DataLabelFieldTableEntry>
+public partial class DataLabelFieldTable : ModelElementCollection<DataLabelFieldTableEntry, DXO13DC.DataLabelFieldTable, DXO13DC.DataLabelFieldTableEntry>
 {
 }

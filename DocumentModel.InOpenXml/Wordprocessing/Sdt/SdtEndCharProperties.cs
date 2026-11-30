@@ -18,7 +18,7 @@ namespace DocumentModel.Wordprocessing;
 [ChildOf(typeof(SdtRow))]
 [ChildOf(typeof(SdtRun))]
 [ChildOf(typeof(SdtRunRuby))]
-public class SdtEndCharProperties : ModelElement<DXW.SdtEndCharProperties>
+public partial class SdtEndCharProperties : ModelElement<DXW.SdtEndCharProperties>
 {
   /// <summary>
   /// Gets or sets the run properties applied to the end character of the structured document tag (SDT).

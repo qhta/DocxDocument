@@ -7,6 +7,6 @@ namespace DocumentModel.Drawings.ChartDrawings;
 /// </summary>
 [DataContract]
 [XmlRoot("Subtotals", Namespace = "DocumentModel.Drawings.ChartDrawings")]
-public class Subtotals : Collection<UInt32>
+public partial class Subtotals : Collection<UInt32>
 {
 }

@@ -35,6 +35,6 @@
 [ChildOf(typeof(Run))]
 [ChildOf(typeof(SdtEndCharProperties))]
 [ChildOf(typeof(SdtProperties))]
-public class TableStyleRunProperties : ExtBaseRunProperties<DXW.RunProperties>
+public partial class TableStyleRunProperties : ExtBaseRunProperties<DXW.RunProperties>
 {
 }

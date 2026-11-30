@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlElementCollection(typeof(DXO10W.GradientStop))]
 [DataContract]
 [XmlRoot("GradientStopList", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public class GradientStopList : ModelElementCollection<GradientStop, DXO10W.GradientStopList, DXO10W.GradientStop>
+public partial class GradientStopList : ModelElementCollection<GradientStop, DXO10W.GradientStopList, DXO10W.GradientStop>
 {
 }

@@ -4,6 +4,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("OpenTypeFontProperty", Namespace = "DocumentModel.Wordprocessing")]
-public class OpenTypeFontProperty : RunProperty
+public partial class OpenTypeFontProperty : RunProperty
 {
 }

@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("SourceReference", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DataSourceObject))]
-public class SourceReference : RelationshipType<DXW.SourceReference>
+public partial class SourceReference : RelationshipType<DXW.SourceReference>
 {
 }

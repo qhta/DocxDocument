@@ -8,6 +8,6 @@ namespace DocumentModel.Drawings.Charts;
 /// class.</remarks>
 [DataContract]
 [XmlRoot("AxisList", Namespace = "DocumentModel.Drawings.Charts")]
-public class AxisList : ElementCollection<AbstractAxis>
+public partial class AxisList : ElementCollection<AbstractAxis>
 {
 }

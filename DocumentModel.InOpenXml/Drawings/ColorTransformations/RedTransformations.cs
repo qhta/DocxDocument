@@ -14,7 +14,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Red : PercentageTransformation<DXD.Red>
+public partial class Red : PercentageTransformation<DXD.Red>
 {
   /// <summary>
   /// Transforms the given color by applying the Red transformation based on the specified value.
@@ -46,7 +46,7 @@ public class Red : PercentageTransformation<DXD.Red>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class RedOffset : PercentageTransformation<DXD.RedOffset>
+public partial class RedOffset : PercentageTransformation<DXD.RedOffset>
 {
   /// <summary>
   /// Transforms the given color by applying the Red transformation based on the specified value.
@@ -77,7 +77,7 @@ public class RedOffset : PercentageTransformation<DXD.RedOffset>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class RedModulation : PercentageTransformation<DXD.RedModulation>
+public partial class RedModulation : PercentageTransformation<DXD.RedModulation>
 {
   /// <summary>
   /// Transforms the given color by applying the Red transformation based on the specified value.

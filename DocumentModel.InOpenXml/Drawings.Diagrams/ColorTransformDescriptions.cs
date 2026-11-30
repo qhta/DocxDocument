@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Diagrams;
 /// </summary>
 [DataContract]
 [XmlRoot("ColorTransformDescriptions", Namespace = "DocumentModel.Drawings.Diagrams")]
-public class ColorTransformDescriptions : ModelElementCollection<ColorTransformDescription>
+public partial class ColorTransformDescriptions : ModelElementCollection<ColorTransformDescription>
 {
 }

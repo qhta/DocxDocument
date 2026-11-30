@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("GeoPolygons", Namespace = "DocumentModel.Drawings.ChartDrawings")]
 [ChildOf(typeof(GeoData))]
-public class GeoPolygons : ModelElementCollection<GeoPolygon, DXO16DCD.GeoPolygons, DXO16DCD.GeoPolygon>
+public partial class GeoPolygons : ModelElementCollection<GeoPolygon, DXO16DCD.GeoPolygons, DXO16DCD.GeoPolygon>
 {
 }

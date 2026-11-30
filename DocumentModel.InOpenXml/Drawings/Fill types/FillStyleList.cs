@@ -18,6 +18,6 @@
 [DataContract]
 [XmlRoot("FillStyleList", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(FormatScheme))]
-public class FillStyleList : ModelElement<DXD.FillStyleList>
+public partial class FillStyleList : ModelElement<DXD.FillStyleList>
 {
 }

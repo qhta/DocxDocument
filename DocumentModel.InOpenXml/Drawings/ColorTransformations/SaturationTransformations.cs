@@ -14,7 +14,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Saturation : PercentageTransformation<DXD.Saturation>
+public partial class Saturation : PercentageTransformation<DXD.Saturation>
 {
   /// <summary>
   /// Transforms the given color by applying the Saturation transformation based on the specified value.
@@ -46,7 +46,7 @@ public class Saturation : PercentageTransformation<DXD.Saturation>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class SaturationOffset : PercentageTransformation<DXD.SaturationOffset>
+public partial class SaturationOffset : PercentageTransformation<DXD.SaturationOffset>
 {
   /// <summary>
   /// Transforms the given color by applying the Saturation transformation based on the specified value.
@@ -77,7 +77,7 @@ public class SaturationOffset : PercentageTransformation<DXD.SaturationOffset>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class SaturationModulation : PercentageTransformation<DXD.SaturationModulation>
+public partial class SaturationModulation : PercentageTransformation<DXD.SaturationModulation>
 {
   /// <summary>
   /// Transforms the given color by applying the Saturation transformation based on the specified value.

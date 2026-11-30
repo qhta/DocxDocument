@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("GridlineMajor", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class GridlineMajor : StyleEntry
+public partial class GridlineMajor : StyleEntry
 {
 }

@@ -14,7 +14,7 @@
 [OpenXmlType(typeof(DXOW.VbaSuppData))]
 [DataContract]
 [XmlRoot("VbaSuppData", Namespace = "DocumentModel.Wordprocessing.VBA")]
-public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
+public partial class VbaSuppData: ModelElement<DXOW.VbaSuppData>
 {
   /// <summary>
   /// Document events associated with the VBA data, enabling event-driven automation and custom behaviors.

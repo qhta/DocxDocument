@@ -6,7 +6,7 @@
 [OpenXmlType(typeof(DXD.ChildExtents))]
 [DataContract]
 [XmlRoot("ChildExtents", Namespace = "DocumentModel.Drawings")] 
-public class ChildExtents: PositiveSize2DType<DXD.ChildExtents>
+public partial class ChildExtents: PositiveSize2DType<DXD.ChildExtents>
 {
   
 }

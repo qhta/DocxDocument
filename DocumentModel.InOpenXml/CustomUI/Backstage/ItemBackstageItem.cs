@@ -9,6 +9,6 @@
 [XmlRoot("ItemBackstageItem", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(BackstageComboBox))]
 [ChildOf(typeof(BackstageDropDown))]
-public class ItemBackstageItem : ModelElement<DXO10CUI.ItemBackstageItem>
+public partial class ItemBackstageItem : ModelElement<DXO10CUI.ItemBackstageItem>
 {
 }

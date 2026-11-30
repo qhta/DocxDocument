@@ -15,6 +15,6 @@ namespace DocumentModel.CustomXml;
 [OpenXmlElementCollection(typeof(DXCXDP.SchemaReference))]
 [DataContract]
 [XmlRoot("SchemaReferences", Namespace = "DocumentModel.CustomXml")]
-public class SchemaReferences : ElementCollection<SchemaReference>
+public partial class SchemaReferences : ElementCollection<SchemaReference>
 {
 }

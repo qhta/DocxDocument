@@ -169,6 +169,7 @@ public abstract partial class ModelElement
     if (openXmlElement == null)
       return (ModelType?)result;
 
+    using var timer = new DirectCallTimer(typeof(ModelElement), "GetProperty (generic)");
     var thisType = this.GetType();
     var modelPropertyInfo = thisType.GetModelPropertyInfo(callerName);
     if (modelPropertyInfo == null)
@@ -295,37 +296,36 @@ public abstract partial class ModelElement
     object? newValue = value;
     if (newValue is string stringValue && stringValue.Length == 0)
       newValue = (string?)null;
-    if (!Equals(field, newValue))
+    if (Equals(field, newValue)) return;
+    using var timer = new DirectCallTimer(typeof(ModelElement), "SetProperty (generic)");
+    var oldValue = field;
+    if (field is IChildItem oldChild && oldChild.Parent == this)
+      oldChild.SetParent(null);
+    DXPP.WordprocessingDocument? oldWordprocessingDocument = null;
+    if (field is IWordprocessingDocumentAware oldWDAValue && oldWDAValue.WordprocessingDocument != null)
     {
-      var oldValue = field;
-      if (field is IChildItem oldChild && oldChild.Parent == this)
-        oldChild.SetParent(null);
-      DXPP.WordprocessingDocument? oldWordprocessingDocument = null;
-      if (field is IWordprocessingDocumentAware oldWDAValue && oldWDAValue.WordprocessingDocument != null)
-      {
-        oldWordprocessingDocument = oldWDAValue.WordprocessingDocument;
-        oldWDAValue.Detach();
-      }
-      else
-        oldWordprocessingDocument = (this as IWordprocessingDocumentAware)?.WordprocessingDocument;
-
-      field = (FieldType?)newValue;
-      if (field is ModelElement newChild && newChild.Parent == null)
-        newChild.SetParent(this);
-      if (!IsLoading && newValue is IWordprocessingDocumentAware newWDAValue && oldWordprocessingDocument != null)
-        newWDAValue.AttachAndUpdate(oldWordprocessingDocument);
-      if (newValue is INotifyCollectionChanged collection)
-        collection.CollectionChanged += ChildCollectionChanged;
-      if (newValue is INotifyPropertyChanged notificator)
-        notificator.PropertyChanged += ChildPropertyChanged;
-      if (newValue is INotificationSource source)
-        source.PropertyName = propertyName;
-      if (IsNotificationEnabled)
-        NotifyPropertyChanged(propertyName, oldValue, newValue);
-
-      MarkPropertyDirty(propertyName);
-      TrySyncSingleBackstageProperty(propertyName, newValue, "SetProperty");
+      oldWordprocessingDocument = oldWDAValue.WordprocessingDocument;
+      oldWDAValue.Detach();
     }
+    else
+      oldWordprocessingDocument = (this as IWordprocessingDocumentAware)?.WordprocessingDocument;
+
+    field = (FieldType?)newValue;
+    if (field is ModelElement newChild && newChild.Parent == null)
+      newChild.SetParent(this);
+    if (!IsLoading && newValue is IWordprocessingDocumentAware newWDAValue && oldWordprocessingDocument != null)
+      newWDAValue.AttachAndUpdate(oldWordprocessingDocument);
+    if (newValue is INotifyCollectionChanged collection)
+      collection.CollectionChanged += ChildCollectionChanged;
+    if (newValue is INotifyPropertyChanged notificator)
+      notificator.PropertyChanged += ChildPropertyChanged;
+    if (newValue is INotificationSource source)
+      source.PropertyName = propertyName;
+    if (IsNotificationEnabled)
+      NotifyPropertyChanged(propertyName, oldValue, newValue);
+
+    MarkPropertyDirty(propertyName);
+    TrySyncSingleBackstageProperty(propertyName, newValue, "SetProperty");
   }
   /// <summary>
   /// Updates the specified field with a new value and raises a property change notification if the value has changed.

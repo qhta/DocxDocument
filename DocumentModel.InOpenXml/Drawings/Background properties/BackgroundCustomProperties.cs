@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("BackgroundCustomProperties", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(LiveFeedBackgroundProperties))]
-public class BackgroundCustomProperties : ModelElement<DXO21DL.BackgroundCustomProperties>
+public partial class BackgroundCustomProperties : ModelElement<DXO21DL.BackgroundCustomProperties>
 {
 }

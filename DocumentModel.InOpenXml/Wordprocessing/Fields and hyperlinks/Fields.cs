@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Fields", Namespace = "DocumentModel.Wordprocessing")]
-public class Fields : ElementCollection<IField>
+public partial class Fields : ElementCollection<IField>
 {
 }

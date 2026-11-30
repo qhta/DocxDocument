@@ -4,7 +4,7 @@ namespace DocumentModel.DocumentProperties;
 /// </summary>
 [DataContract]
 [XmlRoot("HyperlinkInfo", Namespace = "DocumentModel")]
-public class HyperlinkInfo : ModelElement
+public partial class HyperlinkInfo : ModelElement
 {
   /// <summary>
   /// No backstage object type can be provided.

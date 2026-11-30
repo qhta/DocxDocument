@@ -16,7 +16,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class InverseGamma : ColorTransformation<DXD.InverseGamma>
+public partial class InverseGamma : ColorTransformation<DXD.InverseGamma>
 {
   /// <summary>
   /// Transforms the given color by applying the inversegamma transformation based on the specified value.

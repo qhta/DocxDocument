@@ -6,7 +6,7 @@
 [OpenXmlType(typeof(DXD.SourceRectangle))]
 [DataContract]
 [XmlRoot("SourceRectangle", Namespace = "DocumentModel.Drawings")]
-public class SourceRectangle: RelativeRectangleType<DXD.SourceRectangle>
+public partial class SourceRectangle: RelativeRectangleType<DXD.SourceRectangle>
 {
 
 }

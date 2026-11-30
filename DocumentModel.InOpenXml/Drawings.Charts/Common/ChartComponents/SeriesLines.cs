@@ -16,6 +16,6 @@
 [XmlRoot("SeriesLines", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(BarChart))]
 [ChildOf(typeof(OfPieChart))]
-public class SeriesLines : ChartLinesType<DXDC.SeriesLines>
+public partial class SeriesLines : ChartLinesType<DXDC.SeriesLines>
 {
 }

@@ -26,6 +26,6 @@
 [ChildOf(typeof(ConnectionShape))]
 [ChildOf(typeof(Picture))]
 [ChildOf(typeof(Shape))]
-public class ShapeProperties : ModelElement<DXDCD.ShapeProperties>
+public partial class ShapeProperties : ModelElement<DXDCD.ShapeProperties>
 {
 }

@@ -14,6 +14,6 @@
 [DataContract]
 [XmlRoot("CommentsEx", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class CommentsEx : ModelElementCollection<CommentEx, DXO13W.CommentsEx, DXO13W.CommentEx>
+public partial class CommentsEx : ModelElementCollection<CommentEx, DXO13W.CommentsEx, DXO13W.CommentEx>
 {
 }

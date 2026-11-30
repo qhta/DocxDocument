@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("DropLine", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class DropLine : StyleEntry
+public partial class DropLine : StyleEntry
 {
 }

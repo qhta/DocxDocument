@@ -16,7 +16,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Gray : ColorTransformation<DXD.Gray>
+public partial class Gray : ColorTransformation<DXD.Gray>
 {
   /// <summary>
   /// Transforms the given color by applying the gray transformation based on the specified value.

@@ -5,6 +5,6 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.HyperlinkExtension))]
 [DataContract]
 [XmlRoot("HyperlinkExtensionList", Namespace = "DocumentModel.Drawings")]
-public class HyperlinkExtensionList : ModelElementCollection<HyperlinkExtension, DXD.HyperlinkExtensionList, DXD.HyperlinkExtension>
+public partial class HyperlinkExtensionList : ModelElementCollection<HyperlinkExtension, DXD.HyperlinkExtensionList, DXD.HyperlinkExtension>
 {
 }

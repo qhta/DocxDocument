@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("FieldMapDataCollection", Namespace = "DocumentModel.Wordprocessing")]
-public class FieldMapDataCollection : ElementCollection<FieldMapData>
+public partial class FieldMapDataCollection : ElementCollection<FieldMapData>
 {
 }

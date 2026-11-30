@@ -13,7 +13,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Luminance: PercentageTransformation<DXD.Luminance>
+public partial class Luminance: PercentageTransformation<DXD.Luminance>
 {
   /// <summary>
   /// Transforms the given color by applying the Luminance transformation based on the specified value.
@@ -45,7 +45,7 @@ public class Luminance: PercentageTransformation<DXD.Luminance>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class LuminanceOffset : PercentageTransformation<DXD.LuminanceOffset>
+public partial class LuminanceOffset : PercentageTransformation<DXD.LuminanceOffset>
 {
   /// <summary>
   /// Transforms the given color by applying the Luminance transformation based on the specified value.
@@ -76,7 +76,7 @@ public class LuminanceOffset : PercentageTransformation<DXD.LuminanceOffset>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class LuminanceModulation : PercentageTransformation<DXD.LuminanceModulation>
+public partial class LuminanceModulation : PercentageTransformation<DXD.LuminanceModulation>
 {
   /// <summary>
   /// Transforms the given color by applying the Luminance transformation based on the specified value.

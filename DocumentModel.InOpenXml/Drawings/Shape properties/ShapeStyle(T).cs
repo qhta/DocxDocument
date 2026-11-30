@@ -76,6 +76,6 @@ public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenX
 [ChildOf(typeof(LineDefault))]
 [ChildOf(typeof(ShapeDefault))]
 [ChildOf(typeof(TextDefault))]
-public class ShapeStyle : ShapeStyle<DXD.ShapeStyle>
+public partial class ShapeStyle : ShapeStyle<DXD.ShapeStyle>
 {
 }

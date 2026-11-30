@@ -22,6 +22,6 @@
 [ChildOf(typeof(RoundRectangle))]
 [ChildOf(typeof(Shape))]
 [ChildOf(typeof(ShapeType))]
-public class ShapeHandles : ModelElementCollection<ShapeHandle, DXV.ShapeHandles, DXV.ShapeHandle>
+public partial class ShapeHandles : ModelElementCollection<ShapeHandle, DXV.ShapeHandles, DXV.ShapeHandle>
 {
 }

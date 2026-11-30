@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("LegendEntries", Namespace = "DocumentModel.Drawings.Charts")]
-public class LegendEntries : ModelElementCollection<LegendEntry>
+public partial class LegendEntries : ModelElementCollection<LegendEntry>
 {
 }

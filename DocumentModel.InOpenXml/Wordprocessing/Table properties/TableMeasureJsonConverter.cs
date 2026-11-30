@@ -8,7 +8,7 @@ namespace DocumentModel.Wordprocessing;
 /// </remarks>
 [DataContract]
 [XmlRoot("TableMeasureJsonConverter", Namespace = "DocumentModel.Wordprocessing")]
-public class TableMeasureJsonConverter : JsonConverter<DMW.TableMeasure>
+public partial class TableMeasureJsonConverter : JsonConverter<DMW.TableMeasure>
 {
   /// <summary>
   /// Reads and converts JSON to a <see cref = "TableMeasure"/> value.

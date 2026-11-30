@@ -7,7 +7,7 @@
 [DataContract]
 [XmlRoot("WebExtensionBinding", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(WebExtensionBindingList))]
-public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
+public partial class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
 {
   /// <summary>
   /// Specifies the binding identifier.

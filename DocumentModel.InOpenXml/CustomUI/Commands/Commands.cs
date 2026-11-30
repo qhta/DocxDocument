@@ -20,6 +20,6 @@
 [DataContract]
 [XmlRoot("Commands", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(CustomUI))]
-public class Commands : ModelElement<DXO10CUI.Commands>
+public partial class Commands : ModelElement<DXO10CUI.Commands>
 {
 }

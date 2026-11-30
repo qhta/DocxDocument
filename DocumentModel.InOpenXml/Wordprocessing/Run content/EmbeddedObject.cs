@@ -30,7 +30,7 @@
 [OpenXmlType(typeof(DXW.EmbeddedObject))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class EmbeddedObject: ModelElementWithItems<DXW.EmbeddedObject>
+public partial class EmbeddedObject: ModelElementWithItems<DXW.EmbeddedObject>
 {
   /// <summary>
   /// <para>dxaOrig</para>

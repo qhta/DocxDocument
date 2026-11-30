@@ -11,6 +11,6 @@
 [OpenXmlType(typeof(DXD.ConnectionSiteList))]
 [DataContract]
 [XmlRoot("ConnectionSiteList", Namespace = "DocumentModel.Drawings")]
-public class ConnectionSiteList : ModelElementCollection<ConnectionSite, DXD.ConnectionSiteList, DXD.ConnectionSite>
+public partial class ConnectionSiteList : ModelElementCollection<ConnectionSite, DXD.ConnectionSiteList, DXD.ConnectionSite>
 {
 }

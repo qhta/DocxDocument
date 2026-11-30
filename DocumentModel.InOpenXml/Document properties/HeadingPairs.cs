@@ -5,7 +5,7 @@ namespace DocumentModel.DocumentProperties;
 [SimpleType]
 [DataContract]
 [XmlRoot("HeadingPairs", Namespace = "DocumentModel")]
-public class HeadingPairs : ElementCollection<HeadingPair>, IEquatable<HeadingPairs>
+public partial class HeadingPairs : ElementCollection<HeadingPair>, IEquatable<HeadingPairs>
 {
   /// <summary>
   /// Default constructor. Needed to allow adding items.

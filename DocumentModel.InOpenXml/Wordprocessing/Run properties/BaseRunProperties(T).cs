@@ -729,6 +729,6 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
 /// </summary>
 [DataContract]
 [XmlRoot("BaseRunProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseRunProperties : BaseRunProperties<DXW.RunPropertiesBaseStyle>
+public partial class BaseRunProperties : BaseRunProperties<DXW.RunPropertiesBaseStyle>
 {
 }

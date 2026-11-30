@@ -25,6 +25,6 @@
 [DataContract]
 [XmlRoot("PreviousRunProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(RunPropertiesChange))]
-public class PreviousRunProperties : ExtBaseRunProperties<DXW.PreviousRunProperties>
+public partial class PreviousRunProperties : ExtBaseRunProperties<DXW.PreviousRunProperties>
 {
 }

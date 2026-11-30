@@ -13,6 +13,6 @@
 [DataContract]
 [XmlRoot("Minus", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(ErrorBars))]
-public class Minus : PlusMinus<DXDC.Minus>
+public partial class Minus : PlusMinus<DXDC.Minus>
 {
 }

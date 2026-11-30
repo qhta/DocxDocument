@@ -14,7 +14,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Alpha : PercentageTransformation<DXD.Alpha>
+public partial class Alpha : PercentageTransformation<DXD.Alpha>
 {
   /// <summary>
   /// Transforms the given color by applying the alpha transformation based on the specified value.
@@ -46,7 +46,7 @@ public class Alpha : PercentageTransformation<DXD.Alpha>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class AlphaOffset : PercentageTransformation<DXD.AlphaOffset>
+public partial class AlphaOffset : PercentageTransformation<DXD.AlphaOffset>
 {
   /// <summary>
   /// Transforms the given color by applying the alpha transformation based on the specified value.
@@ -77,7 +77,7 @@ public class AlphaOffset : PercentageTransformation<DXD.AlphaOffset>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class AlphaModulation : PercentageTransformation<DXD.AlphaModulation>
+public partial class AlphaModulation : PercentageTransformation<DXD.AlphaModulation>
 {
   /// <summary>
   /// Transforms the given color by applying the alpha transformation based on the specified value.

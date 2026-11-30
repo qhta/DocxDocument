@@ -12,6 +12,6 @@
 [OpenXmlType(typeof(DXO19WC.CommentsIds))]
 [DataContract]
 [XmlRoot("CommentsIds", Namespace = "DocumentModel.Wordprocessing")]
-public class CommentsIds : ModelElementCollection<CommentId, DXO19WC.CommentsIds, DXO19WC.CommentId>
+public partial class CommentsIds : ModelElementCollection<CommentId, DXO19WC.CommentsIds, DXO19WC.CommentId>
 {
 }

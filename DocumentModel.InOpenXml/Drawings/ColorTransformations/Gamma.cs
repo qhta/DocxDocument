@@ -18,7 +18,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Gamma : ColorTransformation<DXD.Gamma>
+public partial class Gamma : ColorTransformation<DXD.Gamma>
 {
   /// <summary>
   /// Transforms the given color by applying the gamma transformation based on the specified value.

@@ -70,6 +70,6 @@
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(RunTrackChangeType))]
 [ChildOf(typeof(SimpleField))]
-public class BidirectionalEmbedding : BidirectionalElement<DXW.BidirectionalEmbedding>
+public partial class BidirectionalEmbedding : BidirectionalElement<DXW.BidirectionalEmbedding>
 {
 }

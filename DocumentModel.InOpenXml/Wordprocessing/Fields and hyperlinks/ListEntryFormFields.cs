@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.ListEntryFormField))]
 [DataContract]
 [XmlRoot("ListEntryFormFields", Namespace = "DocumentModel.Wordprocessing")]
-public class ListEntryFormFields : ModelElementCollection<ListEntryFormField, DX.OpenXmlCompositeElement, DXW.ListEntryFormField>
+public partial class ListEntryFormFields : ModelElementCollection<ListEntryFormField, DX.OpenXmlCompositeElement, DXW.ListEntryFormField>
 {
   /// <summary>
   /// Initializes a new instance of the ListEntryFormFields collection with default settings.

@@ -15,6 +15,6 @@
 [ChildOf(typeof(DiagramChooseIf))]
 [ChildOf(typeof(ForEach))]
 [ChildOf(typeof(LayoutNode))]
-public class RuleList : ModelElementCollection<Rule, DXDD.RuleList, DXDD.Rule>
+public partial class RuleList : ModelElementCollection<Rule, DXDD.RuleList, DXDD.Rule>
 {
 }

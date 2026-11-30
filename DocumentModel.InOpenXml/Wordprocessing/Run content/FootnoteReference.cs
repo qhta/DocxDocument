@@ -14,7 +14,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.FootnoteReference))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class FootnoteReference: FootnoteEndnoteReference<DXW.FootnoteReference>
+public partial class FootnoteReference: FootnoteEndnoteReference<DXW.FootnoteReference>
 {
 
 }

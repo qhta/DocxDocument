@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("PreviousTableRowProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class PreviousTableRowProperties : BaseTableRowProperties<DXW.PreviousTableRowProperties>
+public partial class PreviousTableRowProperties : BaseTableRowProperties<DXW.PreviousTableRowProperties>
 {
 }

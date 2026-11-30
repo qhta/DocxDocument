@@ -10,7 +10,7 @@
 [DirectAccess]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class RunText : TextualElement<DXW.Text>
+public partial class RunText : TextualElement<DXW.Text>
 {
   /// <summary>
   /// Gets the text content of this Text element.

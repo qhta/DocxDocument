@@ -12,6 +12,7 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlObject">The Open XML object containing the data to be loaded into the model object.</param>
   public static bool TryLoadData(object modelObject, object openXmlObject)
   {
+    using var timer = new DirectCallTimer(typeof(OpenXmlModelConverter), "TryLoadData");
     (modelObject as ILoadable)?.SetBackstageObject(openXmlObject);
     (modelObject as ILoadable)?.SetIsLoading(true);
     var modelType = modelObject.GetType();

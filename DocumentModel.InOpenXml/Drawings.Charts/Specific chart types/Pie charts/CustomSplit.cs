@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("CustomSplit", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(OfPieChart))]
-public class CustomSplit : ValueCollection<UInt32>
+public partial class CustomSplit : ValueCollection<UInt32>
 {
 }

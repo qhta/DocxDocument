@@ -13,6 +13,6 @@
 [XmlRoot("ConnectionList", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(DataModel))]
 [ChildOf(typeof(DataModelRoot))]
-public class ConnectionList : ModelElementCollection<Connection, DXDD.ConnectionList, DXDD.Connection>
+public partial class ConnectionList : ModelElementCollection<Connection, DXDD.ConnectionList, DXDD.Connection>
 {
 }

@@ -7,7 +7,7 @@
 [DataContract]
 [XmlRoot("DocEvents", Namespace = "DocumentModel.Wordprocessing.VBA")]
 [ChildOf(typeof(VbaSuppData))]
-public class DocEvents: ModelElement<DXOW.DocEvents>
+public partial class DocEvents: ModelElement<DXOW.DocEvents>
 {
   /// <summary>
   ///   EventDocNewXsdString.

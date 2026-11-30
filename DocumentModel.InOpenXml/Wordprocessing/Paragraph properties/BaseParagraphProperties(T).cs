@@ -963,4 +963,4 @@ public abstract partial class BaseParagraphProperties<T> : ModelElement<T> //, I
 /// </summary>
 [DataContract]
 [XmlRoot("BaseParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]
-public class BaseParagraphProperties : BaseParagraphProperties<DXW.ParagraphPropertiesBaseStyle> { }
+public partial class BaseParagraphProperties : BaseParagraphProperties<DXW.ParagraphPropertiesBaseStyle> { }

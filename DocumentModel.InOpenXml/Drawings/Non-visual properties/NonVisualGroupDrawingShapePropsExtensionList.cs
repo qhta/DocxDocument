@@ -15,6 +15,6 @@
 [ChildOf(typeof(NonVisualGroupDrawingShapeProperties<>))]
 [ChildOf(typeof(DMDO.NonVisualGroupDrawingShapeProperties))]
 [ChildOf(typeof(DMWD.NonVisualGroupDrawingShapeProperties))]
-public class NonVisualGroupDrawingShapePropsExtensionList : ModelElementCollection<NonVisualGroupDrawingShapePropsExtension, DXD.NonVisualGroupDrawingShapePropsExtensionList, DXD.NonVisualGroupDrawingShapePropsExtension>
+public partial class NonVisualGroupDrawingShapePropsExtensionList : ModelElementCollection<NonVisualGroupDrawingShapePropsExtension, DXD.NonVisualGroupDrawingShapePropsExtensionList, DXD.NonVisualGroupDrawingShapePropsExtension>
 {
 }

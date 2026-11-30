@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("PtExtensionList", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(Point))]
-public class PtExtensionList : ModelElementCollection<PtExtension, DXDD.PtExtensionList, DXD.PtExtension>
+public partial class PtExtensionList : ModelElementCollection<PtExtension, DXDD.PtExtensionList, DXD.PtExtension>
 {
 }

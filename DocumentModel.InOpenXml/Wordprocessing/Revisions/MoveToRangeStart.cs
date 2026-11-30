@@ -35,6 +35,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class MoveToRangeStart : MarkupStartRangeElement<DXW.MoveToRangeStart, DXW.MoveToRangeEnd>
+public partial class MoveToRangeStart : MarkupStartRangeElement<DXW.MoveToRangeStart, DXW.MoveToRangeEnd>
 {
 }

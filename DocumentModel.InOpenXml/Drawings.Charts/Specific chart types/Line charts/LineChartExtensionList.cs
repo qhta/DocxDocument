@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("LineChartExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
-public class LineChartExtensionList : ModelElementCollection<LineChartExtension>
+public partial class LineChartExtensionList : ModelElementCollection<LineChartExtension>
 {
 }

@@ -8,7 +8,7 @@
 [XmlRoot("FootnoteSeparators", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(FootnoteDocumentWideProperties))]
 [DirectAccess(false)]
-public class FootnoteSeparators : 
+public partial class FootnoteSeparators : 
   ModelElementCollection<FootnoteSeparator, DXW.FootnoteDocumentWideProperties, DXW.FootnoteSpecialReference> 
   //,ILimitedCollection
 {

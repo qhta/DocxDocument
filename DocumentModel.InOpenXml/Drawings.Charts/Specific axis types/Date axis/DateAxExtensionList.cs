@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("DateAxExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(DateAxis))]
-public class DateAxExtensionList : ModelElementCollection<DateAxExtension>
+public partial class DateAxExtensionList : ModelElementCollection<DateAxExtension>
 {
 }

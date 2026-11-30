@@ -28,7 +28,7 @@
 [OpenXmlType(typeof(DXW.Picture))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class Picture: ModelElementWithItems<DXW.Picture>
+public partial class Picture: ModelElementWithItems<DXW.Picture>
 {
   /// <summary>
   /// Identifier for the anchor.

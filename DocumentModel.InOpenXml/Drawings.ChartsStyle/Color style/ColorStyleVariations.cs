@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("ColorStyleVariations", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class ColorStyleVariations : ElementCollection<ColorStyleVariation>
+public partial class ColorStyleVariations : ElementCollection<ColorStyleVariation>
 {
 }

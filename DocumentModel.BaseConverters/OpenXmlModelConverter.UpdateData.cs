@@ -16,6 +16,7 @@ public static partial class OpenXmlModelConverter
     var modelType = modelObject.GetType();
     if (modelType == typeof(string))
       return false;
+    using var timer = new DirectCallTimer(typeof(OpenXmlModelConverter), "TryUpdateData");
 
     var modelTypeInfo = modelType.GetModelTypeInfo();
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelTypeInfo, openXmlObject))
@@ -124,7 +125,6 @@ public static partial class OpenXmlModelConverter
         !modelPropertyInfo.CanWrite)
       return false;
 
-    using var timer = new DirectCallTimer(typeof(OpenXmlModelConverter), methodName: nameof(TryUpdateModelProperty));
     if (modelValue is IUpdatableElement updatableElement)
     {
       if (updatableElement.IsUpdating)

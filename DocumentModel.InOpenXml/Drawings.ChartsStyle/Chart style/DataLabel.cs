@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("DataLabel", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class DataLabel : StyleEntry
+public partial class DataLabel : StyleEntry
 {
 }

@@ -5,6 +5,6 @@ namespace DocumentModel.Drawings;
 [OpenXmlElementCollection(typeof(DXO10D.ForegroundMark))]
 [DataContract]
 [XmlRoot("ForegroundMarks", Namespace = "DocumentModel.Drawings")]
-public class ForegroundMarks : ElementCollection<ForegroundMark>
+public partial class ForegroundMarks : ElementCollection<ForegroundMark>
 {
 }

@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Section", Namespace = "DocumentModel.Wordprocessing")]
 [ContentProperty(nameof(Items))]
-public class Section : ModelElement
+public partial class Section : ModelElement
 {
 
   /// <summary>

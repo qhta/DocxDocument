@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("CustomXmlBlockContentCollection", Namespace = "DocumentModel.Wordprocessing")]
-public class CustomXmlBlockContentCollection : ElementCollection<ICustomXmlBlockContent>
+public partial class CustomXmlBlockContentCollection : ElementCollection<ICustomXmlBlockContent>
 {
 }

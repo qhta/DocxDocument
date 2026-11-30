@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Subdocuments", Namespace = "DocumentModel.Wordprocessing")]
-public class Subdocuments : ElementCollection<SubDocumentReference>
+public partial class Subdocuments : ElementCollection<SubDocumentReference>
 {
 }

@@ -8,7 +8,7 @@
 [XmlRoot("WebExtensionStoreReference", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(WebExtension))]
 [ChildOf(typeof(WebExtensionReferenceList))]
-public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStoreReference>
+public partial class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStoreReference>
 {
   /// <summary>
   /// Specifies the store item identifier.

@@ -35,6 +35,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class CustomXmlConflictDeletionRangeEnd : MarkupEndRangeElement<DXO10W.CustomXmlConflictDeletionRangeEnd, DXO10W.CustomXmlConflictDeletionRangeStart>
+public partial class CustomXmlConflictDeletionRangeEnd : MarkupEndRangeElement<DXO10W.CustomXmlConflictDeletionRangeEnd, DXO10W.CustomXmlConflictDeletionRangeStart>
 {
 }

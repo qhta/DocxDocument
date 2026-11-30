@@ -13,6 +13,6 @@
 [XmlRoot("PointList", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(DataModel))]
 [ChildOf(typeof(DataModelRoot))]
-public class PointList : ModelElementCollection<Point, DXDD.PointList, DXDD.Point>
+public partial class PointList : ModelElementCollection<Point, DXDD.PointList, DXDD.Point>
 {
 }

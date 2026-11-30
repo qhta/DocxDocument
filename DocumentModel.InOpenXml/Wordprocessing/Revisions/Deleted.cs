@@ -9,6 +9,6 @@
 [ChildOf(typeof(BaseTableRowProperties<>))]
 [ChildOf(typeof(ParagraphMarkRunProperties))]
 [ChildOf(typeof(PreviousParagraphMarkRunProperties))]
-public class Deleted : TrackChangeType<DXW.Deleted>
+public partial class Deleted : TrackChangeType<DXW.Deleted>
 {
 }

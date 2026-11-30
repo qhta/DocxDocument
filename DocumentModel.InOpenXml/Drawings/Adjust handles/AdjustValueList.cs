@@ -14,6 +14,6 @@
 [ChildOf(typeof(CustomGeometry))]
 [ChildOf(typeof(PresetGeometry))]
 [ChildOf(typeof(PresetTextWarp))]
-public class AdjustValueList : ModelElementCollection<ShapeGuide, DXD.AdjustValueList, DXD.ShapeGuide>
+public partial class AdjustValueList : ModelElementCollection<ShapeGuide, DXD.AdjustValueList, DXD.ShapeGuide>
 {
 }

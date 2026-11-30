@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlElementCollection(typeof(DXD.Shape))]
 [DataContract]
 [XmlRoot("Shapes", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public class Shapes : ElementCollection<WordprocessingShape>
+public partial class Shapes : ElementCollection<WordprocessingShape>
 {
 }

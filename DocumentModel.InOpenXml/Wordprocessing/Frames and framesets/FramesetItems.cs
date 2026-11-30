@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("FramesetItems", Namespace = "DocumentModel.Wordprocessing")]
-public class FramesetItems : ElementCollection<IFramesetItem>
+public partial class FramesetItems : ElementCollection<IFramesetItem>
 {
 }

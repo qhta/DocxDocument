@@ -89,7 +89,7 @@
 [ChildOf(typeof(DMW.RunTrackChangeType))]
 [ChildOf(typeof(DMW.SimpleField))]
 [ChildOf(typeof(DMW.SimpleFieldRuby))]
-public class OfficeMath : ModelElementWithItems<DXM.OfficeMath>, ICommonMathContent, IMathParagraphContent
+public partial class OfficeMath : ModelElementWithItems<DXM.OfficeMath>, ICommonMathContent, IMathParagraphContent
 {
 
 }

@@ -26,6 +26,6 @@ namespace DocumentModel.Drawings.ChartDrawings;
 /// </remarks>
 [DataContract]
 [XmlRoot("GeoDataEntityQueryResults", Namespace = "DocumentModel.Drawings.ChartDrawings")]
-public class GeoDataEntityQueryResults : ModelElementCollection<GeoDataEntityQueryResult, DXO16DCD.GeoDataEntityQueryResults, DXO16DCD.GeoDataEntityQueryResult>
+public partial class GeoDataEntityQueryResults : ModelElementCollection<GeoDataEntityQueryResult, DXO16DCD.GeoDataEntityQueryResults, DXO16DCD.GeoDataEntityQueryResult>
 {
 }

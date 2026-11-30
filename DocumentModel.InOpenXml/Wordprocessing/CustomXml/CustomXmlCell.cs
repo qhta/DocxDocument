@@ -39,6 +39,6 @@
 [DataContract]
 [XmlRoot("CustomXmlCell", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(CustomXmlCell))]
-public class CustomXmlCell : ModelElement<DXW.CustomXmlCell>, IChildItem<TableRow>, ISdtCellContent
+public partial class CustomXmlCell : ModelElement<DXW.CustomXmlCell>, IChildItem<TableRow>, ISdtCellContent
 {
 }

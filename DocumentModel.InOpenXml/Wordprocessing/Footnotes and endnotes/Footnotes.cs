@@ -7,6 +7,6 @@
 [DataContract]
 [XmlRoot("Footnotes", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class Footnotes : ElementCollection<Footnote> //, DXW.Footnotes, DXW.Footnote>
+public partial class Footnotes : ElementCollection<Footnote> //, DXW.Footnotes, DXW.Footnote>
 {
 }

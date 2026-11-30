@@ -10,7 +10,7 @@
 [XmlRoot("DeletedFieldCode", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class DeletedFieldCode : TextualElement<DXW.FieldCode>
+public partial class DeletedFieldCode : TextualElement<DXW.FieldCode>
 {
   /// <summary>
   /// Gets the text content of this Text element.

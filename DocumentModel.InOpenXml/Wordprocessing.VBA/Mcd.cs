@@ -8,7 +8,7 @@
 [DataContract]
 [XmlRoot("Mcd", Namespace = "DocumentModel.Wordprocessing.VBA")]
 [ChildOf(typeof(Mcds))]
-public class Mcd: ModelElement<DXOW.Mcd>
+public partial class Mcd: ModelElement<DXOW.Mcd>
 {
   /// <summary>
   /// The name of the macro associated with this data structure.

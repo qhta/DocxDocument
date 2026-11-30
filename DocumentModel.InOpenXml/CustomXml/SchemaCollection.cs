@@ -5,6 +5,6 @@ namespace DocumentModel.CustomXml;
 [OpenXmlElementCollection(typeof(DXCXSR.Schema))]
 [DataContract]
 [XmlRoot("SchemaCollection", Namespace = "DocumentModel.CustomXml")]
-public class SchemaCollection : ElementCollection<Schema>
+public partial class SchemaCollection : ElementCollection<Schema>
 {
 }

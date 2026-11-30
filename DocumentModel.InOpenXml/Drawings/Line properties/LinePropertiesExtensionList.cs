@@ -5,6 +5,6 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.LinePropertiesExtensionList))]
 [DataContract]
 [XmlRoot("LinePropertiesExtensionList", Namespace = "DocumentModel.Drawings")]
-public class LinePropertiesExtensionList : ModelElementCollection<LinePropertiesExtension, DXD.LinePropertiesExtensionList, DXD.LinePropertiesExtension>
+public partial class LinePropertiesExtensionList : ModelElementCollection<LinePropertiesExtension, DXD.LinePropertiesExtensionList, DXD.LinePropertiesExtension>
 {
 }

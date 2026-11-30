@@ -8,6 +8,6 @@
 [XmlRoot("LastRenderedPageBreak", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class LastRenderedPageBreak : ModelElement<DXW.LastRenderedPageBreak>, IChildItem<Run>
+public partial class LastRenderedPageBreak : ModelElement<DXW.LastRenderedPageBreak>, IChildItem<Run>
 {
 }

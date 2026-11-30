@@ -8,7 +8,7 @@ namespace DocumentModel.Wordprocessing;
 /// </remarks>
 [DataContract]
 [XmlRoot("HeightMeasureJsonConverter", Namespace = "DocumentModel.Wordprocessing")]
-public class HeightMeasureJsonConverter : JsonConverter<DMW.HeightMeasure>
+public partial class HeightMeasureJsonConverter : JsonConverter<DMW.HeightMeasure>
 {
   /// <summary>
   /// Reads and converts JSON to a <see cref = "HeightMeasure"/> value.

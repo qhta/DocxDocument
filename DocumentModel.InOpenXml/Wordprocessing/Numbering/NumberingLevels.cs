@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlLoadData(nameof(LoadLevels))]
 [DataContract]
 [XmlRoot("NumberingLevels", Namespace = "DocumentModel.Wordprocessing")]
-public class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.AbstractNum, DXW.Level>
+public partial class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.AbstractNum, DXW.Level>
 {
   /// <summary>
   /// Default constructor.

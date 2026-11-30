@@ -439,7 +439,7 @@ public sealed class ModelTypeInfoGenerator: IIncrementalGenerator
   /// </summary>
   /// <param name="typeSymbol">The model type symbol to inspect.</param>
   /// <returns>A sequence of generated property metadata entries.</returns>
-  private static IEnumerable<GeneratedModelPropertyInfo> GetModelPropertyInfos
+  internal static IEnumerable<GeneratedModelPropertyInfo> GetModelPropertyInfos
     (INamedTypeSymbol typeSymbol)
   {
     var contentPropertyName = GetContentPropertyName(typeSymbol);
@@ -459,7 +459,8 @@ public sealed class ModelTypeInfoGenerator: IIncrementalGenerator
 
       var generated = new GeneratedModelPropertyInfo
       {
-        Name = property.Name
+        Name = property.Name,
+        Symbol = property
       };
       generated.IsDataMember = HasPropertyAttribute(property,
         "System.Runtime.Serialization.DataMemberAttribute");
@@ -1398,12 +1399,17 @@ public sealed class ModelTypeInfoGenerator: IIncrementalGenerator
   /// <summary>
   /// Stores generated metadata flags and values for a model property.
   /// </summary>
-  private sealed class GeneratedModelPropertyInfo
+  internal sealed class GeneratedModelPropertyInfo
   {
     /// <summary>
     /// Gets or sets the property name.
     /// </summary>
     public string Name { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Gets or sets the property symbol.
+    /// </summary>
+    public IPropertySymbol? Symbol { get; set; }
 
     /// <summary>
     /// Gets or sets a value indicating whether the property is serializable.

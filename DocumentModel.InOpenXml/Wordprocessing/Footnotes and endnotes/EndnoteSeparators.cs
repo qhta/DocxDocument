@@ -8,7 +8,7 @@
 [XmlRoot("EndnoteSeparators", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(EndnoteDocumentWideProperties))]
 [DirectAccess(false)]
-public class EndnoteSeparators : 
+public partial class EndnoteSeparators : 
   ModelElementCollection<EndnoteSeparator, DXW.EndnoteDocumentWideProperties, DXW.EndnoteSpecialReference> 
   //,ILimitedCollection
 {

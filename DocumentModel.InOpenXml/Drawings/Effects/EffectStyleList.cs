@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("EffectStyleList", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(FormatScheme))]
-public class EffectStyleList : ModelElementCollection<EffectStyle, DXD.EffectStyleList, DXD.EffectStyle>
+public partial class EffectStyleList : ModelElementCollection<EffectStyle, DXD.EffectStyleList, DXD.EffectStyle>
 {
 }

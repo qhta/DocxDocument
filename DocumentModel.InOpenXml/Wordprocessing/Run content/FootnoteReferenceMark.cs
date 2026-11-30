@@ -11,7 +11,7 @@
 [OpenXmlType(typeof(DXW.FootnoteReferenceMark))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class FootnoteReferenceMark: ModelElement<DXW.FootnoteReferenceMark>
+public partial class FootnoteReferenceMark: ModelElement<DXW.FootnoteReferenceMark>
 {
   
 }

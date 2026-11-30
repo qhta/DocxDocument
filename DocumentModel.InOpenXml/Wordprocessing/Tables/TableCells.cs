@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.TableCell))]
 [DataContract]
 [XmlRoot("TableCells", Namespace = "DocumentModel.Wordprocessing")]
-public class TableCells : ModelElementCollection<TableCell, DXW.TableRow, DXW.TableCell>
+public partial class TableCells : ModelElementCollection<TableCell, DXW.TableRow, DXW.TableCell>
 {
 
   /// <summary>

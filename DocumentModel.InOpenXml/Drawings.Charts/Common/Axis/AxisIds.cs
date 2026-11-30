@@ -6,6 +6,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("AxisIds", Namespace = "DocumentModel.Drawings.Charts")]
-public class AxisIds : ValueCollection<UInt32>
+public partial class AxisIds : ValueCollection<UInt32>
 {
 }

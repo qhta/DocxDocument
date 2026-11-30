@@ -91,6 +91,6 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
 [ChildOf(typeof(DMD.Pictures.ShapeProperties))]
 [ChildOf(typeof(ShapeProperties))]
 [ChildOf(typeof(DMWD.GraphicFrame))]
-public class Transform2D : Transform2D<DXD.Transform2D>
+public partial class Transform2D : Transform2D<DXD.Transform2D>
 {
 }

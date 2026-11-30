@@ -14,6 +14,6 @@
 [XmlRoot("PageNumber", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class PageNumber : ModelElement<DXW.PageNumber>, IChildItem<Run>
+public partial class PageNumber : ModelElement<DXW.PageNumber>, IChildItem<Run>
 {
 }

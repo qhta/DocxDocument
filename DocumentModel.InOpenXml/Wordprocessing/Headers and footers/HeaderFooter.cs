@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("HeaderFooter", Namespace = "DocumentModel.Wordprocessing")]
-public class HeaderFooter : Story<DXW.HeaderFooterType>
+public partial class HeaderFooter : Story<DXW.HeaderFooterType>
 {
 }

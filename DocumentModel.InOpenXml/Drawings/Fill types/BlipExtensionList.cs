@@ -15,7 +15,7 @@
 [XmlRoot("BlipExtensionList", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(Blip))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public class BlipExtensionList : ExtensionList<BlipExtension, DXD.BlipExtensionList, DXD.BlipExtension>
+public partial class BlipExtensionList : ExtensionList<BlipExtension, DXD.BlipExtensionList, DXD.BlipExtension>
 {
   /// <summary>
   /// Initializes a new instance of the <see cref="BlipExtensionList"/> class.

@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Diagrams;
 /// </summary>
 [DataContract]
 [XmlRoot("Parameters", Namespace = "DocumentModel.Drawings.Diagrams")]
-public class Parameters : ModelElementCollection<Parameter>
+public partial class Parameters : ModelElementCollection<Parameter>
 {
 }

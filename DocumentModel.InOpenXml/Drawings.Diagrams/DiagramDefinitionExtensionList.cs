@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("DiagramDefinitionExtensionList", Namespace = "DocumentModel.Drawings.Diagrams")]
 [ChildOf(typeof(LayoutDefinition))]
-public class DiagramDefinitionExtensionList : ModelElementCollection<DiagramDefinitionExtension, DXDD.DiagramDefinitionExtensionList, DXDD.DiagramDefinitionExtension>
+public partial class DiagramDefinitionExtensionList : ModelElementCollection<DiagramDefinitionExtension, DXDD.DiagramDefinitionExtensionList, DXDD.DiagramDefinitionExtension>
 {
 }

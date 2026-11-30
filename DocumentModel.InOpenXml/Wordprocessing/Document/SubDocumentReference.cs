@@ -10,6 +10,6 @@
 [ChildOf(typeof(Hyperlink))]
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(SimpleField))]
-public class SubDocumentReference : RelationshipType<DXW.SubDocumentReference>, IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent
+public partial class SubDocumentReference : RelationshipType<DXW.SubDocumentReference>, IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent
 {
 }

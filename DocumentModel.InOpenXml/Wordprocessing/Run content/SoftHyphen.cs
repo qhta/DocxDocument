@@ -8,6 +8,6 @@
 [XmlRoot("SoftHyphen", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class SoftHyphen : ModelElement<DXW.SoftHyphen>, IChildItem<Run>
+public partial class SoftHyphen : ModelElement<DXW.SoftHyphen>, IChildItem<Run>
 {
 }

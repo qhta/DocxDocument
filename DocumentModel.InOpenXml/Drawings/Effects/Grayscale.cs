@@ -14,7 +14,7 @@ using Math = System.Math;
 [ChildOf(typeof(EffectContainerType))]
 [ChildOf(typeof(EffectDag))]
 [ChildOf(typeof(DM.WebExtensions.Snapshot))]
-public class Grayscale : Effect<DXD.Grayscale>
+public partial class Grayscale : Effect<DXD.Grayscale>
 {
 
 }

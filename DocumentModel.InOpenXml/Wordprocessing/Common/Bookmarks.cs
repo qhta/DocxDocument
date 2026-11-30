@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Bookmarks", Namespace = "DocumentModel.Wordprocessing")]
-public class Bookmarks : ElementCollection<Bookmark>
+public partial class Bookmarks : ElementCollection<Bookmark>
 {
 }

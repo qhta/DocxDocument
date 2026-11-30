@@ -24,6 +24,6 @@ namespace DocumentModel;
 [OpenXmlType(typeof(DX.AlternateContentFallback))]
 [DataContract]
 [XmlRoot("AlternateContentFallback", Namespace = "DocumentModel")]
-public class AlternateContentFallback : ModelElementWithItems<DX.AlternateContentFallback> //IElementCollection<CollectionItem>
+public partial class AlternateContentFallback : ModelElementWithItems<DX.AlternateContentFallback> //IElementCollection<CollectionItem>
 {
 }

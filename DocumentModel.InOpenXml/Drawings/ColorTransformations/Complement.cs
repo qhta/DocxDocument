@@ -11,7 +11,7 @@
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Complement : ColorTransformation<DXD.Complement>
+public partial class Complement : ColorTransformation<DXD.Complement>
 {
   /// <summary>
   /// Transforms the given color by applying the complement transformation based on the specified value.

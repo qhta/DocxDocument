@@ -22,6 +22,6 @@ public partial class Extension<T> : ModelElement<T>, IExtension where T : DX.Ope
 /// </summary>
 [DataContract]
 [XmlRoot("Extension", Namespace = "DocumentModel")]
-public class Extension : Extension<DX.OpenXmlElement>
+public partial class Extension : Extension<DX.OpenXmlElement>
 {
 }

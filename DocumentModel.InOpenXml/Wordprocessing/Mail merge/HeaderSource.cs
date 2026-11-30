@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("HeaderSource", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(MailMerge))]
-public class HeaderSource : RelationshipType<DXW.HeaderSource>
+public partial class HeaderSource : RelationshipType<DXW.HeaderSource>
 {
 }

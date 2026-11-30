@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing.VBA;
 [OpenXmlType(typeof(DXOW.MacroWllType))]
 [DataContract]
 [XmlRoot("MacroWllType", Namespace = "DocumentModel.Wordprocessing.VBA")]
-public class MacroWllType: ModelElement<DXOW.MacroWllType>
+public partial class MacroWllType: ModelElement<DXOW.MacroWllType>
 {
   /// <summary>
   /// The name of the macro associated with this WLL type.

@@ -7,6 +7,6 @@
 [XmlRoot("FromAnchor", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 [ChildOf(typeof(AbsoluteAnchorSize))]
 [ChildOf(typeof(RelativeAnchorSize))]
-public class FromAnchor : MarkerType<DXDCD.FromAnchor>
+public partial class FromAnchor : MarkerType<DXDCD.FromAnchor>
 {
 }

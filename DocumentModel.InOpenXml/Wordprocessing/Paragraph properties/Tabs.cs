@@ -14,7 +14,7 @@
 [XmlRoot("Tabs", Namespace= "urn:docmodel:wordprocessing")]
 [ChildOf(typeof(ParagraphProperties))]
 [ChildOf(typeof(PreviousParagraphProperties))]
-public sealed class Tabs : ModelElementCollection<TabStop, DXW.Tabs, DXW.TabStop>
+public sealed partial class Tabs : ModelElementCollection<TabStop, DXW.Tabs, DXW.TabStop>
 {
   /// <summary>
   /// Default constructor needed for serialization and deserialization.

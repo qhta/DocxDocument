@@ -11,7 +11,7 @@
 [OpenXmlType(typeof(DXW.AnnotationReferenceMark))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class AnnotationReferenceMark : ModelElement<DXW.AnnotationReferenceMark>
+public partial class AnnotationReferenceMark : ModelElement<DXW.AnnotationReferenceMark>
 {
 
 }

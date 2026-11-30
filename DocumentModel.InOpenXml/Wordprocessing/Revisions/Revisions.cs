@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Revisions", Namespace = "DocumentModel.Wordprocessing")]
-public class Revisions : ModelElement //<DXW.Revisions>
+public partial class Revisions : ModelElement //<DXW.Revisions>
 {
 }

@@ -10,7 +10,7 @@
 [OpenXmlType(typeof(DXW.ContinuationSeparatorMark))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class ContinuationSeparatorMark : ModelElement<DXW.ContinuationSeparatorMark>
+public partial class ContinuationSeparatorMark : ModelElement<DXW.ContinuationSeparatorMark>
 {
 
 }

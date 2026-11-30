@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("OfficeStyleSheetExtensionList", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(Theme))]
-public class OfficeStyleSheetExtensionList : ModelElementCollection<OfficeStyleSheetExtension, DXD.OfficeStyleSheetExtensionList, DXD.OfficeStyleSheetExtension>
+public partial class OfficeStyleSheetExtensionList : ModelElementCollection<OfficeStyleSheetExtension, DXD.OfficeStyleSheetExtensionList, DXD.OfficeStyleSheetExtension>
 {
 }

@@ -15,6 +15,6 @@
 [ChildOf(typeof(GroupShape))]
 [ChildOf(typeof(WordprocessingGroup))]
 [ChildOf(typeof(WordprocessingGroupType<>))]
-public class NonVisualGroupDrawingShapeProperties : DMD.NonVisualGroupDrawingShapeProperties<DXO10WDG.NonVisualGroupDrawingShapeProperties>
+public partial class NonVisualGroupDrawingShapeProperties : DMD.NonVisualGroupDrawingShapeProperties<DXO10WDG.NonVisualGroupDrawingShapeProperties>
 {
 }

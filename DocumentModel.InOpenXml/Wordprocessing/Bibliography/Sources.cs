@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXB.Source))]
 [DataContract]
 [XmlRoot("Sources", Namespace = "DocumentModel.Wordprocessing")]
-public class Sources : ElementCollection<DMW.Source>
+public partial class Sources : ElementCollection<DMW.Source>
 {
 }

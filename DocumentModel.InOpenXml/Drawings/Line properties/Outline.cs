@@ -7,7 +7,7 @@
 [OpenXmlType(typeof(DXD.Outline))]
 [DataContract]
 [XmlRoot("Outline", Namespace = "DocumentModel.Drawings")]
-public class Outline : LineProperties<DXD.Outline>
+public partial class Outline : LineProperties<DXD.Outline>
 {
 
 }

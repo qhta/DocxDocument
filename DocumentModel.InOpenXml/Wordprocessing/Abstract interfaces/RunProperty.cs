@@ -4,6 +4,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("RunProperty", Namespace = "DocumentModel.Wordprocessing")]
-public class RunProperty : ModelElement
+public partial class RunProperty : ModelElement
 {
 }

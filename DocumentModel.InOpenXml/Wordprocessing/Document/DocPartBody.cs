@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("DocPartBody", Namespace = "DocumentModel.Wordprocessing")]
-public class DocPartBody : AbstractBody<DXW.DocPartBody>
+public partial class DocPartBody : AbstractBody<DXW.DocPartBody>
 {
 }

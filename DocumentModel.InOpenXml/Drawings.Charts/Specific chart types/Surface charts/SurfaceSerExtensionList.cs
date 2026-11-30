@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("SurfaceSerExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
 [ChildOf(typeof(Surface3DChart))]
-public class SurfaceSerExtensionList : ModelElementCollection<SurfaceSerExtension, DXDC.Surface3DChartExtensionList, DXDC.Surface3DChartExtension>
+public partial class SurfaceSerExtensionList : ModelElementCollection<SurfaceSerExtension, DXDC.Surface3DChartExtensionList, DXDC.Surface3DChartExtension>
 {
 }

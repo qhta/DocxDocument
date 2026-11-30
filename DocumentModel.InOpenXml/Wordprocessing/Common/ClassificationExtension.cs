@@ -6,7 +6,7 @@
 [DataContract]
 [XmlRoot("ClassificationExtension", Namespace = "DocumentModel")]
 [ChildOf(typeof(ClassificationExtensionList))]
-public class ClassificationExtension : ModelElement<DXO21MLMD.ClassificationExtension>
+public partial class ClassificationExtension : ModelElement<DXO21MLMD.ClassificationExtension>
 {
   /// <summary>
   /// Uri string that identifies the extension resource or schema.

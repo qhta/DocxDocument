@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("MatrixColumns", Namespace = "DocumentModel.Math")]
 [ChildOf(typeof(MatrixProperties))]
-public class MatrixColumns : ModelElementCollection<MatrixColumn, DXM.MatrixColumns, DXM.MatrixColumn>
+public partial class MatrixColumns : ModelElementCollection<MatrixColumn, DXM.MatrixColumns, DXM.MatrixColumn>
 {
 }

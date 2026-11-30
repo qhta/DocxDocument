@@ -5,7 +5,7 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("NumberingInstances", Namespace = "DocumentModel.Wordprocessing")]
-public class NumberingInstances: ModelElementCollection<NumberingInstance, DXW.Numbering, DXW.NumberingInstance>
+public partial class NumberingInstances: ModelElementCollection<NumberingInstance, DXW.Numbering, DXW.NumberingInstance>
 {
   /// <summary>
   /// Default constructor.

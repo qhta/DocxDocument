@@ -9,6 +9,6 @@
 [XmlRoot("CarriageReturn", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class CarriageReturn : ModelElement<DXW.CarriageReturn>, IChildItem<Run>
+public partial class CarriageReturn : ModelElement<DXW.CarriageReturn>, IChildItem<Run>
 {
 }

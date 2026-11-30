@@ -12,6 +12,6 @@
 [OpenXmlType(typeof(DXW.EndnoteReference))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class EndnoteReference: FootnoteEndnoteReference<DXW.EndnoteReference>
+public partial class EndnoteReference: FootnoteEndnoteReference<DXW.EndnoteReference>
 {
 }

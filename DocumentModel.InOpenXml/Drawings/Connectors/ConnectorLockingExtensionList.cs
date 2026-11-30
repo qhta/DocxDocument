@@ -14,6 +14,6 @@
 [OpenXmlType(typeof(DXD.ConnectorLockingExtension))]
 [DataContract]
 [XmlRoot("ConnectorLockingExtensionList", Namespace = "DocumentModel.Drawings")]
-public class ConnectorLockingExtensionList : ModelElementCollection<ConnectorLockingExtension, DXD.ConnectorLockingExtensionList, DXD.ConnectorLockingExtension>
+public partial class ConnectorLockingExtensionList : ModelElementCollection<ConnectorLockingExtension, DXD.ConnectorLockingExtensionList, DXD.ConnectorLockingExtension>
 {
 }

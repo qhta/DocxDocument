@@ -13,6 +13,6 @@
 [DataContract]
 [XmlRoot("PreviousTableGrid", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(TableGridChange))]
-public class PreviousTableGrid : BaseTableGrid<DXW.PreviousTableGrid>
+public partial class PreviousTableGrid : BaseTableGrid<DXW.PreviousTableGrid>
 {
 }

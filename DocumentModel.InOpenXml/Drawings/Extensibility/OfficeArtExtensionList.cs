@@ -19,6 +19,6 @@
 [ChildOf(typeof(DMDO.GroupShapeType))]
 [ChildOf(typeof(DMDO.Shape))]
 [ChildOf(typeof(DMDO.ShapeTree))]
-public class OfficeArtExtensionList : ModelElementCollection<Extension, DXOD.OfficeArtExtensionList, DXD.Extension>
+public partial class OfficeArtExtensionList : ModelElementCollection<Extension, DXOD.OfficeArtExtensionList, DXD.Extension>
 {
 }

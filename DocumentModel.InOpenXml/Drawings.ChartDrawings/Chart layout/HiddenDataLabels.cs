@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartDrawings;
 /// </summary>
 [DataContract]
 [XmlRoot("HiddenDataLabels", Namespace = "DocumentModel.Drawings.ChartDrawings")]
-public class HiddenDataLabels : ModelElementCollection<DataLabelHidden>
+public partial class HiddenDataLabels : ModelElementCollection<DataLabelHidden>
 {
 }

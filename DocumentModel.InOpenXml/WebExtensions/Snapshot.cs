@@ -28,7 +28,7 @@
 [DataContract]
 [XmlRoot("Snapshot", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(WebExtension))]
-public class Snapshot: ModelElement<DXO13WE.Snapshot>
+public partial class Snapshot: ModelElement<DXO13WE.Snapshot>
 {
   /// <summary>
   /// Specifies the relationship identifier for embedded image data.

@@ -64,6 +64,6 @@
 [ChildOf(typeof(HyperlinkRuby))]
 [ChildOf(typeof(RubyBase))]
 [ChildOf(typeof(SimpleFieldRuby))]
-public class HyperlinkRuby : Hyperlink<DXW.HyperlinkRuby>, IRubyContent
+public partial class HyperlinkRuby : Hyperlink<DXW.HyperlinkRuby>, IRubyContent
 {
 }

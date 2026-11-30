@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.ChartsStyle;
 /// </summary>
 [DataContract]
 [XmlRoot("TrendlineStyle", Namespace = "DocumentModel.Drawings.ChartsStyle")]
-public class TrendlineStyle : StyleEntry
+public partial class TrendlineStyle : StyleEntry
 {
 }

@@ -20,6 +20,6 @@
 [ChildOf(typeof(ScatterSerExtension))]
 [ChildOf(typeof(SurfaceSerExtension))]
 [ChildOf(typeof(DMD.GraphicData))]
-public class CategoryFilterExceptions : ModelElementCollection<CategoryFilterException, DXO13DC.CategoryFilterExceptions, DXO13DC.CategoryFilterException>
+public partial class CategoryFilterExceptions : ModelElementCollection<CategoryFilterException, DXO13DC.CategoryFilterExceptions, DXO13DC.CategoryFilterException>
 {
 }

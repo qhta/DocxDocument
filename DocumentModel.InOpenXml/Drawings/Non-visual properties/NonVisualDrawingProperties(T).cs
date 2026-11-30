@@ -117,6 +117,6 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
 [DataContract]
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(NonVisualGraphicFrameProperties))]
-public class NonVisualDrawingProperties : NonVisualDrawingProperties<DXD.NonVisualDrawingProperties>
+public partial class NonVisualDrawingProperties : NonVisualDrawingProperties<DXD.NonVisualDrawingProperties>
 {
 }

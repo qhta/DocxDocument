@@ -10,6 +10,6 @@
 [ChildOf(typeof(NumberingProperties))]
 [ChildOf(typeof(ParagraphMarkRunProperties))]
 [ChildOf(typeof(PreviousParagraphMarkRunProperties))]
-public class Inserted : TrackChangeType<DXW.Inserted>
+public partial class Inserted : TrackChangeType<DXW.Inserted>
 {
 }

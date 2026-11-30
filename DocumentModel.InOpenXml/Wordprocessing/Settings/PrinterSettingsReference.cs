@@ -9,6 +9,6 @@
 [ChildOf(typeof(BaseSectionProperties<>))]
 [ChildOf(typeof(PreviousSectionProperties))]
 [ChildOf(typeof(SectionProperties))]
-public class PrinterSettingsReference : RelationshipType<DXW.PrinterSettingsReference>, ISectionPropertiesContent
+public partial class PrinterSettingsReference : RelationshipType<DXW.PrinterSettingsReference>, ISectionPropertiesContent
 {
 }

@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("RunConflictDeletion", Namespace = "DocumentModel.Wordprocessing")]
-public class RunConflictDeletion : RunTrackChangeType
+public partial class RunConflictDeletion : RunTrackChangeType
 {
 }

@@ -12,7 +12,7 @@
 [OpenXmlType(typeof(DXD.FontCollectionType))]
 [DataContract]
 [XmlRoot("SupplementalFonts", Namespace = "DocumentModel.Drawings")]
-public class SupplementalFonts : ModelElementCollection<SupplementalFont, DXD.FontCollectionType, DXD.SupplementalFont>
+public partial class SupplementalFonts : ModelElementCollection<SupplementalFont, DXD.FontCollectionType, DXD.SupplementalFont>
 {
   /// <summary>
   /// Default constructor for the SupplementalFonts class, initializing a new instance of the SupplementalFonts class.

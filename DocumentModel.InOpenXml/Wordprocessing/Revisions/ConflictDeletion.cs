@@ -9,6 +9,6 @@
 [ChildOf(typeof(BaseTableRowProperties<>))]
 [ChildOf(typeof(ParagraphMarkRunProperties))]
 [ChildOf(typeof(PreviousParagraphMarkRunProperties))]
-public class ConflictDeletion : TrackChangeType<DXO10W.ConflictDeletion>
+public partial class ConflictDeletion : TrackChangeType<DXO10W.ConflictDeletion>
 {
 }

@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXB.Person))]
 [DataContract]
 [XmlRoot("Contributors", Namespace = "DocumentModel.Wordprocessing")]
-public class Contributors : ModelElementCollection<DMW.Contributor>
+public partial class Contributors : ModelElementCollection<DMW.Contributor>
 {
 }

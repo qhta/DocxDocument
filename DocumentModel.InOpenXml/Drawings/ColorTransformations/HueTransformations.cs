@@ -14,7 +14,7 @@ using Math = System.Math;
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Hue : DegreesTransformation<DXD.Hue>
+public partial class Hue : DegreesTransformation<DXD.Hue>
 {
   /// <summary>
   /// Transforms the given color by applying the Hue transformation based on the specified value.
@@ -45,7 +45,7 @@ public class Hue : DegreesTransformation<DXD.Hue>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class HueOffset : DegreesTransformation<DXD.HueOffset>
+public partial class HueOffset : DegreesTransformation<DXD.HueOffset>
 {
   /// <summary>
   /// Transforms the given color by applying the Hue transformation based on the specified value.
@@ -75,7 +75,7 @@ public class HueOffset : DegreesTransformation<DXD.HueOffset>
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class HueModulation : PercentageTransformation<DXD.HueModulation>
+public partial class HueModulation : PercentageTransformation<DXD.HueModulation>
 {
   /// <summary>
   /// Transforms the given color by applying the Hue transformation based on the specified value.

@@ -6,7 +6,7 @@
 [OpenXmlType(typeof(DXD.FillToRectangle))]
 [DataContract]
 [XmlRoot("FillToRectangle", Namespace = "DocumentModel.Drawings")]
-public class FillToRectangle: RelativeRectangleType<DXD.FillToRectangle>
+public partial class FillToRectangle: RelativeRectangleType<DXD.FillToRectangle>
 {
   /// <summary>
   /// Indicates whether the rectangle is empty. In this implementation, it always returns false, as FillToRectangle is also used as a boolean flag to indicate the presence of a fill rectangle, and an empty rectangle is not considered valid in this context.

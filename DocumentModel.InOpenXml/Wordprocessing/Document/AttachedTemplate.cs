@@ -8,7 +8,7 @@
 //[OpenXmlUpdateData(nameof(TryUpdateModelProperty))]
 [ChildOf(typeof(DocumentSettings))]
 [DirectAccess(false)]
-public class AttachedTemplate : ExternalFile<DXW.AttachedTemplate>
+public partial class AttachedTemplate : ExternalFile<DXW.AttachedTemplate>
 {
   /// <summary>
   /// Default constructor.

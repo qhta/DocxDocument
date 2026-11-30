@@ -23,6 +23,6 @@
 [DataContract]
 [XmlRoot("PreviousSectionProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(SectionPropertiesChange))]
-public class PreviousSectionProperties : BaseSectionProperties<DXW.PreviousSectionProperties>
+public partial class PreviousSectionProperties : BaseSectionProperties<DXW.PreviousSectionProperties>
 {
 }

@@ -31,6 +31,6 @@
 [DataContract]
 [XmlRoot("PreviousParagraphMarkRunProperties", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(ParagraphMarkRunPropertiesChange))]
-public class PreviousParagraphMarkRunProperties : BaseParagraphMarkRunProperties<DXW.PreviousParagraphMarkRunProperties>
+public partial class PreviousParagraphMarkRunProperties : BaseParagraphMarkRunProperties<DXW.PreviousParagraphMarkRunProperties>
 {
 }

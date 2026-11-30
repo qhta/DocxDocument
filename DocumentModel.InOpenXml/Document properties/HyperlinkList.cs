@@ -5,7 +5,7 @@ namespace DocumentModel.DocumentProperties;
 [SimpleType]
 [DataContract]
 [XmlRoot("HyperlinkList", Namespace = "DocumentModel")]
-public class HyperlinkList : ElementCollection<HyperlinkInfo>
+public partial class HyperlinkList : ElementCollection<HyperlinkInfo>
 {
   /// <summary>
   /// Default constructor.

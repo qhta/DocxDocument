@@ -5,7 +5,7 @@ namespace DocumentModel.WebExtensions.UI;
 /// </summary>
 [DataContract]
 [XmlRoot("WebExtensionPartReference", Namespace = "DocumentModel.WebExtensions.UI")]
-public class WebExtensionPartReference
+public partial class WebExtensionPartReference
 {
  /// <summary>
  /// Identifier for the web extension part reference.

@@ -6,6 +6,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("DataPoints", Namespace = "DocumentModel.Drawings.Charts")]
-public class DataPoints : ModelElementCollection<DataPoint>
+public partial class DataPoints : ModelElementCollection<DataPoint>
 {
 }

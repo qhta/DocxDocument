@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("ScatterChartSeriesList", Namespace = "DocumentModel.Drawings.Charts")]
-public class ScatterChartSeriesList : ModelElementCollection<ScatterChartSeries>
+public partial class ScatterChartSeriesList : ModelElementCollection<ScatterChartSeries>
 {
 }

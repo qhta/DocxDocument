@@ -6,7 +6,7 @@
 [DataContract]
 [OpenXmlType(typeof(DXD.TailEnd))]
 [XmlRoot("TailEnd", Namespace = "DocumentModel.Drawings")]
-public class TailEnd: LineEndPropertiesType<DXD.TailEnd>
+public partial class TailEnd: LineEndPropertiesType<DXD.TailEnd>
 {
   
 }

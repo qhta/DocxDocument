@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("AutoCaptions", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DocumentSettings))]
 [DirectAccess(false)]
-public class AutoCaptions : ModelElementCollection<AutoCaption, DXW.AutoCaptions, DXW.AutoCaption>
+public partial class AutoCaptions : ModelElementCollection<AutoCaption, DXW.AutoCaptions, DXW.AutoCaption>
 {
   /// <summary>
   /// Initializes a new instance of the <see cref = "AutoCaptions"/> class.

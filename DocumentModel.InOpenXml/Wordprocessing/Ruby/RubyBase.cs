@@ -62,6 +62,6 @@
 [DataContract]
 [XmlRoot("RubyBase", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(Ruby))]
-public class RubyBase : ModelElement<DXW.RubyBase>, IRubyContent
+public partial class RubyBase : ModelElement<DXW.RubyBase>, IRubyContent
 {
 }

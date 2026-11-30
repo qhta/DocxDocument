@@ -65,6 +65,6 @@
 [ChildOf(typeof(PreSubSuper))]
 [ChildOf(typeof(Subscript))]
 [ChildOf(typeof(SubSuperscript))]
-public class SubArgument : OfficeMathArgumentType<DXM.SubArgument>
+public partial class SubArgument : OfficeMathArgumentType<DXM.SubArgument>
 {
 }

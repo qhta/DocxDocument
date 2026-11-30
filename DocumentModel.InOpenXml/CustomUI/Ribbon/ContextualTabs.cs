@@ -20,6 +20,6 @@
 [DataContract]
 [XmlRoot("ContextualTabs", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(Ribbon))]
-public class ContextualTabs : ModelElement<DXO10CUI.ContextualTabs>
+public partial class ContextualTabs : ModelElement<DXO10CUI.ContextualTabs>
 {
 }

@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("MultiLvlStrRefExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
-public class MultiLvlStrRefExtensionList : ModelElementCollection<MultiLevelStrRefExtension>
+public partial class MultiLvlStrRefExtensionList : ModelElementCollection<MultiLevelStrRefExtension>
 {
 }

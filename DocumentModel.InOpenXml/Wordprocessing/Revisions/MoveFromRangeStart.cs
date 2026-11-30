@@ -35,6 +35,6 @@
 [ChildOf(typeof(SimpleField))]
 [ChildOf(typeof(SimpleFieldRuby))]
 [ChildOf(typeof(Table))]
-public class MoveFromRangeStart : MoveBookmarkType<DXW.MoveFromRangeStart, DXW.MoveFromRangeStart>
+public partial class MoveFromRangeStart : MoveBookmarkType<DXW.MoveFromRangeStart, DXW.MoveFromRangeStart>
 {
 }

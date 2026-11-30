@@ -27,11 +27,18 @@ public partial class ModelElement : IXmlSerializableObject
   /// <summary>
   /// Reads the XML representation of the current instance from the specified <see cref="XmlReader"/>.
   /// </summary>
-  /// <remarks>Direct call timings are inclusive of nested elements and grouped by runtime type.</remarks>
   /// <param name="reader"></param>
   public virtual void ReadXml(XmlReader reader)
   {
-    using var timer = new DirectCallTimer(typeof(ModelElement), GetType().FullName ?? GetType().Name);
+    ReadXmlCore(reader);
+  }
+
+  /// <summary>
+  /// Reads the element. Used by <see cref="ReadXml"/> and by generated overrides.
+  /// </summary>
+  /// <param name="reader">The reader positioned on the element.</param>
+  protected void ReadXmlCore(XmlReader reader)
+  {
     using var _ = BeginUpdateScope(ModelUpdateScope.DeserializingModel);
     SetIsLoading(true);
     try
@@ -100,6 +107,8 @@ public partial class ModelElement : IXmlSerializableObject
       {
         var propName = reader.LocalName;
         var propValue = reader.Value;
+        if (TryReadXmlAttribute(propName, propValue))
+          continue;
         var property =
           modelProperties.PropertiesByName.Values.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
         if (property != null && property.CanWrite)
@@ -113,6 +122,14 @@ public partial class ModelElement : IXmlSerializableObject
       reader.MoveToElement();
     }
   }
+
+  /// <summary>
+  /// Reads a single XML attribute into a property using typed code. Overridden by generated code.
+  /// </summary>
+  /// <param name="name">The local name of the attribute.</param>
+  /// <param name="value">The attribute value.</param>
+  /// <returns><see langword="true"/> when the attribute was handled; otherwise the reflection-based lookup is used.</returns>
+  protected virtual bool TryReadXmlAttribute(string name, string value) => false;
 
   /// <summary>
   /// Reads the child elements of the current XML element and sets the corresponding properties of the current instance.
@@ -299,11 +316,9 @@ public partial class ModelElement : IXmlSerializableObject
   /// <summary>
   /// Writes the XML representation of the current instance to the specified <see cref="XmlWriter"/>.
   /// </summary>
-  /// <remarks>Direct call timings are inclusive of nested elements and grouped by runtime type.</remarks>
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>
   public virtual void WriteXml(XmlWriter writer)
   {
-    using var timer = new DirectCallTimer(typeof(ModelElement), GetType().FullName ?? GetType().Name);
     var modelProperties = this.GetType().GetModelPropertiesInfo();
     WriteAttributes(writer, modelProperties.AttributeProperties, out var extraElementProperties);
 #pragma warning disable IDE0028
@@ -313,6 +328,57 @@ public partial class ModelElement : IXmlSerializableObject
       WriteContentProperty(writer, modelProperties.ContentProperty);
     else
       WriteItems(writer);
+  }
+
+  /// <summary>
+  /// Writes everything that follows attributes written by a generated <c>WriteXml</c> override:
+  /// remaining attributes, child element properties and content.
+  /// </summary>
+  /// <param name="writer">The target writer.</param>
+  /// <param name="extraAttributeNames">Names of attribute properties that have to be written as child elements.</param>
+  /// <param name="handledAttributeNames">Names of attribute properties already written by generated code.</param>
+  protected void WriteXmlContent(XmlWriter writer, List<string>? extraAttributeNames, string[] handledAttributeNames)
+  {
+    var modelProperties = this.GetType().GetModelPropertiesInfo();
+    var layout = GetXmlWriteLayout(modelProperties, handledAttributeNames);
+
+    var extraElementProperties = Array.Empty<ModelPropertyInfo>();
+    if (layout.RemainingAttributes.Length > 0)
+    {
+      WriteAttributes(writer, layout.RemainingAttributes, out extraElementProperties);
+    }
+    var elementProperties = layout.ElementProperties;
+    if (extraAttributeNames != null || extraElementProperties.Length > 0)
+    {
+      var list = new List<ModelPropertyInfo>(elementProperties);
+      if (extraAttributeNames != null)
+        foreach (var name in extraAttributeNames)
+          if (modelProperties.PropertiesByName.TryGetValue(name, out var extra))
+            list.Add(extra);
+      list.AddRange(extraElementProperties);
+      elementProperties = list.ToArray();
+    }
+    WriteProperties(writer, elementProperties);
+    if (modelProperties.ContentProperty != null)
+      WriteContentProperty(writer, modelProperties.ContentProperty);
+    else
+      WriteItems(writer);
+  }
+
+  private sealed record XmlWriteLayout(ModelPropertiesInfo Source, ModelPropertyInfo[] RemainingAttributes, ModelPropertyInfo[] ElementProperties);
+
+  private static readonly System.Collections.Concurrent.ConcurrentDictionary<Type, XmlWriteLayout> XmlWriteLayouts = new();
+
+  private XmlWriteLayout GetXmlWriteLayout(ModelPropertiesInfo modelProperties, string[] handledAttributeNames)
+  {
+    var type = GetType();
+    if (XmlWriteLayouts.TryGetValue(type, out var layout) && ReferenceEquals(layout.Source, modelProperties))
+      return layout;
+    layout = new XmlWriteLayout(modelProperties,
+      modelProperties.AttributeProperties.Where(p => Array.IndexOf(handledAttributeNames, p.Name) < 0).ToArray(),
+      modelProperties.ElementProperties.ToArray());
+    XmlWriteLayouts[type] = layout;
+    return layout;
   }
 
   /// <summary>

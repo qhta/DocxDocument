@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.BorderType))]
 [DataContract]
 [XmlRoot("Borders", Namespace = "DocumentModel.Wordprocessing")]
-public class Borders : ElementCollection<Border>
+public partial class Borders : ElementCollection<Border>
 {
 }

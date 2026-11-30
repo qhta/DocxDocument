@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("PieChartSeriesList", Namespace = "DocumentModel.Drawings.Charts")]
-public class PieChartSeriesList : ModelElementCollection<PieChartSeries>
+public partial class PieChartSeriesList : ModelElementCollection<PieChartSeries>
 {
 }

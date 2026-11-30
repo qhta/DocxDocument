@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("Sections", Namespace = "DocumentModel.Wordprocessing")]
 [LazyLoad(true)]
 [DirectAccess(false)]
-public class Sections : ModelElementCollection<Section>
+public partial class Sections : ModelElementCollection<Section>
 {
 
   /// <summary>

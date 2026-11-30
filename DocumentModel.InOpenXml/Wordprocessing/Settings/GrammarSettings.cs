@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("GrammarSettings", Namespace = "DocumentModel.Wordprocessing")]
-public class GrammarSettings
+public partial class GrammarSettings
 {
 }

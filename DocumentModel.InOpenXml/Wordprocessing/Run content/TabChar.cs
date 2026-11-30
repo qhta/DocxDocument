@@ -8,6 +8,6 @@
 [XmlRoot("TabChar", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class TabChar : ModelElement<DXW.TabChar>, IChildItem<Run>
+public partial class TabChar : ModelElement<DXW.TabChar>, IChildItem<Run>
 {
 }

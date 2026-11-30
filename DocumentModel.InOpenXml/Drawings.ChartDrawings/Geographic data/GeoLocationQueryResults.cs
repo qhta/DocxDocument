@@ -12,6 +12,6 @@
 [DataContract]
 [XmlRoot("GeoLocationQueryResults", Namespace = "DocumentModel.Drawings.ChartDrawings")]
 [ChildOf(typeof(Clear))]
-public class GeoLocationQueryResults : ModelElementCollection<GeoLocationQueryResult, DXO16DCD.GeoLocationQueryResults, DXO16DCD.GeoLocationQueryResult>
+public partial class GeoLocationQueryResults : ModelElementCollection<GeoLocationQueryResult, DXO16DCD.GeoLocationQueryResults, DXO16DCD.GeoLocationQueryResult>
 {
 }

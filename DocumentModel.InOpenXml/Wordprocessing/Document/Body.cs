@@ -5,7 +5,7 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Body", Namespace = "DocumentModel.Wordprocessing")]
-public class Body : AbstractBody<DXW.Body>
+public partial class Body : AbstractBody<DXW.Body>
 {
   /// <summary>
   /// Default constructor for the Body class, initializing a new instance of the Body class.

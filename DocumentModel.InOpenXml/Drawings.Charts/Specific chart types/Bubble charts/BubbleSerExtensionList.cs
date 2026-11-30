@@ -4,6 +4,6 @@ namespace DocumentModel.Drawings.Charts;
 /// </summary>
 [DataContract]
 [XmlRoot("BubbleSerExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
-public class BubbleSerExtensionList : ModelElementCollection<BubbleSerExtension>
+public partial class BubbleSerExtensionList : ModelElementCollection<BubbleSerExtension>
 {
 }

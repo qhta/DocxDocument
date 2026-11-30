@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("MultiLevelType", Namespace = "DocumentModel.Wordprocessing")]
 [ChildOf(typeof(AbstractNumbering))]
-public class MultiLevelType : ModelElement<DXW.MultiLevelType>
+public partial class MultiLevelType : ModelElement<DXW.MultiLevelType>
 {
 }

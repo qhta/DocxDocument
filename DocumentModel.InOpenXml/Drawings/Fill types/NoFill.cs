@@ -28,7 +28,7 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public class NoFill : Fill<DXD.NoFill>
+public partial class NoFill : Fill<DXD.NoFill>
 {
   /// <summary>
   /// Indicates that this fill type is not empty, as it does not need any attributes.

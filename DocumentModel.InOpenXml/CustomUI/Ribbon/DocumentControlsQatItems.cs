@@ -24,6 +24,6 @@
 [DataContract]
 [XmlRoot("DocumentControlsQatItems", Namespace = "DocumentModel.CustomUI")]
 [ChildOf(typeof(QuickAccessToolbar))]
-public class DocumentControlsQatItems : ModelElement<DXO10CUI.DocumentControlsQatItems>
+public partial class DocumentControlsQatItems : ModelElement<DXO10CUI.DocumentControlsQatItems>
 {
 }

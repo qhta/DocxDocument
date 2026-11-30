@@ -11,7 +11,7 @@
 [ChildOf(typeof(RgbColorModelPercentage))]
 [ChildOf(typeof(SchemeColor))]
 [ChildOf(typeof(SystemColor))]
-public class Shade : PercentageTransformation<DXD.Shade>
+public partial class Shade : PercentageTransformation<DXD.Shade>
 {
   /// <summary>
   /// Transforms the given color by applying the shade transformation based on the specified value.
