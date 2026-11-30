@@ -42,7 +42,7 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
     /// <summary>
     /// Model element data is synchronized with OpenXml.
     /// </summary>
-    SyncingToOpenXml = 8,
+    UpdatingToOpenXml = 8,
   }
 
   private readonly Dictionary<ModelUpdateScope, int> _updateScopeCounters = new();
@@ -158,7 +158,7 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
       return false;
     if (HasUpdateScope(ModelUpdateScope.LoadingFromOpenXml) ||
         HasUpdateScope(ModelUpdateScope.DeserializingModel) ||
-        HasUpdateScope(ModelUpdateScope.SyncingToOpenXml))
+        HasUpdateScope(ModelUpdateScope.UpdatingToOpenXml))
       return false;
 
     return true;

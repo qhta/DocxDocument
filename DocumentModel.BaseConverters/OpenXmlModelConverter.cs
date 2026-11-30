@@ -38,20 +38,19 @@ public static partial class OpenXmlModelConverter
       return null;
 
     modelType = modelType.GetNotNullableType();
-
     var openXmlType = openXmlObject.GetType().GetNotNullableType();
     if (modelType == openXmlType)
       return openXmlObject;
 
-    if (modelType.IsAssignableFrom(openXmlObject.GetType()!))
-      return openXmlObject;
-
-    if (ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType), out var convertFromOpenXml) ||
-        ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType), out convertFromOpenXml))
+    if (ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType),
+          out var convertFromOpenXml))
+    {
       return convertFromOpenXml(openXmlObject, modelType);
-
+    }
     if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, out var result))
+    {
       return result;
+    }
 
     Type? currentModelType = modelType;
     if (modelType.IsAbstract)

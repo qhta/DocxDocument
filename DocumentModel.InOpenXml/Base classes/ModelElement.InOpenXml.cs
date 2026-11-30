@@ -398,7 +398,7 @@ public abstract partial class ModelElement
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
   public virtual bool LoadData(object openXmlObject, object? context)
   {
-    if (IsLoaded)
+    if (IsLoading)
       return false;
     using var _ = BeginUpdateScope(ModelUpdateScope.LoadingFromOpenXml);
     SetIsLoading(true);
@@ -470,7 +470,7 @@ public abstract partial class ModelElement
       return false;
     if (IsUpdating)
       return false;
-    using var _ = BeginUpdateScope(ModelUpdateScope.SyncingToOpenXml);
+    using var _ = BeginUpdateScope(ModelUpdateScope.UpdatingToOpenXml);
     SetIsUpdating(true);
     SetIsUpdated(false);
     try
