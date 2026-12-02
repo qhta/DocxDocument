@@ -23,12 +23,8 @@ public static partial class OpenXmlModelConverter
       return true;
 
     bool done = false;
-    if (TryUpdateModelProperties(modelObject, modelTypeInfo, openXmlObject))
-      done = true;
-    if (TryUpdateUsingOpenXmlItemAttribute(modelObject, modelTypeInfo, openXmlObject))
-    {
-      done = true;
-    }
+    if (TryUpdateModelProperties(modelObject, modelTypeInfo, openXmlObject)) done = true;
+    if (TryUpdateUsingOpenXmlItemAttribute(modelObject, modelTypeInfo, openXmlObject)) done = true;
     return done;
   }
 
@@ -127,27 +123,24 @@ public static partial class OpenXmlModelConverter
 
     if (modelValue is IUpdatable updatableElement)
     {
-      if (updatableElement.IsUpdating)
-        return false;
-
-      var shouldMaterializeNestedValue = true;
+      var shouldUpdateNestedValues = true;
 
       // Some model values are logical wrappers over a parent OpenXml element and expose
       // an abstract backstage type (for example, FontCollectionType-based wrappers).
-      // For those values, eager materialization would attempt to instantiate an abstract type.
+      // For those values, eager update would attempt to instantiate an abstract type.
       var nestedBackstageObject = updatableElement.GetBackstageObject(false);
       if (nestedBackstageObject == null)
       {
         var backstageTypeProperty = modelValue.GetType().GetProperty("BackstageObjectType");
         var nestedBackstageType = backstageTypeProperty?.GetValue(modelValue) as Type;
         if (nestedBackstageType == null || nestedBackstageType.IsAbstract)
-          shouldMaterializeNestedValue = false;
+          shouldUpdateNestedValues = false;
       }
 
-      // Ensure nested model values are fully materialized before wiring them into the parent.
+      // Ensure nested model values are fully updated before wiring them into the parent.
       // Otherwise, a first-time GetBackstageObject(true) later in property mapping can produce
       // an empty child element (without required attributes) on the first update pass.
-      if (shouldMaterializeNestedValue)
+      if (shouldUpdateNestedValues)
         updatableElement.UpdateBackstageObject();
     }
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelPropertyInfo, openXmlObject)) return true;
