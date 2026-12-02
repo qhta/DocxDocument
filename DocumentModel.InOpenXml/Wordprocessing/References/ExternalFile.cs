@@ -29,7 +29,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   /// </summary>
   /// <param name = "openXmlObject">The Open XML element from which to load data. Must represent a valid Open XML element associated with a document.</param>
   /// <param name="context"></param>
-  public override bool UpdateData(object openXmlObject, object? context)
+  protected override bool UpdateDataCore(object openXmlObject, object? context)
   {
     if (WordprocessingDocument != null)
       return UpdateData(WordprocessingDocument);

@@ -136,7 +136,10 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
     {
       var openXmlElement = GetBackstageObject(false);
       if (openXmlElement != null)
+      {
+        SetIsUpdated(false);
         UpdateData(openXmlElement, args);
+      }
     }
 
     CollectionChanged?.Invoke(this, args);

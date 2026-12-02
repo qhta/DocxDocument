@@ -76,9 +76,9 @@ public partial class Table: ModelElementWithItems<DXW.Table>, IStoryContent, ICh
   /// <param name="openXmlObject">Target OpenXml object.</param>
   /// <param name="context">Optional update context.</param>
   /// <returns>True if any update was performed.</returns>
-  public override bool UpdateData(object openXmlObject, object? context)
+  protected override bool UpdateDataCore(object openXmlObject, object? context)
   {
-    var done = base.UpdateData(openXmlObject, context);
+    var done = base.UpdateDataCore(openXmlObject, context);
 
     if (openXmlObject is DXW.Table tbl)
     {

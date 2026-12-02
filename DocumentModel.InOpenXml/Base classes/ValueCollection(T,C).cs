@@ -218,7 +218,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to store data to.</param>
   /// <param name = "context">An optional context object for the update operation.</param>
-  public override bool UpdateData(object openXmlObject, object? context)
+  protected override bool UpdateDataCore(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {

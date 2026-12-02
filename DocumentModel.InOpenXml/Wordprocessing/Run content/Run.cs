@@ -128,7 +128,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   /// <param name="openXmlObject">Target OpenXml object.</param>
   /// <param name="context">Optional update context.</param>
   /// <returns>True if any update was performed.</returns>
-  public override bool UpdateData(object openXmlObject, object? context)
+  protected override bool UpdateDataCore(object openXmlObject, object? context)
   {
     var done = false;
 
@@ -148,7 +148,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
       }
     }
 
-    if (base.UpdateData(openXmlObject, context))
+    if (base.UpdateDataCore(openXmlObject, context))
       done = true;
 
     return done;

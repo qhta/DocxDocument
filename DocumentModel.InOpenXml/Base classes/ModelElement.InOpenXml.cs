@@ -471,9 +471,9 @@ public abstract partial class ModelElement
   /// <param name = "openXmlObject">The Open XML element or other object to update with property values from this model.
   ///   Must not be null.</param>
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
-  public virtual bool UpdateData(object openXmlObject, object? context)
+  public bool UpdateData(object openXmlObject, object? context)
   {
-    if (!IsModified && !HasDirtyProperties && IsUpdated)
+    if (!IsModified && IsUpdated)
       return false;
     if (IsUpdating)
       return false;
@@ -481,7 +481,7 @@ public abstract partial class ModelElement
     SetIsUpdated(false);
     try
     {
-      var result = OpenXmlModelConverter.TryUpdateData(this, openXmlObject);
+      var result = UpdateDataCore(openXmlObject, context);
       if (result)
       {
         ClearDirtyProperties();
@@ -493,6 +493,17 @@ public abstract partial class ModelElement
     {
       SetIsUpdating(false);
     }
+  }
+
+  /// <summary>
+  /// Virtual method to update OpenXml data from this model element.
+  /// </summary>
+  /// <param name="openXmlObject">The OpenXml object to update.</param>
+  /// <param name="context">The context object for the update operation.</param>
+  /// <returns>True if the data was updated; otherwise, false.</returns>
+  protected virtual bool UpdateDataCore(object openXmlObject, object? context)
+  {
+    return OpenXmlModelConverter.TryUpdateData(this, openXmlObject);
   }
 
   /// <summary>
