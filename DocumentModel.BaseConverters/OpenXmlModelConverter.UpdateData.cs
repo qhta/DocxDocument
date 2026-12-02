@@ -125,7 +125,7 @@ public static partial class OpenXmlModelConverter
         !modelPropertyInfo.CanWrite)
       return false;
 
-    if (modelValue is IUpdatableElement updatableElement)
+    if (modelValue is IUpdatable updatableElement)
     {
       if (updatableElement.IsUpdating)
         return false;
@@ -216,7 +216,7 @@ public static partial class OpenXmlModelConverter
       object? openXmlValue = null;
       if (modelValue != null)
       {
-        if (modelValue is IUpdatableElement updatableValue)
+        if (modelValue is IUpdatable updatableValue)
           openXmlValue = updatableValue.GetBackstageObject(true);
         if (openXmlValue == null)
           openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType);
@@ -394,7 +394,7 @@ public static partial class OpenXmlModelConverter
     if (modelValue == null)
       return false;
 
-    if (modelValue is IUpdatableElement updatableValue)
+    if (modelValue is IUpdatable updatableValue)
       openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject(true)!;
     if (openXmlChildElement == null || openXmlChildElement.GetType() != openXmlChildType)
       openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;

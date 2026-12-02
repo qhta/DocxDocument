@@ -9,7 +9,7 @@ namespace DocumentModel;
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
 /// <typeparam name = "OpenXmlCollectionType">Specifies the type of the associated OpenXml element being wrapped and synchronized.</typeparam>
 public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: ModelElementCollection<ItemType>,
-  IWordprocessingDocumentAware, IUpdatableElement
+  IWordprocessingDocumentAware, IUpdatable
   where ItemType: ModelElement
   where OpenXmlCollectionType: DX.OpenXmlCompositeElement
 {
@@ -191,7 +191,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to load data from.</param>
   /// <param name="context">An optional context object for the load operation.</param>
-  public override bool LoadData(object openXmlObject, object? context)
+  protected override bool LoadDataCore(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {

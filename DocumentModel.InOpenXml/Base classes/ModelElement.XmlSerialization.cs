@@ -39,8 +39,8 @@ public partial class ModelElement : IXmlSerializableObject
   /// <param name="reader">The reader positioned on the element.</param>
   protected void ReadXmlCore(XmlReader reader)
   {
-    using var _ = BeginUpdateScope(ModelUpdateScope.DeserializingModel);
     SetIsLoading(true);
+    SetIsDeserializing(true);
     try
     {
       if (reader.NodeType == XmlNodeType.None)
@@ -91,6 +91,7 @@ public partial class ModelElement : IXmlSerializableObject
     finally
     {
       SetIsLoading(false);
+      SetIsDeserializing(false);
     }
   }
 

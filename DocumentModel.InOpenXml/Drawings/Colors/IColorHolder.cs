@@ -111,7 +111,7 @@ public interface IColorHolder
         scheme.Remove();
     }
 
-    if (color is IUpdatableElement updatableColor)
+    if (color is IUpdatable updatableColor)
     {
       var updatableElement = updatableColor.GetBackstageObject(false) as DX.OpenXmlElement;
       if (updatableElement == null)

@@ -1122,6 +1122,11 @@
             Comprehensive test for DocumentModel.Rsids.
             </summary>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.RsidsTest.TestEdgeCases(System.Boolean)">
+            <summary>
+            Verifies loading and reloading revision IDs without changing the source XML.
+            </summary>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.RsidsTest.CreateSampleData">
             <summary>
             Creates a sample Rsids object with various property types.

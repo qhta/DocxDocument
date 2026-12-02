@@ -82,23 +82,23 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
   public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject(true)!, context);
 
-  /// <summary>
-  /// If this object has direct access to the underlying OpenXml element,
-  /// this method is overridden to set up the updatable object with the provided OpenXmlCompositeElement.
-  /// However, it does not perform any additional data loading, as the properties are accessed directly from the OpenXml element.
-  /// </summary>
-  /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the Paragraph.</param>
-  /// <param name="context">An optional context object for the load operation.</param>
-  /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public override bool LoadData(object openXmlElement, object? context)
-  {
-    if (HasDirectAccess)
-    {
-      SetBackstageObject(openXmlElement);
-      return false;
-    }
-    return base.LoadData(openXmlElement, context);
-  }
+  ///// <summary>
+  ///// If this object has direct access to the underlying OpenXml element,
+  ///// this method is overridden to set up the updatable object with the provided OpenXmlCompositeElement.
+  ///// However, it does not perform any additional data loading, as the properties are accessed directly from the OpenXml element.
+  ///// </summary>
+  ///// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the Paragraph.</param>
+  ///// <param name="context">An optional context object for the load operation.</param>
+  ///// <returns>True if the data was successfully loaded; otherwise, false.</returns>
+  //public override bool LoadData(object openXmlElement, object? context)
+  //{
+  //  if (HasDirectAccess)
+  //  {
+  //    SetBackstageObject(openXmlElement);
+  //    return false;
+  //  }
+  //  return base.LoadData(openXmlElement, context);
+  //}
 
   /// <summary>
   /// Unique identifier for the paragraph, represented as a hexadecimal integer.

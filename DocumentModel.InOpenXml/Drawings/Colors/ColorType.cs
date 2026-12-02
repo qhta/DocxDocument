@@ -178,7 +178,7 @@ public partial class ColorType : ModelElement
         scheme.Remove();
     }
 
-    if (color is IUpdatableElement updatableColor)
+    if (color is IUpdatable updatableColor)
     {
       var updatableElement = updatableColor.GetBackstageObject(false) as DX.OpenXmlElement;
       if (updatableElement == null)
@@ -266,7 +266,7 @@ public partial class ColorType : ModelElement
       {
         var color = new RgbColorModelPercentage();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(rgbPercentage);
+        ((IUpdatable)color).SetBackstageObject(rgbPercentage);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -274,7 +274,7 @@ public partial class ColorType : ModelElement
       {
         var color = new RgbColorModelHex();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(rgbHex);
+        ((IUpdatable)color).SetBackstageObject(rgbHex);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -282,7 +282,7 @@ public partial class ColorType : ModelElement
       {
         var color = new HslColor();
             color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(hslColor);
+        ((IUpdatable)color).SetBackstageObject(hslColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -290,7 +290,7 @@ public partial class ColorType : ModelElement
       {
         var color = new SystemColor();
           color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(systemColor);
+        ((IUpdatable)color).SetBackstageObject(systemColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -298,7 +298,7 @@ public partial class ColorType : ModelElement
       {
         var color = new PresetColor();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(presetColor);
+        ((IUpdatable)color).SetBackstageObject(presetColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -306,7 +306,7 @@ public partial class ColorType : ModelElement
       {
         var color = new SchemeColor();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(schemeColor);
+        ((IUpdatable)color).SetBackstageObject(schemeColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }

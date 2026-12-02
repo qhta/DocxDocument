@@ -124,7 +124,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
       throw new InvalidOperationException($"Converted model item is not compatible to {modelItemType}");
 
     modelElement.SetParent(Parent);
-    if (modelItem is IUpdatableElement updatableModelItem)
+    if (modelItem is IUpdatable updatableModelItem)
       updatableModelItem.SetBackstageObject(openXmlChildElement);
 
     return (ItemType)modelItem!;
@@ -197,7 +197,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
       throw new InvalidOperationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
 
-    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject(true) as DX.OpenXmlElement;
+    var openXmlElement = (modelItem as IUpdatable).GetBackstageObject(true) as DX.OpenXmlElement;
     if (openXmlElement is null)
     {
       openXmlElement = modelItem.GetBackstageObject(true) as DX.OpenXmlElement;

@@ -44,13 +44,10 @@ public static partial class OpenXmlModelConverter
 
     if (ConvertFromOpenXmlDelegates.TryGetValue((modelType, openXmlType),
           out var convertFromOpenXml))
-    {
       return convertFromOpenXml(openXmlObject, modelType);
-    }
+
     if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, out var result))
-    {
       return result;
-    }
 
     Type? currentModelType = modelType;
     if (modelType.IsAbstract)

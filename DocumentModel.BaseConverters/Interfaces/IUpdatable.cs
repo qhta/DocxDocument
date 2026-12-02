@@ -7,7 +7,7 @@ namespace DocumentModel.OpenXml;
 /// Implementing this interface allows a type to specify how it can be represented as an Open XML element,
 /// which can be used for synchronization or updating operations in the context of Open XML document manipulation.
 /// </summary>
-public interface IUpdatableElement
+public interface IUpdatable
 {
   /// <summary>
   /// Specifies whether the element is updating.
@@ -59,7 +59,7 @@ public static class UpdatableExtensions
   /// </summary>
   /// <param name="updatable">The updatable element to update.</param>
   /// <param name="context">The context in which to perform the update.</param>
-  public static void UpdateData(this IUpdatableElement updatable, object? context)
+  public static void UpdateData(this IUpdatable updatable, object? context)
   {
     var updatableObject = updatable.GetBackstageObject(true);
     if (updatableObject != null)

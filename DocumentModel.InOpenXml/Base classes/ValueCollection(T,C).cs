@@ -170,7 +170,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   {
     var backstageObject = base.GetBackstageObject(createIfNotExists, context);
     if (backstageObject == null)
-      backstageObject = (Parent as IUpdatableElement)?.GetBackstageObject(createIfNotExists, context) as OpenXmlCollectionType;
+      backstageObject = (Parent as IUpdatable)?.GetBackstageObject(createIfNotExists, context) as OpenXmlCollectionType;
     return backstageObject;
   }
 
@@ -195,7 +195,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to load data from.</param>
   /// <param name="context">An optional context object for the load operation.</param>
-  public override bool LoadData(object openXmlObject, object? context)
+  protected override bool LoadDataCore(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {

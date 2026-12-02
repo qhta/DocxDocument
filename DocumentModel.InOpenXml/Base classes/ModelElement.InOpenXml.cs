@@ -273,7 +273,7 @@ public abstract partial class ModelElement
     var modelValue = OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
     if (modelValue is ModelElement modelElement)
       modelElement.Parent = this;
-    if (modelValue is IUpdatableElement updatable)
+    if (modelValue is IUpdatable updatable)
       updatable.SetBackstageObject(openXmlValue);
     field = (ModelType?)modelValue;
     return (ModelType?)modelValue;
@@ -359,7 +359,7 @@ public abstract partial class ModelElement
   /// <exception cref="NotImplementedException"></exception>
   public virtual bool LoadBackstageData(object? context)
   {
-    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(true);
+    var updatedObject = ((IUpdatable)this).GetBackstageObject(true);
     if (updatedObject != null)
     {
       return LoadData(updatedObject, context);
@@ -396,17 +396,16 @@ public abstract partial class ModelElement
   /// Must be compatible with the current model element type.</param>
   /// <param name="context"></param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public virtual bool LoadData(object openXmlObject, object? context)
+  public bool LoadData(object openXmlObject, object? context)
   {
     if (IsLoading)
       return false;
-    using var _ = BeginUpdateScope(ModelUpdateScope.LoadingFromOpenXml);
     SetIsLoading(true);
     try
     {
       SetIsLoaded(false);
       SetBackstageObject(openXmlObject);
-      OpenXmlModelConverter.TryLoadData(this, openXmlObject);
+      LoadDataCore(openXmlObject, context);
       ClearDirtyProperties();
       SetIsUpdated(true);
       SetIsLoaded(true);
@@ -417,6 +416,14 @@ public abstract partial class ModelElement
       SetIsLoading(false);
     }
   }
+
+  /// <summary>
+  /// Virtual method to load data from OpenXml.
+  /// </summary>
+  /// <param name="openXmlObject">The OpenXml object to load data from</param>
+  /// <param name="context">The context object for the load operation</param>
+  /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
+  protected virtual bool LoadDataCore(object openXmlObject, object? context) => OpenXmlModelConverter.TryLoadData(this, openXmlObject);
 
   /// <summary>
   /// Specifies whether the element is updated now
@@ -445,7 +452,7 @@ public abstract partial class ModelElement
   /// <returns>True if the data was successfully updated; otherwise, false.</returns>
   public virtual bool UpdateBackstageObject(object? context=null)
   {
-    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(true);
+    var updatedObject = ((IUpdatable)this).GetBackstageObject(true);
     if (updatedObject != null)
     {
       UpdateData(updatedObject, context);
@@ -470,7 +477,6 @@ public abstract partial class ModelElement
       return false;
     if (IsUpdating)
       return false;
-    using var _ = BeginUpdateScope(ModelUpdateScope.UpdatingToOpenXml);
     SetIsUpdating(true);
     SetIsUpdated(false);
     try
@@ -498,8 +504,8 @@ public abstract partial class ModelElement
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual void UpdatePropertyData(string propertyName, object? context)
   {
-    var createIfNotExists = HasUpdateScope(ModelUpdateScope.DeserializingModel);
-    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(createIfNotExists);
+    var createIfNotExists = IsDeserializing;
+    var updatableObject = ((IUpdatable)this).GetBackstageObject(createIfNotExists);
     if (updatableObject == null)
       return;
 

@@ -10,117 +10,11 @@ namespace DocumentModel;
 /// </summary>
 public abstract partial class ModelElement: INotifyPropertyChanged,
   IEquatable<ModelElement>, /* IChildItem,*/
-  ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable,
+  ICollectionItem, IModifiable, IUpdatable, INotificationSource, ILoadable,
   ISerializationEnabling, IEmptyCheckable, IPropertiesProvider, IWordprocessingDocumentAware
 {
-  /// <summary>
-  /// Different update scopes
-  /// </summary>
-  [Flags]
-  protected enum ModelUpdateScope
-  {
-    /// <summary>
-    /// No scope
-    /// </summary>
-    None = 0,
-
-    /// <summary>
-    /// Model element is loaded from OpenXml
-    /// </summary>
-    LoadingFromOpenXml = 1,
-
-    /// <summary>
-    /// Model element is deserialized form XML.
-    /// </summary>
-    DeserializingModel = 2,
-
-    /// <summary>
-    /// Model element is edited.
-    /// </summary>
-    EditingModel = 4,
-
-    /// <summary>
-    /// Model element data is synchronized with OpenXml.
-    /// </summary>
-    UpdatingToOpenXml = 8,
-  }
-
-  private readonly Dictionary<ModelUpdateScope, int> _updateScopeCounters = new();
   private readonly HashSet<string> _dirtyProperties = new(StringComparer.Ordinal);
 
-  /// <summary>
-  /// Checks whether the element is in the specific scope
-  /// </summary>
-  /// <param name="scope">The specific scope to check</param>
-  /// <returns>True if the update scope counter for the specific scope is greater than 0.</returns>
-  protected bool HasUpdateScope(ModelUpdateScope scope)
-  {
-    return _updateScopeCounters.TryGetValue(scope, out var count) && count > 0;
-  }
-
-  /// <summary>
-  /// Begins specific update scope.
-  /// </summary>
-  /// <remarks>
-  /// Sets or increment update scope counter.
-  /// </remarks>
-  /// <param name="scope">The specific scope to begin</param>
-  /// <returns>The new UpdateScopeHandle.</returns>
-  protected IDisposable BeginUpdateScope(ModelUpdateScope scope)
-  {
-    if (_updateScopeCounters.TryGetValue(scope, out var count))
-      _updateScopeCounters[scope] = count + 1;
-    else
-      _updateScopeCounters[scope] = 1;
-    return new UpdateScopeHandle(this, scope);
-  }
-
-  /// <summary>
-  /// Ends specific update scope.
-  /// </summary>
-  /// <remarks>
-  ///  Decrements or removes update scope counter.
-  /// </remarks>
-  /// <param name="scope">The specific scope</param>
-  private void EndUpdateScope(ModelUpdateScope scope)
-  {
-    if (!_updateScopeCounters.TryGetValue(scope, out var count))
-      return;
-
-    if (count <= 1)
-      _updateScopeCounters.Remove(scope);
-    else
-      _updateScopeCounters[scope] = count - 1;
-  }
-
-  /// <summary>
-  /// Helper handle class for update scope. When disposed, it ends the update scope.
-  /// </summary>
-  private sealed class UpdateScopeHandle: IDisposable
-  {
-    private ModelElement? _owner;
-    private readonly ModelUpdateScope _scope;
-
-    /// <summary>
-    /// Default constructor.
-    /// </summary>
-    /// <param name="owner"></param>
-    /// <param name="scope"></param>
-    public UpdateScopeHandle(ModelElement owner, ModelUpdateScope scope)
-    {
-      _owner = owner;
-      _scope = scope;
-    }
-
-    public void Dispose()
-    {
-      if (_owner == null)
-        return;
-
-      _owner.EndUpdateScope(_scope);
-      _owner = null;
-    }
-  }
 
   /// <summary>
   /// Marks a property with a specific name as dirty and sets is not updated.
@@ -156,9 +50,7 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
       return false;
     if (IsLoading || IsUpdating)
       return false;
-    if (HasUpdateScope(ModelUpdateScope.LoadingFromOpenXml) ||
-        HasUpdateScope(ModelUpdateScope.DeserializingModel) ||
-        HasUpdateScope(ModelUpdateScope.UpdatingToOpenXml))
+    if (IsDeserializing)
       return false;
 
     return true;
@@ -312,7 +204,7 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
         }
       }
     }
-    var updatableElement = ((IUpdatableElement)this).GetBackstageObject(false);
+    var updatableElement = ((IUpdatable)this).GetBackstageObject(false);
     if (updatableElement != null)
       UpdateData(updatableElement, "Copy");
   }
@@ -793,6 +685,25 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
     _IsLoaded = isLoaded;
   }
 
+
+  /// <summary>
+  /// Gets a value indicating whether the object is currently deserializing.
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
+  public bool IsDeserializing => _IsDeserializing;
+
+  private bool _IsDeserializing;
+
+  /// <summary>
+  /// Changes the deserializing state of the component. When set to true, it indicates that the component is currently deserializing, and any modifications made during this time should not trigger change notifications or mark the component as modified. When set to false, it indicates that deserializing is complete, and subsequent changes will be tracked normally.
+  /// </summary>
+  /// <param name="isDeserializing"></param>
+  public void SetIsDeserializing(bool isDeserializing)
+  {
+    _IsDeserializing = isDeserializing;
+  }
   /// <summary>
   /// Checks if all public properties of the current model element are null or empty (for strings and collections).
   /// </summary>
