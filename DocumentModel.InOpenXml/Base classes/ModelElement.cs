@@ -42,17 +42,16 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
   /// <summary>
   /// Checks whether a property should update backstage immediately.
   /// </summary>
-  /// <param name="propertyName">THe name of the property to check.</param>
+  /// <param name="propertyName">The name of the property to check.</param>
   /// <returns></returns>
   protected virtual bool ShouldUpdateBackstagePropertyImmediately(string? propertyName)
   {
     if (string.IsNullOrWhiteSpace(propertyName) || propertyName == nameof(IsModified))
       return false;
-    if (IsLoading || IsUpdating)
+    if (IsLoading)
       return false;
     if (IsDeserializing)
       return false;
-
     return true;
   }
 
@@ -62,7 +61,7 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
   /// <param name="propertyName">The name of the property.</param>
   /// <param name="newValue">The new value of the property.</param>
   /// <param name="context">Context passed to GetBackstageObject.</param>
-  protected void TrySyncSingleBackstageProperty
+  protected void TryUpdateSingleBackstageProperty
     (string propertyName, object? newValue, [CallerMemberName] string context = "")
   {
     if (!ShouldUpdateBackstagePropertyImmediately(propertyName))
@@ -72,11 +71,7 @@ public abstract partial class ModelElement: INotifyPropertyChanged,
     if (backstageObject == null)
       return;
 
-    var propertyInfo = this.GetType().GetProperty(propertyName);
-    if (propertyInfo == null)
-      return;
-
-    var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
+    var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyName);
     if (modelPropertyInfo == null)
       return;
 

@@ -41,12 +41,12 @@ public interface IUpdatable
   public bool UpdateBackstageObject(object? context = null);
 
   /// <summary>
-  /// Updates the specified backstage object with new data or changes.
+  /// Updates the specified object with new data or changes.
   /// </summary>
-  /// <param name="updatableObject">The backstage object to update. Cannot be null.</param>
+  /// <param name="element">The object to update. Cannot be null.</param>
   /// <param name="context">The context in which to perform the update.</param>
   /// <returns>True if the update was successful; otherwise, false.</returns>
-  public bool UpdateData(object updatableObject, object? context);
+  public bool UpdateData(object element, object? context);
 }
 
 /// <summary>

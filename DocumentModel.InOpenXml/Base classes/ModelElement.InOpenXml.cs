@@ -294,27 +294,15 @@ public abstract partial class ModelElement
   protected void SetProperty<FieldType>(ref FieldType? field, FieldType? value, [CallerMemberName] string propertyName = "")
   {
     object? newValue = value;
-    if (newValue is string stringValue && stringValue.Length == 0)
-      newValue = (string?)null;
     if (Equals(field, newValue)) return;
-    using var timer = new DirectCallTimer(typeof(ModelElement), "SetProperty (generic)");
+    using var timer = new DirectCallTimer(typeof(ModelElement), "SetProperty");
     var oldValue = field;
     if (field is IChildItem oldChild && oldChild.Parent == this)
       oldChild.SetParent(null);
-    DXPP.WordprocessingDocument? oldWordprocessingDocument = null;
-    if (field is IWordprocessingDocumentAware oldWDAValue && oldWDAValue.WordprocessingDocument != null)
-    {
-      oldWordprocessingDocument = oldWDAValue.WordprocessingDocument;
-      oldWDAValue.Detach();
-    }
-    else
-      oldWordprocessingDocument = (this as IWordprocessingDocumentAware)?.WordprocessingDocument;
 
     field = (FieldType?)newValue;
     if (field is ModelElement newChild && newChild.Parent == null)
       newChild.SetParent(this);
-    if (!IsLoading && newValue is IWordprocessingDocumentAware newWDAValue && oldWordprocessingDocument != null)
-      newWDAValue.AttachAndUpdate(oldWordprocessingDocument);
     if (newValue is INotifyCollectionChanged collection)
       collection.CollectionChanged += ChildCollectionChanged;
     if (newValue is INotifyPropertyChanged notificator)
@@ -325,31 +313,7 @@ public abstract partial class ModelElement
       NotifyPropertyChanged(propertyName, oldValue, newValue);
 
     MarkPropertyDirty(propertyName);
-    TrySyncSingleBackstageProperty(propertyName, newValue, "SetProperty");
-  }
-  /// <summary>
-  /// Updates the specified field with a new value and raises a property change notification if the value has changed.
-  /// </summary>
-  /// <remarks>This method is typically used in property setters to implement the INotifyPropertyChanged
-  /// pattern. The property change notification is only raised if the field value actually changes.</remarks>
-  /// <param name = "fieldValue">A reference to the field to be updated. The field will be set to <paramref name = "newValue"/> if its current value
-  /// is not equal to <paramref name = "newValue"/>.</param>
-  /// <param name = "newValue">The new value to assign to the field. If the value differs from the current field value, the field is updated and
-  /// a property change notification is triggered.</param>
-  /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
-  /// notification.</param>
-  protected void SetProperty(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
-  {
-    if (!Equals(fieldValue, newValue))
-    {
-      var oldValue = fieldValue;
-
-      fieldValue = newValue;
-      if (IsNotificationEnabled)
-        NotifyPropertyChanged(propertyName, oldValue, newValue);
-      MarkPropertyDirty(propertyName);
-      TrySyncSingleBackstageProperty(propertyName, newValue, "SetPropertyString");
-    }
+    TryUpdateSingleBackstageProperty(propertyName, newValue, "SetProperty");
   }
 
   /// <summary>
@@ -468,10 +432,10 @@ public abstract partial class ModelElement
   /// element and sets its value. Derived classes can override this method to customize the update behavior. The method
   /// does not perform validation on the Open XML element; callers should ensure it is compatible with the model
   /// type.</remarks>
-  /// <param name = "openXmlObject">The Open XML element or other object to update with property values from this model.
+  /// <param name = "element">The Open XML element or other object to update with property values from this model.
   ///   Must not be null.</param>
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
-  public bool UpdateData(object openXmlObject, object? context)
+  public bool UpdateData(object element, object? context)
   {
     if (!IsModified && IsUpdated)
       return false;
@@ -481,7 +445,7 @@ public abstract partial class ModelElement
     SetIsUpdated(false);
     try
     {
-      var result = UpdateDataCore(openXmlObject, context);
+      var result = UpdateDataCore(element, context);
       if (result)
       {
         ClearDirtyProperties();
